@@ -1,0 +1,10102 @@
+window.SUBJECT_PHY101 = {
+  "id": "phy101",
+  "code": "PHY101",
+  "name": "Medical Biology",
+  "fullName": "Medical Biology — PHY101",
+  "tagline": "First Year Medicine · 2026–2027 Syllabus",
+  "badge": "MB",
+  "accent": "phy",
+  "objectiveTitle": "Built on Official Slide Objectives — Highly Relevant for Exams",
+  "objectiveNote": "These test banks are built on the same official lecture slide objectives and are highly relevant for exams. Want summaries for each slide or PDF test banks? Open the Medical Biology Google Drive.",
+  "lectures": [
+    {
+      "id": "l01",
+      "code": "L01",
+      "week": "W2",
+      "department": "Microbiology & Immunology",
+      "title": "Introduction to Cell Biology",
+      "subtitle": "Cell theory, prokaryotes vs. eukaryotes, organelles & metabolism",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l01_q1",
+          "num": 1,
+          "q": "What is the fundamental unit of life according to the basic cell theory?",
+          "options": [
+            "The atom",
+            "The molecule",
+            "The cell",
+            "The organelle"
+          ],
+          "answer": 2,
+          "explanation": "Cell theory establishes the cell as the smallest structural and functional unit capable of carrying out life processes."
+        },
+        {
+          "id": "l01_q2",
+          "num": 2,
+          "q": "According to cell theory, where do all cells arise from?",
+          "options": [
+            "Spontaneous generation",
+            "Pre-existing cells through cell division",
+            "Combining non-living matter",
+            "Extracellular fluid"
+          ],
+          "answer": 1,
+          "explanation": "Virchow's principle of cell theory states that new cells only form by the division of pre-existing cells, disproving spontaneous generation."
+        },
+        {
+          "id": "l01_q3",
+          "num": 3,
+          "q": "Which of the following is NOT a principle of the cell theory?",
+          "options": [
+            "All living organisms are composed of one or more cells.",
+            "The cell is the basic unit of life in all living things.",
+            "All cells arise from pre-existing cells through cell division.",
+            "All cells contain a true nucleus."
+          ],
+          "answer": 3,
+          "explanation": "Prokaryotic cells are living cells that lack a true membrane-bound nucleus, so having a nucleus is not a universal principle of cell theory."
+        },
+        {
+          "id": "l01_q4",
+          "num": 4,
+          "q": "Why is understanding cell biology considered essential?",
+          "options": [
+            "It is the only biological discipline.",
+            "It is essential for all other biological disciplines like genetics, microbiology, molecular biology, and medicine.",
+            "It only applies to human health.",
+            "It is a new field with unknown potential."
+          ],
+          "answer": 1,
+          "explanation": "Because every living organism is built from cells, cell biology underpins genetics, microbiology, molecular biology, and clinical medicine."
+        },
+        {
+          "id": "l01_q5",
+          "num": 5,
+          "q": "What are the two main categories of cells based on their structure?",
+          "options": [
+            "Animal and Plant cells",
+            "Prokaryotic and Eukaryotic cells",
+            "Bacterial and Viral cells",
+            "Somatic and Germ cells"
+          ],
+          "answer": 1,
+          "explanation": "Cells are fundamentally divided into prokaryotic cells (no membrane-bound nucleus) and eukaryotic cells (true membrane-bound nucleus)."
+        },
+        {
+          "id": "l01_q6",
+          "num": 6,
+          "q": "Which of the following is a key feature of eukaryotic cells compared to prokaryotic cells?",
+          "options": [
+            "Lack of a membrane-bound nucleus",
+            "Presence of a true nucleus housing genetic material",
+            "Smaller average size",
+            "Single circular chromosome"
+          ],
+          "answer": 1,
+          "explanation": "Eukaryotic cells house their linear DNA inside a membrane-bound nucleus, whereas prokaryotes keep DNA free in the nucleoid."
+        },
+        {
+          "id": "l01_q7",
+          "num": 7,
+          "q": "What type of organisms have prokaryotic cells?",
+          "options": [
+            "Animals and Plants",
+            "Fungi and Protists",
+            "Bacteria and Archaea",
+            "Viruses and Prions"
+          ],
+          "answer": 2,
+          "explanation": "Domain Bacteria and Domain Archaea consist of prokaryotic organisms; animals, plants, fungi, and protists are eukaryotic."
+        },
+        {
+          "id": "l01_q8",
+          "num": 8,
+          "q": "Which structure is common to BOTH prokaryotic and eukaryotic cells?",
+          "options": [
+            "Mitochondria",
+            "Nucleus",
+            "Plasma (cell) membrane",
+            "Golgi apparatus"
+          ],
+          "answer": 2,
+          "explanation": "All cells—both prokaryotic and eukaryotic—require a plasma membrane to enclose the cytoplasm and regulate transport."
+        },
+        {
+          "id": "l01_q9",
+          "num": 9,
+          "q": "What is the function of the plasma membrane?",
+          "options": [
+            "Synthesizing proteins",
+            "A protective, semi-permeable barrier controlling movement of substances in and out of the cell.",
+            "Storing genetic information",
+            "Generating energy (ATP)"
+          ],
+          "answer": 1,
+          "explanation": "The plasma membrane acts as a selective, semi-permeable boundary controlling what enters and exits the cell."
+        },
+        {
+          "id": "l01_q10",
+          "num": 10,
+          "q": "What is the jelly-like substance that fills the cell and contains cellular components?",
+          "options": [
+            "Cytoplasm",
+            "Nucleoid",
+            "Capsule",
+            "Periplasm"
+          ],
+          "answer": 0,
+          "explanation": "Cytoplasm is the gel-like intracellular medium that fills the cell and suspends cellular components."
+        },
+        {
+          "id": "l01_q11",
+          "num": 11,
+          "q": "What are ribosomes responsible for?",
+          "options": [
+            "Lipid synthesis",
+            "Protein synthesis based on instructions from DNA",
+            "Energy production",
+            "Breaking down waste materials"
+          ],
+          "answer": 1,
+          "explanation": "Ribosomes read genetic instructions (mRNA from DNA) to assemble amino acids into proteins."
+        },
+        {
+          "id": "l01_q12",
+          "num": 12,
+          "q": "In prokaryotic cells, where is the DNA freely located?",
+          "options": [
+            "Nucleus",
+            "Nucleolus",
+            "Nucleoid",
+            "Nuclear envelope"
+          ],
+          "answer": 2,
+          "explanation": "Lacking a nuclear envelope, prokaryotes localize their genetic material in an unenclosed cytoplasmic region called the nucleoid."
+        },
+        {
+          "id": "l01_q13",
+          "num": 13,
+          "q": "How does the DNA of a prokaryotic cell differ from that of a eukaryotic cell?",
+          "options": [
+            "Prokaryotic DNA is bound to protein; eukaryotic DNA is naked.",
+            "Prokaryotic DNA is linear; eukaryotic DNA is circular.",
+            "Prokaryotic DNA is circular and naked; eukaryotic DNA is linear and bound to protein.",
+            "Prokaryotic cells have paired chromosomes; eukaryotic cells have a single chromosome."
+          ],
+          "answer": 2,
+          "explanation": "Prokaryotes typically have circular, naked DNA (not bound to histones), while eukaryotes have linear DNA packaged with histone proteins."
+        },
+        {
+          "id": "l01_q14",
+          "num": 14,
+          "q": "What size ribosomes are found in prokaryotic cells?",
+          "options": [
+            "70S",
+            "80S",
+            "50S",
+            "30S"
+          ],
+          "answer": 0,
+          "explanation": "Prokaryotes possess smaller 70S ribosomes (made of 50S and 30S subunits), making them a selective target for certain antibiotics."
+        },
+        {
+          "id": "l01_q15",
+          "num": 15,
+          "q": "What size ribosomes are found in eukaryotic cells?",
+          "options": [
+            "70S",
+            "80S",
+            "100S",
+            "120S"
+          ],
+          "answer": 1,
+          "explanation": "Eukaryotic cytoplasmic ribosomes are larger 80S complexes (composed of 60S and 40S subunits)."
+        },
+        {
+          "id": "l01_q16",
+          "num": 16,
+          "q": "How do prokaryotic cells primarily reproduce?",
+          "options": [
+            "Mitosis",
+            "Meiosis",
+            "Binary fission",
+            "Budding"
+          ],
+          "answer": 2,
+          "explanation": "Most prokaryotes reproduce asexually by binary fission, replicating their circular chromosome and splitting into two daughter cells."
+        },
+        {
+          "id": "l01_q17",
+          "num": 17,
+          "q": "Which of the following describes the chromosomal arrangement in most prokaryotes?",
+          "options": [
+            "Paired chromosomes (diploid)",
+            "Single chromosome (haploid)",
+            "Multiple linear chromosomes",
+            "No chromosomes, only plasmids"
+          ],
+          "answer": 1,
+          "explanation": "Most bacteria carry a single circular chromosome, making them haploid (one copy of each gene)."
+        },
+        {
+          "id": "l01_q18",
+          "num": 18,
+          "q": "What is the primary function of a bacterial nucleoid?",
+          "options": [
+            "Protein synthesis",
+            "Energy production",
+            "To house, organize, and protect the cell's DNA",
+            "Motility"
+          ],
+          "answer": 2,
+          "explanation": "The nucleoid region organizes, compacts, and protects the bacterial chromosome within the cytoplasm."
+        },
+        {
+          "id": "l01_q19",
+          "num": 19,
+          "q": "Which of the following is NOT a component of a prokaryotic 70S ribosome?",
+          "options": [
+            "Large subunit (LSU) 50S",
+            "Small subunit (SSU) 30S",
+            "5S rRNA",
+            "80S assembled complex"
+          ],
+          "answer": 3,
+          "explanation": "A prokaryotic 70S ribosome is assembled from a 50S large subunit (including 5S rRNA) and a 30S small subunit—not an 80S eukaryotic complex."
+        },
+        {
+          "id": "l01_q20",
+          "num": 20,
+          "q": "What is the primary composition of the cell wall in bacteria?",
+          "options": [
+            "Cellulose",
+            "Chitin",
+            "Peptidoglycan",
+            "Phospholipids"
+          ],
+          "answer": 2,
+          "explanation": "Bacterial cell walls are built primarily from peptidoglycan, a mesh-like polymer unique to bacteria."
+        },
+        {
+          "id": "l01_q21",
+          "num": 21,
+          "q": "What is the function of the bacterial cell wall?",
+          "options": [
+            "Selective permeability",
+            "Protects the cell from environmental stress and helps maintain shape",
+            "Protein synthesis",
+            "Storing reserve nutrients"
+          ],
+          "answer": 1,
+          "explanation": "The rigid peptidoglycan cell wall maintains bacterial shape and prevents osmotic lysis under environmental stress."
+        },
+        {
+          "id": "l01_q22",
+          "num": 22,
+          "q": "The plasma membrane is primarily composed of what type of structure?",
+          "options": [
+            "Peptidoglycan layer",
+            "Phospholipid bilayer with embedded proteins",
+            "Protein capsule",
+            "Polysaccharide matrix"
+          ],
+          "answer": 1,
+          "explanation": "The plasma membrane follows the fluid mosaic model: a phospholipid bilayer embedded with functional proteins."
+        },
+        {
+          "id": "l01_q23",
+          "num": 23,
+          "q": "What role do proteins play in the fluid mosaic structure of the plasma membrane?",
+          "options": [
+            "They are only structural.",
+            "They carry out essential functions like transport, energy transduction, and communication.",
+            "They form the primary barrier to water.",
+            "They synthesize DNA."
+          ],
+          "answer": 1,
+          "explanation": "Membrane proteins perform active/passive transport, energy transduction, enzymatic activity, and cellular signaling."
+        },
+        {
+          "id": "l01_q24",
+          "num": 24,
+          "q": "Some bacteria have a sticky, outer polysaccharide layer called a:",
+          "options": [
+            "Cell wall",
+            "Plasma membrane",
+            "Capsule",
+            "Fimbriae"
+          ],
+          "answer": 2,
+          "explanation": "A capsule is a well-organized, sticky outer polysaccharide coat found outside the cell wall of certain bacteria."
+        },
+        {
+          "id": "l01_q25",
+          "num": 25,
+          "q": "Which of the following is a function of the bacterial capsule?",
+          "options": [
+            "ATP production",
+            "Protein synthesis",
+            "Helps attach to surfaces and protects from the host's immune system",
+            "Cell division"
+          ],
+          "answer": 2,
+          "explanation": "Capsules help bacteria adhere to surfaces and shield them from host immune phagocytosis."
+        },
+        {
+          "id": "l01_q26",
+          "num": 26,
+          "q": "What are pili (or fimbriae) primarily composed of?",
+          "options": [
+            "Peptidoglycan",
+            "Phospholipids",
+            "Repeating protein subunits called pilin",
+            "DNA"
+          ],
+          "answer": 2,
+          "explanation": "Pili (fimbriae) are hair-like protein appendages assembled from repeating subunits of the protein pilin."
+        },
+        {
+          "id": "l01_q27",
+          "num": 27,
+          "q": "Which of the following is NOT a main use for pili (or fimbriae)?",
+          "options": [
+            "Attachment (adhesion) to surfaces",
+            "Twitching motility",
+            "Biofilm formation",
+            "Primary energy storage"
+          ],
+          "answer": 3,
+          "explanation": "Pili mediate surface adhesion, twitching motility, and biofilm formation—not primary energy storage."
+        },
+        {
+          "id": "l01_q28",
+          "num": 28,
+          "q": "What specialized pili are used for transferring genetic material between bacteria?",
+          "options": [
+            "Attachment pili",
+            "Motility pili",
+            "Sex pili",
+            "Secretion pili"
+          ],
+          "answer": 2,
+          "explanation": "Sex pili bridge two bacterial cells during conjugation to transfer plasmid DNA between them."
+        },
+        {
+          "id": "l01_q29",
+          "num": 29,
+          "q": "Bacterial flagella are complex protein-based structures acting as a rotary motor. What is the main protein forming the external helical filament?",
+          "options": [
+            "Pilin",
+            "Flagellin",
+            "Tubulin",
+            "Actin"
+          ],
+          "answer": 1,
+          "explanation": "The external whip-like filament of a bacterial flagellum is polymerized from the protein flagellin."
+        },
+        {
+          "id": "l01_q30",
+          "num": 30,
+          "q": "What are plasmids?",
+          "options": [
+            "Essential linear chromosomes",
+            "The main site of cellular respiration in bacteria",
+            "Small, circular pieces of extra-chromosomal DNA found in many prokaryotes",
+            "Protein storage granules"
+          ],
+          "answer": 2,
+          "explanation": "Plasmids are small, circular, independently replicating extra-chromosomal DNA molecules common in bacteria."
+        },
+        {
+          "id": "l01_q31",
+          "num": 31,
+          "q": "What type of genes are often carried on plasmids?",
+          "options": [
+            "Genes essential for basic metabolism",
+            "Genes for ribosomal RNA",
+            "Non-essential genes that often provide a survival advantage, such as antibiotic resistance",
+            "Genes for the cell wall"
+          ],
+          "answer": 2,
+          "explanation": "Plasmids carry non-essential accessory genes that confer survival advantages such as antibiotic resistance or virulence factors."
+        },
+        {
+          "id": "l01_q32",
+          "num": 32,
+          "q": "What are bacterial inclusions?",
+          "options": [
+            "Empty spaces within the cytoplasm",
+            "Organelles that perform photosynthesis",
+            "Complex structures acting as metabolic reserves, composed of materials like glycogen or lipids",
+            "The region containing the main chromosome"
+          ],
+          "answer": 2,
+          "explanation": "Bacterial inclusions are cytoplasmic storage deposits (e.g., glycogen, polyphosphate, or lipids) serving as metabolic reserves."
+        },
+        {
+          "id": "l01_q33",
+          "num": 33,
+          "q": "Which of the following is an example of a specialized inclusion found in some prokaryotes?",
+          "options": [
+            "Mitochondrion",
+            "Nucleus",
+            "Gas vacuoles for buoyancy",
+            "Endoplasmic reticulum"
+          ],
+          "answer": 2,
+          "explanation": "Aquatic prokaryotes can form gas vacuoles—specialized protein-shelled inclusions that regulate buoyancy."
+        },
+        {
+          "id": "l01_q34",
+          "num": 34,
+          "q": "Which of the following organisms have eukaryotic cells?",
+          "options": [
+            "Bacteria and Archaea",
+            "Animals, plants, fungi, and protists",
+            "Viruses and Prions",
+            "Only animals"
+          ],
+          "answer": 1,
+          "explanation": "Eukaryotes include animals, plants, fungi, and protists; bacteria and archaea are prokaryotes, and viruses/prions are acellular."
+        },
+        {
+          "id": "l01_q35",
+          "num": 35,
+          "q": "Which organelle is considered the \"control center\" of a eukaryotic cell, storing genetic information?",
+          "options": [
+            "Mitochondria",
+            "Nucleus",
+            "Lysosome",
+            "Golgi apparatus"
+          ],
+          "answer": 1,
+          "explanation": "The nucleus stores and protects the eukaryotic genome and directs cellular activities via gene expression."
+        },
+        {
+          "id": "l01_q36",
+          "num": 36,
+          "q": "Which organelle generates most of the eukaryotic cell's energy in the form of ATP?",
+          "options": [
+            "Nucleus",
+            "Endoplasmic Reticulum",
+            "Mitochondria",
+            "Chloroplast"
+          ],
+          "answer": 2,
+          "explanation": "Mitochondria produce the vast majority of cellular ATP via aerobic cellular respiration."
+        },
+        {
+          "id": "l01_q37",
+          "num": 37,
+          "q": "What is the function of the rough Endoplasmic Reticulum (ER)?",
+          "options": [
+            "Lipid synthesis",
+            "Protein synthesis",
+            "DNA replication",
+            "Waste breakdown"
+          ],
+          "answer": 1,
+          "explanation": "Ribosomes studding the surface of the rough ER synthesize proteins destined for secretion, membranes, or lysosomes."
+        },
+        {
+          "id": "l01_q38",
+          "num": 38,
+          "q": "Which organelle processes, packages, and transports proteins and lipids?",
+          "options": [
+            "Lysosome",
+            "Cytoskeleton",
+            "Golgi apparatus",
+            "Nucleolus"
+          ],
+          "answer": 2,
+          "explanation": "The Golgi apparatus modifies, sorts, packages, and ships proteins and lipids received from the ER."
+        },
+        {
+          "id": "l01_q39",
+          "num": 39,
+          "q": "What do lysosomes contain?",
+          "options": [
+            "ATP synthase",
+            "DNA",
+            "Digestive enzymes that break down waste materials and cellular debris",
+            "Photosynthetic pigments"
+          ],
+          "answer": 2,
+          "explanation": "Lysosomes are acidic vesicles packed with hydrolytic digestive enzymes that recycle cellular debris and macromolecules."
+        },
+        {
+          "id": "l01_q40",
+          "num": 40,
+          "q": "What is the cytoskeleton?",
+          "options": [
+            "The rigid outer layer of a plant cell",
+            "A network of protein filaments providing structural support, shape, and facilitating movement",
+            "The jelly-like fluid inside the nucleus",
+            "The structure that builds ribosomes"
+          ],
+          "answer": 1,
+          "explanation": "The cytoskeleton is a dynamic network of protein filaments that maintains cell shape, anchors organelles, and drives movement."
+        },
+        {
+          "id": "l01_q41",
+          "num": 41,
+          "q": "Where is the site of photosynthesis in plant cells?",
+          "options": [
+            "Mitochondria",
+            "Golgi apparatus",
+            "Chloroplasts",
+            "Nucleus"
+          ],
+          "answer": 2,
+          "explanation": "Chloroplasts capture solar energy via chlorophyll to drive photosynthesis in plant and algal cells."
+        },
+        {
+          "id": "l01_q42",
+          "num": 42,
+          "q": "What is the definition of metabolism in a cell?",
+          "options": [
+            "Only the breakdown of complex molecules",
+            "Only the construction of complex molecules",
+            "The biochemical reactions that allow a cell to grow, survive, and reproduce, including both catabolism and anabolism",
+            "The process of DNA replication"
+          ],
+          "answer": 2,
+          "explanation": "Metabolism encompasses all cellular biochemical reactions, combining catabolism (breakdown) and anabolism (biosynthesis)."
+        },
+        {
+          "id": "l01_q43",
+          "num": 43,
+          "q": "Which of the following is an example of prokaryotic metabolic diversity?",
+          "options": [
+            "They only use oxygen for energy.",
+            "They can only survive in one specific environment.",
+            "They exhibit diverse carbon and energy metabolism, allowing them to thrive in virtually every environment.",
+            "They rely solely on photosynthesis."
+          ],
+          "answer": 2,
+          "explanation": "Prokaryotes exploit remarkably varied carbon and energy sources, allowing them to inhabit nearly every niche on Earth."
+        },
+        {
+          "id": "l01_q44",
+          "num": 44,
+          "q": "What characterizes prokaryotic DNA replication?",
+          "options": [
+            "It is a slow and error-prone process.",
+            "It only occurs after cell division.",
+            "It is a rapid and efficient process ensuring accurate duplication before cell division.",
+            "It involves multiple linear chromosomes simultaneously."
+          ],
+          "answer": 2,
+          "explanation": "Prokaryotic DNA replication is fast and accurate, copying the single circular chromosome efficiently prior to binary fission."
+        },
+        {
+          "id": "l01_q45",
+          "num": 45,
+          "q": "In prokaryotes, what is unique about the processes of transcription and translation?",
+          "options": [
+            "They occur in separate compartments of the cell.",
+            "They are closely coupled, happening simultaneously in the cytoplasm.",
+            "Translation happens before transcription.",
+            "They only occur when the cell is not dividing."
+          ],
+          "answer": 1,
+          "explanation": "With no nuclear membrane separating DNA from ribosomes, prokaryotes transcribe mRNA and translate it into protein simultaneously."
+        },
+        {
+          "id": "l01_q46",
+          "num": 46,
+          "q": "What is binary fission?",
+          "options": [
+            "A form of sexual reproduction in bacteria",
+            "The process of transferring a plasmid",
+            "The primary method of asexual reproduction in prokaryotes",
+            "A type of eukaryotic cell division"
+          ],
+          "answer": 2,
+          "explanation": "Binary fission is the standard asexual division process by which one prokaryotic cell splits into two genetically identical cells."
+        },
+        {
+          "id": "l01_q47",
+          "num": 47,
+          "q": "How do prokaryotes primarily increase their genetic diversity, given that binary fission produces identical cells?",
+          "options": [
+            "By mutating their DNA rapidly during every division",
+            "Through horizontal gene transfer",
+            "By undergoing meiosis",
+            "By fusing with eukaryotic cells"
+          ],
+          "answer": 1,
+          "explanation": "Because binary fission yields clones, prokaryotes gain major genetic variation through horizontal gene transfer (transformation, transduction, conjugation)."
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "code": "L02",
+      "week": "W2",
+      "department": "Microbiology & Immunology",
+      "title": "Microbial Diversity",
+      "subtitle": "Microbial domains, normal microbiota, pathogens, AMR & bioremediation",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l02_q1",
+          "num": 1,
+          "q": "What does microbial diversity refer to?",
+          "options": [
+            "Only the different types of bacteria in the human gut.",
+            "The variety of microorganisms (bacteria, archaea, fungi, protozoa, algae, and viruses) found in different environments.",
+            "The different shapes of a single bacterial species.",
+            "The different types of cells within a human body."
+          ],
+          "answer": 1,
+          "explanation": "Microbial diversity encompasses the vast range of bacteria, archaea, fungi, protozoa, algae, and viruses occupying diverse habitats."
+        },
+        {
+          "id": "l02_q2",
+          "num": 2,
+          "q": "Which of the following is NOT typically considered a microorganism?",
+          "options": [
+            "Bacteria",
+            "Fungi",
+            "Viruses",
+            "Human skin cells"
+          ],
+          "answer": 3,
+          "explanation": "Human skin cells are somatic cells of a multicellular host, not independent microorganisms."
+        },
+        {
+          "id": "l02_q3",
+          "num": 3,
+          "q": "Why are normal microbiota important for human health?",
+          "options": [
+            "They cause infectious diseases.",
+            "They protect against pathogens, aid digestion, and make vitamins.",
+            "They are the source of all antibiotics.",
+            "They cause emerging infectious diseases."
+          ],
+          "answer": 1,
+          "explanation": "Normal microbiota benefit the host by crowding out pathogens, aiding digestion, and synthesizing essential vitamins like K and B12."
+        },
+        {
+          "id": "l02_q4",
+          "num": 4,
+          "q": "How does microbial diversity relate to antimicrobial discovery?",
+          "options": [
+            "Pathogens are becoming less diverse, making it easier to find antibiotics.",
+            "Microbes like Penicillium and Streptomyces are sources of antibiotics.",
+            "We must kill all microbes to prevent antimicrobial resistance.",
+            "Antimicrobials only come from plants, not microbes."
+          ],
+          "answer": 1,
+          "explanation": "Many clinically vital antibiotics—including penicillin and streptomycin—were discovered from microbes such as Penicillium and Streptomyces."
+        },
+        {
+          "id": "l02_q5",
+          "num": 5,
+          "q": "In the overview of the microbial world, which domain includes Prokaryotes?",
+          "options": [
+            "Eucarya only",
+            "Bacteria and Archaea",
+            "Viruses and Prions",
+            "Algae and Fungi"
+          ],
+          "answer": 1,
+          "explanation": "Both Domain Bacteria and Domain Archaea contain prokaryotic cells lacking a membrane-bound nucleus."
+        },
+        {
+          "id": "l02_q6",
+          "num": 6,
+          "q": "Which of the following is a characteristic of Archaea?",
+          "options": [
+            "Their cell walls contain peptidoglycan.",
+            "They are often pathogenic to humans.",
+            "They thrive in extreme environments (high salt, temperature, acidity).",
+            "They possess a true nucleus."
+          ],
+          "answer": 2,
+          "explanation": "Archaea lack peptidoglycan, are generally non-pathogenic to humans, and are famous for thriving in extreme habitats (extremophiles)."
+        },
+        {
+          "id": "l02_q7",
+          "num": 7,
+          "q": "Which group of eukaryotes can be unicellular (yeasts) or multicellular (molds)?",
+          "options": [
+            "Protozoa",
+            "Algae",
+            "Fungi",
+            "Helminths"
+          ],
+          "answer": 2,
+          "explanation": "Fungi are eukaryotic organisms that exist as unicellular yeasts or multicellular filamentous molds."
+        },
+        {
+          "id": "l02_q8",
+          "num": 8,
+          "q": "Plasmodium, which causes malaria, belongs to which group of microorganisms?",
+          "options": [
+            "Bacteria",
+            "Fungi",
+            "Protozoa",
+            "Viruses"
+          ],
+          "answer": 2,
+          "explanation": "Plasmodium is a unicellular eukaryotic parasite belonging to the protozoa."
+        },
+        {
+          "id": "l02_q9",
+          "num": 9,
+          "q": "Are viruses considered living organisms in the standard classification of the microbial world?",
+          "options": [
+            "Yes, they are part of Domain Archaea.",
+            "Yes, they are single-celled eukaryotes.",
+            "No, they are considered nonliving infectious agents (acellular entities).",
+            "No, they are considered a type of pathogenic bacteria."
+          ],
+          "answer": 2,
+          "explanation": "Viruses are acellular, nonliving infectious entities composed of nucleic acid and a protein coat rather than cells."
+        },
+        {
+          "id": "l02_q10",
+          "num": 10,
+          "q": "Why are viruses described as obligate parasites?",
+          "options": [
+            "They must cause disease in every host they encounter.",
+            "They require a host cell to replicate.",
+            "They only infect bacteria.",
+            "They are the only microbes that cause pandemics."
+          ],
+          "answer": 1,
+          "explanation": "Viruses lack their own metabolic machinery and ribosomes, so they must hijack a living host cell to replicate."
+        },
+        {
+          "id": "l02_q11",
+          "num": 11,
+          "q": "What are infectious proteins that cause neurodegenerative diseases called?",
+          "options": [
+            "Viroids",
+            "Virions",
+            "Prions",
+            "Plasmids"
+          ],
+          "answer": 2,
+          "explanation": "Prions are misfolded infectious proteins devoid of nucleic acids that trigger progressive neurodegenerative diseases."
+        },
+        {
+          "id": "l02_q12",
+          "num": 12,
+          "q": "Which of the following is a beneficial use of viruses?",
+          "options": [
+            "Causing COVID-19",
+            "Phage therapy for bacterial infections",
+            "Producing antibiotics like penicillin",
+            "Causing food spoilage"
+          ],
+          "answer": 1,
+          "explanation": "Bacteriophages (viruses that infect bacteria) are used clinically in phage therapy to target drug-resistant bacterial infections."
+        },
+        {
+          "id": "l02_q13",
+          "num": 13,
+          "q": "Which microorganism dominates the normal microbiota of the skin?",
+          "options": [
+            "Streptococcus viridans",
+            "Staphylococcus epidermidis",
+            "Lactobacillus spp.",
+            "Escherichia coli"
+          ],
+          "answer": 1,
+          "explanation": "Staphylococcus epidermidis is a major commensal bacterium dominating the normal flora of healthy human skin."
+        },
+        {
+          "id": "l02_q14",
+          "num": 14,
+          "q": "What role does Staphylococcus epidermidis play on the skin?",
+          "options": [
+            "It is the primary cause of skin infections in healthy individuals.",
+            "It makes natural antibiotics, keeps skin slightly acidic, and takes up space to prevent harmful germ colonization.",
+            "It helps digest oils on the skin surface.",
+            "It produces Vitamin B12."
+          ],
+          "answer": 1,
+          "explanation": "On healthy skin, S. epidermidis competes for space, maintains mild acidity, and secretes antimicrobial substances that deter pathogens."
+        },
+        {
+          "id": "l02_q15",
+          "num": 15,
+          "q": "Which microorganism is considered the first line of defense in the oral cavity?",
+          "options": [
+            "E. coli",
+            "Streptococcus viridans",
+            "Staphylococcus aureus",
+            "Candida albicans"
+          ],
+          "answer": 1,
+          "explanation": "Streptococcus viridans is a dominant oral commensal that provides first-line colonization resistance in the mouth."
+        },
+        {
+          "id": "l02_q16",
+          "num": 16,
+          "q": "Which of the following is a highly diverse ecosystem that helps with digestion and makes vitamins (K, B12)?",
+          "options": [
+            "Skin",
+            "Oral cavity",
+            "Gut",
+            "Urogenital tract"
+          ],
+          "answer": 2,
+          "explanation": "The gut hosts the body's most diverse microbiome, assisting nutrient digestion and synthesizing vitamins K and B12."
+        },
+        {
+          "id": "l02_q17",
+          "num": 17,
+          "q": "Which microorganism is essential for maintaining an acidic pH in the female urogenital tract?",
+          "options": [
+            "Staphylococcus epidermidis",
+            "Lactobacillus spp.",
+            "Bacteroides",
+            "Viridans streptococci"
+          ],
+          "answer": 1,
+          "explanation": "Lactobacillus species ferment glycogen into lactic acid, keeping the female urogenital tract acidic to inhibit pathogens."
+        },
+        {
+          "id": "l02_q18",
+          "num": 18,
+          "q": "What defines a 'Harmful Microorganism' (Pathogen)?",
+          "options": [
+            "A microbe that only causes disease in immunocompromised hosts.",
+            "A microbe that lives harmlessly on the skin.",
+            "A microbe that can cause disease or damage to the host, true pathogens with virulence factors.",
+            "Any microbe found in the gut."
+          ],
+          "answer": 2,
+          "explanation": "True pathogens possess virulence factors enabling them to invade tissues and cause disease even in healthy hosts."
+        },
+        {
+          "id": "l02_q19",
+          "num": 19,
+          "q": "What is a key feature of Normal Microbiota (Commensals)?",
+          "options": [
+            "They are the primary cause of severe infectious diseases like TB.",
+            "They possess strong virulence factors that damage host tissues.",
+            "They protect against pathogens (colonization resistance) and stimulate immunity.",
+            "They are typically found in sterile areas like the blood."
+          ],
+          "answer": 2,
+          "explanation": "Commensal normal microbiota defend the host via colonization resistance and help train and stimulate the immune system."
+        },
+        {
+          "id": "l02_q20",
+          "num": 20,
+          "q": "Which of the following is an example of a true pathogen?",
+          "options": [
+            "Staphylococcus epidermidis",
+            "Mycobacterium tuberculosis",
+            "Lactobacillus",
+            "Streptococcus viridans"
+          ],
+          "answer": 1,
+          "explanation": "Mycobacterium tuberculosis is a classic true pathogen capable of causing serious disease (tuberculosis) via virulence mechanisms."
+        },
+        {
+          "id": "l02_q21",
+          "num": 21,
+          "q": "How do global travel and climate change relate to microbial diversity and medicine?",
+          "options": [
+            "They have no impact on microbial populations.",
+            "They decrease microbial diversity worldwide.",
+            "They contribute to the spread of emerging pathogens and the creation of new habitats for microbes and vectors.",
+            "They only affect viral pathogens, not bacterial ones."
+          ],
+          "answer": 2,
+          "explanation": "Global travel rapidly disperses emerging infections, while climate change expands geographic habitats for microbes and insect vectors."
+        },
+        {
+          "id": "l02_q22",
+          "num": 22,
+          "q": "Why is understanding microbial diversity important regarding Antimicrobial Resistance (AMR)?",
+          "options": [
+            "Microbial diversity provides reservoirs of resistance genes that can spread via horizontal gene transfer.",
+            "Greater diversity means bacteria cannot share resistance genes.",
+            "Antimicrobial resistance only occurs in a single species of bacteria.",
+            "AMR is a natural process unrelated to diversity."
+          ],
+          "answer": 0,
+          "explanation": "Diverse microbial communities act as genetic reservoirs from which antimicrobial resistance genes spread via horizontal gene transfer."
+        },
+        {
+          "id": "l02_q23",
+          "num": 23,
+          "q": "How does modern diagnostics relate to microbial diversity?",
+          "options": [
+            "Modern techniques cannot distinguish between diverse microbes.",
+            "Accurate and rapid detection (PCR, sequencing) prevents misdiagnosis and helps monitor resistant strains among diverse populations.",
+            "Culture methods are the only way to understand microbial diversity.",
+            "Diagnostics are only used for treating viral infections."
+          ],
+          "answer": 1,
+          "explanation": "Molecular diagnostics like PCR and sequencing rapidly identify diverse microbes and detect resistant strains accurately."
+        },
+        {
+          "id": "l02_q24",
+          "num": 24,
+          "q": "What is Fecal Microbiota Transplantation (FMT) an example of?",
+          "options": [
+            "A harmful practice that causes dysbiosis.",
+            "Using antibiotics to treat an infection.",
+            "A probiotic/microbiota therapy used to treat conditions like recurrent C. difficile infections.",
+            "A technique used to diagnose a bacterial infection."
+          ],
+          "answer": 2,
+          "explanation": "FMT restores healthy gut flora from a donor to treat dysbiosis and recurrent Clostridioides (Clostridium) difficile infection."
+        },
+        {
+          "id": "l02_q25",
+          "num": 25,
+          "q": "What are industrial enzymes (like amylases and proteases) derived from microbes used for?",
+          "options": [
+            "Only for treating human diseases.",
+            "In the food industry, detergents, and pharmaceuticals.",
+            "Exclusively as antibiotics.",
+            "Only for producing recombinant insulin."
+          ],
+          "answer": 1,
+          "explanation": "Microbial enzymes such as amylases and proteases are harnessed commercially in food processing, laundry detergents, and pharmaceuticals."
+        },
+        {
+          "id": "l02_q26",
+          "num": 26,
+          "q": "What is bioremediation?",
+          "options": [
+            "The process of using microbes to produce biopharmaceuticals like insulin.",
+            "The use of microbes to detoxify pollutants, oil spills, and heavy metals.",
+            "The spread of antimicrobial resistance in the environment.",
+            "Engineering microbes to make new antibiotics."
+          ],
+          "answer": 1,
+          "explanation": "Bioremediation uses the metabolic capabilities of microorganisms to degrade or detoxify environmental pollutants like oil spills and heavy metals."
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "code": "L03",
+      "week": "W2",
+      "department": "Microbiology & Immunology",
+      "title": "Principles of Microscopy",
+      "subtitle": "Magnification, resolution, contrast, light vs. electron microscopy",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l03_q1",
+          "num": 1,
+          "q": "What is the science of using microscopes to view objects that cannot be seen with the naked eye called?",
+          "options": [
+            "Macroscopy",
+            "Microscopy",
+            "Endoscopy",
+            "Spectroscopy"
+          ],
+          "answer": 1,
+          "explanation": "Microscopy is the discipline dedicated to visualizing microscopic objects beyond the resolution of the unaided human eye."
+        },
+        {
+          "id": "l03_q2",
+          "num": 2,
+          "q": "Which of the following is an application of microscopy in medical diagnosis?",
+          "options": [
+            "Identifying materials in engineering",
+            "Viewing the stars and planets",
+            "Detecting malaria parasites and tuberculosis bacteria",
+            "Manufacturing food products"
+          ],
+          "answer": 2,
+          "explanation": "Clinical laboratories rely on microscopy daily to identify pathogens such as malaria parasites in blood smears and TB bacilli in sputum."
+        },
+        {
+          "id": "l03_q3",
+          "num": 3,
+          "q": "What does \"magnification\" refer to in the context of microscopy?",
+          "options": [
+            "The ability to distinguish two closely spaced objects",
+            "The difference in light intensity between the specimen and background",
+            "The enlargement of the image compared to the real size of the object",
+            "The numerical aperture of the objective lens"
+          ],
+          "answer": 2,
+          "explanation": "Magnification measures how many times larger an image appears relative to the specimen's actual physical size."
+        },
+        {
+          "id": "l03_q4",
+          "num": 4,
+          "q": "How is the total magnification of a light microscope calculated?",
+          "options": [
+            "Objective Lens Magnification + Ocular Lens Magnification",
+            "Objective Lens Magnification / Ocular Lens Magnification",
+            "Objective Lens Magnification * Ocular Lens Magnification",
+            "Ocular Lens Magnification - Objective Lens Magnification"
+          ],
+          "answer": 2,
+          "explanation": "Total magnification of a compound light microscope equals the objective lens magnification multiplied by the ocular (eyepiece) magnification.",
+          "note": "Study Note: You are not required to memorize the formula."
+        },
+        {
+          "id": "l03_q5",
+          "num": 5,
+          "q": "Compared to a 100x objective lens, what characterizes the field of view when using a 40x objective lens?",
+          "options": [
+            "It has a narrower field of view and finer detail",
+            "It requires immersion oil to function",
+            "It has a wider field of view and is easier to focus",
+            "It provides higher resolution"
+          ],
+          "answer": 2,
+          "explanation": "Lower-power objectives like 40x provide a wider field of view and greater depth of focus than 100x oil-immersion objectives."
+        },
+        {
+          "id": "l03_q6",
+          "num": 6,
+          "q": "Which term describes the ability of a microscope to distinguish two closely spaced objects as separate entities?",
+          "options": [
+            "Magnification",
+            "Contrast",
+            "Resolution (Resolving Power)",
+            "Refraction"
+          ],
+          "answer": 2,
+          "explanation": "Resolution (resolving power) is the shortest distance at which two adjacent points can still be seen as distinct objects."
+        },
+        {
+          "id": "l03_q7",
+          "num": 7,
+          "q": "According to the formula (d = 0.61λ / NA), resolving power is directly dependent on which two factors?",
+          "options": [
+            "Light intensity and condenser position",
+            "Wavelength of light and numerical aperture of the lens",
+            "Ocular magnification and objective magnification",
+            "Specimen thickness and stain concentration"
+          ],
+          "answer": 1,
+          "explanation": "From d = 0.61λ / NA, smaller wavelength (λ) and larger numerical aperture (NA) yield better resolution (smaller d)."
+        },
+        {
+          "id": "l03_q8",
+          "num": 8,
+          "q": "What is \"contrast\" in microscopy?",
+          "options": [
+            "The difference in intensity between the specimen and the background",
+            "The physical distance between the objective lens and the slide",
+            "The maximum enlargement capable by the ocular lens",
+            "The minimum resolvable distance between two points"
+          ],
+          "answer": 0,
+          "explanation": "Contrast is the visual difference in brightness or color between the specimen and its surrounding background."
+        },
+        {
+          "id": "l03_q9",
+          "num": 9,
+          "q": "How is contrast most commonly enhanced in standard brightfield microscopy?",
+          "options": [
+            "By creating a vacuum in the body tube",
+            "By using an electron beam instead of light",
+            "By using stains and dyes",
+            "By removing the condenser"
+          ],
+          "answer": 2,
+          "explanation": "Because most biological specimens are nearly transparent, brightfield microscopy uses stains and dyes to boost contrast."
+        },
+        {
+          "id": "l03_q10",
+          "num": 10,
+          "q": "Which type of light microscopy improves contrast specifically for unstained samples?",
+          "options": [
+            "Bright field microscopy",
+            "Dark field microscopy",
+            "Fluorescence microscopy",
+            "Scanning electron microscopy"
+          ],
+          "answer": 1,
+          "explanation": "Dark-field microscopy illuminates specimens obliquely against a dark background, dramatically improving contrast for unstained samples."
+        },
+        {
+          "id": "l03_q11",
+          "num": 11,
+          "q": "Which microscopy technique is best suited for enhancing the contrast of living, transparent cells without staining?",
+          "options": [
+            "Bright field microscopy",
+            "Phase contrast microscopy",
+            "Transmission electron microscopy",
+            "Atomic force microscopy"
+          ],
+          "answer": 1,
+          "explanation": "Phase-contrast microscopy converts slight refractive index differences into brightness differences, letting you view live transparent cells unstained."
+        },
+        {
+          "id": "l03_q12",
+          "num": 12,
+          "q": "What does fluorescence microscopy rely on to visualize specimens?",
+          "options": [
+            "A vacuum chamber",
+            "Heavy metal stains",
+            "Fluorescent dyes or antibodies",
+            "A beam of electrons"
+          ],
+          "answer": 2,
+          "explanation": "Fluorescence microscopy excites fluorescent dyes (fluorophores) or tagged antibodies with specific wavelengths to make targets glow."
+        },
+        {
+          "id": "l03_q13",
+          "num": 13,
+          "q": "What is the primary use of a Transmission Electron Microscope (TEM)?",
+          "options": [
+            "Viewing surface structures in 3D detail",
+            "Viewing internal structures at very high resolution",
+            "Viewing living, unstained human cheek cells",
+            "Diagnosing routine community-acquired infections"
+          ],
+          "answer": 1,
+          "explanation": "TEM passes electrons through ultra-thin sections to reveal internal cellular ultrastructure at nanometer-level resolution."
+        },
+        {
+          "id": "l03_q14",
+          "num": 14,
+          "q": "What is the primary use of a Scanning Electron Microscope (SEM)?",
+          "options": [
+            "Viewing the internal organelles of a cell",
+            "Viewing the surface structures of a specimen in 3D detail",
+            "Calculating the numerical aperture of a lens",
+            "Observing live protozoan motility"
+          ],
+          "answer": 1,
+          "explanation": "SEM scans an electron beam across a specimen's surface to generate detailed three-dimensional topographical images."
+        },
+        {
+          "id": "l03_q15",
+          "num": 15,
+          "q": "What is the radiation source used in an electron microscope?",
+          "options": [
+            "A tungsten or quartz halogen lamp",
+            "Visible light",
+            "A high voltage tungsten lamp emitting electrons",
+            "Ultraviolet light"
+          ],
+          "answer": 2,
+          "explanation": "Electron microscopes use a high-voltage tungsten filament (electron gun) to emit a focused beam of electrons."
+        },
+        {
+          "id": "l03_q16",
+          "num": 16,
+          "q": "What type of lenses are used in an electron microscope to focus the beam?",
+          "options": [
+            "Glass lenses",
+            "Plastic lenses",
+            "Magnetic lenses (Electromagnets)",
+            "Quartz lenses"
+          ],
+          "answer": 2,
+          "explanation": "Because glass cannot bend electrons, electron microscopes use electromagnetic (magnetic) lenses to focus the beam."
+        },
+        {
+          "id": "l03_q17",
+          "num": 17,
+          "q": "What is the maximum resolving power of a typical light microscope?",
+          "options": [
+            "Approximately 0.2 nm",
+            "Approximately 200 nm",
+            "Approximately 4 nm",
+            "Approximately 1 mm"
+          ],
+          "answer": 1,
+          "explanation": "Visible light diffraction limits a standard light microscope's maximum resolving power to roughly 200 nm (0.2 µm)."
+        },
+        {
+          "id": "l03_q18",
+          "num": 18,
+          "q": "What is the maximum resolving power of an electron microscope?",
+          "options": [
+            "Approximately 0.2 nm",
+            "Approximately 200 nm",
+            "Approximately 760 nm",
+            "Approximately 400 nm"
+          ],
+          "answer": 0,
+          "explanation": "The much shorter wavelength of electrons allows electron microscopes to resolve details down to about 0.2 nm."
+        },
+        {
+          "id": "l03_q19",
+          "num": 19,
+          "q": "Which of the following components is part of the illumination system of a light microscope?",
+          "options": [
+            "Ocular lens",
+            "Stage clips",
+            "Condenser",
+            "Fine focus knob"
+          ],
+          "answer": 2,
+          "explanation": "The illumination system consists of the light source, condenser, and diaphragm that direct light onto the specimen."
+        },
+        {
+          "id": "l03_q20",
+          "num": 20,
+          "q": "What is the function of the condenser in a light microscope?",
+          "options": [
+            "It concentrates light onto the specimen",
+            "It regulates the amount of light reaching the specimen",
+            "It provides the primary magnification of the specimen",
+            "It holds the slide in place"
+          ],
+          "answer": 0,
+          "explanation": "The condenser lens gathers light from the lamp and concentrates it into a focused cone onto the specimen."
+        },
+        {
+          "id": "l03_q21",
+          "num": 21,
+          "q": "Which optical component regulates the amount of light reaching the specimen and adjusts image quality?",
+          "options": [
+            "The light source",
+            "The diaphragm (iris diaphragm)",
+            "The body tube",
+            "The ocular lens"
+          ],
+          "answer": 1,
+          "explanation": "The iris diaphragm opens or closes to regulate light intensity and optimize contrast and image sharpness."
+        },
+        {
+          "id": "l03_q22",
+          "num": 22,
+          "q": "Which knob on a microscope is used for rapid movement to achieve initial focus?",
+          "options": [
+            "Fine adjustment knob",
+            "Coarse adjustment knob",
+            "Diaphragm control",
+            "Stage adjustment knob"
+          ],
+          "answer": 1,
+          "explanation": "The coarse adjustment knob moves the stage rapidly over larger distances for initial rough focusing under low power."
+        },
+        {
+          "id": "l03_q23",
+          "num": 23,
+          "q": "During sample preparation, what is the purpose of fixation (e.g., using 10% Formalin)?",
+          "options": [
+            "To increase the contrast of the specimen",
+            "To slice the specimen into thin layers",
+            "To kill the specimen, preserve cellular structure, and prevent autolysis",
+            "To mount the specimen onto a metal grid"
+          ],
+          "answer": 2,
+          "explanation": "Chemical fixation (such as 10% formalin) kills cells rapidly, locks structures in place, and halts self-digestion (autolysis)."
+        },
+        {
+          "id": "l03_q24",
+          "num": 24,
+          "q": "How thin are the ultra-thin sections required for Transmission Electron Microscopy (TEM)?",
+          "options": [
+            "3-5 micrometers",
+            "50-100 nanometers",
+            "1-2 millimeters",
+            "10-20 centimeters"
+          ],
+          "answer": 1,
+          "explanation": "Electrons have low penetrating power, so TEM specimens must be sliced into ultra-thin 50–100 nm sections."
+        },
+        {
+          "id": "l03_q25",
+          "num": 25,
+          "q": "While light microscopy samples are mounted on glass slides, what are TEM samples typically mounted on?",
+          "options": [
+            "Plastic slides",
+            "Metal grids (e.g., copper grid)",
+            "Petri dishes",
+            "Coverslips"
+          ],
+          "answer": 1,
+          "explanation": "Because glass blocks electrons, TEM sections are supported on tiny metal (usually copper) mesh grids."
+        },
+        {
+          "id": "l03_q26",
+          "num": 26,
+          "q": "Which of the following is a major limitation of electron microscopy compared to light microscopy?",
+          "options": [
+            "It has a lower maximum magnification",
+            "It cannot resolve structures smaller than 200 nm",
+            "It requires a vacuum and complex sample preparation",
+            "It uses a standard halogen lamp which is hard to replace"
+          ],
+          "answer": 2,
+          "explanation": "Electron microscopy requires high vacuum conditions, expensive equipment, and complex preparation—so living cells cannot be viewed."
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "code": "L04",
+      "week": "W2",
+      "department": "Microbiology & Immunology",
+      "title": "Classification of Microorganisms",
+      "subtitle": "Taxonomy, domains, staining techniques, oxygen/nutrition & infections",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l04_q1",
+          "num": 1,
+          "q": "What is microorganism classification?",
+          "options": [
+            "The process of naming a single species of bacteria",
+            "The systematic arrangement of microorganisms into groups or categories based on shared characteristics",
+            "The process of observing microbes under a microscope",
+            "The technique of staining bacteria for contrast"
+          ],
+          "answer": 1,
+          "explanation": "Classification systematically organizes microorganisms into hierarchical groups based on shared structural, biochemical, or genetic traits."
+        },
+        {
+          "id": "l04_q2",
+          "num": 2,
+          "q": "Which of the following is NOT a primary reason for classifying microorganisms?",
+          "options": [
+            "To organize diversity",
+            "To identify pathogens",
+            "To increase Antimicrobial Resistance (AMR)",
+            "To understand relationships and medical importance"
+          ],
+          "answer": 2,
+          "explanation": "Taxonomy helps organize diversity, diagnose pathogens, and track evolutionary relationships—never to increase antimicrobial resistance."
+        },
+        {
+          "id": "l04_q3",
+          "num": 3,
+          "q": "What is the correct descending order of taxonomic ranks?",
+          "options": [
+            "Kingdom, Class, Order, Phylum, Family, Genus, Species",
+            "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+            "Domain, Species, Genus, Family, Order, Class, Phylum",
+            "Phylum, Kingdom, Family, Order, Class, Genus, Species"
+          ],
+          "answer": 1,
+          "explanation": "The standard Linnaean hierarchy descends from broadest to most specific: Kingdom, Phylum, Class, Order, Family, Genus, Species."
+        },
+        {
+          "id": "l04_q4",
+          "num": 4,
+          "q": "Which two kingdoms were part of Linnaeus' original classification system?",
+          "options": [
+            "Monera and Protista",
+            "Bacteria and Archaea",
+            "Animalia and Plantae",
+            "Fungi and Monera"
+          ],
+          "answer": 2,
+          "explanation": "Carl Linnaeus originally divided all living organisms into just two kingdoms: Animalia and Plantae."
+        },
+        {
+          "id": "l04_q5",
+          "num": 5,
+          "q": "In Whittaker's Five Kingdoms system (1969), which kingdom contains unicellular prokaryotes?",
+          "options": [
+            "Protista",
+            "Fungi",
+            "Plantae",
+            "Monera"
+          ],
+          "answer": 3,
+          "explanation": "Robert Whittaker's 1969 five-kingdom model placed all unicellular prokaryotes into Kingdom Monera."
+        },
+        {
+          "id": "l04_q6",
+          "num": 6,
+          "q": "What are the Three Domains proposed by Woese in 1977?",
+          "options": [
+            "Monera, Protista, Fungi",
+            "Bacteria, Archaea, Eukarya",
+            "Plantae, Animalia, Fungi",
+            "Prokaryotes, Eukaryotes, Viruses"
+          ],
+          "answer": 1,
+          "explanation": "Carl Woese's ribosomal RNA analysis established three domains of life: Bacteria, Archaea, and Eukarya."
+        },
+        {
+          "id": "l04_q7",
+          "num": 7,
+          "q": "Which of the following is a characteristic of Domain Bacteria?",
+          "options": [
+            "They are multicellular eukaryotes",
+            "They reproduce via mitosis",
+            "They possess a peptidoglycan cell wall",
+            "They lack a cell membrane"
+          ],
+          "answer": 2,
+          "explanation": "Members of Domain Bacteria are prokaryotes whose cell walls typically contain peptidoglycan."
+        },
+        {
+          "id": "l04_q8",
+          "num": 8,
+          "q": "To which Phylum does Escherichia coli belong?",
+          "options": [
+            "Firmicutes",
+            "Actinobacteria",
+            "Proteobacteria",
+            "Euryarchaeota"
+          ],
+          "answer": 2,
+          "explanation": "Escherichia coli is a Gram-negative rod classified in the Phylum Proteobacteria.",
+          "note": "Optional (PDF Note): Ignore phylum details — focus on genus, species, and domain/kingdom (like Q38–42).",
+          "optional": true
+        },
+        {
+          "id": "l04_q9",
+          "num": 9,
+          "q": "Which of the following bacteria belongs to the Phylum Firmicutes and the Class Bacilli?",
+          "options": [
+            "Escherichia coli",
+            "Staphylococcus aureus",
+            "Mycobacterium tuberculosis",
+            "Halobacterium salinarum"
+          ],
+          "answer": 1,
+          "explanation": "Staphylococcus aureus is a Gram-positive coccus placed in the Phylum Firmicutes and Class Bacilli.",
+          "note": "Optional (PDF Note): Ignore phylum/class details — focus on genus, species, and domain/kingdom (like Q38–42).",
+          "optional": true
+        },
+        {
+          "id": "l04_q10",
+          "num": 10,
+          "q": "Mycobacterium tuberculosis belongs to which Phylum?",
+          "options": [
+            "Proteobacteria",
+            "Firmicutes",
+            "Actinobacteria",
+            "Apicomplexa"
+          ],
+          "answer": 2,
+          "explanation": "Mycobacterium tuberculosis is a high-G+C bacterium belonging to the Phylum Actinobacteria.",
+          "note": "Optional (PDF Note): Ignore phylum details — focus on genus, species, and domain/kingdom (like Q38–42).",
+          "optional": true
+        },
+        {
+          "id": "l04_q11",
+          "num": 11,
+          "q": "Which of the following best describes members of the Domain Archaea?",
+          "options": [
+            "They have peptidoglycan in their cell walls and are common human pathogens",
+            "They are extremophiles, lack peptidoglycan, and are non-pathogenic to humans",
+            "They are multicellular fungi",
+            "They are obligate intracellular viruses"
+          ],
+          "answer": 1,
+          "explanation": "Archaea are non-pathogenic prokaryotes lacking peptidoglycan that frequently inhabit extreme environments."
+        },
+        {
+          "id": "l04_q12",
+          "num": 12,
+          "q": "Halobacterium salinarum is an example of an organism from which Domain?",
+          "options": [
+            "Bacteria",
+            "Eukarya",
+            "Archaea",
+            "Viruses"
+          ],
+          "answer": 2,
+          "explanation": "Halobacterium salinarum is an extreme halophile (salt-loving microbe) belonging to Domain Archaea."
+        },
+        {
+          "id": "l04_q13",
+          "num": 13,
+          "q": "The Kingdom Protista includes which types of organisms?",
+          "options": [
+            "Multicellular plants and animals",
+            "Unicellular eukaryotes such as protozoa and algae",
+            "Unicellular prokaryotes",
+            "Acellular viruses"
+          ],
+          "answer": 1,
+          "explanation": "Kingdom Protista encompasses mostly unicellular eukaryotic organisms, including protozoa and microscopic algae."
+        },
+        {
+          "id": "l04_q14",
+          "num": 14,
+          "q": "Plasmodium falciparum, the causative agent of malaria, belongs to which Kingdom?",
+          "options": [
+            "Monera",
+            "Protista",
+            "Fungi",
+            "Bacteria"
+          ],
+          "answer": 1,
+          "explanation": "Plasmodium falciparum, the protozoan parasite causing severe malaria, belongs to Kingdom Protista."
+        },
+        {
+          "id": "l04_q15",
+          "num": 15,
+          "q": "What is the primary structural component of the cell wall in Kingdom Fungi?",
+          "options": [
+            "Peptidoglycan",
+            "Cellulose",
+            "Chitin",
+            "Lipopolysaccharide"
+          ],
+          "answer": 2,
+          "explanation": "Fungal cell walls derive their structural strength from chitin (unlike bacterial peptidoglycan or plant cellulose)."
+        },
+        {
+          "id": "l04_q16",
+          "num": 16,
+          "q": "Candida albicans and Aspergillus fumigatus are medically important examples of which Kingdom?",
+          "options": [
+            "Protista",
+            "Bacteria",
+            "Fungi",
+            "Archaea"
+          ],
+          "answer": 2,
+          "explanation": "Candida albicans (a yeast) and Aspergillus fumigatus (a mold) are clinically important pathogens in Kingdom Fungi."
+        },
+        {
+          "id": "l04_q17",
+          "num": 17,
+          "q": "Which of the following is a fundamental characteristic of viruses?",
+          "options": [
+            "They contain both DNA and RNA simultaneously",
+            "They are acellular, obligate intracellular parasites",
+            "They belong to the Domain Bacteria",
+            "They reproduce via binary fission"
+          ],
+          "answer": 1,
+          "explanation": "Viruses are acellular obligate intracellular parasites that contain either DNA or RNA (never both) and hijack host cells to replicate."
+        },
+        {
+          "id": "l04_q18",
+          "num": 18,
+          "q": "To which Family does the SARS-CoV-2 virus belong?",
+          "options": [
+            "Orthornavirae",
+            "Pisoniviricetes",
+            "Coronaviridae",
+            "Betacoronavirus"
+          ],
+          "answer": 2,
+          "explanation": "SARS-CoV-2 belongs to the family Coronaviridae (within the genus Betacoronavirus)."
+        },
+        {
+          "id": "l04_q19",
+          "num": 19,
+          "q": "How are bacteria classified based on their oxygen requirement if they strictly require oxygen to survive?",
+          "options": [
+            "Obligate anaerobes",
+            "Facultative anaerobes",
+            "Obligate aerobes",
+            "Microaerophiles"
+          ],
+          "answer": 2,
+          "explanation": "Obligate aerobes depend strictly on molecular oxygen for aerobic respiration and cannot grow without it."
+        },
+        {
+          "id": "l04_q20",
+          "num": 20,
+          "q": "Which of the following is an example of an obligate anaerobe?",
+          "options": [
+            "Mycobacterium tuberculosis",
+            "Clostridium botulinum",
+            "Escherichia coli",
+            "Staphylococcus aureus"
+          ],
+          "answer": 1,
+          "explanation": "Clostridium botulinum is a classic obligate anaerobe that cannot tolerate oxygen.",
+          "note": "Optional (PDF Note): No need to memorize specific bacterial examples here.",
+          "optional": true
+        },
+        {
+          "id": "l04_q21",
+          "num": 21,
+          "q": "Organisms that make their own food using light energy and carbon dioxide (CO2) are classified as:",
+          "options": [
+            "Chemoheterotrophs",
+            "Photoautotrophs",
+            "Chemoautotrophs",
+            "Photoheterotrophs"
+          ],
+          "answer": 1,
+          "explanation": "Photoautotrophs capture light energy ('photo-') and fix inorganic CO2 ('-autotroph') to synthesize their own organic food."
+        },
+        {
+          "id": "l04_q22",
+          "num": 22,
+          "q": "How do chemoheterotrophs (which include most human pathogens) obtain their energy and carbon?",
+          "options": [
+            "They make their own food from CO2 using light",
+            "They get energy from chemicals and must consume organic compounds made by other organisms",
+            "They extract energy directly from the sun without using carbon",
+            "They survive entirely on inorganic rock and water"
+          ],
+          "answer": 1,
+          "explanation": "Chemoheterotrophs obtain energy from chemical compounds ('chemo-') and carbon from pre-formed organic matter ('-heterotroph')."
+        },
+        {
+          "id": "l04_q23",
+          "num": 23,
+          "q": "The Gram Stain is an example of what kind of staining technique?",
+          "options": [
+            "Special Stain",
+            "Differential Stain",
+            "Simple Stain",
+            "Negative Stain"
+          ],
+          "answer": 1,
+          "explanation": "The Gram stain is a differential stain because it separates bacteria into two major groups (Gram-positive vs. Gram-negative) based on wall structure."
+        },
+        {
+          "id": "l04_q24",
+          "num": 24,
+          "q": "Which differential stain is specifically used for identifying Mycobacterium and Nocardia species?",
+          "options": [
+            "Gram Stain",
+            "Acid-Fast Stain",
+            "Endospore Stain",
+            "Capsule Stain"
+          ],
+          "answer": 1,
+          "explanation": "Acid-fast staining detects mycolic-acid-rich cell walls characteristic of Mycobacterium and Nocardia species.",
+          "note": "Study Note: Specific bacteria highlighted in lecture."
+        },
+        {
+          "id": "l04_q25",
+          "num": 25,
+          "q": "India ink is primarily used in which special staining technique?",
+          "options": [
+            "Gram Stain",
+            "Acid-Fast Stain",
+            "Endospore Stain",
+            "Capsule Stain"
+          ],
+          "answer": 3,
+          "explanation": "India ink creates a dark negative background around unstained halos, making it ideal for visualizing bacterial and fungal capsules."
+        },
+        {
+          "id": "l04_q26",
+          "num": 26,
+          "q": "The Schaeffer-Fulton method is used for staining which specific bacterial structure?",
+          "options": [
+            "Capsules",
+            "Flagella",
+            "Endospores",
+            "Cell walls"
+          ],
+          "answer": 2,
+          "explanation": "The Schaeffer-Fulton stain uses malachite green with heat and safranin counterstain to highlight heat-resistant bacterial endospores."
+        },
+        {
+          "id": "l04_q27",
+          "num": 27,
+          "q": "Which diagnostic stain is commonly used to visualize fungi and spirochetes?",
+          "options": [
+            "Giemsa Stain",
+            "Periodic Acid-Schiff (PAS) Stain",
+            "Silver Stain",
+            "Gram Stain"
+          ],
+          "answer": 2,
+          "explanation": "Silver stains deposit metallic silver on thin or hard-to-stain structures, making spirochetes and fungi clearly visible."
+        },
+        {
+          "id": "l04_q28",
+          "num": 28,
+          "q": "If a pathogen is described as Extensively Drug-Resistant (XDR), what does this mean?",
+          "options": [
+            "It is sensitive to all standard first-line antibiotics",
+            "It is a microorganism that is not sensitive to standard antibiotics and resists multiple drug classes",
+            "It is only acquired outside of a healthcare setting",
+            "It is a beneficial part of the normal flora"
+          ],
+          "answer": 1,
+          "explanation": "Extensively Drug-Resistant (XDR) pathogens resist multiple classes of standard antibiotics, leaving very few treatment options."
+        },
+        {
+          "id": "l04_q29",
+          "num": 29,
+          "q": "What defines a Community-Acquired Infection (CAI)?",
+          "options": [
+            "An infection acquired during a hospital stay after 48 hours",
+            "An infection acquired exclusively in a laboratory setting",
+            "An infection acquired outside of healthcare settings",
+            "An infection that is pandrug-resistant"
+          ],
+          "answer": 2,
+          "explanation": "Community-Acquired Infections (CAIs) are contracted in everyday life outside hospitals or healthcare facilities."
+        },
+        {
+          "id": "l04_q30",
+          "num": 30,
+          "q": "Hospital-Acquired Infections (Nosocomial Infections) are typically diagnosed if acquired how long after admission?",
+          "options": [
+            "Within 12 hours",
+            "After 48 hours",
+            "Immediately upon admission",
+            "After 2 weeks post-discharge"
+          ],
+          "answer": 1,
+          "explanation": "Nosocomial (Hospital-Acquired) infections are defined clinically as infections developing more than 48 hours after hospital admission."
+        },
+        {
+          "id": "l04_q31",
+          "num": 31,
+          "q": "Why are Hospital-Acquired Infections (like MRSA) often more difficult to treat than Community-Acquired Infections?",
+          "options": [
+            "They are caused by viruses rather than bacteria",
+            "The microorganisms are usually less resistant to antibiotics",
+            "The microorganisms are often highly antibiotic-resistant due to the hospital environment",
+            "They only affect extremophile archaea"
+          ],
+          "answer": 2,
+          "explanation": "Heavy antibiotic exposure in hospitals selects for multidrug-resistant organisms (such as MRSA), making HAIs much harder to treat."
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "code": "L05",
+      "week": "W3",
+      "department": "Clinical Physiology",
+      "title": "Cell Structure and Functions (1)",
+      "subtitle": "Biology of the cell, membrane lipids/proteins, transport & osmosis",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l05_q1",
+          "num": 1,
+          "q": "What is defined as the smallest unit of life?",
+          "options": [
+            "The organ",
+            "The tissue",
+            "The cell",
+            "The molecule"
+          ],
+          "answer": 2,
+          "explanation": "The cell is the smallest structural and functional unit of life capable of independent biological activity."
+        },
+        {
+          "id": "l05_q2",
+          "num": 2,
+          "q": "Despite variations in size and shape, human cells are composed mainly of which four elements?",
+          "options": [
+            "Carbon, hydrogen, nitrogen, and oxygen",
+            "Calcium, phosphorus, sodium, and potassium",
+            "Carbon, helium, nitrogen, and oxygen",
+            "Oxygen, sodium, chloride, and iron"
+          ],
+          "answer": 0,
+          "explanation": "Over 95% of human cellular mass is made of four elements: carbon, hydrogen, nitrogen, and oxygen (CHNO)."
+        },
+        {
+          "id": "l05_q3",
+          "num": 3,
+          "q": "What are the three main components of a typical human cell?",
+          "options": [
+            "Cell wall, cytoplasm, and nucleolus",
+            "Plasma membrane, cytoplasm, and nucleus",
+            "Plasma membrane, cytosol, and ribosomes",
+            "Capsule, nucleus, and mitochondria"
+          ],
+          "answer": 1,
+          "explanation": "A typical human (eukaryotic) cell has three main parts: the plasma membrane, the cytoplasm, and the nucleus."
+        },
+        {
+          "id": "l05_q4",
+          "num": 4,
+          "q": "Which part of the cell is described as the intracellular fluid packed with organelles?",
+          "options": [
+            "The plasma membrane",
+            "The nucleus",
+            "The cytoplasm",
+            "The Golgi body"
+          ],
+          "answer": 2,
+          "explanation": "The cytoplasm is the intracellular fluid (cytosol) packed with functional organelles between the plasma membrane and nucleus."
+        },
+        {
+          "id": "l05_q5",
+          "num": 5,
+          "q": "What is a key characteristic of the cell membrane regarding its control of substances?",
+          "options": [
+            "It is completely impermeable to all molecules",
+            "It allows free flow of all ions and proteins",
+            "It is highly selective and semi-permeable, containing specific pumps and channels",
+            "It only controls the movement of water"
+          ],
+          "answer": 2,
+          "explanation": "The plasma membrane is selectively semi-permeable, regulating traffic via specialized channels, carriers, and pumps."
+        },
+        {
+          "id": "l05_q6",
+          "num": 6,
+          "q": "The basic structure of the cell membrane is formed by a:",
+          "options": [
+            "Rigid protein capsule",
+            "Lipid bilayer embedded with proteins and carbohydrates",
+            "Single layer of phospholipids",
+            "Solid cholesterol matrix"
+          ],
+          "answer": 1,
+          "explanation": "Biological membranes are built on a fluid lipid bilayer embedded with transmembrane/peripheral proteins and surface carbohydrates."
+        },
+        {
+          "id": "l05_q7",
+          "num": 7,
+          "q": "Which three lipids are the main components of the cell membrane?",
+          "options": [
+            "Triglycerides, steroids, and waxes",
+            "Phospholipids, cholesterol, and glycolipids",
+            "Sphingomyelin, prostaglandins, and cholesterol",
+            "Phospholipids, triglycerides, and glycolipids"
+          ],
+          "answer": 1,
+          "explanation": "The three major lipid classes of human cell membranes are phospholipids, cholesterol, and glycolipids."
+        },
+        {
+          "id": "l05_q8",
+          "num": 8,
+          "q": "In the phospholipid bilayer, where do the hydrophobic fatty acid tails face?",
+          "options": [
+            "Toward the extracellular fluid (ECF)",
+            "Toward the intracellular fluid (ICF)",
+            "Inward, forming the hydrophobic core of the membrane",
+            "Outward, exposed to the cell surface"
+          ],
+          "answer": 2,
+          "explanation": "Hydrophobic fatty acid tails avoid water by pointing inward toward one another, creating the nonpolar core of the bilayer."
+        },
+        {
+          "id": "l05_q9",
+          "num": 9,
+          "q": "What structural feature of a phospholipid increases membrane fluidity?",
+          "options": [
+            "The polar phosphate group",
+            "A double bond that puts a kink in the fatty acid tail",
+            "The attachment of a carbohydrate chain",
+            "The presence of sphingosine"
+          ],
+          "answer": 1,
+          "explanation": "Unsaturated double bonds introduce kinks in fatty acid tails, preventing tight packing and increasing membrane fluidity."
+        },
+        {
+          "id": "l05_q10",
+          "num": 10,
+          "q": "What is the primary role of cholesterol in the cell membrane?",
+          "options": [
+            "To act as a receptor for hormones",
+            "To provide energy for active transport",
+            "To control membrane fluidity and stabilize phospholipid position without overpacking",
+            "To synthesize glycoproteins"
+          ],
+          "answer": 2,
+          "explanation": "Cholesterol buffers membrane fluidity—preventing tails from overpacking in the cold while stabilizing the membrane at body temperature."
+        },
+        {
+          "id": "l05_q11",
+          "num": 11,
+          "q": "According to membrane permeability rules, which molecules are MORE permeable?",
+          "options": [
+            "Large proteins",
+            "Polar molecules",
+            "Non-polar molecules",
+            "Carbohydrate chains"
+          ],
+          "answer": 2,
+          "explanation": "Small nonpolar (lipid-soluble) molecules cross the hydrophobic core of the phospholipid bilayer far more readily than polar or large molecules."
+        },
+        {
+          "id": "l05_q12",
+          "num": 12,
+          "q": "Which type of membrane proteins span the entire thickness of the lipid bilayer?",
+          "options": [
+            "Peripheral proteins",
+            "Integral transmembrane proteins",
+            "Glycoproteins",
+            "Surface enzymes"
+          ],
+          "answer": 1,
+          "explanation": "Integral transmembrane proteins extend all the way across the lipid bilayer, serving as channels, transporters, and receptors."
+        },
+        {
+          "id": "l05_q13",
+          "num": 13,
+          "q": "Peripheral proteins in the cell membrane typically function as:",
+          "options": [
+            "Ion channels spanning the membrane",
+            "Enzymes, antigens, and adhesion molecules",
+            "Structural core lipids",
+            "Primary sources of ATP"
+          ],
+          "answer": 1,
+          "explanation": "Peripheral proteins attach loosely to the inner or outer membrane surface and commonly act as enzymes, antigens, or adhesion molecules."
+        },
+        {
+          "id": "l05_q14",
+          "num": 14,
+          "q": "What is the process called when a cell takes up extracellular fluid and dissolved substances (\"cell drinking\")?",
+          "options": [
+            "Phagocytosis",
+            "Receptor-mediated endocytosis",
+            "Pinocytosis",
+            "Exocytosis"
+          ],
+          "answer": 2,
+          "explanation": "Pinocytosis ('cell drinking') is the non-specific uptake of extracellular fluid and dissolved solutes into small vesicles."
+        },
+        {
+          "id": "l05_q15",
+          "num": 15,
+          "q": "Neutrophils engulfing bacteria is an example of which process?",
+          "options": [
+            "Pinocytosis",
+            "Phagocytosis",
+            "Exocytosis",
+            "Simple diffusion"
+          ],
+          "answer": 1,
+          "explanation": "Phagocytosis ('cell eating') occurs when specialized immune cells like neutrophils engulf large particles such as bacteria."
+        },
+        {
+          "id": "l05_q16",
+          "num": 16,
+          "q": "The secretion of digestive enzymes, release of neurotransmitters, and secretion of insulin are all examples of:",
+          "options": [
+            "Endocytosis",
+            "Exocytosis",
+            "Osmosis",
+            "Phagocytosis"
+          ],
+          "answer": 1,
+          "explanation": "Exocytosis fuses intracellular secretory vesicles with the plasma membrane to release enzymes, hormones (insulin), or neurotransmitters."
+        },
+        {
+          "id": "l05_q17",
+          "num": 17,
+          "q": "How is osmosis defined?",
+          "options": [
+            "The active transport of solutes against their concentration gradient",
+            "The diffusion of water from a region of low water concentration to high water concentration",
+            "The diffusion of water from a region of high water concentration to a region of low water concentration through a partially permeable membrane",
+            "The movement of non-penetrating solutes across a lipid bilayer"
+          ],
+          "answer": 2,
+          "explanation": "Osmosis is the passive net diffusion of water from higher water concentration (lower solute) to lower water concentration across a semi-permeable membrane."
+        },
+        {
+          "id": "l05_q18",
+          "num": 18,
+          "q": "What happens to a cell when the extracellular fluid has a higher free-water concentration than the intracellular fluid?",
+          "options": [
+            "Water leaves the cell and the cell shrinks",
+            "Water enters the cell and the cell swells",
+            "Solutes rush into the cell",
+            "There is no net movement of water"
+          ],
+          "answer": 1,
+          "explanation": "When extracellular fluid has higher free-water concentration (hypotonic), water enters the cell by osmosis and causes it to swell."
+        },
+        {
+          "id": "l05_q19",
+          "num": 19,
+          "q": "Why are animal tissues usually bathed in Ringer's solution during experiments?",
+          "options": [
+            "It is a hypotonic solution that encourages cell division",
+            "It keeps the extracellular fluid approximately isotonic to the cells, maintaining normal cell volume",
+            "It hyperpolarizes the membrane for better viewing",
+            "It shrinks the cells to make organelles more visible"
+          ],
+          "answer": 1,
+          "explanation": "Ringer's solution is formulated to be isotonic to animal tissues, preventing osmotic swelling or shrinking during experiments."
+        },
+        {
+          "id": "l05_q20",
+          "num": 20,
+          "q": "If a cell is placed in a hypertonic solution, what is the net movement of water?",
+          "options": [
+            "Water moves into the cell",
+            "Water moves out of the cell, causing it to shrink",
+            "There is no net water movement",
+            "Water moves into the nucleus only"
+          ],
+          "answer": 1,
+          "explanation": "In a hypertonic solution (higher solute outside), water moves out of the cell by osmosis, causing the cell to shrink (crenate)."
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "code": "L06",
+      "week": "W3",
+      "department": "Clinical Physiology",
+      "title": "Cell Structure and Functions (2)",
+      "subtitle": "Cell cytoplasm, ER, Golgi, lysosomes, mitochondria & cytoskeleton",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l06_q1",
+          "num": 1,
+          "q": "What percentage of the cell volume does the cell cytoplasm represent?",
+          "options": [
+            "10%",
+            "25%",
+            "55%",
+            "90%"
+          ],
+          "answer": 2,
+          "explanation": "Cytoplasm accounts for roughly 55% of total cell volume, housing cytosol and suspended organelles."
+        },
+        {
+          "id": "l06_q2",
+          "num": 2,
+          "q": "The cytoplasm contains 75-90% water. Which of the following metabolic reactions occurs in the cytoplasm?",
+          "options": [
+            "Oxidative phosphorylation",
+            "Citric acid cycle",
+            "Glycolysis and fatty acid synthesis",
+            "DNA replication"
+          ],
+          "answer": 2,
+          "explanation": "Water-soluble metabolic pathways such as glycolysis and fatty acid synthesis take place directly in the cytoplasm."
+        },
+        {
+          "id": "l06_q3",
+          "num": 3,
+          "q": "What gives the rough endoplasmic reticulum (rER) its \"rough\" appearance?",
+          "options": [
+            "The presence of highly folded cristae",
+            "Ribosomes attached to its surface",
+            "A thick layer of glycocalyx",
+            "Embedded cholesterol molecules"
+          ],
+          "answer": 1,
+          "explanation": "The rough ER appears studded ('rough') under electron microscopy because ribosomes are bound to its outer cytosolic membrane."
+        },
+        {
+          "id": "l06_q4",
+          "num": 4,
+          "q": "What is the primary function of the rough endoplasmic reticulum?",
+          "options": [
+            "Lipid synthesis",
+            "ATP production",
+            "Protein synthesis",
+            "Detoxification"
+          ],
+          "answer": 2,
+          "explanation": "Ribosomes attached to the rough ER synthesize secretory, lysosomal, and integral membrane proteins."
+        },
+        {
+          "id": "l06_q5",
+          "num": 5,
+          "q": "Which of the following is a key function of the smooth endoplasmic reticulum (sER)?",
+          "options": [
+            "Synthesizing proteins for export",
+            "Storing genetic information",
+            "Lipid synthesis, steroid synthesis, and detoxification of harmful substances",
+            "Breaking down worn-out organelles"
+          ],
+          "answer": 2,
+          "explanation": "Smooth ER lacks ribosomes and specializes in lipid/steroid hormone synthesis and detoxification of drugs and toxins."
+        },
+        {
+          "id": "l06_q6",
+          "num": 6,
+          "q": "In skeletal muscle, the smooth ER is specialized to store which ion for contraction?",
+          "options": [
+            "Sodium",
+            "Potassium",
+            "Calcium",
+            "Chloride"
+          ],
+          "answer": 2,
+          "explanation": "In skeletal muscle, the specialized smooth ER (sarcoplasmic reticulum) stores and releases Ca2+ ions to trigger contraction."
+        },
+        {
+          "id": "l06_q7",
+          "num": 7,
+          "q": "What is the effect of repeated phenobarbital exposure on liver cells?",
+          "options": [
+            "It destroys the rough ER",
+            "It causes an increase in smooth ER and drug-metabolizing enzymes, leading to drug tolerance",
+            "It decreases the cell's ability to synthesize lipids",
+            "It triggers immediate autolysis"
+          ],
+          "answer": 1,
+          "explanation": "Chronic phenobarbital exposure induces liver hepatocytes to proliferate smooth ER and detoxifying enzymes, producing metabolic drug tolerance."
+        },
+        {
+          "id": "l06_q8",
+          "num": 8,
+          "q": "Which organelle is formed by closely packed stacks of curved membranous sacs and acts as the cell's packaging center?",
+          "options": [
+            "Nucleolus",
+            "Mitochondrion",
+            "Golgi Apparatus",
+            "Peroxisome"
+          ],
+          "answer": 2,
+          "explanation": "The Golgi apparatus consists of stacked curved sacs (cisternae) that modify, sort, and package cellular products."
+        },
+        {
+          "id": "l06_q9",
+          "num": 9,
+          "q": "In the Golgi apparatus, which face receives transport vesicles from the rough ER?",
+          "options": [
+            "The trans (exit) face",
+            "The medial cisterna",
+            "The cis (entry) face",
+            "The lysosomal face"
+          ],
+          "answer": 2,
+          "explanation": "The cis (entry) face of the Golgi faces the rough ER to receive incoming transport vesicles."
+        },
+        {
+          "id": "l06_q10",
+          "num": 10,
+          "q": "Which of the following is NOT a function of the Golgi apparatus?",
+          "options": [
+            "Post-translational modification of proteins",
+            "Production of ATP",
+            "Sorting and packaging of proteins",
+            "Addition of carbohydrate components to secretory products"
+          ],
+          "answer": 1,
+          "explanation": "ATP production occurs primarily in mitochondria (and glycolysis in cytoplasm), not in the Golgi apparatus."
+        },
+        {
+          "id": "l06_q11",
+          "num": 11,
+          "q": "Lysosomes are membrane-enclosed vesicles that contain numerous powerful hydrolytic enzymes. Where do they form from?",
+          "options": [
+            "The nucleus",
+            "The mitochondria",
+            "The Golgi complex",
+            "The smooth ER"
+          ],
+          "answer": 2,
+          "explanation": "Lysosomes bud off from the trans-Golgi network packed with hydrolytic enzymes sorted by the Golgi complex."
+        },
+        {
+          "id": "l06_q12",
+          "num": 12,
+          "q": "What is the process called when lysosomes digest worn-out organelles?",
+          "options": [
+            "Autolysis",
+            "Autophagy",
+            "Endocytosis",
+            "Exocytosis"
+          ],
+          "answer": 1,
+          "explanation": "Autophagy ('self-eating') is the controlled lysosomal digestion and recycling of worn-out cellular organelles."
+        },
+        {
+          "id": "l06_q13",
+          "num": 13,
+          "q": "What is the correct pathway for a protein destined for secretion?",
+          "options": [
+            "Golgi → smooth ER → rough ER → exocytosis",
+            "rough ER → transport vesicle → cis-Golgi → trans-Golgi → secretory vesicle → exocytosis",
+            "Nucleus → lysosome → secretory vesicle → plasma membrane",
+            "Ribosome → mitochondria → Golgi → exocytosis"
+          ],
+          "answer": 1,
+          "explanation": "Secretory proteins follow the classic endomembrane route: rough ER -> transport vesicle -> cis-Golgi -> trans-Golgi -> secretory vesicle -> exocytosis."
+        },
+        {
+          "id": "l06_q14",
+          "num": 14,
+          "q": "Which organelle contains the enzyme catalase to break down toxic hydrogen peroxide into water?",
+          "options": [
+            "Lysosome",
+            "Peroxisome",
+            "Smooth ER",
+            "Nucleolus"
+          ],
+          "answer": 1,
+          "explanation": "Peroxisomes house oxidative enzymes and catalase, which safely converts toxic hydrogen peroxide (H2O2) into water and oxygen."
+        },
+        {
+          "id": "l06_q15",
+          "num": 15,
+          "q": "Mitochondria are abundant in cells that generate and use large amounts of energy. Which of the following cell types completely lack mitochondria?",
+          "options": [
+            "Muscle cells",
+            "Sperm cells",
+            "Red blood cells and terminal keratinocytes",
+            "Kidney cells"
+          ],
+          "answer": 2,
+          "explanation": "Mature red blood cells (to maximize hemoglobin space) and terminal keratinocytes lack mitochondria completely."
+        },
+        {
+          "id": "l06_q16",
+          "num": 16,
+          "q": "ATP is generated in the mitochondria through which processes?",
+          "options": [
+            "Glycolysis and fermentation",
+            "The citric acid cycle and oxidative phosphorylation",
+            "Photosynthesis and carbon fixation",
+            "Beta-oxidation exclusively"
+          ],
+          "answer": 1,
+          "explanation": "Mitochondria generate most cellular ATP aerobically via the citric acid (Krebs) cycle and oxidative phosphorylation."
+        },
+        {
+          "id": "l06_q17",
+          "num": 17,
+          "q": "The innermost compartment of the mitochondrion is called the:",
+          "options": [
+            "Intermembrane space",
+            "Crista",
+            "Matrix",
+            "Outer compartment"
+          ],
+          "answer": 2,
+          "explanation": "The mitochondrial matrix is the innermost compartment enclosed by the inner membrane, containing Krebs cycle enzymes and mtDNA."
+        },
+        {
+          "id": "l06_q18",
+          "num": 18,
+          "q": "Which of the following cellular components is NOT surrounded by a membrane?",
+          "options": [
+            "Nucleus",
+            "Mitochondria",
+            "Golgi apparatus",
+            "Ribosomes"
+          ],
+          "answer": 3,
+          "explanation": "Ribosomes are non-membranous ribonucleoprotein complexes, whereas nuclei, mitochondria, and Golgi are membrane-bound."
+        },
+        {
+          "id": "l06_q19",
+          "num": 19,
+          "q": "Microtubules are elongated cylindrical polymers composed of:",
+          "options": [
+            "Actin and myosin",
+            "Keratin",
+            "Alpha-tubulin and beta-tubulin",
+            "Phospholipids"
+          ],
+          "answer": 2,
+          "explanation": "Microtubules are hollow cylindrical polymers assembled from dimers of alpha-tubulin and beta-tubulin."
+        },
+        {
+          "id": "l06_q20",
+          "num": 20,
+          "q": "Which cytoskeletal elements provide mechanical support, stabilize organelles, and are present in desmosomes (e.g., keratin)?",
+          "options": [
+            "Microtubules",
+            "Intermediate filaments",
+            "Microfilaments",
+            "Centrioles"
+          ],
+          "answer": 1,
+          "explanation": "Intermediate filaments (such as keratin) resist mechanical stress, anchor organelles, and strengthen cell-to-cell desmosomes."
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "code": "L07",
+      "week": "W3",
+      "department": "Genetics Medicine",
+      "title": "Chromosome Structure and Functional Roles",
+      "subtitle": "Chromatin, centromeres, telomeres, karyograms & G-banding",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l07_q1",
+          "num": 1,
+          "q": "What is the definition of a chromosome?",
+          "options": [
+            "An organelle responsible for protein synthesis",
+            "A thread-like structure in the nucleus of a cell that contains genetic material or DNA",
+            "A short sequence of RNA used for translation",
+            "The outer boundary of the cell nucleus"
+          ],
+          "answer": 1,
+          "explanation": "A chromosome is a thread-like nuclear structure composed of DNA and proteins that carries hereditary genetic information."
+        },
+        {
+          "id": "l07_q2",
+          "num": 2,
+          "q": "Chromosomes are described as chapters in a book. What do the \"sentences\" in a chapter represent?",
+          "options": [
+            "Nucleoli",
+            "Ribosomes",
+            "Genes",
+            "Proteins"
+          ],
+          "answer": 2,
+          "explanation": "In the book analogy, the genome is the book, chromosomes are chapters, and genes are the individual sentences coding for traits."
+        },
+        {
+          "id": "l07_q3",
+          "num": 3,
+          "q": "What are gametes?",
+          "options": [
+            "All body cells except reproductive cells",
+            "Reproductive cells (e.g., sperms and eggs)",
+            "The units of heredity that control traits",
+            "The sites of crossing over"
+          ],
+          "answer": 1,
+          "explanation": "Gametes are haploid reproductive cells (sperm and ova) that unite during fertilization."
+        },
+        {
+          "id": "l07_q4",
+          "num": 4,
+          "q": "What is the definition of a somatic cell?",
+          "options": [
+            "A reproductive cell",
+            "A chromosome of the same size and shape as its partner",
+            "All body cells except reproductive cells",
+            "A cell that lacks a nucleus"
+          ],
+          "answer": 2,
+          "explanation": "Somatic cells encompass all diploid body cells other than reproductive germ cells (gametes)."
+        },
+        {
+          "id": "l07_q5",
+          "num": 5,
+          "q": "Homologous chromosomes are defined as:",
+          "options": [
+            "Chromosomes that determine the sex of an organism",
+            "Chromosomes of the same size and shape which carry the same type of genes",
+            "Two identical strands connected at a centromere",
+            "Chromosomes from the same parent"
+          ],
+          "answer": 1,
+          "explanation": "Homologous chromosomes are matched pairs—one maternal and one paternal—of the same size, shape, and gene loci."
+        },
+        {
+          "id": "l07_q6",
+          "num": 6,
+          "q": "What is a chromatid?",
+          "options": [
+            "One of two duplicated chromosomes connected at the centromere",
+            "A region of highly condensed DNA",
+            "The tip of a chromosome arm",
+            "The site of kinetochore assembly"
+          ],
+          "answer": 0,
+          "explanation": "Following DNA replication, each duplicated chromosome consists of two identical sister chromatids joined at the centromere."
+        },
+        {
+          "id": "l07_q7",
+          "num": 7,
+          "q": "What is the region of the chromosome where sister chromatids are held together and microtubules attach during cell division?",
+          "options": [
+            "Telomere",
+            "Nucleolus",
+            "Centromere",
+            "Chiasma"
+          ],
+          "answer": 2,
+          "explanation": "The centromere is the constricted chromosomal region linking sister chromatids and serving as the spindle attachment site."
+        },
+        {
+          "id": "l07_q8",
+          "num": 8,
+          "q": "The genetic material within the nucleus is arranged into chromosomes, but what are chromosomes collectively called when combined with proteins (histone and non-histone)?",
+          "options": [
+            "Nucleosomes",
+            "Chromatids",
+            "Chromatin",
+            "Karyograms"
+          ],
+          "answer": 2,
+          "explanation": "Chromatin is the functional complex of nuclear DNA tightly wound around histone and non-histone proteins."
+        },
+        {
+          "id": "l07_q9",
+          "num": 9,
+          "q": "How many autosomes are typically found in a normal human somatic cell?",
+          "options": [
+            "46 (23 pairs)",
+            "44 (22 pairs)",
+            "2 (1 pair)",
+            "23 (unpaired)"
+          ],
+          "answer": 1,
+          "explanation": "Normal human somatic cells have 46 chromosomes total: 44 autosomes (22 pairs) plus 2 sex chromosomes (1 pair)."
+        },
+        {
+          "id": "l07_q10",
+          "num": 10,
+          "q": "Which two chromosomes are involved in sex determination in humans?",
+          "options": [
+            "Chromosomes 1 and 2",
+            "Chromosomes 21 and 22",
+            "The X and Y chromosomes",
+            "The p and q arms"
+          ],
+          "answer": 2,
+          "explanation": "Human biological sex is determined by the 23rd pair: the X and Y sex chromosomes (XX female, XY male)."
+        },
+        {
+          "id": "l07_q11",
+          "num": 11,
+          "q": "Why are the X and Y sex chromosomes NOT considered homologues?",
+          "options": [
+            "They do not contain any DNA",
+            "They are identical in size but differ in nucleotide sequence",
+            "The X chromosome is longer than the Y chromosome and they have different shapes",
+            "Only females have sex chromosomes"
+          ],
+          "answer": 2,
+          "explanation": "Unlike autosomal pairs, X and Y chromosomes differ markedly in length, shape, and gene content, so they are not true homologues."
+        },
+        {
+          "id": "l07_q12",
+          "num": 12,
+          "q": "Which specific gene located on the Y chromosome causes testes to develop in males?",
+          "options": [
+            "The p53 gene",
+            "The SRY gene",
+            "The BRCA gene",
+            "The CFTR gene"
+          ],
+          "answer": 1,
+          "explanation": "The SRY (Sex-determining Region Y) gene on the Y chromosome initiates male testicular development."
+        },
+        {
+          "id": "l07_q13",
+          "num": 13,
+          "q": "On a chromosome, what are the short and long arms formally called?",
+          "options": [
+            "Top arm and bottom arm",
+            "a arm and b arm",
+            "p arm (short) and q arm (long)",
+            "x arm and y arm"
+          ],
+          "answer": 2,
+          "explanation": "Cytogeneticists designate the shorter chromosome arm as 'p' (petit) and the longer arm as 'q'."
+        },
+        {
+          "id": "l07_q14",
+          "num": 14,
+          "q": "Sister chromatids, which are two identical strands, are the result of DNA replication during which phase of the cell cycle?",
+          "options": [
+            "G1 phase",
+            "S (synthesis) phase",
+            "G2 phase",
+            "M phase"
+          ],
+          "answer": 1,
+          "explanation": "DNA replication during the S (synthesis) phase duplicates each chromosome into two identical sister chromatids."
+        },
+        {
+          "id": "l07_q15",
+          "num": 15,
+          "q": "Centromeres consist of several hundred kilobases of repetitive DNA. What is this specific type of DNA called?",
+          "options": [
+            "Telomeric DNA",
+            "Alpha satellite DNA",
+            "Beta satellite DNA",
+            "Coding DNA"
+          ],
+          "answer": 1,
+          "explanation": "Human centromeres are composed of hundreds of kilobases of tandemly repeated alpha satellite DNA."
+        },
+        {
+          "id": "l07_q16",
+          "num": 16,
+          "q": "What crucial structure assembles at the centromere to allow for proper chromosome alignment and segregation during cellular division?",
+          "options": [
+            "Kinetochore",
+            "Telomerase",
+            "Ribosome",
+            "Nucleolus"
+          ],
+          "answer": 0,
+          "explanation": "The kinetochore is a multiprotein complex assembled on the centromere where mitotic spindle microtubules attach."
+        },
+        {
+          "id": "l07_q17",
+          "num": 17,
+          "q": "What is the tip of each chromosome arm known as?",
+          "options": [
+            "Centromere",
+            "Chromatid",
+            "Telomere",
+            "Satellite"
+          ],
+          "answer": 2,
+          "explanation": "Telomeres are protective nucleoprotein caps located at the physical ends of linear chromosome arms."
+        },
+        {
+          "id": "l07_q18",
+          "num": 18,
+          "q": "What is the primary function of telomeres?",
+          "options": [
+            "To serve as the site for kinetochore assembly",
+            "To seal the ends of chromosomes and maintain their structural integrity",
+            "To hold sister chromatids together",
+            "To code for essential structural proteins"
+          ],
+          "answer": 1,
+          "explanation": "Telomeres seal chromosome ends to prevent degradation, erosion of coding genes, and end-to-end fusion."
+        },
+        {
+          "id": "l07_q19",
+          "num": 19,
+          "q": "Human telomeres consist of many tandem repeats of which specific DNA sequence?",
+          "options": [
+            "GATACA",
+            "TTAGGG",
+            "AATCCC",
+            "CGCGCG"
+          ],
+          "answer": 1,
+          "explanation": "Human telomeres consist of thousands of tandem repeats of the 6-nucleotide sequence TTAGGG."
+        },
+        {
+          "id": "l07_q20",
+          "num": 20,
+          "q": "Chromosomes have two structurally and functionally distinguishable sites. Which one is highly condensed, gene-poor, and transcriptionally silent?",
+          "options": [
+            "Euchromatin",
+            "Heterochromatin",
+            "Telochromatin",
+            "Kinetochore"
+          ],
+          "answer": 1,
+          "explanation": "Heterochromatin is densely compacted, gene-poor, and generally transcriptionally inactive."
+        },
+        {
+          "id": "l07_q21",
+          "num": 21,
+          "q": "Which type of chromatin is less condensed, gene-rich, and more easily transcribed?",
+          "options": [
+            "Heterochromatin",
+            "Euchromatin",
+            "Centromeric chromatin",
+            "Satellite chromatin"
+          ],
+          "answer": 1,
+          "explanation": "Euchromatin is loosely packed, rich in active genes, and readily accessible for RNA transcription."
+        },
+        {
+          "id": "l07_q22",
+          "num": 22,
+          "q": "What is a karyogram?",
+          "options": [
+            "A blood test for genetic disorders",
+            "A photographic arrangement of a complete set of chromosomes of a cell or organism",
+            "A diagram showing a family tree",
+            "A technique used to stain DNA"
+          ],
+          "answer": 1,
+          "explanation": "A karyogram is a visual photographic layout of a cell's stained chromosomes arranged in homologous pairs by size and banding."
+        },
+        {
+          "id": "l07_q23",
+          "num": 23,
+          "q": "Which banding technique is most widely used in clinical cytogenetics laboratories?",
+          "options": [
+            "Q-banding",
+            "R-banding",
+            "G-banding",
+            "C-banding"
+          ],
+          "answer": 2,
+          "explanation": "G-banding (Giemsa banding) is the gold-standard routine technique in clinical cytogenetics for identifying chromosomal abnormalities."
+        },
+        {
+          "id": "l07_q24",
+          "num": 24,
+          "q": "In G-banding, what enzyme are the chromosomes treated with first to digest chromosomal proteins before applying the Giemsa stain?",
+          "options": [
+            "Amylase",
+            "Lipase",
+            "Trypsin",
+            "Catalase"
+          ],
+          "answer": 2,
+          "explanation": "In G-banding, mild trypsin digestion partially removes chromosomal proteins before Giemsa staining produces characteristic dark/light bands."
+        },
+        {
+          "id": "l07_q25",
+          "num": 25,
+          "q": "Which of the following is an indication for chromosomal analysis?",
+          "options": [
+            "A routine annual physical exam",
+            "A mild headache",
+            "A child with non-specific dysmorphism without a specific diagnosis",
+            "A common cold"
+          ],
+          "answer": 2,
+          "explanation": "Unexplained congenital dysmorphism is a classic clinical indication for karyotyping to detect chromosomal disorders."
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "code": "L08",
+      "week": "W3",
+      "department": "Genetics Medicine",
+      "title": "Mitosis and Meiosis: The Mechanics of Cell Division",
+      "subtitle": "Cell cycle phases, mitotic spindle, crossing over & nondisjunction",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l08_q1",
+          "num": 1,
+          "q": "According to the Cell Theory, where do all cells come from?",
+          "options": [
+            "Spontaneous generation",
+            "Preexisting cells",
+            "The merging of proteins",
+            "Inorganic chemical reactions"
+          ],
+          "answer": 1,
+          "explanation": "Cell theory states that every living cell arises exclusively from the division of a pre-existing cell."
+        },
+        {
+          "id": "l08_q2",
+          "num": 2,
+          "q": "What is the primary purpose of mitosis?",
+          "options": [
+            "To generate gametes for reproduction",
+            "To separate copied chromosomes into separate new cells",
+            "To reduce the chromosomal number by half",
+            "To promote genetic variation"
+          ],
+          "answer": 1,
+          "explanation": "Mitosis accurately divides replicated chromosomes so each of the two daughter somatic cells inherits an identical diploid genome."
+        },
+        {
+          "id": "l08_q3",
+          "num": 3,
+          "q": "What is the primary purpose of meiosis?",
+          "options": [
+            "To repair damaged skin cells",
+            "To replace old red blood cells",
+            "To generate gametes for reproduction",
+            "To duplicate organelles"
+          ],
+          "answer": 2,
+          "explanation": "Meiosis reduces the chromosome number by half to produce haploid gametes for sexual reproduction."
+        },
+        {
+          "id": "l08_q4",
+          "num": 4,
+          "q": "What must precede mitosis so that all daughter cells receive the same complement of chromosomes as the parent cell?",
+          "options": [
+            "Cytokinesis",
+            "Apoptosis",
+            "DNA replication (S phase)",
+            "Synapsis"
+          ],
+          "answer": 2,
+          "explanation": "DNA replication during the S phase must precede mitosis so every chromosome is duplicated before division."
+        },
+        {
+          "id": "l08_q5",
+          "num": 5,
+          "q": "What defines a diploid (2n) cellular condition?",
+          "options": [
+            "Each chromosome type is represented by only one chromosome",
+            "The cell contains no chromosomes",
+            "Each chromosome type is represented by two homologous chromosomes",
+            "The cell contains four copies of each chromosome"
+          ],
+          "answer": 2,
+          "explanation": "A diploid (2n) cell contains two homologous sets of chromosomes—one inherited from each parent."
+        },
+        {
+          "id": "l08_q6",
+          "num": 6,
+          "q": "What defines a haploid cellular condition?",
+          "options": [
+            "Each chromosome type is represented by two homologous chromosomes",
+            "Each chromosome type is represented by only one chromosome",
+            "The cell has no nucleus",
+            "The cell is dividing"
+          ],
+          "answer": 1,
+          "explanation": "A haploid (n) cell contains only a single unpaired representative of each chromosome type."
+        },
+        {
+          "id": "l08_q7",
+          "num": 7,
+          "q": "The cell cycle is broken down into which two main stages?",
+          "options": [
+            "Prophase and Telophase",
+            "Mitosis and Meiosis",
+            "Interphase and Cell division",
+            "S phase and G1 phase"
+          ],
+          "answer": 2,
+          "explanation": "The eukaryotic cell cycle consists of two overarching phases: Interphase (preparation/growth) and Cell Division (M phase)."
+        },
+        {
+          "id": "l08_q8",
+          "num": 8,
+          "q": "Which stages of the cell cycle comprise Interphase?",
+          "options": [
+            "Prophase, Metaphase, Anaphase",
+            "G1, S, and G2 stages",
+            "Meiosis I and Meiosis II",
+            "Cytokinesis and Mitosis"
+          ],
+          "answer": 1,
+          "explanation": "Interphase comprises G1 (growth), S (DNA synthesis), and G2 (final preparation for division)."
+        },
+        {
+          "id": "l08_q9",
+          "num": 9,
+          "q": "During which stage of Interphase does the cell double its organelles and accumulate materials needed for DNA synthesis?",
+          "options": [
+            "G1 stage",
+            "S stage",
+            "G2 stage",
+            "M phase"
+          ],
+          "answer": 0,
+          "explanation": "During G1, the cell grows, doubles its organelles, and synthesizes enzymes and building blocks for DNA replication."
+        },
+        {
+          "id": "l08_q10",
+          "num": 10,
+          "q": "During which stage of Interphase does DNA replication occur, creating sister chromatids?",
+          "options": [
+            "G1 stage",
+            "S stage",
+            "G2 stage",
+            "G0 state"
+          ],
+          "answer": 1,
+          "explanation": "DNA synthesis occurs exclusively during the S stage, turning single chromosomes into paired sister chromatids."
+        },
+        {
+          "id": "l08_q11",
+          "num": 11,
+          "q": "Cells that typically do not complete the cell cycle and are permanently arrested (like nerve and muscle cells) are said to have entered which state?",
+          "options": [
+            "S stage",
+            "G2 stage",
+            "G0 state",
+            "M phase"
+          ],
+          "answer": 2,
+          "explanation": "Terminally differentiated cells like neurons and skeletal muscle fibers exit the cycle into a permanent resting state called G0."
+        },
+        {
+          "id": "l08_q12",
+          "num": 12,
+          "q": "Mitosis is considered a duplication division because:",
+          "options": [
+            "It creates four haploid cells",
+            "It reduces the chromosome number by half",
+            "Each new nucleus contains the same number and type of chromosomes as the former cell",
+            "It duplicates the size of the cell without dividing"
+          ],
+          "answer": 2,
+          "explanation": "Mitosis is a duplication (equational) division because each daughter nucleus retains the exact same chromosome number and type (2n -> 2n)."
+        },
+        {
+          "id": "l08_q13",
+          "num": 13,
+          "q": "The process of programmed cell death that balances mitosis is called:",
+          "options": [
+            "Cytokinesis",
+            "Synapsis",
+            "Apoptosis",
+            "Nondisjunction"
+          ],
+          "answer": 2,
+          "explanation": "Apoptosis is tightly regulated programmed cell death that balances cell proliferation to maintain tissue homeostasis."
+        },
+        {
+          "id": "l08_q14",
+          "num": 14,
+          "q": "What is the microtubule organizing center of the cell that forms the poles of the mitotic spindle?",
+          "options": [
+            "Centromere",
+            "Kinetochore",
+            "Centrosome",
+            "Nucleolus"
+          ],
+          "answer": 2,
+          "explanation": "The centrosome acts as the cell's microtubule-organizing center (MTOC), nucleating the mitotic spindle from opposite poles."
+        },
+        {
+          "id": "l08_q15",
+          "num": 15,
+          "q": "During which phase of mitosis do the chromosomes condense, become visible, and the nuclear membrane begins to dissolve?",
+          "options": [
+            "Prophase",
+            "Metaphase",
+            "Anaphase",
+            "Telophase"
+          ],
+          "answer": 0,
+          "explanation": "In prophase, chromatin condenses into visible chromosomes, the mitotic spindle forms, and the nuclear envelope starts breaking down."
+        },
+        {
+          "id": "l08_q16",
+          "num": 16,
+          "q": "During which phase of mitosis do spindle fibers from each centrosome attach to each sister chromatid at the kinetochore?",
+          "options": [
+            "Prophase",
+            "Prometaphase",
+            "Anaphase",
+            "Telophase"
+          ],
+          "answer": 1,
+          "explanation": "During prometaphase, the nuclear envelope disintegrates completely and spindle microtubules attach to sister chromatid kinetochores."
+        },
+        {
+          "id": "l08_q17",
+          "num": 17,
+          "q": "In which phase of mitosis do the chromosomes line up in the middle of the cell at the equator?",
+          "options": [
+            "Prometaphase",
+            "Metaphase",
+            "Anaphase",
+            "Telophase"
+          ],
+          "answer": 1,
+          "explanation": "During metaphase, chromosomes align neatly along the cell's midline (the metaphase plate/equator)."
+        },
+        {
+          "id": "l08_q18",
+          "num": 18,
+          "q": "What happens during anaphase of mitosis?",
+          "options": [
+            "The nuclear envelope forms",
+            "The chromosomes decondense",
+            "The spindle fibers shorten, pulling sister chromatids apart to opposite poles",
+            "Homologous chromosomes pair up"
+          ],
+          "answer": 2,
+          "explanation": "In anaphase, sister chromatids separate at the centromere as shortening spindle fibers pull them toward opposite poles."
+        },
+        {
+          "id": "l08_q19",
+          "num": 19,
+          "q": "Which process follows telophase and involves the division of the cytoplasm by a cleavage furrow and contractile ring?",
+          "options": [
+            "Interkinesis",
+            "Cytokinesis",
+            "Synapsis",
+            "Crossing over"
+          ],
+          "answer": 1,
+          "explanation": "Cytokinesis follows telophase, physically splitting the cytoplasm via an actin-myosin contractile ring forming a cleavage furrow."
+        },
+        {
+          "id": "l08_q20",
+          "num": 20,
+          "q": "Meiosis is a special type of cell division that occurs in sexually reproducing organisms. What is its primary genetic outcome?",
+          "options": [
+            "It maintains the diploid chromosome number",
+            "It produces two identical daughter cells",
+            "It reduces the chromosome number by half and enables sexual recombination",
+            "It creates a polyploid zygote"
+          ],
+          "answer": 2,
+          "explanation": "Meiosis halves the chromosome count (2n -> n) and reshuffles alleles through crossing over and independent assortment."
+        },
+        {
+          "id": "l08_q21",
+          "num": 21,
+          "q": "During Prophase I of meiosis, the homologs pair up forming a bivalent. What is another term for this structure consisting of four chromatids?",
+          "options": [
+            "Tetrad",
+            "Monad",
+            "Diad",
+            "Kinetochore"
+          ],
+          "answer": 0,
+          "explanation": "Paired homologous chromosomes in Prophase I form a four-chromatid structure called a bivalent or tetrad."
+        },
+        {
+          "id": "l08_q22",
+          "num": 22,
+          "q": "The pairing of homologous chromosomes during Prophase I is called:",
+          "options": [
+            "Crossing over",
+            "Synapsis",
+            "Cytokinesis",
+            "Apoptosis"
+          ],
+          "answer": 1,
+          "explanation": "Synapsis is the intimate side-by-side pairing of homologous chromosomes during Prophase I of meiosis."
+        },
+        {
+          "id": "l08_q23",
+          "num": 23,
+          "q": "What is the process where homologous chromosomes randomly swap genetic material, creating unique chromatids and increasing genetic diversity?",
+          "options": [
+            "Independent assortment",
+            "Synapsis",
+            "Crossing over",
+            "Nondisjunction"
+          ],
+          "answer": 2,
+          "explanation": "Crossing over exchanges corresponding DNA segments between non-sister chromatids of homologous pairs, generating new allele combinations."
+        },
+        {
+          "id": "l08_q24",
+          "num": 24,
+          "q": "What are the specific sites where crossing over occurs between non-sister chromatids called?",
+          "options": [
+            "Centromeres",
+            "Kinetochores",
+            "Chiasmata (chiasma)",
+            "Telomeres"
+          ],
+          "answer": 2,
+          "explanation": "Chiasmata (singular: chiasma) are the X-shaped microscopic sites where crossing over occurs between non-sister chromatids."
+        },
+        {
+          "id": "l08_q25",
+          "num": 25,
+          "q": "What separates during Anaphase I of meiosis?",
+          "options": [
+            "Sister chromatids",
+            "The nuclear envelope",
+            "Homologous chromosomes (sister chromatids remain attached)",
+            "The cleavage furrow"
+          ],
+          "answer": 2,
+          "explanation": "Anaphase I separates homologous chromosome pairs to opposite poles while keeping sister chromatids joined at their centromeres."
+        },
+        {
+          "id": "l08_q26",
+          "num": 26,
+          "q": "The time between meiosis I and meiosis II is called:",
+          "options": [
+            "Interphase",
+            "Interkinesis",
+            "Synapsis",
+            "The S phase"
+          ],
+          "answer": 1,
+          "explanation": "Interkinesis is the brief resting interval between Meiosis I and Meiosis II (with no S-phase DNA replication)."
+        },
+        {
+          "id": "l08_q27",
+          "num": 27,
+          "q": "What separates during Anaphase II of meiosis?",
+          "options": [
+            "Homologous chromosomes",
+            "Sister chromatids",
+            "The tetrad",
+            "The bivalent"
+          ],
+          "answer": 1,
+          "explanation": "Anaphase II splits centromeres and pulls sister chromatids apart, just like mitotic anaphase."
+        },
+        {
+          "id": "l08_q28",
+          "num": 28,
+          "q": "Compare mitosis and meiosis regarding the number of cell divisions and resulting daughter cells.",
+          "options": [
+            "Mitosis: one division, two cells. Meiosis: two divisions, four cells.",
+            "Mitosis: two divisions, four cells. Meiosis: one division, two cells.",
+            "Both have one division and produce two cells.",
+            "Both have two divisions and produce four cells."
+          ],
+          "answer": 0,
+          "explanation": "Mitosis involves one division yielding 2 identical diploid cells; meiosis involves two divisions yielding 4 genetically unique haploid cells."
+        },
+        {
+          "id": "l08_q29",
+          "num": 29,
+          "q": "Does crossing over normally occur in mitosis or meiosis?",
+          "options": [
+            "Mitosis only",
+            "Meiosis only",
+            "Both",
+            "Neither"
+          ],
+          "answer": 1,
+          "explanation": "Crossing over between homologous chromosomes is a hallmark of Prophase I in meiosis and does not normally occur in mitosis."
+        },
+        {
+          "id": "l08_q30",
+          "num": 30,
+          "q": "In humans, how many possible chromosomal combinations are there in gametes due to the independent assortment of homologous pairs at metaphase I?",
+          "options": [
+            "46",
+            "23",
+            "2²³ or 8,388,608",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "With 23 homologous pairs aligning independently at Metaphase I, humans can produce 2^23 (8,388,608) gamete combinations from assortment alone."
+        },
+        {
+          "id": "l08_q31",
+          "num": 31,
+          "q": "What happens if homologous chromosomes fail to separate at meiosis I, or chromatids fail to separate at meiosis II?",
+          "options": [
+            "Synapsis",
+            "Crossing over",
+            "Nondisjunction",
+            "Apoptosis"
+          ],
+          "answer": 2,
+          "explanation": "Nondisjunction is the failure of homologous chromosomes (Meiosis I) or sister chromatids (Meiosis II) to separate properly."
+        },
+        {
+          "id": "l08_q32",
+          "num": 32,
+          "q": "A nondisjunction event can result in an embryo with a 2n+1 chromosomal constitution. What is this condition called?",
+          "options": [
+            "Haploid",
+            "Diploid",
+            "Trisomy (Example: Down syndrome)",
+            "Monosomy"
+          ],
+          "answer": 2,
+          "explanation": "Fertilization involving a gamete with an extra chromosome produces a 2n+1 embryo, termed trisomy (e.g., trisomy 21 in Down syndrome)."
+        },
+        {
+          "id": "l08_q33",
+          "num": 33,
+          "q": "What is the result if whole sets of chromosomes fail to separate at meiosis I or II, creating a 3n zygote upon fertilization?",
+          "options": [
+            "Polyploidy",
+            "Aneuploidy",
+            "Haploidy",
+            "Monosomy"
+          ],
+          "answer": 0,
+          "explanation": "Failure of entire chromosome sets to separate creates polyploidy (such as triploidy, 3n), rather than single-chromosome aneuploidy."
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "code": "L09",
+      "week": "W4",
+      "department": "Genetics Medicine",
+      "title": "Regulation of the Cell Cycle",
+      "subtitle": "Checkpoints (G1, G2, M), p53, signal transduction & cancer genes",
+      "tag": "Flipped Class",
+      "questions": [
+        {
+          "id": "l09_q1",
+          "num": 1,
+          "q": "What does the plasma membrane of a human cell enclose?",
+          "options": [
+            "The entire cell including the cell wall",
+            "The cytoplasm, which is the content of the cell outside the nucleus",
+            "Only the nucleus",
+            "Only the mitochondria"
+          ],
+          "answer": 1,
+          "explanation": "The plasma membrane encloses the cytoplasm (all cellular content outside the nucleus) and regulates exchange with the environment."
+        },
+        {
+          "id": "l09_q2",
+          "num": 2,
+          "q": "Within the nucleus, what is chromatin composed of?",
+          "options": [
+            "RNA and lipids",
+            "DNA and associated proteins",
+            "Carbohydrates and nucleic acids",
+            "Pure DNA only"
+          ],
+          "answer": 1,
+          "explanation": "Nuclear chromatin consists of DNA wrapped around histone and non-histone structural proteins."
+        },
+        {
+          "id": "l09_q3",
+          "num": 3,
+          "q": "Prior to cell division, how is chromatin typically arranged in the nucleus?",
+          "options": [
+            "As highly condensed chromosomes",
+            "Spread throughout the nucleus as a tangled mass of threads",
+            "Aligned at the equator",
+            "Bound tightly to the nuclear envelope"
+          ],
+          "answer": 1,
+          "explanation": "During interphase before division, chromatin is loosely dispersed throughout the nucleus as a tangled network of threads."
+        },
+        {
+          "id": "l09_q4",
+          "num": 4,
+          "q": "The cell cycle is an orderly process consisting of which two main parts?",
+          "options": [
+            "Mitosis and Meiosis",
+            "Interphase and Cell division",
+            "G1 and G2 phases",
+            "Cytokinesis and Apoptosis"
+          ],
+          "answer": 1,
+          "explanation": "The cell cycle comprises two major phases: Interphase (G1, S, G2) and Cell Division (mitosis + cytokinesis)."
+        },
+        {
+          "id": "l09_q5",
+          "num": 5,
+          "q": "What is the primary function of cell cycle checkpoints?",
+          "options": [
+            "To speed up the cell division process",
+            "To act as a source of energy for the cell",
+            "To control the cell cycle by delaying it until certain conditions are met",
+            "To ensure the cell skips the S phase"
+          ],
+          "answer": 2,
+          "explanation": "Checkpoints act as quality-control brakes that delay progression until DNA integrity, growth signals, and alignment conditions are satisfied."
+        },
+        {
+          "id": "l09_q6",
+          "num": 6,
+          "q": "Which checkpoint is considered the main checkpoint where the cell becomes committed to divide?",
+          "options": [
+            "G1 checkpoint",
+            "G2 checkpoint",
+            "M checkpoint",
+            "G0 checkpoint"
+          ],
+          "answer": 0,
+          "explanation": "The G1 (restriction) checkpoint is the primary decision point where a cell commits to replicating its DNA and dividing."
+        },
+        {
+          "id": "l09_q7",
+          "num": 7,
+          "q": "What happens if a cell does NOT pass the G1 checkpoint?",
+          "options": [
+            "It immediately undergoes apoptosis",
+            "It enters a holding phase called G0",
+            "It skips to the G2 phase",
+            "It proceeds directly to mitosis"
+          ],
+          "answer": 1,
+          "explanation": "A cell that fails to receive growth signals at the G1 checkpoint exits the active cycle into a quiescent holding phase called G0."
+        },
+        {
+          "id": "l09_q8",
+          "num": 8,
+          "q": "What must be present for a cell to pass the G1 checkpoint?",
+          "options": [
+            "High levels of carbon dioxide",
+            "Proper growth signals, such as certain growth factors",
+            "A fully formed mitotic spindle",
+            "Separated sister chromatids"
+          ],
+          "answer": 1,
+          "explanation": "External growth signals (such as growth factors) are required to push a cell past the G1 checkpoint into S phase."
+        },
+        {
+          "id": "l09_q9",
+          "num": 9,
+          "q": "Which protein can halt the cell cycle at the G1 checkpoint if DNA is damaged?",
+          "options": [
+            "p53",
+            "Insulin",
+            "Tubulin",
+            "Hemoglobin"
+          ],
+          "answer": 0,
+          "explanation": "The tumor suppressor protein p53 ('guardian of the genome') halts the cell cycle at G1 whenever DNA damage is detected."
+        },
+        {
+          "id": "l09_q10",
+          "num": 10,
+          "q": "If DNA damage detected at the G1 checkpoint cannot be repaired, what internal mechanism is triggered?",
+          "options": [
+            "Rapid cell division",
+            "Meiosis",
+            "Apoptosis",
+            "Cytokinesis"
+          ],
+          "answer": 2,
+          "explanation": "If DNA damage at G1 is irreparable, p53 activates apoptosis (programmed cell death) to prevent propagating dangerous mutations."
+        },
+        {
+          "id": "l09_q11",
+          "num": 11,
+          "q": "What is the primary purpose of the G2 checkpoint?",
+          "options": [
+            "To ensure proper alignment of chromosomes on the spindle",
+            "To verify that DNA has replicated properly before initiating the M stage",
+            "To initiate the S phase",
+            "To receive external growth factors"
+          ],
+          "answer": 1,
+          "explanation": "The G2 checkpoint verifies that DNA replication in S phase finished accurately without damage before mitosis begins."
+        },
+        {
+          "id": "l09_q12",
+          "num": 12,
+          "q": "If a cell sustains DNA damage from UV radiation or X-rays, at which checkpoint does the cell cycle arrest to allow time for repair?",
+          "options": [
+            "M checkpoint",
+            "G0 phase",
+            "G2 checkpoint",
+            "Cytokinesis"
+          ],
+          "answer": 2,
+          "explanation": "Following UV or X-ray DNA damage, cells arrest at the G2 checkpoint to allow DNA repair enzymes to fix lesions prior to division."
+        },
+        {
+          "id": "l09_q13",
+          "num": 13,
+          "q": "What does the M (mitotic) checkpoint ensure before the cell proceeds to anaphase?",
+          "options": [
+            "That the DNA has been fully replicated",
+            "That external hormones are present",
+            "That chromosomes are properly attached to the spindle and aligned",
+            "That the nuclear envelope has fully reformed"
+          ],
+          "answer": 2,
+          "explanation": "The M (spindle assembly) checkpoint ensures every chromosome is properly attached to spindle microtubules and aligned before anaphase starts."
+        },
+        {
+          "id": "l09_q14",
+          "num": 14,
+          "q": "Which of the following is an example of an external control that influences cell cycle progression?",
+          "options": [
+            "The p53 protein",
+            "The G2 checkpoint",
+            "Hormones and growth factors",
+            "Chromatin condensation"
+          ],
+          "answer": 2,
+          "explanation": "Hormones and growth factors are extracellular (external) chemical signals that regulate whether target cells divide."
+        },
+        {
+          "id": "l09_q15",
+          "num": 15,
+          "q": "How does the hormone progesterone act as an external control during the female menstrual cycle?",
+          "options": [
+            "It halts the cell cycle in skin cells",
+            "It stimulates cells lining the uterus to prepare for implantation by going through the cell cycle",
+            "It induces apoptosis in unfertilized eggs",
+            "It prevents DNA replication"
+          ],
+          "answer": 1,
+          "explanation": "Progesterone acts as an external hormonal signal driving endometrial cells lining the uterus through the cell cycle to prepare for implantation."
+        },
+        {
+          "id": "l09_q16",
+          "num": 16,
+          "q": "Which external factor stimulates skin cells in the vicinity of an injury to finish the cell cycle and repair damage?",
+          "options": [
+            "Progesterone",
+            "Epidermal growth factor",
+            "The p53 protein",
+            "Trypsin"
+          ],
+          "answer": 1,
+          "explanation": "Epidermal growth factor (EGF) binds receptors on skin cells near a wound to stimulate cell division and tissue repair."
+        },
+        {
+          "id": "l09_q17",
+          "num": 17,
+          "q": "In the context of external control, what happens during signal reception?",
+          "options": [
+            "A gene is immediately transcribed in the nucleus",
+            "An external signal delivers a message to a specific receptor embedded in the plasma membrane",
+            "A vesicle fuses with the membrane to release proteins",
+            "The cell enters the G0 phase"
+          ],
+          "answer": 1,
+          "explanation": "Signal reception is the first step in external control, where a ligand binds a specific receptor embedded in the plasma membrane."
+        },
+        {
+          "id": "l09_q18",
+          "num": 18,
+          "q": "What is the role of a signal transduction pathway?",
+          "options": [
+            "To transport nutrients across the cell membrane",
+            "To physically move chromosomes during anaphase",
+            "To relay a signal from a membrane receptor through a series of proteins to the nucleus",
+            "To synthesize DNA during the S phase"
+          ],
+          "answer": 2,
+          "explanation": "A signal transduction pathway relays and amplifies the receptor's message through intracellular relay proteins to the nucleus."
+        },
+        {
+          "id": "l09_q19",
+          "num": 19,
+          "q": "What is the ultimate result of a signal transduction pathway reaching the nucleus?",
+          "options": [
+            "The destruction of the nuclear envelope",
+            "The activation of genes that either stimulate or inhibit the cell cycle",
+            "Immediate cell death",
+            "The release of a new hormone"
+          ],
+          "answer": 1,
+          "explanation": "Once the signal reaches the nucleus, it turns on or off regulatory genes that either stimulate or inhibit cell cycle progression."
+        },
+        {
+          "id": "l09_q20",
+          "num": 20,
+          "q": "Which specific class of genes stimulates the cell cycle when activated by a signal transduction pathway?",
+          "options": [
+            "Tumor suppressor genes",
+            "Proto-oncogenes",
+            "Apoptosis genes",
+            "Inhibitory genes"
+          ],
+          "answer": 1,
+          "explanation": "Proto-oncogenes encode normal proteins that promote cell growth and division when stimulated (mutations can turn them into oncogenes)."
+        },
+        {
+          "id": "l09_q21",
+          "num": 21,
+          "q": "Which specific class of genes inhibits the cell cycle?",
+          "options": [
+            "Proto-oncogenes",
+            "Growth factor genes",
+            "Tumor suppressor genes",
+            "Receptor genes"
+          ],
+          "answer": 2,
+          "explanation": "Tumor suppressor genes encode brake proteins (such as p53) that inhibit cell division or trigger apoptosis when damage occurs."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "code": "L10",
+      "week": "W4",
+      "department": "Genetics Medicine",
+      "title": "Gametogenesis: Spermatogenesis and Oogenesis Explained",
+      "subtitle": "Meiotic progression, sperm anatomy, polar bodies & infertility",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l10_q1",
+          "num": 1,
+          "q": "What is the primary purpose of gametogenesis?",
+          "options": [
+            "To repair damaged tissue",
+            "To ensure haploid gametes are formed, restoring the diploid number after fertilization",
+            "To double the chromosome number every generation",
+            "To produce identical somatic cells"
+          ],
+          "answer": 1,
+          "explanation": "Gametogenesis uses meiosis to generate haploid (n) gametes so fertilization restores the normal diploid (2n) chromosome count."
+        },
+        {
+          "id": "l10_q2",
+          "num": 2,
+          "q": "Which of the following introduces genetic variation during gametogenesis?",
+          "options": [
+            "DNA replication in the S phase",
+            "Crossing-over during Prophase I and Independent assortment during Metaphase I",
+            "The formation of the mitotic spindle",
+            "The degradation of polar bodies"
+          ],
+          "answer": 1,
+          "explanation": "Crossing over in Prophase I and independent assortment in Metaphase I generate immense genetic diversity among gametes."
+        },
+        {
+          "id": "l10_q3",
+          "num": 3,
+          "q": "Where does spermatogenesis occur in the human body?",
+          "options": [
+            "Prostate gland",
+            "Epididymis",
+            "Seminiferous tubules",
+            "Vas deferens"
+          ],
+          "answer": 2,
+          "explanation": "Spermatogenesis takes place inside the coiled seminiferous tubules of the testes."
+        },
+        {
+          "id": "l10_q4",
+          "num": 4,
+          "q": "When does spermatogenesis begin, and how long does it last?",
+          "options": [
+            "Starts before birth and ends at puberty",
+            "Starts at puberty and continues lifelong",
+            "Starts at birth and ends at menopause",
+            "Only occurs during fetal development"
+          ],
+          "answer": 1,
+          "explanation": "Unlike female oogenesis, male spermatogenesis starts at puberty and continues throughout adult life."
+        },
+        {
+          "id": "l10_q5",
+          "num": 5,
+          "q": "In spermatogenesis, what does a primary spermatocyte (2n) immediately enter?",
+          "options": [
+            "Mitosis",
+            "Meiosis I",
+            "Meiosis II",
+            "Metamorphosis"
+          ],
+          "answer": 1,
+          "explanation": "Diploid primary spermatocytes (2n) undergo Meiosis I to begin reducing their chromosome number."
+        },
+        {
+          "id": "l10_q6",
+          "num": 6,
+          "q": "After meiosis I in spermatogenesis, what cells are formed?",
+          "options": [
+            "Spermatogonia",
+            "Primary spermatocytes",
+            "Secondary spermatocytes (n, duplicated)",
+            "Spermatids"
+          ],
+          "answer": 2,
+          "explanation": "Meiosis I divides each primary spermatocyte into two haploid secondary spermatocytes (n, each chromosome still duplicated)."
+        },
+        {
+          "id": "l10_q7",
+          "num": 7,
+          "q": "What is the result of meiosis II in spermatogenesis?",
+          "options": [
+            "One primary spermatocyte",
+            "Two secondary spermatocytes",
+            "Four haploid spermatids (n, single chromatids)",
+            "One mature sperm"
+          ],
+          "answer": 2,
+          "explanation": "Meiosis II separates sister chromatids of the two secondary spermatocytes into four haploid spermatids (n, single chromatids)."
+        },
+        {
+          "id": "l10_q8",
+          "num": 8,
+          "q": "During the final maturation phase, what happens to spermatids?",
+          "options": [
+            "They undergo another round of mitosis",
+            "They fuse to form a zygote",
+            "They undergo metamorphosis to become motile spermatozoa (sperm)",
+            "They degrade into polar bodies"
+          ],
+          "answer": 2,
+          "explanation": "Spermatids undergo morphological maturation (spermiogenesis/metamorphosis)—shedding excess cytoplasm and growing a flagellum—to become motile sperm."
+        },
+        {
+          "id": "l10_q9",
+          "num": 9,
+          "q": "In a mature sperm, what is the function of the acrosome located in the head?",
+          "options": [
+            "To provide energy for motility",
+            "To propel the sperm",
+            "To contain enzymes that penetrate the egg",
+            "To store genetic information"
+          ],
+          "answer": 2,
+          "explanation": "The acrosome caps the sperm head and stores hydrolytic enzymes needed to penetrate the egg's protective layers during fertilization."
+        },
+        {
+          "id": "l10_q10",
+          "num": 10,
+          "q": "Which part of the sperm is packed with mitochondria to provide energy for motility?",
+          "options": [
+            "The head",
+            "The midpiece",
+            "The tail (flagellum)",
+            "The acrosome"
+          ],
+          "answer": 1,
+          "explanation": "The midpiece is tightly coiled with mitochondria that generate ATP to power tail (flagellar) motility."
+        },
+        {
+          "id": "l10_q11",
+          "num": 11,
+          "q": "What is the final yield of functional gametes from one primary spermatocyte?",
+          "options": [
+            "One functional sperm and three polar bodies",
+            "Two functional sperm",
+            "Four functional sperm",
+            "Eight functional sperm"
+          ],
+          "answer": 2,
+          "explanation": "Because cytoplasmic division is equal in males, one primary spermatocyte yields four functional mature spermatozoa."
+        },
+        {
+          "id": "l10_q12",
+          "num": 12,
+          "q": "When does oogenesis begin in females?",
+          "options": [
+            "At puberty",
+            "During fetal development (before birth)",
+            "At the onset of menopause",
+            "Only after fertilization"
+          ],
+          "answer": 1,
+          "explanation": "Oogenesis starts before birth during fetal development, when oogonia differentiate into primary oocytes."
+        },
+        {
+          "id": "l10_q13",
+          "num": 13,
+          "q": "By approximately 5 months gestation, all primary oocytes are formed. At what stage are they arrested until puberty?",
+          "options": [
+            "Metaphase I",
+            "Prophase I",
+            "Metaphase II",
+            "Anaphase II"
+          ],
+          "answer": 1,
+          "explanation": "By ~5 months of fetal gestation, all primary oocytes enter meiosis and arrest in Prophase I until puberty."
+        },
+        {
+          "id": "l10_q14",
+          "num": 14,
+          "q": "At puberty, one oocyte resumes meiosis during each cycle. What happens at ovulation?",
+          "options": [
+            "Meiosis I is completed, resulting in a secondary oocyte and a first polar body",
+            "Meiosis II is completed, resulting in an ovum",
+            "The primary oocyte divides into four equal eggs",
+            "The polar body fertilizes the egg"
+          ],
+          "answer": 0,
+          "explanation": "At ovulation, the selected primary oocyte completes Meiosis I, producing one large secondary oocyte and one tiny first polar body."
+        },
+        {
+          "id": "l10_q15",
+          "num": 15,
+          "q": "After ovulation, the secondary oocyte is arrested at which stage until fertilization occurs?",
+          "options": [
+            "Prophase I",
+            "Metaphase I",
+            "Metaphase II",
+            "Telophase II"
+          ],
+          "answer": 2,
+          "explanation": "After ovulation, the secondary oocyte progresses to Metaphase II and pauses there unless fertilized."
+        },
+        {
+          "id": "l10_q16",
+          "num": 16,
+          "q": "What triggers the completion of meiosis II in the secondary oocyte?",
+          "options": [
+            "Ovulation",
+            "The release of estrogen",
+            "The entry of a sperm (fertilization)",
+            "The degradation of the polar body"
+          ],
+          "answer": 2,
+          "explanation": "Sperm penetration (fertilization) triggers the secondary oocyte to finish Meiosis II and form a mature ovum plus a second polar body."
+        },
+        {
+          "id": "l10_q17",
+          "num": 17,
+          "q": "What is the final yield of functional gametes from one primary oocyte?",
+          "options": [
+            "Four functional ova",
+            "Two functional ova",
+            "One functional ovum and up to three polar bodies",
+            "One functional ovum and one functional sperm"
+          ],
+          "answer": 2,
+          "explanation": "Due to unequal cytokinesis, one primary oocyte yields only one functional ovum and up to three small, nonfunctional polar bodies."
+        },
+        {
+          "id": "l10_q18",
+          "num": 18,
+          "q": "What is the purpose of the unequal cytoplasmic division in oogenesis?",
+          "options": [
+            "To create smaller eggs that are easier to transport",
+            "To ensure the egg retains most of the cytoplasm, which is critical for early embryonic development",
+            "To provide energy for the polar bodies",
+            "To prevent genetic variation"
+          ],
+          "answer": 1,
+          "explanation": "Unequal cytoplasmic division concentrates nutrients, organelles, and mRNA into the single ovum to support early embryonic survival."
+        },
+        {
+          "id": "l10_q19",
+          "num": 19,
+          "q": "What function do polar bodies serve during oogenesis?",
+          "options": [
+            "They act as \"genetic trash cans\" to discard extra chromosomes",
+            "They fertilize the egg in the absence of sperm",
+            "They provide mitochondria to the developing embryo",
+            "They turn into the placenta"
+          ],
+          "answer": 0,
+          "explanation": "Polar bodies serve as 'genetic trash cans' that discard extra sets of chromosomes while conserving precious cytoplasm for the egg."
+        },
+        {
+          "id": "l10_q20",
+          "num": 20,
+          "q": "What is nondisjunction?",
+          "options": [
+            "The process of crossing over",
+            "The successful fusion of sperm and egg",
+            "The failure of homologous chromosomes to separate at meiosis I, or chromatids to separate at meiosis II",
+            "The planned degradation of polar bodies"
+          ],
+          "answer": 2,
+          "explanation": "Nondisjunction occurs when homologous chromosomes fail to separate in Meiosis I or sister chromatids fail to separate in Meiosis II."
+        },
+        {
+          "id": "l10_q21",
+          "num": 21,
+          "q": "What is a potential consequence of nondisjunction during gametogenesis?",
+          "options": [
+            "The production of exactly four haploid cells",
+            "The creation of a zygote with an abnormal chromosome number (e.g., 2n+1 or 2n-1)",
+            "Increased sperm motility",
+            "A larger than normal ovum"
+          ],
+          "answer": 1,
+          "explanation": "Fertilization of a nondisjunction gamete produces an aneuploid zygote with an extra (2n+1) or missing (2n-1) chromosome."
+        },
+        {
+          "id": "l10_q22",
+          "num": 22,
+          "q": "Which of the following conditions can lead to infertility by affecting spermatogenesis?",
+          "options": [
+            "A diminished ovarian reserve",
+            "Age-related decline in egg quality",
+            "Varicocele, hormonal imbalance, or structural defects like immotile cilia syndrome",
+            "Polycystic ovary syndrome"
+          ],
+          "answer": 2,
+          "explanation": "Male infertility affecting spermatogenesis can stem from varicocele, hormonal imbalances, or structural defects like immotile cilia syndrome."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "code": "L11",
+      "week": "W5",
+      "department": "Clinical Anatomy",
+      "title": "Histology: Scope and Methods",
+      "subtitle": "Paraffin vs. freezing techniques, tissue processing & H&E staining",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l11_q1",
+          "num": 1,
+          "q": "What is the definition of histology?",
+          "options": [
+            "The study of the chemical composition of blood",
+            "The study of the gross anatomy of the human body",
+            "The study of the structure and function of normal tissues in the human body",
+            "The study of the surgical removal of tissues"
+          ],
+          "answer": 2,
+          "explanation": "Histology is the microscopic study of the structure and function of normal tissues in the human body."
+        },
+        {
+          "id": "l11_q2",
+          "num": 2,
+          "q": "Where does the word \"histology\" originate from?",
+          "options": [
+            "Latin: \"histos\" meaning cell, \"logia\" meaning science",
+            "Greek: \"histos\" meaning web or tissue, \"logia\" meaning study or branch of learning",
+            "Greek: \"histos\" meaning disease, \"logia\" meaning treatment",
+            "Latin: \"histos\" meaning organ, \"logia\" meaning web"
+          ],
+          "answer": 1,
+          "explanation": "The word derives from Greek: 'histos' (web or tissue) and 'logia' (study or branch of learning)."
+        },
+        {
+          "id": "l11_q3",
+          "num": 3,
+          "q": "Which of the following is NOT a reason why histology is important?",
+          "options": [
+            "To recognize how tissues are built and how they work in a healthy body",
+            "To know what \"normal\" looks like so we can identify abnormal or diseased tissues",
+            "To determine the genetic sequence of inherited diseases",
+            "To link structure to function"
+          ],
+          "answer": 2,
+          "explanation": "Histology examines tissue architecture and links structure to normal/abnormal function—DNA sequencing belongs to molecular genetics."
+        },
+        {
+          "id": "l11_q4",
+          "num": 4,
+          "q": "How does histology contribute to forensics?",
+          "options": [
+            "By comparing tissue structures across species",
+            "By studying tissue changes during development",
+            "By determining injury, tissue damage, or cause of death",
+            "By diagnosing diseases"
+          ],
+          "answer": 2,
+          "explanation": "Forensic histology analyzes microscopic tissue injury, healing stages, and pathology to help determine cause or timing of death."
+        },
+        {
+          "id": "l11_q5",
+          "num": 5,
+          "q": "Since most body tissues are soft, what must be done before they can be cut into very thin slices for microscopic examination?",
+          "options": [
+            "They must be heated to boiling point",
+            "They must be made firm and stable, typically by embedding in a medium like paraffin wax or by freezing",
+            "They must be crushed into a fine powder",
+            "They must be dissolved in a strong acid"
+          ],
+          "answer": 1,
+          "explanation": "Soft biological tissues must be stabilized and hardened—typically by paraffin embedding or rapid freezing—before ultra-thin slicing."
+        },
+        {
+          "id": "l11_q6",
+          "num": 6,
+          "q": "What is the most commonly used technique for preparing tissue sections?",
+          "options": [
+            "Freezing technique",
+            "Paraffin technique",
+            "Chemical dehydration technique",
+            "Acid-washing technique"
+          ],
+          "answer": 1,
+          "explanation": "The paraffin wax embedding technique is the standard, most widely used method for preparing permanent histological slides."
+        },
+        {
+          "id": "l11_q7",
+          "num": 7,
+          "q": "Which tissue preparation technique uses liquid nitrogen and involves no chemical fixation or embedding?",
+          "options": [
+            "Paraffin technique",
+            "Staining technique",
+            "Freezing technique",
+            "Clearing technique"
+          ],
+          "answer": 2,
+          "explanation": "Cryosectioning (freezing technique) rapidly freezes tissue in liquid nitrogen without chemical fixation or wax embedding for fast diagnosis."
+        },
+        {
+          "id": "l11_q8",
+          "num": 8,
+          "q": "Why must tissue specimens be taken quickly after death or biopsy?",
+          "options": [
+            "Because they lose their color immediately",
+            "Because cells change within minutes after death",
+            "Because the paraffin wax will not bind to old tissue",
+            "Because they become too hard to cut"
+          ],
+          "answer": 1,
+          "explanation": "Post-mortem autolysis and cellular degeneration begin within minutes, so biopsy/autopsy specimens must be fixed immediately."
+        },
+        {
+          "id": "l11_q9",
+          "num": 9,
+          "q": "Which of the following is considered a source of tissue samples for histology?",
+          "options": [
+            "Human biopsies",
+            "Experimental animals",
+            "Body fluids",
+            "All of the above"
+          ],
+          "answer": 3,
+          "explanation": "Histological specimens are obtained from human surgical biopsies, experimental animals, and cytological body fluids."
+        },
+        {
+          "id": "l11_q10",
+          "num": 10,
+          "q": "What is the first step in tissue processing using the paraffin technique?",
+          "options": [
+            "Dehydration",
+            "Fixation",
+            "Staining",
+            "Microtomy"
+          ],
+          "answer": 1,
+          "explanation": "Fixation is always the first step in paraffin processing to stop decay and stabilize cellular architecture immediately."
+        },
+        {
+          "id": "l11_q11",
+          "num": 11,
+          "q": "What is the most common fixative used to preserve tissues?",
+          "options": [
+            "100% alcohol",
+            "Xylene",
+            "4% formaldehyde solution at neutral pH",
+            "Liquid nitrogen"
+          ],
+          "answer": 2,
+          "explanation": "Neutral buffered 4% formaldehyde (10% formalin) is the standard routine fixative used to preserve tissue morphology."
+        },
+        {
+          "id": "l11_q12",
+          "num": 12,
+          "q": "Which of the following is a purpose of fixation?",
+          "options": [
+            "To remove water from the tissues",
+            "To replace alcohol with a paraffin solvent",
+            "To harden tissue to make sectioning easier and preserve the tissue",
+            "To cut the tissue into thin slices"
+          ],
+          "answer": 2,
+          "explanation": "Fixation preserves natural cellular details, halts autolysis/bacterial decay, and hardens soft tissue for clean sectioning."
+        },
+        {
+          "id": "l11_q13",
+          "num": 13,
+          "q": "During tissue processing, what does the \"Dehydration\" step involve?",
+          "options": [
+            "Replacing water with increasing concentrations of alcohol (0 → 100%)",
+            "Replacing alcohol with xylene",
+            "Filling the tissue with paraffin wax",
+            "Cutting very thin slices"
+          ],
+          "answer": 0,
+          "explanation": "Because paraffin does not mix with water, dehydration removes tissue water using graded alcohol baths from 0% up to 100%."
+        },
+        {
+          "id": "l11_q14",
+          "num": 14,
+          "q": "What is the purpose of the \"Clearing\" step in tissue processing?",
+          "options": [
+            "To remove water using alcohol",
+            "To replace alcohol with xylene, a solvent that mixes with paraffin",
+            "To mount the tissue on glass slides",
+            "To color the tissue to highlight details"
+          ],
+          "answer": 1,
+          "explanation": "Clearing replaces alcohol with a solvent like xylene that is miscible with molten paraffin wax."
+        },
+        {
+          "id": "l11_q15",
+          "num": 15,
+          "q": "What instrument is used to cut very thin sections of the hardened tissue block?",
+          "options": [
+            "A scalpel",
+            "A microtome",
+            "A centrifuge",
+            "An electron microscope"
+          ],
+          "answer": 1,
+          "explanation": "A microtome is a precision cutting instrument that slices paraffin tissue blocks into uniform micrometer-thin ribbons."
+        },
+        {
+          "id": "l11_q16",
+          "num": 16,
+          "q": "What is the most common staining combination used in histology?",
+          "options": [
+            "Iodine and Methylene blue",
+            "Hematoxylin and Eosin (H&E)",
+            "Silver stain and Giemsa stain",
+            "Periodic Acid-Schiff (PAS)"
+          ],
+          "answer": 1,
+          "explanation": "Hematoxylin and Eosin (H&E) is the universal routine stain in histology and pathology laboratories."
+        },
+        {
+          "id": "l11_q17",
+          "num": 17,
+          "q": "Hematoxylin is a basic dye. What does it bind to, and what color does it stain those structures?",
+          "options": [
+            "It binds basic structures and stains them pink/red",
+            "It binds acidic structures and stains them blue",
+            "It binds neutral structures and stains them green",
+            "It binds lipids and stains them black"
+          ],
+          "answer": 1,
+          "explanation": "Hematoxylin is a basic (cationic) dye that binds acidic basophilic structures (like DNA/RNA in nuclei) and stains them blue/purple."
+        },
+        {
+          "id": "l11_q18",
+          "num": 18,
+          "q": "Eosin is an acidic dye. What does it bind to, and what color does it stain those structures?",
+          "options": [
+            "It binds basic structures and stains them pink/red",
+            "It binds acidic structures and stains them blue",
+            "It binds DNA and stains it purple",
+            "It binds carbohydrates and stains them yellow"
+          ],
+          "answer": 0,
+          "explanation": "Eosin is an acidic (anionic) dye that binds basic eosinophilic/acidophilic structures (like cytoplasmic proteins) and stains them pink/red."
+        },
+        {
+          "id": "l11_q19",
+          "num": 19,
+          "q": "Which type of microscope is most common for teaching and routine histological work?",
+          "options": [
+            "Transmission electron microscope (TEM)",
+            "Scanning electron microscope (SEM)",
+            "Light (compound) microscope",
+            "Atomic force microscope"
+          ],
+          "answer": 2,
+          "explanation": "The compound light microscope is the workhorse instrument for routine histology teaching and diagnostic slide review."
+        },
+        {
+          "id": "l11_q20",
+          "num": 20,
+          "q": "Which microscope provides a 3D view of the tissue surface?",
+          "options": [
+            "Light microscope",
+            "Transmission electron microscope (TEM)",
+            "Scanning electron microscope (SEM)",
+            "Confocal microscope"
+          ],
+          "answer": 2,
+          "explanation": "Scanning electron microscopy (SEM) scans across the exterior of specimens to generate detailed 3D surface topography."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "code": "L12",
+      "week": "W5",
+      "department": "Clinical Anatomy",
+      "title": "Covering and Lining Tissues",
+      "subtitle": "Epithelial classification, locations, specializations & clinical notes",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l12_q1",
+          "num": 1,
+          "q": "What is epithelial tissue made of?",
+          "options": [
+            "Loosely packed cells suspended in a liquid matrix",
+            "Tightly packed cells arranged in sheets",
+            "A network of protein fibers with few cells",
+            "Contractile cells that generate movement"
+          ],
+          "answer": 1,
+          "explanation": "Epithelial tissue consists of tightly packed sheets of cells with minimal extracellular space."
+        },
+        {
+          "id": "l12_q2",
+          "num": 2,
+          "q": "Which of the following is a function of epithelial tissue?",
+          "options": [
+            "Transmitting electrical impulses",
+            "Covering the body surface and lining body cavities",
+            "Connecting bones to muscles",
+            "Storing fat"
+          ],
+          "answer": 1,
+          "explanation": "Epithelia cover external body surfaces (skin) and line internal body cavities, tubes, and hollow organs."
+        },
+        {
+          "id": "l12_q3",
+          "num": 3,
+          "q": "How are epithelial cells held tightly together, leaving little or no space between them?",
+          "options": [
+            "By a thick layer of extracellular matrix",
+            "By special junctions, such as tight junctions",
+            "By a network of blood vessels",
+            "By interlocking cilia"
+          ],
+          "answer": 1,
+          "explanation": "Specialized intercellular junctions—such as tight junctions and desmosomes—seal epithelial cells closely together."
+        },
+        {
+          "id": "l12_q4",
+          "num": 4,
+          "q": "What structure separates epithelial tissue from the underlying connective tissue?",
+          "options": [
+            "A layer of fat",
+            "The apical surface",
+            "A basement membrane (made of proteins + carbohydrates)",
+            "A layer of smooth muscle"
+          ],
+          "answer": 2,
+          "explanation": "The basement membrane (composed of proteins and carbohydrates) anchors epithelial sheets to underlying connective tissue."
+        },
+        {
+          "id": "l12_q5",
+          "num": 5,
+          "q": "Epithelial tissue is described as avascular. What does this mean?",
+          "options": [
+            "It has a high regeneration capacity",
+            "It lacks nerve endings",
+            "It has no blood vessels; nutrients come by diffusion from connective tissue",
+            "It is completely impermeable to water"
+          ],
+          "answer": 2,
+          "explanation": "Epithelia are avascular (contain no blood vessels) and rely on diffusion of oxygen and nutrients from underlying connective tissue."
+        },
+        {
+          "id": "l12_q6",
+          "num": 6,
+          "q": "How are epithelial tissues classified based on the number of cell layers?",
+          "options": [
+            "Squamous, cuboidal, and columnar",
+            "Simple, stratified, and pseudostratified",
+            "Keratinized and non-keratinized",
+            "Ciliated and non-ciliated"
+          ],
+          "answer": 1,
+          "explanation": "By layering, epithelia are classified as simple (one layer), stratified (multiple layers), or pseudostratified."
+        },
+        {
+          "id": "l12_q7",
+          "num": 7,
+          "q": "A simple epithelium consists of how many layers?",
+          "options": [
+            "One layer",
+            "Two layers",
+            "Three or more layers",
+            "It appears layered but is only one layer"
+          ],
+          "answer": 0,
+          "explanation": "Simple epithelium consists of a single layer of cells resting directly on the basement membrane."
+        },
+        {
+          "id": "l12_q8",
+          "num": 8,
+          "q": "Which type of epithelium appears layered, but all cells touch the basement membrane?",
+          "options": [
+            "Simple squamous",
+            "Stratified cuboidal",
+            "Pseudostratified",
+            "Transitional"
+          ],
+          "answer": 2,
+          "explanation": "In pseudostratified epithelium, nuclei sit at different heights giving a layered appearance, yet every cell touches the basement membrane."
+        },
+        {
+          "id": "l12_q9",
+          "num": 9,
+          "q": "How are epithelial cells classified based on their shape?",
+          "options": [
+            "Simple and stratified",
+            "Squamous (flat), cuboidal (cube-shaped), and columnar (tall)",
+            "Ciliated and microvillar",
+            "Keratinized and transitional"
+          ],
+          "answer": 1,
+          "explanation": "By cell shape, epithelia are classified as squamous (flat), cuboidal (cube-shaped), or columnar (tall)."
+        },
+        {
+          "id": "l12_q10",
+          "num": 10,
+          "q": "Where is simple squamous epithelium typically found?",
+          "options": [
+            "Lining the stomach and intestines",
+            "Endothelium (lining blood vessels) and lung alveoli",
+            "Epidermis of the skin",
+            "Ducts of sweat glands"
+          ],
+          "answer": 1,
+          "explanation": "Simple squamous epithelium lines blood vessels (endothelium) and pulmonary alveoli where ultra-thin barriers are needed."
+        },
+        {
+          "id": "l12_q11",
+          "num": 11,
+          "q": "What is the primary function of simple squamous epithelium in the lungs and blood vessels?",
+          "options": [
+            "Protection against friction",
+            "Secretion of mucus",
+            "Exchange of gases, nutrients, and waste",
+            "Movement of fluids across the surface"
+          ],
+          "answer": 2,
+          "explanation": "The thin single-cell layer of simple squamous epithelium allows rapid diffusion and exchange of gases, nutrients, and wastes."
+        },
+        {
+          "id": "l12_q12",
+          "num": 12,
+          "q": "Where is simple cuboidal epithelium typically found?",
+          "options": [
+            "Glands (salivary, thyroid, pancreas), kidney tubules, and surface of ovaries",
+            "Lining the trachea and bronchi",
+            "Forming the outer layer of the skin",
+            "Lining the urinary bladder"
+          ],
+          "answer": 0,
+          "explanation": "Simple cuboidal epithelium is characteristic of secretory gland ducts (thyroid, salivary, pancreas), kidney tubules, and ovarian surface."
+        },
+        {
+          "id": "l12_q13",
+          "num": 13,
+          "q": "What is the main function of simple columnar epithelium in the digestive tract?",
+          "options": [
+            "Rapid diffusion of gases",
+            "Protection against mechanical stress",
+            "Secretion (enzymes, mucus) and absorption (nutrients)",
+            "Stretching to accommodate fluid volume"
+          ],
+          "answer": 2,
+          "explanation": "Simple columnar epithelium lines the stomach and intestines to secrete digestive enzymes/mucus and absorb nutrients."
+        },
+        {
+          "id": "l12_q14",
+          "num": 14,
+          "q": "Pseudostratified columnar epithelium is commonly found in the upper respiratory tract (nose, trachea). What special features does it typically have there?",
+          "options": [
+            "It is heavily keratinized",
+            "It has microvilli and no goblet cells",
+            "It is ciliated and contains goblet cells",
+            "It is primarily composed of squamous cells"
+          ],
+          "answer": 2,
+          "explanation": "Upper respiratory passages (trachea, bronchi) are lined by ciliated pseudostratified columnar epithelium with mucus-secreting goblet cells."
+        },
+        {
+          "id": "l12_q15",
+          "num": 15,
+          "q": "What is the defining characteristic of stratified squamous epithelium?",
+          "options": [
+            "It has only one layer of flat cells",
+            "It has many layers, with basal cells being cuboidal and superficial cells being squamous (flat)",
+            "All cells touch the basement membrane",
+            "The surface cells are always dome-shaped"
+          ],
+          "answer": 1,
+          "explanation": "Stratified squamous epithelium has multiple layers—cuboidal dividing cells at the base flattening to squamous cells at the surface."
+        },
+        {
+          "id": "l12_q16",
+          "num": 16,
+          "q": "Where is non-keratinized stratified squamous epithelium located?",
+          "options": [
+            "The epidermis of the skin",
+            "The lining of the stomach",
+            "Moist areas like the esophagus, vagina, cornea, and conjunctiva",
+            "The lining of the trachea"
+          ],
+          "answer": 2,
+          "explanation": "Non-keratinized stratified squamous epithelium protects moist, high-friction tracts like the esophagus, vagina, cornea, and conjunctiva."
+        },
+        {
+          "id": "l12_q17",
+          "num": 17,
+          "q": "What is the function of the keratinized surface cells in the epidermis of the skin?",
+          "options": [
+            "Secretion of digestive enzymes",
+            "Absorption of nutrients",
+            "Protection against friction, water loss, and infection",
+            "Gas exchange"
+          ],
+          "answer": 2,
+          "explanation": "Surface keratin in skin epidermis forms a tough, waterproof shield against mechanical abrasion, desiccation, and microbes."
+        },
+        {
+          "id": "l12_q18",
+          "num": 18,
+          "q": "Which type of stratified epithelium is rare but found in the ducts of sweat glands and salivary glands?",
+          "options": [
+            "Stratified squamous",
+            "Stratified cuboidal",
+            "Pseudostratified columnar",
+            "Transitional"
+          ],
+          "answer": 1,
+          "explanation": "Stratified cuboidal epithelium is uncommon and primarily lines the larger ducts of sweat and salivary glands."
+        },
+        {
+          "id": "l12_q19",
+          "num": 19,
+          "q": "Transitional epithelium (urothelium) is adapted to stretch. Where is it located?",
+          "options": [
+            "The lining of the lungs",
+            "The urinary tract (ureter, bladder, part of urethra)",
+            "The lining of the esophagus",
+            "The ducts of the pancreas"
+          ],
+          "answer": 1,
+          "explanation": "Transitional epithelium (urothelium) lines the ureters, urinary bladder, and upper urethra so the lumen can distend safely."
+        },
+        {
+          "id": "l12_q20",
+          "num": 20,
+          "q": "What special feature of epithelial cells increases surface area for absorption, particularly in the intestine?",
+          "options": [
+            "Cilia",
+            "Goblet cells",
+            "Microvilli",
+            "Keratin"
+          ],
+          "answer": 2,
+          "explanation": "Microvilli are microscopic apical membrane folds (brush border) that vastly expand surface area for intestinal absorption."
+        },
+        {
+          "id": "l12_q21",
+          "num": 21,
+          "q": "What is the function of cilia on epithelial cells?",
+          "options": [
+            "To increase surface area for absorption",
+            "To secrete mucus",
+            "To move substances across the surface (e.g., in the respiratory tract or oviduct)",
+            "To produce keratin"
+          ],
+          "answer": 2,
+          "explanation": "Motile cilia beat rhythmically to propel mucus out of the airways or move an oocyte along the uterine tube (oviduct)."
+        },
+        {
+          "id": "l12_q22",
+          "num": 22,
+          "q": "What is the clinical consequence of smoking on the respiratory epithelium?",
+          "options": [
+            "It causes the epithelium to become keratinized",
+            "It damages cilia, meaning mucus is not cleared, leading to infections",
+            "It causes an overproduction of microvilli",
+            "It thickens the basement membrane excessively"
+          ],
+          "answer": 1,
+          "explanation": "Tobacco smoke paralyzes and destroys respiratory cilia, impairing mucociliary clearance and predisposing smokers to chronic infections."
+        },
+        {
+          "id": "l12_q23",
+          "num": 23,
+          "q": "Reflux esophagitis can lead to Barrett's esophagus. What change occurs in the epithelium in this condition?",
+          "options": [
+            "Keratinized epithelium becomes non-keratinized",
+            "Simple squamous epithelium becomes stratified",
+            "Non-keratinized stratified squamous epithelium is replaced by columnar epithelium",
+            "Transitional epithelium becomes rigid"
+          ],
+          "answer": 2,
+          "explanation": "In Barrett's esophagus, chronic acid reflux triggers metaplasia replacing normal stratified squamous mucosa with columnar epithelium."
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "code": "L13",
+      "week": "W5",
+      "department": "Clinical Anatomy",
+      "title": "Supporting Tissues (1/4)",
+      "subtitle": "Connective tissue cells, fibers, loose/dense CT, blood & Marfan",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l13_q1",
+          "num": 1,
+          "q": "Connective tissue is one of the four main tissue types in the body. What are the other three?",
+          "options": [
+            "Epithelial, muscle, nervous",
+            "Epidermal, vascular, skeletal",
+            "Muscular, glandular, sensory",
+            "Bone, cartilage, blood"
+          ],
+          "answer": 0,
+          "explanation": "The four primary human tissue types are epithelial, connective, muscle, and nervous tissue."
+        },
+        {
+          "id": "l13_q2",
+          "num": 2,
+          "q": "What are the two main components that make up connective tissue?",
+          "options": [
+            "Epithelial cells and basement membrane",
+            "Cells and an extracellular matrix (ECM)",
+            "Plasma and formed elements",
+            "Neurons and glial cells"
+          ],
+          "answer": 1,
+          "explanation": "Unlike tightly packed epithelia, connective tissue is built of scattered cells embedded in an abundant extracellular matrix (ECM)."
+        },
+        {
+          "id": "l13_q3",
+          "num": 3,
+          "q": "The extracellular matrix (ECM) of connective tissue is composed of which two parts?",
+          "options": [
+            "Blood and lymph",
+            "Collagen and elastin",
+            "Fibers and ground substance",
+            "Fibroblasts and macrophages"
+          ],
+          "answer": 2,
+          "explanation": "The extracellular matrix consists of two main components: protein fibers and amorphous ground substance."
+        },
+        {
+          "id": "l13_q4",
+          "num": 4,
+          "q": "What is ground substance in the context of connective tissue?",
+          "options": [
+            "A dense network of collagen bundles",
+            "A clear, gel-like material that fills the spaces between fibers and cells",
+            "The calcified matrix found in bone",
+            "The fluid component of blood"
+          ],
+          "answer": 1,
+          "explanation": "Ground substance is the clear, gel-like hydrated material filling spaces between connective tissue cells and fibers."
+        },
+        {
+          "id": "l13_q5",
+          "num": 5,
+          "q": "Connective tissues generally have a rich blood supply, but there are exceptions. Which of the following connective tissues is completely avascular?",
+          "options": [
+            "Areolar tissue",
+            "Adipose tissue",
+            "Cartilage",
+            "Dense irregular tissue"
+          ],
+          "answer": 2,
+          "explanation": "Cartilage is completely avascular, whereas most other connective tissues are richly vascularized."
+        },
+        {
+          "id": "l13_q6",
+          "num": 6,
+          "q": "Which of the following connective tissues have a poor blood supply?",
+          "options": [
+            "Bone and blood",
+            "Tendons and ligaments",
+            "Adipose tissue and loose connective tissue",
+            "Epithelium and nervous tissue"
+          ],
+          "answer": 1,
+          "explanation": "Tendons and ligaments are dense regular connective tissues with relatively poor blood supply, explaining their slower healing."
+        },
+        {
+          "id": "l13_q7",
+          "num": 7,
+          "q": "Which of the following is NOT a general function of connective tissue?",
+          "options": [
+            "Supporting organs and connecting different structures",
+            "Carrying blood vessels and nerves to tissues",
+            "Generating electrical impulses for communication",
+            "Providing transport of nutrients, oxygen, and waste products"
+          ],
+          "answer": 2,
+          "explanation": "Generating electrical impulses is the specialized role of nervous (excitable) tissue, not connective tissue."
+        },
+        {
+          "id": "l13_q8",
+          "num": 8,
+          "q": "Which cells are known as the \"builders\" of connective tissue because they make fibers and ground substance?",
+          "options": [
+            "Macrophages",
+            "Mast cells",
+            "Fibroblasts",
+            "Plasma cells"
+          ],
+          "answer": 2,
+          "explanation": "Fibroblasts are the principal 'builder' cells of connective tissue, synthesizing protein fibers and ground substance."
+        },
+        {
+          "id": "l13_q9",
+          "num": 9,
+          "q": "What is the function of macrophages in connective tissue?",
+          "options": [
+            "They produce antibodies",
+            "They are defense cells that \"eat up\" bacteria and debris",
+            "They store fat",
+            "They release histamine"
+          ],
+          "answer": 1,
+          "explanation": "Macrophages are phagocytic immune cells that patrol connective tissue to engulf bacteria, dead cells, and debris."
+        },
+        {
+          "id": "l13_q10",
+          "num": 10,
+          "q": "Which connective tissue cells release histamine and are important in allergy and inflammation?",
+          "options": [
+            "Fibroblasts",
+            "Mast cells",
+            "Plasma cells",
+            "Adipocytes"
+          ],
+          "answer": 1,
+          "explanation": "Mast cells store and release histamine and inflammatory mediators during allergic reactions and acute inflammation."
+        },
+        {
+          "id": "l13_q11",
+          "num": 11,
+          "q": "What is the function of plasma cells in connective tissue?",
+          "options": [
+            "To produce fibers",
+            "To produce antibodies",
+            "To store fat",
+            "To \"eat up\" debris"
+          ],
+          "answer": 1,
+          "explanation": "Plasma cells (differentiated B lymphocytes) synthesize and secrete specific antibodies for humoral immunity."
+        },
+        {
+          "id": "l13_q12",
+          "num": 12,
+          "q": "Which fibers are the most common in connective tissue, made mainly by fibroblasts, and provide strength?",
+          "options": [
+            "Elastic fibers",
+            "Reticular fibers",
+            "Collagen fibers (white fibers)",
+            "Actin fibers"
+          ],
+          "answer": 2,
+          "explanation": "Collagen fibers (white fibers), secreted primarily by fibroblasts, are the most abundant connective tissue fibers and provide high tensile strength."
+        },
+        {
+          "id": "l13_q13",
+          "num": 13,
+          "q": "Reticular fibers are thin collagen fibers arranged in a network rather than bundles. What is their primary function?",
+          "options": [
+            "To provide extreme elasticity",
+            "To provide a delicate supporting network",
+            "To store calcium",
+            "To contract muscles"
+          ],
+          "answer": 1,
+          "explanation": "Reticular fibers are thin collagen strands forming a delicate branching meshwork that supports soft organs like lymph nodes and spleen."
+        },
+        {
+          "id": "l13_q14",
+          "num": 14,
+          "q": "Elastic fibers (yellow fibers) are made of the protein elastin. Where are they typically found?",
+          "options": [
+            "In tendons and ligaments",
+            "In large arteries (e.g., aorta), larynx, trachea, and ligamentum flavum",
+            "In the epidermis of the skin",
+            "In the matrix of compact bone"
+          ],
+          "answer": 1,
+          "explanation": "Elastic fibers (made of elastin) allow stretch and recoil in large elastic arteries (aorta), trachea, larynx, and ligamentum flavum."
+        },
+        {
+          "id": "l13_q15",
+          "num": 15,
+          "q": "How does loose connective tissue differ from dense connective tissue?",
+          "options": [
+            "Loose connective tissue has more fibers than cells",
+            "Loose connective tissue has more cells than fibers, providing support and flexibility",
+            "Loose connective tissue is avascular",
+            "Loose connective tissue only contains elastic fibers"
+          ],
+          "answer": 1,
+          "explanation": "Loose connective tissue has more cells and ground substance relative to fibers, making it flexible and supportive."
+        },
+        {
+          "id": "l13_q16",
+          "num": 16,
+          "q": "Areolar tissue is an example of loose connective tissue. Where is it found?",
+          "options": [
+            "In the tendons",
+            "In the dermis of the skin",
+            "Under the skin, surrounding blood vessels and nerves",
+            "In the pubic symphysis"
+          ],
+          "answer": 2,
+          "explanation": "Areolar loose connective tissue lies beneath the skin and wraps around blood vessels, nerves, and organs."
+        },
+        {
+          "id": "l13_q17",
+          "num": 17,
+          "q": "What is the primary function of adipose tissue (a type of loose connective tissue)?",
+          "options": [
+            "Transporting oxygen",
+            "Storing fat, cushioning organs, and insulating against heat loss",
+            "Providing a framework for the liver",
+            "Connecting muscles to bones"
+          ],
+          "answer": 1,
+          "explanation": "Adipose tissue specializes in storing triglycerides (energy), cushioning vital organs, and providing thermal insulation."
+        },
+        {
+          "id": "l13_q18",
+          "num": 18,
+          "q": "Dense connective tissue has more fibers than cells, providing strength and resistance. What is the difference between dense regular and dense irregular connective tissue?",
+          "options": [
+            "Dense regular has fibers arranged in parallel bundles; dense irregular has fibers arranged randomly",
+            "Dense regular has only elastic fibers; dense irregular has only collagen",
+            "Dense regular is found in the dermis; dense irregular is found in tendons",
+            "Dense regular contains fluid matrix; dense irregular contains solid matrix"
+          ],
+          "answer": 0,
+          "explanation": "Dense regular CT aligns collagen in parallel bundles for unidirectional strength; dense irregular CT weaves fibers randomly to resist multidirectional stress."
+        },
+        {
+          "id": "l13_q19",
+          "num": 19,
+          "q": "Where is dense regular connective tissue found?",
+          "options": [
+            "Dermis of the skin",
+            "Tendons and ligaments",
+            "Blood plasma",
+            "Under the skin"
+          ],
+          "answer": 1,
+          "explanation": "Tendons (muscle-to-bone) and ligaments (bone-to-bone) are classic examples of dense regular connective tissue."
+        },
+        {
+          "id": "l13_q20",
+          "num": 20,
+          "q": "Where is dense irregular connective tissue typically found?",
+          "options": [
+            "Tendons",
+            "Dermis of the skin",
+            "Lymph nodes",
+            "Cartilage"
+          ],
+          "answer": 1,
+          "explanation": "The dermis of the skin uses dense irregular connective tissue to resist stretching and tearing from multiple directions."
+        },
+        {
+          "id": "l13_q21",
+          "num": 21,
+          "q": "Blood is a specialized fluid connective tissue. What does it consist of?",
+          "options": [
+            "Fibroblasts and collagen",
+            "Plasma + cells (RBCs, WBCs, platelets)",
+            "Chondrocytes and lacunae",
+            "Osteoblasts and calcium"
+          ],
+          "answer": 1,
+          "explanation": "Blood is a specialized fluid connective tissue made of liquid plasma (ECM) plus formed cellular elements (RBCs, WBCs, platelets)."
+        },
+        {
+          "id": "l13_q22",
+          "num": 22,
+          "q": "Which cells in the blood are small, biconcave, lack a nucleus, and transport hemoglobin?",
+          "options": [
+            "Leukocytes",
+            "Platelets",
+            "Erythrocytes (Red blood cells)",
+            "Macrophages"
+          ],
+          "answer": 2,
+          "explanation": "Erythrocytes are small, biconcave, anucleate discs packed with hemoglobin for oxygen transport."
+        },
+        {
+          "id": "l13_q23",
+          "num": 23,
+          "q": "Which components of blood are fragments of giant cells from the bone marrow that form a plug to seal damaged blood vessels?",
+          "options": [
+            "Erythrocytes",
+            "Leukocytes",
+            "Platelets",
+            "Plasma cells"
+          ],
+          "answer": 2,
+          "explanation": "Platelets (thrombocytes) are cytoplasmic fragments of giant bone marrow megakaryocytes that plug injured vessels to stop bleeding."
+        },
+        {
+          "id": "l13_q24",
+          "num": 24,
+          "q": "Marfan Syndrome is caused by mutations in the fibrillin gene (FBN1). How does this affect connective tissue?",
+          "options": [
+            "It causes an overproduction of collagen, leading to stiff joints",
+            "It leads to weaker elastic fibers and reduced tissue elasticity, heavily affecting the aorta",
+            "It causes blood to clot uncontrollably",
+            "It prevents fibroblasts from dividing"
+          ],
+          "answer": 1,
+          "explanation": "Marfan syndrome results from FBN1 (fibrillin-1) mutations that weaken elastic fibers, notably risking aortic dilation and dissection."
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "code": "L14",
+      "week": "W5",
+      "department": "Clinical Anatomy",
+      "title": "Specialized Supporting Tissues (2/4) — Cartilage",
+      "subtitle": "Lacunae, chondroblasts/chondrocytes, perichondrium & hyaline, elastic, fibrocartilage",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l14_q1",
+          "num": 1,
+          "q": "What is the main purpose of supportive connective tissues like bone and cartilage?",
+          "options": [
+            "To produce antibodies",
+            "To provide structure, shape, protection, and support for the body",
+            "To transport oxygen and nutrients",
+            "To line the digestive tract"
+          ],
+          "answer": 1,
+          "explanation": "Supportive connective tissues (bone and cartilage) provide rigid/flexible framework, shape, mechanical support, and organ protection."
+        },
+        {
+          "id": "l14_q2",
+          "num": 2,
+          "q": "Cartilage is a firm but flexible connective tissue. What are the small spaces where its cells lie called?",
+          "options": [
+            "Osteons",
+            "Trabeculae",
+            "Lacunae",
+            "Canaliculi"
+          ],
+          "answer": 2,
+          "explanation": "Cartilage cells reside inside small cavities within the firm extracellular matrix called lacunae."
+        },
+        {
+          "id": "l14_q3",
+          "num": 3,
+          "q": "In cartilage, what is the difference between chondroblasts and chondrocytes?",
+          "options": [
+            "Chondroblasts break down matrix; chondrocytes build it",
+            "Chondroblasts are young cells that produce matrix; chondrocytes are mature cells that maintain it",
+            "Chondroblasts are found in bone; chondrocytes are found in cartilage",
+            "Chondroblasts produce elastic fibers; chondrocytes produce collagen"
+          ],
+          "answer": 1,
+          "explanation": "Chondroblasts are young, metabolically active cells that secrete new cartilage matrix; once trapped in lacunae, they mature into chondrocytes that maintain it."
+        },
+        {
+          "id": "l14_q4",
+          "num": 4,
+          "q": "What is the perichondrium?",
+          "options": [
+            "The fluid matrix inside a joint",
+            "A dense fibrous layer surrounding cartilage that is rich in blood vessels",
+            "The inner lining of a bone",
+            "The network of fibers within hyaline cartilage"
+          ],
+          "answer": 1,
+          "explanation": "The perichondrium is a vascular dense irregular connective tissue sheath enveloping most cartilage surfaces."
+        },
+        {
+          "id": "l14_q5",
+          "num": 5,
+          "q": "How do nutrients reach cartilage cells (chondrocytes) since cartilage itself is avascular?",
+          "options": [
+            "Through direct blood vessels inside the cartilage",
+            "By diffusion from blood vessels in the perichondrium",
+            "Through the lymphatic system",
+            "They produce their own nutrients via photosynthesis"
+          ],
+          "answer": 1,
+          "explanation": "Because cartilage lacks internal blood vessels, oxygen and nutrients diffuse to chondrocytes from capillaries in the surrounding perichondrium."
+        },
+        {
+          "id": "l14_q6",
+          "num": 6,
+          "q": "Why does cartilage heal very slowly when injured?",
+          "options": [
+            "Because it lacks a blood supply (avascular)",
+            "Because it is too hard",
+            "Because it has too many nerves",
+            "Because chondrocytes cannot divide"
+          ],
+          "answer": 0,
+          "explanation": "Cartilage heals very slowly after injury specifically because it is avascular and receives nutrients only by slow diffusion."
+        },
+        {
+          "id": "l14_q7",
+          "num": 7,
+          "q": "Which of the following is a function of cartilage?",
+          "options": [
+            "Storing large amounts of calcium",
+            "Producing red blood cells",
+            "Providing smooth articular surfaces for bones and supporting soft structures (e.g., nose, larynx, ear)",
+            "Transmitting electrical signals"
+          ],
+          "answer": 2,
+          "explanation": "Cartilage forms low-friction articular surfaces on joints and supports flexible structures such as the nose, ears, and larynx."
+        },
+        {
+          "id": "l14_q8",
+          "num": 8,
+          "q": "What is the most common type of cartilage, known for its glassy and smooth matrix containing only fine collagen fibers?",
+          "options": [
+            "Elastic cartilage",
+            "Fibrocartilage",
+            "Hyaline cartilage",
+            "Calcified cartilage"
+          ],
+          "answer": 2,
+          "explanation": "Hyaline cartilage is the most abundant type, featuring a smooth, glassy matrix with fine, barely visible collagen fibers."
+        },
+        {
+          "id": "l14_q9",
+          "num": 9,
+          "q": "Where is hyaline cartilage commonly found?",
+          "options": [
+            "Outer ear (pinna) and epiglottis",
+            "Intervertebral discs and pubic symphysis",
+            "Nose, ends of long bones, ribs, rings of the trachea, and the fetal skeleton",
+            "Menisci of the knee joint"
+          ],
+          "answer": 2,
+          "explanation": "Hyaline cartilage forms the nose, costal (rib) cartilages, tracheal rings, articular ends of long bones, and the embryonic skeleton."
+        },
+        {
+          "id": "l14_q10",
+          "num": 10,
+          "q": "How does elastic cartilage differ from hyaline cartilage?",
+          "options": [
+            "It contains thick bundles of collagen and is much tougher",
+            "It contains many elastic fibers in addition to collagen, making it more flexible",
+            "It is completely calcified",
+            "It lacks chondrocytes"
+          ],
+          "answer": 1,
+          "explanation": "Elastic cartilage adds dense networks of elastic fibers to collagen, giving it superior flexibility and springy recoil."
+        },
+        {
+          "id": "l14_q11",
+          "num": 11,
+          "q": "Where is elastic cartilage found?",
+          "options": [
+            "Rings of the trachea",
+            "Ribs (costal cartilage)",
+            "Outer ear (pinna) and epiglottis",
+            "Intervertebral discs"
+          ],
+          "answer": 2,
+          "explanation": "Elastic cartilage supports flexible structures that maintain shape, notably the outer ear (pinna) and epiglottis."
+        },
+        {
+          "id": "l14_q12",
+          "num": 12,
+          "q": "Which type of cartilage contains thick bundles of collagen fibers, making it very tough and able to resist pressure and tension?",
+          "options": [
+            "Hyaline cartilage",
+            "Elastic cartilage",
+            "Fibrocartilage",
+            "Articular cartilage"
+          ],
+          "answer": 2,
+          "explanation": "Fibrocartilage is packed with thick, tough collagen bundles designed to withstand heavy compression and tension."
+        },
+        {
+          "id": "l14_q13",
+          "num": 13,
+          "q": "Where is fibrocartilage typically found?",
+          "options": [
+            "The fetal skeleton",
+            "The epiglottis",
+            "Intervertebral discs, pubic symphysis, and menisci (knee joint)",
+            "The tip of the nose"
+          ],
+          "answer": 2,
+          "explanation": "Fibrocartilage forms shock-absorbing pads in intervertebral discs, the pubic symphysis, and the menisci of the knee."
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "code": "L15",
+      "week": "W7",
+      "department": "Clinical Anatomy",
+      "title": "Specialized Supporting Tissues (3/4) — Bone",
+      "subtitle": "Bone matrix, osteoblasts/osteoclasts, compact vs. spongy bone & bone/joint disorders",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l15_q1",
+          "num": 1,
+          "q": "Bone is a calcified form of connective tissue. What two main components make up its matrix?",
+          "options": [
+            "Elastin and ground substance",
+            "Collagen fibers (for strength/flexibility) and inorganic salts (calcium phosphate/carbonate for hardness/rigidity)",
+            "Reticular fibers and water",
+            "Plasma and platelets"
+          ],
+          "answer": 1,
+          "explanation": "Bone matrix combines organic collagen fibers (flexibility/tensile strength) with inorganic calcium phosphate/carbonate salts (hardness/rigidity)."
+        },
+        {
+          "id": "l15_q2",
+          "num": 2,
+          "q": "What is the function of osteoblasts in bone tissue?",
+          "options": [
+            "They are mature cells that maintain the matrix",
+            "They break down bone for remodeling and calcium release",
+            "They build new bone matrix",
+            "They produce blood cells"
+          ],
+          "answer": 2,
+          "explanation": "Osteoblasts are bone-forming cells that synthesize and secrete new organic bone matrix (osteoid) for calcification."
+        },
+        {
+          "id": "l15_q3",
+          "num": 3,
+          "q": "What is the function of osteoclasts in bone tissue?",
+          "options": [
+            "They build new bone matrix",
+            "They are mature bone cells",
+            "They break down bone for remodeling and calcium release",
+            "They form the perichondrium"
+          ],
+          "answer": 2,
+          "explanation": "Osteoclasts are large multinucleated cells that resorb (break down) bone matrix for remodeling and blood calcium regulation."
+        },
+        {
+          "id": "l15_q4",
+          "num": 4,
+          "q": "Which of the following is NOT a function of bone?",
+          "options": [
+            "Providing the framework of the skeleton",
+            "Storing minerals like calcium and phosphorus",
+            "Housing bone marrow for hematopoiesis",
+            "Releasing histamine during inflammation"
+          ],
+          "answer": 3,
+          "explanation": "Releasing histamine is a mast cell function in connective tissue, not a function of bone."
+        },
+        {
+          "id": "l15_q5",
+          "num": 5,
+          "q": "Compact bone forms the shaft (diaphysis) of long bones. How is it organized structurally?",
+          "options": [
+            "As a random network of thin plates",
+            "Into cylindrical units called osteons, which have a central canal surrounded by concentric rings of bone matrix",
+            "Into a gel-like substance filled with chondrocytes",
+            "Into parallel bundles of elastic fibers"
+          ],
+          "answer": 1,
+          "explanation": "Compact bone in long-bone shafts (diaphyses) is organized into cylindrical osteons (Haversian systems) with concentric lamellae around a central canal."
+        },
+        {
+          "id": "l15_q6",
+          "num": 6,
+          "q": "Where is spongy bone (cancellous bone) typically found?",
+          "options": [
+            "Only in the diaphysis of long bones",
+            "At the ends (epiphyses) of long bones and inside flat bones",
+            "Forming the outer shell of all bones",
+            "In the cartilaginous rings of the trachea"
+          ],
+          "answer": 1,
+          "explanation": "Spongy (cancellous) bone occupies the expanded ends (epiphyses) of long bones and the interior of flat bones."
+        },
+        {
+          "id": "l15_q7",
+          "num": 7,
+          "q": "Spongy bone is made of a network of thin plates. What are these plates called, and what fills the spaces between them?",
+          "options": [
+            "Osteons; filled with plasma",
+            "Trabeculae; filled with bone marrow",
+            "Lacunae; filled with chondroblasts",
+            "Central canals; filled with blood vessels"
+          ],
+          "answer": 1,
+          "explanation": "Spongy bone forms a honeycomb lattice of thin bony plates called trabeculae, whose open spaces house bone marrow."
+        },
+        {
+          "id": "l15_q8",
+          "num": 8,
+          "q": "What clinical condition is characterized by weak and fragile bones due to a loss of calcium?",
+          "options": [
+            "Arthritis",
+            "Osteomalacia",
+            "Osteoporosis",
+            "Reflux esophagitis"
+          ],
+          "answer": 2,
+          "explanation": "Osteoporosis is marked by progressive loss of bone mineral density and calcium, leaving bones porous, weak, and fracture-prone."
+        },
+        {
+          "id": "l15_q9",
+          "num": 9,
+          "q": "What causes Rickets (in children) or Osteomalacia (in adults)?",
+          "options": [
+            "Vitamin D deficiency, which causes soft, weak bones",
+            "Degeneration of articular cartilage",
+            "Mutations in the fibrillin gene",
+            "A lack of iron in the blood"
+          ],
+          "answer": 0,
+          "explanation": "Vitamin D deficiency impairs intestinal calcium absorption and bone mineralization, causing soft bones—Rickets in children and Osteomalacia in adults."
+        },
+        {
+          "id": "l15_q10",
+          "num": 10,
+          "q": "What is the primary cause of the pain and stiffness associated with Arthritis?",
+          "options": [
+            "Loss of calcium from compact bone",
+            "Vitamin D deficiency",
+            "Degeneration of cartilage in the joints",
+            "Overproduction of synovial fluid"
+          ],
+          "answer": 2,
+          "explanation": "Arthritis produces joint pain and stiffness primarily due to degeneration and inflammation of articular cartilage."
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "code": "L16",
+      "week": "W7",
+      "department": "Clinical Anatomy",
+      "title": "Fluid Connective Tissues (4/4)",
+      "subtitle": "Blood plasma, erythrocytes, leukocytes, platelets & lymphatic system",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l16_q1",
+          "num": 1,
+          "q": "The human body has two different types of fluid connective tissue. What are they?",
+          "options": [
+            "Plasma and serum",
+            "Blood and lymph",
+            "Extracellular fluid and intracellular fluid",
+            "Synovial fluid and cerebrospinal fluid"
+          ],
+          "answer": 1,
+          "explanation": "The human body contains two fluid connective tissues: blood (in cardiovascular vessels) and lymph (in lymphatic vessels)."
+        },
+        {
+          "id": "l16_q2",
+          "num": 2,
+          "q": "Blood is a specialized connective tissue. What are its two main components?",
+          "options": [
+            "Erythrocytes and leukocytes",
+            "Formed elements and a fluid component called plasma",
+            "Water and hemoglobin",
+            "Red blood cells and platelets"
+          ],
+          "answer": 1,
+          "explanation": "Whole blood consists of a liquid extracellular matrix (plasma) and suspended cellular formed elements."
+        },
+        {
+          "id": "l16_q3",
+          "num": 3,
+          "q": "Which of the following is NOT considered a \"formed element\" of the blood?",
+          "options": [
+            "Erythrocytes (RBCs)",
+            "Leukocytes (WBCs)",
+            "Plasma",
+            "Thrombocytes (Platelets)"
+          ],
+          "answer": 2,
+          "explanation": "Plasma is the liquid matrix of blood; formed elements specifically refer to RBCs, WBCs, and platelets."
+        },
+        {
+          "id": "l16_q4",
+          "num": 4,
+          "q": "What percentage of whole blood is typically composed of plasma?",
+          "options": [
+            "45%",
+            "55%",
+            "10%",
+            "90%"
+          ],
+          "answer": 1,
+          "explanation": "Plasma makes up roughly 55% of whole blood volume, while formed elements account for about 45%."
+        },
+        {
+          "id": "l16_q5",
+          "num": 5,
+          "q": "Which of the following is a primary function of blood?",
+          "options": [
+            "Generating electrical impulses",
+            "Producing hormones like estrogen",
+            "Transporting oxygen, carbon dioxide, nutrients, hormones, and waste products",
+            "Digesting food in the stomach"
+          ],
+          "answer": 2,
+          "explanation": "Blood is the body's main transport highway—delivering oxygen, nutrients, and hormones while removing CO2 and metabolic wastes."
+        },
+        {
+          "id": "l16_q6",
+          "num": 6,
+          "q": "In addition to transport and protection against infection, what other regulatory functions does blood perform?",
+          "options": [
+            "It controls conscious thought",
+            "It helps distribute heat and contributes to fluid, ion, and pH balance",
+            "It produces bile",
+            "It regulates bone growth directly"
+          ],
+          "answer": 1,
+          "explanation": "Beyond transport and immunity, blood distributes body heat and regulates fluid volume, electrolyte balance, and blood pH."
+        },
+        {
+          "id": "l16_q7",
+          "num": 7,
+          "q": "What is the most abundant cellular component of blood?",
+          "options": [
+            "Leukocytes",
+            "Platelets",
+            "Erythrocytes (RBCs)",
+            "Macrophages"
+          ],
+          "answer": 2,
+          "explanation": "Erythrocytes (red blood cells) vastly outnumber white blood cells and platelets, making them the most abundant formed element."
+        },
+        {
+          "id": "l16_q8",
+          "num": 8,
+          "q": "Describe the structure of a mature red blood cell (erythrocyte).",
+          "options": [
+            "Large, multi-nucleated, and spherical",
+            "Small, biconcave, disk-shaped, and lacking a nucleus",
+            "Star-shaped with many dendrites",
+            "Cube-shaped and tightly packed"
+          ],
+          "answer": 1,
+          "explanation": "Mature human RBCs are small, flexible, biconcave discs without a nucleus, optimizing surface area for gas diffusion."
+        },
+        {
+          "id": "l16_q9",
+          "num": 9,
+          "q": "What is the primary function of erythrocytes?",
+          "options": [
+            "To fight infections",
+            "To form blood clots",
+            "To transport oxygen from the lungs to tissues and carbon dioxide from tissues to the lungs",
+            "To produce antibodies"
+          ],
+          "answer": 2,
+          "explanation": "Erythrocytes transport O2 from the lungs to systemic tissues and carry CO2 back from tissues to the lungs."
+        },
+        {
+          "id": "l16_q10",
+          "num": 10,
+          "q": "What pigment makes red blood cells, and consequently blood, red?",
+          "options": [
+            "Melanin",
+            "Carotene",
+            "Hemoglobin",
+            "Bilirubin"
+          ],
+          "answer": 2,
+          "explanation": "Hemoglobin is the iron-containing respiratory pigment responsible for the red color of erythrocytes and blood."
+        },
+        {
+          "id": "l16_q11",
+          "num": 11,
+          "q": "Describe the structure of hemoglobin.",
+          "options": [
+            "A simple lipid molecule",
+            "A single carbohydrate chain",
+            "Four units, each composed of the protein globin and an iron-containing structure called heme",
+            "A calcium-based matrix"
+          ],
+          "answer": 2,
+          "explanation": "Each hemoglobin molecule has four subunits, each pairing a globin polypeptide chain with an iron-containing heme group."
+        },
+        {
+          "id": "l16_q12",
+          "num": 12,
+          "q": "In hemoglobin, what specific element forms a loose association with oxygen, allowing for its transport?",
+          "options": [
+            "Calcium",
+            "Iron",
+            "Magnesium",
+            "Potassium"
+          ],
+          "answer": 1,
+          "explanation": "Each heme group contains a central iron (Fe2+) atom that reversibly binds one oxygen molecule for transport."
+        },
+        {
+          "id": "l16_q13",
+          "num": 13,
+          "q": "What defines the medical condition known as anemia?",
+          "options": [
+            "An overproduction of white blood cells",
+            "A reduced number of red blood cells or a reduction in hemoglobin",
+            "The inability of blood to clot",
+            "High blood pressure"
+          ],
+          "answer": 1,
+          "explanation": "Anemia is clinically defined as a decreased number of RBCs or reduced hemoglobin concentration, lowering oxygen-carrying capacity."
+        },
+        {
+          "id": "l16_q14",
+          "num": 14,
+          "q": "Pallor (visible paleness of the skin and mucous membranes, like the nail bed) is a common sign of which condition?",
+          "options": [
+            "Leukemia",
+            "Hemophilia",
+            "Anemia",
+            "Hypertension"
+          ],
+          "answer": 2,
+          "explanation": "Reduced hemoglobin perfusion makes skin and mucous membranes (such as nail beds and conjunctiva) appear pale (pallor)."
+        },
+        {
+          "id": "l16_q15",
+          "num": 15,
+          "q": "Which of the following is a common symptom of anemia?",
+          "options": [
+            "Yellowing of the skin",
+            "Shortness of breath, fatigue, dizziness, and headache",
+            "Muscle hypertrophy",
+            "Increased appetite"
+          ],
+          "answer": 1,
+          "explanation": "Insufficient oxygen delivery in anemia classically causes fatigue, shortness of breath, dizziness, and headaches."
+        },
+        {
+          "id": "l16_q16",
+          "num": 16,
+          "q": "How can white blood cells (leukocytes) be easily distinguished from red blood cells under a microscope?",
+          "options": [
+            "They are much smaller and biconcave",
+            "They lack a nucleus",
+            "They have a nucleus (and would be translucent without staining)",
+            "They are red, while RBCs are white"
+          ],
+          "answer": 2,
+          "explanation": "Unlike anucleate RBCs, white blood cells retain a distinct nucleus (which stains clearly under microscopy)."
+        },
+        {
+          "id": "l16_q17",
+          "num": 17,
+          "q": "What is the primary overall function of all types of white blood cells?",
+          "options": [
+            "To transport oxygen",
+            "To form blood clots",
+            "To protect the body from infection",
+            "To transport lipids"
+          ],
+          "answer": 2,
+          "explanation": "All leukocyte subtypes cooperate to defend the body against pathogens, toxins, and abnormal cells."
+        },
+        {
+          "id": "l16_q18",
+          "num": 18,
+          "q": "Many white blood cells are \"phagocytic.\" What does this mean?",
+          "options": [
+            "They produce antibodies",
+            "They engulf and digest infectious agents, such as bacteria",
+            "They clump together to stop bleeding",
+            "They transport carbon dioxide"
+          ],
+          "answer": 1,
+          "explanation": "Phagocytic leukocytes (like neutrophils and macrophages) engulf and enzymatically digest invading microbes and cellular debris."
+        },
+        {
+          "id": "l16_q19",
+          "num": 19,
+          "q": "Which type of white blood cell is typically the first to respond to a bacterial or viral infection?",
+          "options": [
+            "Neutrophils",
+            "Eosinophils",
+            "Basophils",
+            "Lymphocytes"
+          ],
+          "answer": 0,
+          "explanation": "Neutrophils are the most abundant WBCs and act as rapid first responders arriving first at sites of acute infection."
+        },
+        {
+          "id": "l16_q20",
+          "num": 20,
+          "q": "Which type of white blood cell fights infections by producing antibodies?",
+          "options": [
+            "Monocytes",
+            "Eosinophils",
+            "Lymphocytes (specifically B Cells)",
+            "Neutrophils"
+          ],
+          "answer": 2,
+          "explanation": "Lymphocytes—specifically B cells differentiating into plasma cells—produce targeted antibodies against foreign antigens."
+        },
+        {
+          "id": "l16_q21",
+          "num": 21,
+          "q": "Which white blood cells are known for their role in allergy symptoms?",
+          "options": [
+            "Eosinophils",
+            "Lymphocytes",
+            "Monocytes",
+            "Neutrophils"
+          ],
+          "answer": 0,
+          "explanation": "Eosinophils participate in allergic inflammatory reactions and defense against parasitic worms."
+        },
+        {
+          "id": "l16_q22",
+          "num": 22,
+          "q": "Which white blood cells are primarily responsible for cleaning up dead cells (acting as macrophages when they enter tissue)?",
+          "options": [
+            "Basophils",
+            "Monocytes",
+            "Lymphocytes",
+            "Eosinophils"
+          ],
+          "answer": 1,
+          "explanation": "Monocytes migrate from blood into tissues and differentiate into macrophages to phagocytize dead cells and debris."
+        },
+        {
+          "id": "l16_q23",
+          "num": 23,
+          "q": "What are platelets (thrombocytes) structurally?",
+          "options": [
+            "Small, nucleated cells",
+            "Fragments of giant cells present only in the bone marrow",
+            "Long, fibrous proteins",
+            "Specialized red blood cells"
+          ],
+          "answer": 1,
+          "explanation": "Platelets are membrane-bound cytoplasmic fragments shed from giant bone marrow cells (megakaryocytes)."
+        },
+        {
+          "id": "l16_q24",
+          "num": 24,
+          "q": "What is the primary role of platelets in the body?",
+          "options": [
+            "To transport oxygen",
+            "To phagocytize bacteria",
+            "To form a plug that seals damaged blood vessels to stop bleeding",
+            "To produce antibodies"
+          ],
+          "answer": 2,
+          "explanation": "When a blood vessel tears, platelets adhere and aggregate to form a temporary hemostatic plug that halts bleeding."
+        },
+        {
+          "id": "l16_q25",
+          "num": 25,
+          "q": "During blood clotting, what structure forms over the platelet plug to secure it?",
+          "options": [
+            "A collagen capsule",
+            "A fibrin mesh",
+            "An endothelial layer",
+            "A leukocyte wall"
+          ],
+          "answer": 1,
+          "explanation": "Coagulation cascades weave insoluble fibrin threads into a stable mesh that reinforces and seals the platelet plug."
+        },
+        {
+          "id": "l16_q26",
+          "num": 26,
+          "q": "What is lymph?",
+          "options": [
+            "The fluid component of blood",
+            "A clear fluid derived from the fluids surrounding tissues (interstitial fluid), containing white blood cells",
+            "The fluid found inside red blood cells",
+            "The digestive fluid in the stomach"
+          ],
+          "answer": 1,
+          "explanation": "Lymph is clear fluid formed when excess interstitial tissue fluid enters lymphatic capillaries, carrying immune white blood cells."
+        },
+        {
+          "id": "l16_q27",
+          "num": 27,
+          "q": "What is one of the primary functions of lymphatic vessels?",
+          "options": [
+            "To pump blood from the heart",
+            "To absorb excess interstitial fluid and dissolved solutes and return them to the cardiovascular system",
+            "To transport oxygen to muscles",
+            "To produce red blood cells"
+          ],
+          "answer": 1,
+          "explanation": "Lymphatic vessels collect excess interstitial fluid and leaked proteins from tissues and return them to the venous circulation."
+        },
+        {
+          "id": "l16_q28",
+          "num": 28,
+          "q": "Lymphatic vessels have a special absorptive role in the small intestine. What do they absorb there?",
+          "options": [
+            "Carbohydrates",
+            "Proteins",
+            "Fat molecules",
+            "Water"
+          ],
+          "answer": 2,
+          "explanation": "Specialized intestinal lymphatic capillaries (lacteals) absorb dietary fats from the small intestine."
+        },
+        {
+          "id": "l16_q29",
+          "num": 29,
+          "q": "What are lymph nodes composed of, and where are they located?",
+          "options": [
+            "Muscle tissue; in the heart",
+            "Fibrous connective tissue; occurring along the length of lymphatic vessels",
+            "Nervous tissue; in the brain",
+            "Bone; in the skeletal system"
+          ],
+          "answer": 1,
+          "explanation": "Lymph nodes are encapsulated fibrous connective tissue organs stationed along lymphatic vessels to filter lymph."
+        },
+        {
+          "id": "l16_q30",
+          "num": 30,
+          "q": "Why do lymph nodes often enlarge when you have an infection?",
+          "options": [
+            "Because they fill with excess blood",
+            "Because lymph is cleansed there, and white blood cells congregate in the nodes to fight the infection",
+            "Because fat molecules get trapped in them",
+            "Because they produce red blood cells during illness"
+          ],
+          "answer": 1,
+          "explanation": "During infection, WBCs proliferate and accumulate inside lymph nodes while cleansing lymph, causing palpable node swelling."
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "code": "L17",
+      "week": "W7",
+      "department": "Clinical Anatomy",
+      "title": "Contractile Tissue",
+      "subtitle": "Skeletal, cardiac & smooth muscle morphology and physiology",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l17_q1",
+          "num": 1,
+          "q": "What is the primary functional characteristic of muscular tissue?",
+          "options": [
+            "To generate and transmit electrical impulses",
+            "To provide a protective barrier against pathogens",
+            "To specialize in contraction, allowing for movement",
+            "To secrete hormones into the bloodstream"
+          ],
+          "answer": 2,
+          "explanation": "Muscular (contractile) tissue is uniquely specialized to shorten (contract) and generate force for movement."
+        },
+        {
+          "id": "l17_q2",
+          "num": 2,
+          "q": "What are the three main types of muscular tissue found in the human body?",
+          "options": [
+            "Epithelial, Connective, Nervous",
+            "Skeletal, Cardiac, Smooth",
+            "Striated, Nonstriated, Voluntary",
+            "Osteoblast, Chondroblast, Fibroblast"
+          ],
+          "answer": 1,
+          "explanation": "The human body contains three distinct muscle types: skeletal, cardiac, and smooth muscle."
+        },
+        {
+          "id": "l17_q3",
+          "num": 3,
+          "q": "How are muscles classified morphologically (based on appearance under a light microscope)?",
+          "options": [
+            "Voluntary and involuntary",
+            "Striated (having cross striations) and Nonstriated or smooth (no cross striations)",
+            "Skeletal and cardiac",
+            "Long and short"
+          ],
+          "answer": 1,
+          "explanation": "Morphologically under light microscopy, muscle is divided into striated (cross-banded) and nonstriated (smooth)."
+        },
+        {
+          "id": "l17_q4",
+          "num": 4,
+          "q": "How are muscles classified functionally?",
+          "options": [
+            "Striated and smooth",
+            "Voluntary (conscious control) and Involuntary (unconscious control)",
+            "Contracting and relaxing",
+            "Fast-twitch and slow-twitch"
+          ],
+          "answer": 1,
+          "explanation": "Functionally, muscle is classified as voluntary (under conscious somatic control) or involuntary (autonomic/unconscious control)."
+        },
+        {
+          "id": "l17_q5",
+          "num": 5,
+          "q": "Which specific protein filaments interact within muscle fibers to account for movement?",
+          "options": [
+            "Collagen and elastin",
+            "Keratin and tubulin",
+            "Actin and myosin",
+            "Fibrin and globulin"
+          ],
+          "answer": 2,
+          "explanation": "Sliding interactions between thin actin filaments and thick myosin filaments generate muscular contraction."
+        },
+        {
+          "id": "l17_q6",
+          "num": 6,
+          "q": "Which type of muscle is attached by tendons to the bones of the skeleton?",
+          "options": [
+            "Cardiac muscle",
+            "Smooth muscle",
+            "Skeletal muscle",
+            "Visceral muscle"
+          ],
+          "answer": 2,
+          "explanation": "Skeletal muscles anchor to bones via dense regular connective tissue tendons to move the skeleton."
+        },
+        {
+          "id": "l17_q7",
+          "num": 7,
+          "q": "Describe the typical structure of a skeletal muscle fiber.",
+          "options": [
+            "Short, spindle-shaped, and unbranched with a single nucleus",
+            "Branched with intercalated discs and a single, centrally placed nucleus",
+            "Extremely long, cylindrical, and unbranched with multiple peripherally located nuclei",
+            "Box-shaped with no nucleus"
+          ],
+          "answer": 2,
+          "explanation": "Skeletal muscle fibers are extremely long, unbranched cylindrical cells containing multiple flattened nuclei pushed to the periphery."
+        },
+        {
+          "id": "l17_q8",
+          "num": 8,
+          "q": "Are skeletal muscles under voluntary or involuntary control?",
+          "options": [
+            "Voluntary control",
+            "Involuntary control",
+            "Both, depending on the specific muscle",
+            "Neither; they operate autonomously"
+          ],
+          "answer": 0,
+          "explanation": "Skeletal muscle is controlled consciously by the somatic nervous system, making it voluntary."
+        },
+        {
+          "id": "l17_q9",
+          "num": 9,
+          "q": "What gives skeletal muscle its \"striated\" or striped appearance under a microscope?",
+          "options": [
+            "The presence of multiple nuclei along the edge of the fiber",
+            "The alternating light and dark bands due to the placement of actin and myosin filaments",
+            "The network of blood vessels running through the muscle",
+            "The presence of intercalated discs"
+          ],
+          "answer": 1,
+          "explanation": "The highly ordered overlap of actin and myosin myofilaments creates alternating dark (A) and light (I) cross-striations."
+        },
+        {
+          "id": "l17_q10",
+          "num": 10,
+          "q": "What is the fundamental unit of contraction in a skeletal muscle, defined as the segment from one Z disc to the next Z disc?",
+          "options": [
+            "The A band",
+            "The I band",
+            "The Sarcomere",
+            "The H zone"
+          ],
+          "answer": 2,
+          "explanation": "The sarcomere—spanning from one Z disc to the next Z disc—is the fundamental contractile unit of striated muscle."
+        },
+        {
+          "id": "l17_q11",
+          "num": 11,
+          "q": "Where is cardiac muscle exclusively found in the human body?",
+          "options": [
+            "Lining the digestive tract",
+            "Attached to the skeletal system",
+            "In the walls of blood vessels",
+            "In the heart wall"
+          ],
+          "answer": 3,
+          "explanation": "Cardiac muscle is located exclusively within the muscular wall (myocardium) of the heart."
+        },
+        {
+          "id": "l17_q12",
+          "num": 12,
+          "q": "How does the control of cardiac muscle differ from skeletal muscle?",
+          "options": [
+            "Cardiac muscle is voluntary, while skeletal is involuntary",
+            "Cardiac muscle is involuntary (contracts without conscious control), while skeletal is voluntary",
+            "Both are strictly voluntary",
+            "Both are strictly involuntary"
+          ],
+          "answer": 1,
+          "explanation": "Cardiac muscle contracts rhythmically without conscious thought (involuntary), whereas skeletal muscle is voluntary."
+        },
+        {
+          "id": "l17_q13",
+          "num": 13,
+          "q": "Structurally, how do cardiac muscle cells differ from skeletal muscle cells?",
+          "options": [
+            "They are non-striated",
+            "They are extremely long and unbranched",
+            "They are branched, usually have a single centrally placed nucleus, and are bound end-to-end by intercalated discs",
+            "They have multiple nuclei located peripherally"
+          ],
+          "answer": 2,
+          "explanation": "Cardiac myocytes are branched, typically have a single central nucleus, and join end-to-end via electrical/mechanical intercalated discs."
+        },
+        {
+          "id": "l17_q14",
+          "num": 14,
+          "q": "What is another name often used for smooth muscle based on its location in the body?",
+          "options": [
+            "Somatic muscle",
+            "Visceral muscle",
+            "Striated muscle",
+            "Myocardial muscle"
+          ],
+          "answer": 1,
+          "explanation": "Smooth muscle is often called visceral muscle because it forms the walls of hollow internal organs (viscera)."
+        },
+        {
+          "id": "l17_q15",
+          "num": 15,
+          "q": "Describe the structure of a smooth muscle cell.",
+          "options": [
+            "Cylindrical with multiple nuclei",
+            "Branched with intercalated discs",
+            "Spindle-shaped with a single, centrally located nucleus and no striations",
+            "Rectangular with alternating light and dark bands"
+          ],
+          "answer": 2,
+          "explanation": "Smooth muscle cells are spindle-shaped (tapered ends) with a single central nucleus and no visible cross-striations."
+        },
+        {
+          "id": "l17_q16",
+          "num": 16,
+          "q": "Which of the following is a key physiological difference between smooth muscle and skeletal muscle contractions?",
+          "options": [
+            "Smooth muscle contracts much faster and fatigues quickly",
+            "Smooth muscle contracts more slowly but can remain contracted for a longer time",
+            "Smooth muscle only contracts when consciously willed to do so",
+            "Smooth muscle relies on collagen for contraction instead of actin"
+          ],
+          "answer": 1,
+          "explanation": "Smooth muscle contracts slowly and smoothly yet can sustain prolonged tonic contractions with minimal fatigue."
+        },
+        {
+          "id": "l17_q17",
+          "num": 17,
+          "q": "Which type of muscle is primarily responsible for the movement of substances within the lumens of the body (e.g., in the digestive tract or blood vessels)?",
+          "options": [
+            "Skeletal muscle",
+            "Cardiac muscle",
+            "Smooth muscle",
+            "Striated muscle"
+          ],
+          "answer": 2,
+          "explanation": "Smooth muscle in blood vessels, GI tract, and airways regulates lumen diameter and propels luminal contents."
+        },
+        {
+          "id": "l17_q18",
+          "num": 18,
+          "q": "If a muscle is described as \"voluntary & striated,\" which type of muscle is it?",
+          "options": [
+            "Smooth muscle",
+            "Cardiac muscle",
+            "Skeletal muscle",
+            "Visceral muscle"
+          ],
+          "answer": 2,
+          "explanation": "Skeletal muscle is the only muscle type that is both striated and under voluntary control."
+        },
+        {
+          "id": "l17_q19",
+          "num": 19,
+          "q": "If a muscle is described as \"involuntary & nonstriated,\" which type of muscle is it?",
+          "options": [
+            "Skeletal muscle",
+            "Smooth muscle",
+            "Cardiac muscle",
+            "Myocardial muscle"
+          ],
+          "answer": 1,
+          "explanation": "Smooth muscle lacks striations and operates involuntarily under autonomic regulation."
+        },
+        {
+          "id": "l17_q20",
+          "num": 20,
+          "q": "If a muscle is described as \"involuntary & striated,\" which type of muscle is it?",
+          "options": [
+            "Skeletal muscle",
+            "Smooth muscle",
+            "Cardiac muscle",
+            "Visceral muscle"
+          ],
+          "answer": 2,
+          "explanation": "Cardiac muscle combines striated sarcomere organization with involuntary rhythmic contraction."
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "code": "L18",
+      "week": "W7",
+      "department": "Clinical Anatomy",
+      "title": "Excitable Tissue",
+      "subtitle": "Neurons, neuroglia, nerve fibers, sensory/motor pathways & MS",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l18_q1",
+          "num": 1,
+          "q": "What primary unit forms the foundation of the complex nervous system?",
+          "options": [
+            "Epithelial tissue",
+            "Connective tissue",
+            "Nervous tissue",
+            "Muscular tissue"
+          ],
+          "answer": 2,
+          "explanation": "Nervous tissue forms the cellular foundation of the brain, spinal cord, and peripheral nerves."
+        },
+        {
+          "id": "l18_q2",
+          "num": 2,
+          "q": "Nervous tissue is composed of which two primary cell types?",
+          "options": [
+            "Fibroblasts and macrophages",
+            "Osteoblasts and osteoclasts",
+            "Neurons and neuroglia (supporting cells)",
+            "Erythrocytes and leukocytes"
+          ],
+          "answer": 2,
+          "explanation": "Nervous tissue contains two main cell classes: impulse-conducting neurons and supporting neuroglia (glial cells)."
+        },
+        {
+          "id": "l18_q3",
+          "num": 3,
+          "q": "Which cell type serves as the functional unit of the nervous system, transmitting nerve impulses?",
+          "options": [
+            "Schwann cells",
+            "Astrocytes",
+            "Neurons",
+            "Microglia"
+          ],
+          "answer": 2,
+          "explanation": "Neurons are the excitable functional units specialized to generate and transmit electrochemical nerve impulses."
+        },
+        {
+          "id": "l18_q4",
+          "num": 4,
+          "q": "What are the three core structural portions of a neuron?",
+          "options": [
+            "Nucleus, mitochondria, and cytoplasm",
+            "Dendrites, a cell body, and an axon",
+            "Myelin sheath, nodes of Ranvier, and synaptic knobs",
+            "Cell wall, vacuole, and chloroplast"
+          ],
+          "answer": 1,
+          "explanation": "Every typical neuron has three main regions: receiving dendrites, an integrating cell body (soma), and a conducting axon."
+        },
+        {
+          "id": "l18_q5",
+          "num": 5,
+          "q": "What is the primary role of a dendrite?",
+          "options": [
+            "To conduct nerve impulses away from the cell body",
+            "To produce myelin",
+            "To receive signals from sensory receptors or other neurons",
+            "To store neurotransmitters"
+          ],
+          "answer": 2,
+          "explanation": "Dendrites branch outward from the cell body to receive incoming signals from sensory receptors or other neurons."
+        },
+        {
+          "id": "l18_q6",
+          "num": 6,
+          "q": "Which region of the neuron houses the nucleus and most cellular organelles?",
+          "options": [
+            "The axon terminal",
+            "The cell body (soma)",
+            "The dendrite",
+            "The myelin sheath"
+          ],
+          "answer": 1,
+          "explanation": "The cell body (soma) contains the nucleus and metabolic organelles that sustain the neuron."
+        },
+        {
+          "id": "l18_q7",
+          "num": 7,
+          "q": "Describe the primary function of an axon.",
+          "options": [
+            "To receive signals from other cells",
+            "To conduct nerve impulses away from the cell body",
+            "To nourish the neuron",
+            "To produce antibodies"
+          ],
+          "answer": 1,
+          "explanation": "The axon is a single elongated projection that conducts outgoing action potentials away from the cell body."
+        },
+        {
+          "id": "l18_q8",
+          "num": 8,
+          "q": "What lipid-rich substance insulates many nerve axons?",
+          "options": [
+            "Axon terminal",
+            "Nissl's granule",
+            "Myelin",
+            "Kinetochore"
+          ],
+          "answer": 2,
+          "explanation": "Myelin is a lipid-rich insulating sheath wrapped around many axons to speed up impulse conduction."
+        },
+        {
+          "id": "l18_q9",
+          "num": 9,
+          "q": "What is the primary function of neuroglia within nervous tissue?",
+          "options": [
+            "To transmit electrical signals directly to muscles",
+            "To support and nourish neurons",
+            "To contract and cause movement",
+            "To store calcium"
+          ],
+          "answer": 1,
+          "explanation": "Neuroglia outnumber neurons and provide structural support, nourishment, insulation, and immune protection."
+        },
+        {
+          "id": "l18_q10",
+          "num": 10,
+          "q": "Which of the following glial cells is located in the peripheral nervous system rather than the central nervous system?",
+          "options": [
+            "Microglia",
+            "Astrocytes",
+            "Oligodendrocytes",
+            "Schwann cells"
+          ],
+          "answer": 3,
+          "explanation": "Schwann cells myelinate axons in the peripheral nervous system (PNS), whereas astrocytes, microglia, and oligodendrocytes reside in the CNS."
+        },
+        {
+          "id": "l18_q11",
+          "num": 11,
+          "q": "In histology, what defines a \"nerve fiber\"?",
+          "options": [
+            "A dendrite",
+            "The cell body",
+            "An axon, along with its myelin sheath",
+            "A bundle of connective tissue"
+          ],
+          "answer": 2,
+          "explanation": "Histologically, a 'nerve fiber' refers specifically to an axon together with its surrounding myelin sheath."
+        },
+        {
+          "id": "l18_q12",
+          "num": 12,
+          "q": "What structure is formed by a cluster of nerve fibers bound by connective tissue in the peripheral nervous system?",
+          "options": [
+            "A ganglion",
+            "A nerve",
+            "A synapse",
+            "A tract"
+          ],
+          "answer": 1,
+          "explanation": "A peripheral nerve is a cable-like bundle of many nerve fibers bound together by connective tissue sheaths."
+        },
+        {
+          "id": "l18_q13",
+          "num": 13,
+          "q": "Which direction do impulses travel along sensory neurons?",
+          "options": [
+            "From the brain to a muscle",
+            "From the spinal cord to a gland",
+            "From sensory organs/receptors to the central nervous system (spinal cord and brain)",
+            "From one muscle to another"
+          ],
+          "answer": 2,
+          "explanation": "Sensory (afferent) neurons conduct impulses inward from peripheral receptors toward the spinal cord and brain (CNS)."
+        },
+        {
+          "id": "l18_q14",
+          "num": 14,
+          "q": "Where are incoming sensory signals processed and integrated?",
+          "options": [
+            "In the peripheral nerves",
+            "In the sensory receptors",
+            "In the spinal cord and the brain",
+            "In the muscles"
+          ],
+          "answer": 2,
+          "explanation": "The spinal cord and brain (CNS) serve as the integration center where sensory inputs are processed and interpreted."
+        },
+        {
+          "id": "l18_q15",
+          "num": 15,
+          "q": "Which neurons transmit motor signals from the CNS out to target organs like muscles or glands?",
+          "options": [
+            "Sensory neuron",
+            "Motor neuron",
+            "Interneuron",
+            "Glial cell"
+          ],
+          "answer": 1,
+          "explanation": "Motor (efferent) neurons carry outgoing commands from the CNS to peripheral effectors (muscles and glands)."
+        },
+        {
+          "id": "l18_q16",
+          "num": 16,
+          "q": "What response is generated when motor neurons send outgoing commands to effector organs?",
+          "options": [
+            "Sensation",
+            "Muscle contraction or gland secretion",
+            "Oxygen transport",
+            "Blood clotting"
+          ],
+          "answer": 1,
+          "explanation": "Motor commands delivered to effector organs trigger either muscle contraction or glandular secretion."
+        },
+        {
+          "id": "l18_q17",
+          "num": 17,
+          "q": "In Multiple Sclerosis, what neural component is wrongly attacked by the body's immune system?",
+          "options": [
+            "The cell bodies of motor neurons",
+            "The dendrites of sensory neurons",
+            "The myelin covering of neurons",
+            "The blood vessels supplying the brain"
+          ],
+          "answer": 2,
+          "explanation": "Multiple Sclerosis (MS) is an autoimmune CNS disorder in which immune cells attack and strip away the myelin sheath."
+        },
+        {
+          "id": "l18_q18",
+          "num": 18,
+          "q": "How does the degradation of the myelin sheath impact nervous system function in MS patients?",
+          "options": [
+            "The neurons reproduce uncontrollably",
+            "The signals traveling along the neurons become scrambled, leading to various symptoms",
+            "The muscles contract permanently",
+            "The sensory receptors stop functioning"
+          ],
+          "answer": 1,
+          "explanation": "Demyelination disrupts saltatory conduction, slowing or scrambling neural signals and causing motor/sensory neurological deficits."
+        },
+        {
+          "id": "l18_q19",
+          "num": 19,
+          "q": "What factors are thought to contribute to an individual's risk of developing Multiple Sclerosis?",
+          "options": [
+            "A purely genetic mutation",
+            "A specific viral infection",
+            "A combination of genetic susceptibility and exposure to unidentified environmental factors",
+            "A lack of calcium in the diet"
+          ],
+          "answer": 2,
+          "explanation": "MS risk arises from an interplay between inherited genetic susceptibility and environmental triggers."
+        }
+      ]
+    },
+    {
+      "id": "l19",
+      "code": "L19",
+      "week": "W8",
+      "department": "Clinical Anatomy",
+      "title": "Skin (1/2) — Epidermis & Pigmentation",
+      "subtitle": "Skin functions, Vitamin D, thermoregulation, epidermis, keratinocytes & melanocytes",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l19_q1",
+          "num": 1,
+          "q": "What is the approximate surface area and body weight percentage of adult skin?",
+          "options": [
+            "0.5 m² and 5% of body weight",
+            "1.0 m² and 10% of body weight",
+            "1.8 m² and 15% of body weight",
+            "2.5 m² and 20% of body weight"
+          ],
+          "answer": 2,
+          "explanation": "Adult skin is the body's largest organ by area and mass, covering roughly 1.8 m² and comprising about 15% of body weight."
+        },
+        {
+          "id": "l19_q2",
+          "num": 2,
+          "q": "Which of the following is NOT listed as a vital function of the skin?",
+          "options": [
+            "Vitamin D synthesis",
+            "Thermoregulation",
+            "Immune defense",
+            "Red blood cell production"
+          ],
+          "answer": 3,
+          "explanation": "Skin synthesizes Vitamin D, regulates temperature, and defends against microbes—red blood cell production occurs in bone marrow."
+        },
+        {
+          "id": "l19_q3",
+          "num": 3,
+          "q": "How is Vitamin D synthesized in the skin?",
+          "options": [
+            "By absorbing it directly from atmospheric gases",
+            "UVB rays from sunlight interact with 7-dehydrocholesterol (7DHC) in the epidermis",
+            "Melanocytes convert keratin into Vitamin D",
+            "Adipocytes in the hypodermis release it during lipolysis"
+          ],
+          "answer": 1,
+          "explanation": "Solar UVB radiation strikes 7-dehydrocholesterol (7DHC) in epidermal cells to initiate cutaneous Vitamin D synthesis."
+        },
+        {
+          "id": "l19_q4",
+          "num": 4,
+          "q": "What role does Vitamin D play once it leaves the skin?",
+          "options": [
+            "It regulates both calcium and phosphorus metabolism for proper bone development",
+            "It acts as a primary neurotransmitter in the nervous system",
+            "It lowers body temperature by inducing sweating",
+            "It directly phagocytizes infectious agents"
+          ],
+          "answer": 0,
+          "explanation": "Active Vitamin D regulates intestinal absorption and metabolism of calcium and phosphorus required for healthy bone mineralization."
+        },
+        {
+          "id": "l19_q5",
+          "num": 5,
+          "q": "How does the skin regulate body temperature (thermoregulation) when the body gets too hot?",
+          "options": [
+            "Blood vessels in the skin constrict to restrict blood flow",
+            "Blood vessels in the skin dilate to bring more blood to the surface for cooling",
+            "The arrector pili muscles contract to generate friction",
+            "The hypodermis thickens to provide more insulation"
+          ],
+          "answer": 1,
+          "explanation": "When overheated, dermal blood vessels vasodilate to bring warm blood close to the surface so heat radiates away."
+        },
+        {
+          "id": "l19_q6",
+          "num": 6,
+          "q": "The integumentary system consists of the skin and several accessory organs. Which of the following is considered an accessory organ?",
+          "options": [
+            "Bone",
+            "Sensory neuron",
+            "Sebaceous gland",
+            "Stratum basale"
+          ],
+          "answer": 2,
+          "explanation": "Sebaceous glands, sweat glands, hair, and nails are accessory structures of the integumentary system."
+        },
+        {
+          "id": "l19_q7",
+          "num": 7,
+          "q": "What are the two distinct regions that make up the skin?",
+          "options": [
+            "Epidermis and Dermis",
+            "Dermis and Hypodermis",
+            "Stratum corneum and Subcutaneous layer",
+            "Epidermis and Hypodermis"
+          ],
+          "answer": 0,
+          "explanation": "True skin consists of two distinct histological layers: the superficial epidermis and the deeper dermis."
+        },
+        {
+          "id": "l19_q8",
+          "num": 8,
+          "q": "Is the subcutaneous layer (hypodermis) technically considered part of the skin?",
+          "options": [
+            "Yes, it is the deepest layer of the skin",
+            "Yes, it sits above the epidermis",
+            "No, it lies beneath the skin and is not technically part of it",
+            "No, it is part of the muscular system"
+          ],
+          "answer": 2,
+          "explanation": "The hypodermis (subcutaneous layer) lies beneath the dermis anchoring skin to underlying structures, so it is not technically part of the skin."
+        },
+        {
+          "id": "l19_q9",
+          "num": 9,
+          "q": "What specific type of tissue makes up the epidermis?",
+          "options": [
+            "Dense fibrous connective tissue",
+            "Loose connective tissue",
+            "Stratified squamous epithelium",
+            "Adipose tissue"
+          ],
+          "answer": 2,
+          "explanation": "The epidermis is composed of keratinized stratified squamous epithelium adapted to resist friction and desiccation."
+        },
+        {
+          "id": "l19_q10",
+          "num": 10,
+          "q": "Which cells are responsible for the renewal of the skin when old cells are shed or injured?",
+          "options": [
+            "Melanocytes",
+            "Stem (basal) cells",
+            "Adipocytes",
+            "Dendritic cells"
+          ],
+          "answer": 1,
+          "explanation": "Mitotically active basal stem cells in the deepest epidermal layer continuously divide to renew shed or injured skin."
+        },
+        {
+          "id": "l19_q11",
+          "num": 11,
+          "q": "What is the primary function of the keratinocytes located in the epidermis?",
+          "options": [
+            "To produce melanin for UV protection",
+            "To produce keratin, a waterproof protein that prevents water loss",
+            "To phagocytize bacteria",
+            "To store excess energy as fat"
+          ],
+          "answer": 1,
+          "explanation": "Keratinocytes synthesize the tough, fibrous, waterproof protein keratin that protects against water loss and abrasion."
+        },
+        {
+          "id": "l19_q12",
+          "num": 12,
+          "q": "What anatomical feature is formed by a thick layer of dead, keratinized cells arranged in spiral and concentric patterns?",
+          "options": [
+            "Hair follicles",
+            "Fingerprints and footprints",
+            "Sebaceous glands",
+            "The lunula"
+          ],
+          "answer": 1,
+          "explanation": "Thick dead keratinized ridges arranged in spiral and concentric patterns over dermal papillae form unique fingerprints and footprints."
+        },
+        {
+          "id": "l19_q13",
+          "num": 13,
+          "q": "Which condition is caused by the rate of keratinization in the scalp occurring two or three times faster than the normal rate?",
+          "options": [
+            "Acne",
+            "Melanoma",
+            "Dandruff",
+            "Skin grafting"
+          ],
+          "answer": 2,
+          "explanation": "Dandruff develops when scalp epidermal turnover and keratinization accelerate 2–3 times faster than normal, shedding visible flakes."
+        },
+        {
+          "id": "l19_q14",
+          "num": 14,
+          "q": "What is the function of melanocytes in the epidermis?",
+          "options": [
+            "They produce keratin to waterproof the skin",
+            "They produce melanin, providing UV protection and determining skin color",
+            "They act as macrophages to fight infections",
+            "They detect pressure and touch"
+          ],
+          "answer": 1,
+          "explanation": "Melanocytes produce the brown-black pigment melanin, which absorbs damaging UV radiation and determines baseline skin tone."
+        },
+        {
+          "id": "l19_q15",
+          "num": 15,
+          "q": "What biological process results in the visible \"tanning\" of the skin?",
+          "options": [
+            "Exposure to the sun causes melanocytes to produce more melanin, which is then passed to other epidermal cells",
+            "UV radiation causes blood vessels in the dermis to permanently dilate",
+            "Keratinocytes die and turn brown on the skin surface",
+            "Carotene production is drastically increased in the hypodermis"
+          ],
+          "answer": 0,
+          "explanation": "UV light stimulates melanocytes to synthesize extra melanin and transfer pigment granules to surrounding keratinocytes, darkening skin (tanning)."
+        },
+        {
+          "id": "l19_q16",
+          "num": 16,
+          "q": "What pigment is responsible for the yellowish hue observed in the skin of some Asian populations?",
+          "options": [
+            "Melanin",
+            "Hemoglobin",
+            "Carotene",
+            "Keratin"
+          ],
+          "answer": 2,
+          "explanation": "Carotene is an orange-yellow dietary pigment stored in skin that contributes a yellowish hue in some Asian populations."
+        },
+        {
+          "id": "l19_q17",
+          "num": 17,
+          "q": "What causes the pinkish color typical of fair-skinned individuals?",
+          "options": [
+            "High concentrations of melanin in the epidermis",
+            "The pigment hemoglobin in the red blood cells within the blood vessels of the dermis",
+            "Inflammation of the stratum corneum",
+            "A high concentration of dendritic cells"
+          ],
+          "answer": 1,
+          "explanation": "In lightly pigmented skin, oxygenated red hemoglobin circulating through dermal capillaries shows through as a pinkish tint."
+        },
+        {
+          "id": "l19_q18",
+          "num": 18,
+          "q": "What is the role of dendritic (Langerhans) cells in the epidermis?",
+          "options": [
+            "They produce sebum to lubricate the skin",
+            "They are antigen-presenting immune cells (macrophages) that phagocytize infectious agents",
+            "They synthesize Vitamin D",
+            "They detect temperature changes"
+          ],
+          "answer": 1,
+          "explanation": "Epidermal dendritic (Langerhans) cells are resident antigen-presenting immune cells that capture and phagocytize invading microbes."
+        }
+      ]
+    },
+    {
+      "id": "l20",
+      "code": "L20",
+      "week": "W8",
+      "department": "Clinical Anatomy",
+      "title": "Skin (2/2) — Dermis, Hypodermis & Accessory Organs",
+      "subtitle": "Dermis fibers, hypodermis, hair, sebaceous/sweat glands, nails & melanoma",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l20_q1",
+          "num": 1,
+          "q": "The dermis is primarily composed of which type of tissue?",
+          "options": [
+            "Stratified squamous epithelium",
+            "Adipose tissue",
+            "Dense fibrous connective tissue",
+            "Loose connective tissue"
+          ],
+          "answer": 2,
+          "explanation": "The dermis consists mainly of strong dense fibrous connective tissue rich in collagen, elastic fibers, vessels, and nerves."
+        },
+        {
+          "id": "l20_q2",
+          "num": 2,
+          "q": "Within the dermis, what prevents the skin from being torn by offering great resistance to overstretching?",
+          "options": [
+            "Elastic fibers",
+            "Adipocytes",
+            "Collagen fibers",
+            "Keratinocytes"
+          ],
+          "answer": 2,
+          "explanation": "Tough dermal collagen fibers provide tensile strength that prevents skin from tearing when stretched."
+        },
+        {
+          "id": "l20_q3",
+          "num": 3,
+          "q": "What happens to the skin as a result of aging and sun exposure decreasing the number of collagen and elastic fibers?",
+          "options": [
+            "The skin produces excessive sebum",
+            "The skin becomes completely waterproof",
+            "The skin becomes less supple and more prone to wrinkling",
+            "The hypodermis rapidly expands"
+          ],
+          "answer": 2,
+          "explanation": "Chronic UV exposure and aging deplete dermal collagen and elastin, causing skin to lose elasticity, sag, and wrinkle."
+        },
+        {
+          "id": "l20_q4",
+          "num": 4,
+          "q": "When a person \"blushes,\" what is happening in the dermis?",
+          "options": [
+            "Melanin is rapidly produced and pushed to the surface",
+            "Blood rushes into the blood vessels of the dermis",
+            "Sebaceous glands release high amounts of sebum",
+            "Arrector pili muscles contract rapidly"
+          ],
+          "answer": 1,
+          "explanation": "Blushing occurs when facial dermal blood vessels suddenly dilate and fill with warm blood."
+        },
+        {
+          "id": "l20_q5",
+          "num": 5,
+          "q": "What are the two primary tissue types that make up the hypodermis (subcutaneous layer)?",
+          "options": [
+            "Stratified squamous epithelium and dense fibrous connective tissue",
+            "Loose connective tissue and adipose (fat) tissue",
+            "Nervous tissue and muscle tissue",
+            "Cartilage and bone"
+          ],
+          "answer": 1,
+          "explanation": "The subcutaneous hypodermis is composed primarily of loose connective tissue and adipose (fat) tissue."
+        },
+        {
+          "id": "l20_q6",
+          "num": 6,
+          "q": "Which of the following is a function of the adipose tissue located in the hypodermis?",
+          "options": [
+            "Producing melanin",
+            "Synthesizing Vitamin D",
+            "Providing insulation, shock absorption, and energy storage",
+            "Generating sweat to cool the body"
+          ],
+          "answer": 2,
+          "explanation": "Subcutaneous adipose tissue insulates against heat loss, cushions deep structures from mechanical shock, and stores energy."
+        },
+        {
+          "id": "l20_q7",
+          "num": 7,
+          "q": "What structure lies beneath the skin and contracts to produce \"goosebumps\"?",
+          "options": [
+            "The hair cuticle",
+            "The arrector pili muscle",
+            "The sebaceous gland",
+            "The eccrine sweat gland"
+          ],
+          "answer": 1,
+          "explanation": "Smooth arrector pili muscles attach to hair follicles and contract in response to cold or fear, pulling hairs upright ('goosebumps')."
+        },
+        {
+          "id": "l20_q8",
+          "num": 8,
+          "q": "What physical change causes hair to appear white?",
+          "options": [
+            "An overproduction of melanin",
+            "A fungal infection in the hair root",
+            "Air trapped in the hair shaft",
+            "An excess of sulfur in the hair cortex"
+          ],
+          "answer": 2,
+          "explanation": "Hair turns white when melanin production ceases and tiny air bubbles become trapped within the hair shaft."
+        },
+        {
+          "id": "l20_q9",
+          "num": 9,
+          "q": "What is the function of the sebum secreted by sebaceous glands?",
+          "options": [
+            "It cools the body as it evaporates",
+            "It is an acidic, oily substance that lubricates the skin/hair and retards bacterial growth",
+            "It produces a pigment that colors the skin",
+            "It acts as an antigen-presenting macrophage"
+          ],
+          "answer": 1,
+          "explanation": "Sebaceous glands secrete oily, mildly acidic sebum that lubricates skin and hair while inhibiting bacterial growth."
+        },
+        {
+          "id": "l20_q10",
+          "num": 10,
+          "q": "How does a \"blackhead\" form on the skin?",
+          "options": [
+            "When melanin is overproduced in a single pore",
+            "When a blocked sebaceous gland (whitehead) contains sebum that oxidizes over time",
+            "When a hair follicle dies and decays",
+            "When sweat mixes with dirt on the skin surface"
+          ],
+          "answer": 1,
+          "explanation": "A blackhead (open comedone) forms when trapped sebum inside a blocked sebaceous pore reacts with oxygen and oxidizes dark."
+        },
+        {
+          "id": "l20_q11",
+          "num": 11,
+          "q": "What is acne?",
+          "options": [
+            "An inflammation of the sebaceous glands, most often occurring during adolescence due to hormonal changes",
+            "A malignant tumor of the melanocytes",
+            "An autoimmune attack on hair follicles",
+            "A burn injury destroying the basal stem cells"
+          ],
+          "answer": 0,
+          "explanation": "Acne results from hormonal overstimulation and subsequent inflammation of blocked sebaceous glands, most commonly in adolescence."
+        },
+        {
+          "id": "l20_q12",
+          "num": 12,
+          "q": "Each eccrine sweat gland is a tubule that begins in the dermis. Where does it typically open to release sweat?",
+          "options": [
+            "Exclusively into the bloodstream",
+            "Directly into the hypodermis",
+            "Into a hair follicle or onto the surface of the skin",
+            "Into the sebaceous gland"
+          ],
+          "answer": 2,
+          "explanation": "Eccrine sweat glands originate in the dermis and open via coiled ducts onto the skin surface (or into hair follicles)."
+        },
+        {
+          "id": "l20_q13",
+          "num": 13,
+          "q": "In the anatomy of a nail, what is the whitish, half-moon-shaped area at the base called?",
+          "options": [
+            "The cuticle",
+            "The lunula",
+            "The nail bed",
+            "The nail matrix"
+          ],
+          "answer": 1,
+          "explanation": "The lunula is the pale, crescent-shaped ('half-moon') region visible at the proximal base of the nail plate."
+        },
+        {
+          "id": "l20_q14",
+          "num": 14,
+          "q": "Which type of malignant skin cancer originates from the pigment-producing cells in the epidermis?",
+          "options": [
+            "Basal cell carcinoma",
+            "Squamous cell carcinoma",
+            "Melanoma",
+            "Adenocarcinoma"
+          ],
+          "answer": 2,
+          "explanation": "Melanoma is an aggressive malignant skin cancer arising directly from pigment-producing melanocytes in the epidermis."
+        }
+      ]
+    },
+    {
+      "id": "l21",
+      "code": "L21",
+      "week": "W8",
+      "department": "Clinical Physiology",
+      "title": "Cardiovascular System",
+      "subtitle": "Heart valves, circulation, cardiac conduction & EC coupling",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l21_q1",
+          "num": 1,
+          "q": "What is the primary function of the circulatory system?",
+          "options": [
+            "To generate heat for thermoregulation",
+            "To supply oxygen and nutrients to tissues and return carbon dioxide and wastes",
+            "To synthesize red blood cells",
+            "To produce electrical impulses for the body"
+          ],
+          "answer": 1,
+          "explanation": "The cardiovascular system circulates blood to deliver oxygen and nutrients to body cells while carrying away CO2 and metabolic wastes."
+        },
+        {
+          "id": "l21_q2",
+          "num": 2,
+          "q": "In the cardiovascular system, what acts as the pump that provides pressure for blood flow?",
+          "options": [
+            "The blood vessels",
+            "The lungs",
+            "The heart",
+            "The kidneys"
+          ],
+          "answer": 2,
+          "explanation": "The muscular heart serves as the pressurized mechanical pump driving continuous blood flow through pulmonary and systemic circuits."
+        },
+        {
+          "id": "l21_q3",
+          "num": 3,
+          "q": "Which specific blood vessels bring oxygenated blood from the lungs back to the heart?",
+          "options": [
+            "Pulmonary arteries",
+            "Pulmonary veins",
+            "The Aorta",
+            "Vena cavae"
+          ],
+          "answer": 1,
+          "explanation": "Pulmonary veins carry freshly oxygenated blood from the lungs back into the left atrium of the heart."
+        },
+        {
+          "id": "l21_q4",
+          "num": 4,
+          "q": "What is the primary function of the cardiac valves?",
+          "options": [
+            "To generate electrical impulses",
+            "To maintain unidirectional blood flow and prevent backflow",
+            "To actively pump blood into the arteries",
+            "To oxygenate the blood"
+          ],
+          "answer": 1,
+          "explanation": "Heart valves open and close passively with pressure changes to enforce strictly one-way (unidirectional) blood flow."
+        },
+        {
+          "id": "l21_q5",
+          "num": 5,
+          "q": "The Atrioventricular (A-V) valves include the:",
+          "options": [
+            "Aortic and Pulmonary valves",
+            "Tricuspid and Mitral valves",
+            "Bicuspid and Aortic valves",
+            "Pulmonary and Tricuspid valves"
+          ],
+          "answer": 1,
+          "explanation": "The two atrioventricular (AV) valves separating atria from ventricles are the right tricuspid valve and the left mitral (bicuspid) valve."
+        },
+        {
+          "id": "l21_q6",
+          "num": 6,
+          "q": "When do the Atrioventricular (A-V) valves perform their primary function?",
+          "options": [
+            "They prevent backflow of blood from the ventricles to the atria during ventricular systole",
+            "They allow blood to flow backwards during diastole",
+            "They prevent backflow from the aorta into the left ventricle",
+            "They pump blood into the pulmonary artery"
+          ],
+          "answer": 0,
+          "explanation": "During ventricular systole (contraction), high ventricular pressure snaps the AV valves shut to prevent blood from regurgitating into the atria."
+        },
+        {
+          "id": "l21_q7",
+          "num": 7,
+          "q": "The semilunar valves (aortic and pulmonary valves) present at the exit of the ventricles serve what purpose?",
+          "options": [
+            "They prevent backflow from the ventricles into the atria",
+            "They prevent backflow of blood from the aortic and pulmonary vessels into the ventricles during diastole",
+            "They control the flow of blood from the veins into the atria",
+            "They initiate the heartbeat"
+          ],
+          "answer": 1,
+          "explanation": "Semilunar (aortic and pulmonary) valves close during ventricular diastole to stop blood in great arteries from flowing backward into ventricles."
+        },
+        {
+          "id": "l21_q8",
+          "num": 8,
+          "q": "Which type of blood vessel is the specific site where nutrient and gas exchange occurs with the tissues?",
+          "options": [
+            "Arteries",
+            "Arterioles",
+            "Capillaries",
+            "Veins"
+          ],
+          "answer": 2,
+          "explanation": "Thin-walled capillaries have a single endothelial layer optimized for rapid exchange of gases, nutrients, and wastes with tissues."
+        },
+        {
+          "id": "l21_q9",
+          "num": 9,
+          "q": "Cardiac muscle differs from skeletal muscle in that it is involuntary and acts as a single unit (functional syncytium). What anatomical feature allows it to act as a single unit?",
+          "options": [
+            "Multinucleated fibers",
+            "Intercalated discs",
+            "Lack of striations",
+            "High calcium content"
+          ],
+          "answer": 1,
+          "explanation": "Intercalated discs contain gap junctions that electrically couple cardiac myocytes so the myocardium contracts as a coordinated functional syncytium."
+        },
+        {
+          "id": "l21_q10",
+          "num": 10,
+          "q": "Which property of cardiac muscle describes its ability to initiate impulses spontaneously and regularly without any nerve supply?",
+          "options": [
+            "Contractility",
+            "Conductivity",
+            "Excitability",
+            "Autorhythmicity"
+          ],
+          "answer": 3,
+          "explanation": "Autorhythmicity is the intrinsic ability of cardiac pacemaker cells to fire spontaneous, regular action potentials without neural input."
+        },
+        {
+          "id": "l21_q11",
+          "num": 11,
+          "q": "The pacemaker cells of the Sino Atrial Node (SAN) normally dictate the heart rate. What is their intrinsic discharge rate (Sinus Rhythm)?",
+          "options": [
+            "20-40 beats/min",
+            "60-90 beats/min",
+            "90-120 beats/min",
+            "150-180 beats/min"
+          ],
+          "answer": 2,
+          "explanation": "The Sinoatrial (SA) node has the highest intrinsic firing rate (90–120 beats/min in the lecture slides; modulated downward at rest by vagal tone)."
+        },
+        {
+          "id": "l21_q12",
+          "num": 12,
+          "q": "Which structure serves as the only conducting pathway for electrical impulses to travel between the atria and the ventricles?",
+          "options": [
+            "SA node",
+            "AV node",
+            "Purkinje fibers",
+            "Bundle of His"
+          ],
+          "answer": 1,
+          "explanation": "Because the fibrous skeleton insulates atria from ventricles, the AV node is the sole normal electrical gateway between them."
+        },
+        {
+          "id": "l21_q13",
+          "num": 13,
+          "q": "Which part of the specialized conductive system has the fastest conduction velocity, ensuring the whole ventricle contracts as one powerful unit?",
+          "options": [
+            "SA node",
+            "AV node",
+            "Internodal pathways",
+            "Purkinje system"
+          ],
+          "answer": 3,
+          "explanation": "Purkinje fibers conduct impulses fastest of all cardiac conductive tissue, ensuring near-simultaneous contraction of the ventricular myocardium."
+        },
+        {
+          "id": "l21_q14",
+          "num": 14,
+          "q": "Contractility is the ability of the cardiac muscle to generate force. During excitation-contraction coupling, what ion enters the cell and triggers a massive release of more of this same ion from the sarcoplasmic reticulum (SR)?",
+          "options": [
+            "Sodium (Na+)",
+            "Potassium (K+)",
+            "Calcium (Ca2+)",
+            "Chloride (Cl−)"
+          ],
+          "answer": 2,
+          "explanation": "During cardiac excitation-contraction coupling, extracellular Ca2+ entry triggers calcium-induced calcium release (CICR) from the sarcoplasmic reticulum."
+        },
+        {
+          "id": "l21_q15",
+          "num": 15,
+          "q": "Through which specific channels does the sarcoplasmic reticulum (SR) release calcium into the cytosol during contraction?",
+          "options": [
+            "Voltage-gated sodium channels",
+            "Ryanodine receptor-channels (RyR)",
+            "Calcium-ATPase pumps",
+            "Potassium leak channels"
+          ],
+          "answer": 1,
+          "explanation": "Incoming Ca2+ opens specialized Ryanodine receptor-channels (RyR) on the sarcoplasmic reticulum membrane to flood the cytosol with Ca2+."
+        },
+        {
+          "id": "l21_q16",
+          "num": 16,
+          "q": "To initiate cardiac muscle contraction, calcium ions bind to which specific regulatory protein?",
+          "options": [
+            "Myosin",
+            "Actin",
+            "Troponin",
+            "Tropomyosin"
+          ],
+          "answer": 2,
+          "explanation": "Cytosolic Ca2+ binds troponin, shifting tropomyosin away from actin binding sites so myosin cross-bridges can generate force."
+        },
+        {
+          "id": "l21_q17",
+          "num": 17,
+          "q": "How does the relaxation of cardiac muscle occur after a contraction?",
+          "options": [
+            "By the sudden influx of sodium",
+            "By calcium unbinding from troponin, being pumped back into the SR, and being exchanged with sodium to decrease cytosolic calcium",
+            "By ATP permanently locking actin and myosin together",
+            "By the release of acetylcholine"
+          ],
+          "answer": 1,
+          "explanation": "Relaxation occurs as Ca2+ detaches from troponin and is actively pumped back into the SR (SERCA) or extruded via Na+/Ca2+ exchange."
+        }
+      ]
+    },
+    {
+      "id": "l22",
+      "code": "L22",
+      "week": "W8",
+      "department": "Clinical Physiology",
+      "title": "Respiratory System",
+      "subtitle": "Conducting/respiratory zones, pneumocytes, breathing pressures & gas exchange",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l22_q1",
+          "num": 1,
+          "q": "What is the primary function of the respiratory system?",
+          "options": [
+            "To protect the airways from harmful substances",
+            "To provide oxygen for tissue metabolism and remove carbon dioxide",
+            "To maintain acid-base balance in the blood",
+            "To facilitate the sense of smell and speech"
+          ],
+          "answer": 1,
+          "explanation": "The respiratory system's primary physiological role is supplying O2 for cellular metabolism and eliminating waste CO2."
+        },
+        {
+          "id": "l22_q2",
+          "num": 2,
+          "q": "The human respiratory tract is divided into upper and lower passages. Which of the following structures belongs to the upper respiratory tract?",
+          "options": [
+            "Trachea",
+            "Bronchioles",
+            "Larynx",
+            "Alveolar sacs"
+          ],
+          "answer": 2,
+          "explanation": "The upper respiratory tract comprises the nasal cavity, pharynx, and larynx; the trachea, bronchi, and lungs belong to the lower tract."
+        },
+        {
+          "id": "l22_q3",
+          "num": 3,
+          "q": "The lower respiratory tract branches into how many divisions (the tracheobronchial tree)?",
+          "options": [
+            "10 divisions",
+            "16 divisions",
+            "23 divisions",
+            "30 divisions"
+          ],
+          "answer": 2,
+          "explanation": "The tracheobronchial tree branches successively into 23 generations/divisions from the trachea down to the alveolar sacs."
+        },
+        {
+          "id": "l22_q4",
+          "num": 4,
+          "q": "The conducting zone of the lower respiratory tract includes the trachea, bronchi, and terminal bronchioles. Which of the following is NOT a function of the conducting zone?",
+          "options": [
+            "Air conduction",
+            "Air filtration",
+            "Air warming and humidification",
+            "Gas exchange"
+          ],
+          "answer": 3,
+          "explanation": "The conducting zone transports, filters, warms, and humidifies air—actual gas exchange occurs exclusively in the respiratory zone."
+        },
+        {
+          "id": "l22_q5",
+          "num": 5,
+          "q": "The respiratory zone is responsible for gas exchange. Which structures make up this zone?",
+          "options": [
+            "Trachea and primary bronchi",
+            "Segmental bronchi and terminal bronchioles",
+            "Respiratory bronchioles, alveolar ducts, and alveolar sacs",
+            "Nasal cavity and pharynx"
+          ],
+          "answer": 2,
+          "explanation": "The respiratory zone consists of alveoli-bearing structures: respiratory bronchioles, alveolar ducts, and alveolar sacs."
+        },
+        {
+          "id": "l22_q6",
+          "num": 6,
+          "q": "What are the functional units of the respiratory system where gas exchange with pulmonary capillaries occurs?",
+          "options": [
+            "Terminal bronchioles",
+            "Alveoli",
+            "Pleural cavities",
+            "Segmental bronchi"
+          ],
+          "answer": 1,
+          "explanation": "Alveoli are tiny, thin-walled air sacs surrounded by pulmonary capillaries serving as the functional gas-exchange units of the lungs."
+        },
+        {
+          "id": "l22_q7",
+          "num": 7,
+          "q": "Which cells line 95% of the alveoli and are responsible for allowing the transport of gases?",
+          "options": [
+            "Type II pneumocytes",
+            "Type I pneumocytes",
+            "Alveolar macrophages",
+            "Goblet cells"
+          ],
+          "answer": 1,
+          "explanation": "Squamous Type I pneumocytes cover ~95% of the alveolar surface to create an ultra-thin membrane for rapid gas diffusion."
+        },
+        {
+          "id": "l22_q8",
+          "num": 8,
+          "q": "What is the primary function of Type II pneumocytes (which make up 5% of the alveolar lining)?",
+          "options": [
+            "To physically transport oxygen into the blood",
+            "To engulf bacteria and dust particles",
+            "To secrete pulmonary surfactant",
+            "To produce mucus"
+          ],
+          "answer": 2,
+          "explanation": "Cuboidal Type II pneumocytes make up ~5% of alveolar cells and secrete lipid-rich pulmonary surfactant."
+        },
+        {
+          "id": "l22_q9",
+          "num": 9,
+          "q": "Why is pulmonary surfactant critical for lung function?",
+          "options": [
+            "It traps dust and foreign particles",
+            "It decreases the surface tension of the alveoli, preventing their collapse",
+            "It increases the partial pressure of oxygen",
+            "It humidifies the air entering the lungs"
+          ],
+          "answer": 1,
+          "explanation": "Pulmonary surfactant lowers water surface tension lining alveoli, keeping them open and preventing alveolar collapse (atelectasis)."
+        },
+        {
+          "id": "l22_q10",
+          "num": 10,
+          "q": "The pleura is a closed sac that covers the lungs. Which layer adheres directly to the outer surface of the lungs?",
+          "options": [
+            "Parietal pleura",
+            "Visceral pleura",
+            "Pleural cavity",
+            "Diaphragmatic pleura"
+          ],
+          "answer": 1,
+          "explanation": "The visceral pleura clings directly to the outer lung surface, whereas the parietal pleura lines the inner thoracic wall."
+        },
+        {
+          "id": "l22_q11",
+          "num": 11,
+          "q": "Normal inspiration is described as what type of process?",
+          "options": [
+            "A passive process involving muscle relaxation",
+            "An active process requiring the contraction of the diaphragm and external intercostal muscles",
+            "A passive process relying on lung recoil",
+            "An active process requiring the abdominal muscles"
+          ],
+          "answer": 1,
+          "explanation": "Normal quiet inspiration is an active muscular process driven by contraction of the diaphragm and external intercostal muscles."
+        },
+        {
+          "id": "l22_q12",
+          "num": 12,
+          "q": "Normal (quiet) expiration is a passive process that occurs due to:",
+          "options": [
+            "Contraction of the internal intercostal muscles",
+            "Relaxation of the main inspiratory muscles and the recoil of the lungs and chest wall",
+            "Active pumping of the diaphragm upward",
+            "Increased intrapleural pressure forcing air out actively"
+          ],
+          "answer": 1,
+          "explanation": "Quiet expiration requires no muscle contraction; it occurs passively as inspiratory muscles relax and elastic lungs/chest wall recoil."
+        },
+        {
+          "id": "l22_q13",
+          "num": 13,
+          "q": "During normal inspiration, what is the intra-alveolar pressure?",
+          "options": [
+            "0 mmHg",
+            "+1 mmHg",
+            "-1 mmHg",
+            "-4 mmHg"
+          ],
+          "answer": 2,
+          "explanation": "Expanding the thorax during normal inspiration drops intra-alveolar pressure slightly below atmospheric pressure to about -1 mmHg, drawing air in."
+        },
+        {
+          "id": "l22_q14",
+          "num": 14,
+          "q": "The intrapleural pressure (IPP) is the pressure inside the pleural cavity. Under normal quiet breathing, this pressure is:",
+          "options": [
+            "Always positive",
+            "Equal to atmospheric pressure",
+            "Always negative (subatmospheric)",
+            "Exactly 0 mmHg"
+          ],
+          "answer": 2,
+          "explanation": "Under normal quiet breathing, intrapleural pressure stays subatmospheric (negative) due to opposing lung inward recoil and chest outward pull."
+        },
+        {
+          "id": "l22_q15",
+          "num": 15,
+          "q": "What is the physiological importance of the intrapleural pressure?",
+          "options": [
+            "It warms the incoming air",
+            "It prevents the collapse of the lung and helps venous and lymphatic return",
+            "It triggers the contraction of the diaphragm",
+            "It decreases airway resistance"
+          ],
+          "answer": 1,
+          "explanation": "Negative intrapleural pressure keeps the lungs inflated against the chest wall and assists venous and lymphatic blood return to the thorax."
+        },
+        {
+          "id": "l22_q16",
+          "num": 16,
+          "q": "By what mechanism does gas exchange occur between the alveoli and the pulmonary capillaries?",
+          "options": [
+            "Active transport using ATP",
+            "Simple diffusion down a partial pressure gradient",
+            "Facilitated diffusion via carrier proteins",
+            "Osmosis"
+          ],
+          "answer": 1,
+          "explanation": "O2 and CO2 move across the respiratory membrane passively by simple diffusion down their partial pressure gradients."
+        },
+        {
+          "id": "l22_q17",
+          "num": 17,
+          "q": "Blood entering the pulmonary capillaries from the systemic circulation has:",
+          "options": [
+            "Low PO2 and high PCO2",
+            "High PO2 and low PCO2",
+            "Equal levels of PO2 and PCO2",
+            "No dissolved gases"
+          ],
+          "answer": 0,
+          "explanation": "Deoxygenated venous blood arriving at pulmonary capillaries from systemic tissues carries low PO2 and high PCO2."
+        }
+      ]
+    },
+    {
+      "id": "l23",
+      "code": "L23",
+      "week": "W9",
+      "department": "Clinical Physiology",
+      "title": "Digestive System",
+      "subtitle": "GIT organization, salivary/gastric secretions, liver, pancreas & GI hormones",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l23_q1",
+          "num": 1,
+          "q": "The organization of the gastrointestinal tract (GIT) includes the alimentary canal and associated glands. Which of the following is an associated gland?",
+          "options": [
+            "Pharynx",
+            "Esophagus",
+            "Liver",
+            "Anal canal"
+          ],
+          "answer": 2,
+          "explanation": "The GI tract comprises the hollow alimentary canal plus accessory/associated digestive glands—including salivary glands, liver, and pancreas."
+        },
+        {
+          "id": "l23_q2",
+          "num": 2,
+          "q": "Which of the following organs produces bile?",
+          "options": [
+            "Stomach",
+            "Liver",
+            "Gallbladder",
+            "Pancreas"
+          ],
+          "answer": 1,
+          "explanation": "Hepatocytes of the liver synthesize bile continuously; the gallbladder only stores and concentrates it."
+        },
+        {
+          "id": "l23_q3",
+          "num": 3,
+          "q": "What is the function of the gallbladder?",
+          "options": [
+            "It produces bile",
+            "It produces digestive enzymes for carbohydrates",
+            "It stores bile and releases it into the small intestine when needed",
+            "It absorbs water from the feces"
+          ],
+          "answer": 2,
+          "explanation": "The gallbladder stores, concentrates, and contracts to release liver-produced bile into the duodenum when dietary fats arrive."
+        },
+        {
+          "id": "l23_q4",
+          "num": 4,
+          "q": "There are 3 paired salivary glands. Which of the following is NOT one of them?",
+          "options": [
+            "Parotid gland",
+            "Submandibular gland",
+            "Sublingual gland",
+            "Submaxillary gland"
+          ],
+          "answer": 3,
+          "explanation": "The three paired major salivary glands are the parotid, submandibular, and sublingual glands ('submaxillary' is an older synonym, not a separate fourth pair in the slide list)."
+        },
+        {
+          "id": "l23_q5",
+          "num": 5,
+          "q": "Saliva is composed mostly of water (99.5%). Which enzyme is present in saliva to begin the digestion of starch?",
+          "options": [
+            "Pepsin",
+            "Lysozyme",
+            "alpha-amylase",
+            "Trypsin"
+          ],
+          "answer": 2,
+          "explanation": "Salivary alpha-amylase begins chemical digestion of dietary starch (carbohydrates) right inside the mouth."
+        },
+        {
+          "id": "l23_q6",
+          "num": 6,
+          "q": "Which of the following is a protective function of saliva?",
+          "options": [
+            "It breaks down proteins into amino acids",
+            "It keeps the mouth and teeth clean and buffers acidic gastric secretions",
+            "It completely digests dietary fats",
+            "It forms the bolus mechanically"
+          ],
+          "answer": 1,
+          "explanation": "Saliva rinses and protects oral mucosa/teeth and provides alkaline buffering against acidic gastric reflux."
+        },
+        {
+          "id": "l23_q7",
+          "num": 7,
+          "q": "What is the process of moving food from the mouth through the esophagus into the stomach called?",
+          "options": [
+            "Peristalsis",
+            "Deglutition (swallowing)",
+            "Segmentation",
+            "Churning"
+          ],
+          "answer": 1,
+          "explanation": "Deglutition is the coordinated physiological process of swallowing food from the mouth through the esophagus into the stomach."
+        },
+        {
+          "id": "l23_q8",
+          "num": 8,
+          "q": "What type of muscle is found in the anatomical structure of the lower esophageal sphincter (LES)?",
+          "options": [
+            "Striated muscle",
+            "Smooth muscle",
+            "Cardiac muscle",
+            "Skeletal muscle"
+          ],
+          "answer": 1,
+          "explanation": "The lower esophageal sphincter (LES) at the distal esophagus is composed of involuntary smooth muscle."
+        },
+        {
+          "id": "l23_q9",
+          "num": 9,
+          "q": "The stomach secretes approximately 3 liters of highly acidic gastric juice per day. Which cells secrete Hydrochloric acid (HCl)?",
+          "options": [
+            "Mucus cells",
+            "Chief cells",
+            "Parietal cells",
+            "G cells"
+          ],
+          "answer": 2,
+          "explanation": "Gastric parietal cells secrete both hydrochloric acid (HCl) and intrinsic factor (for Vitamin B12 absorption)."
+        },
+        {
+          "id": "l23_q10",
+          "num": 10,
+          "q": "Which cells in the stomach secrete pepsinogen, the precursor to the protein-digesting enzyme pepsin?",
+          "options": [
+            "Mucus cells",
+            "Chief cells",
+            "Parietal cells",
+            "Enteroendocrine cells"
+          ],
+          "answer": 1,
+          "explanation": "Gastric chief cells secrete pepsinogen, an inactive zymogen converted to active protein-digesting pepsin by stomach acid."
+        },
+        {
+          "id": "l23_q11",
+          "num": 11,
+          "q": "What is a key endocrine function of the stomach?",
+          "options": [
+            "Secretion of HCl",
+            "Secretion of intrinsic factor",
+            "Secretion of the Gastrin hormone",
+            "Absorption of alcohol"
+          ],
+          "answer": 2,
+          "explanation": "Stomach G cells perform an endocrine function by releasing the hormone gastrin into the bloodstream to stimulate acid secretion."
+        },
+        {
+          "id": "l23_q12",
+          "num": 12,
+          "q": "The small intestine is composed of three segments. What is the correct order from the stomach to the large intestine?",
+          "options": [
+            "Jejunum, Ileum, Duodenum",
+            "Duodenum, Ileum, Jejunum",
+            "Ileum, Jejunum, Duodenum",
+            "Duodenum, Jejunum, Ileum"
+          ],
+          "answer": 3,
+          "explanation": "Chyme passes sequentially from the stomach through the three small intestine segments: duodenum -> jejunum -> ileum."
+        },
+        {
+          "id": "l23_q13",
+          "num": 13,
+          "q": "Most digestion and absorption take place in the small intestine. What structural features greatly increase its surface area?",
+          "options": [
+            "Rugae",
+            "Circular folds, villi, and microvilli",
+            "Haustra",
+            "Gastric pits"
+          ],
+          "answer": 1,
+          "explanation": "Circular folds (plicae circulares), finger-like villi, and microscopic microvilli multiply intestinal absorptive surface area dramatically."
+        },
+        {
+          "id": "l23_q14",
+          "num": 14,
+          "q": "Where do most brush-border enzymes (like disaccharidases and aminopeptidases) function in the small intestine?",
+          "options": [
+            "They are freely secreted into the intestinal lumen",
+            "They remain attached to the intestinal epithelial membrane",
+            "They are absorbed into the central lacteal",
+            "They are pumped into the bloodstream"
+          ],
+          "answer": 1,
+          "explanation": "Brush-border enzymes (disaccharidases, peptidases) remain anchored to the microvillar plasma membrane of enterocytes to finish digestion at the surface."
+        },
+        {
+          "id": "l23_q15",
+          "num": 15,
+          "q": "What type of intestinal motility involves ring-like contractions that mix chyme and expose it to the absorptive surface?",
+          "options": [
+            "Peristalsis",
+            "Segmentation",
+            "Deglutition",
+            "Mass movements"
+          ],
+          "answer": 1,
+          "explanation": "Segmentation uses localized, alternating ring-like contractions to churn chyme back and forth, maximizing contact with absorptive mucosa."
+        },
+        {
+          "id": "l23_q16",
+          "num": 16,
+          "q": "Which of the following is a primary function of the large intestine?",
+          "options": [
+            "Digestion of proteins",
+            "Absorption of most dietary fats",
+            "Absorption of water and electrolytes, and storage of feces",
+            "Secretion of digestive enzymes"
+          ],
+          "answer": 2,
+          "explanation": "The large intestine reabsorbs remaining water and electrolytes and compacts/stores undigested residue as feces."
+        },
+        {
+          "id": "l23_q17",
+          "num": 17,
+          "q": "Pancreatic secretion is alkaline (pH 8) and contains bicarbonate (HCO3−). What is the main purpose of this bicarbonate?",
+          "options": [
+            "To digest lipids",
+            "To neutralize the acidic chyme entering from the stomach",
+            "To activate salivary amylase",
+            "To lubricate the large intestine"
+          ],
+          "answer": 1,
+          "explanation": "Alkaline pancreatic bicarbonate (pH ~8) neutralizes acidic gastric chyme entering the duodenum so intestinal enzymes can work safely."
+        },
+        {
+          "id": "l23_q18",
+          "num": 18,
+          "q": "Which of the following is a metabolic function of the liver?",
+          "options": [
+            "Synthesis of intrinsic factor",
+            "Gluconeogenesis and glycogenolysis",
+            "Digestion of starch",
+            "Storage of urine"
+          ],
+          "answer": 1,
+          "explanation": "The liver plays central metabolic roles in blood glucose homeostasis through glycogenolysis (breaking down glycogen) and gluconeogenesis (making new glucose)."
+        },
+        {
+          "id": "l23_q19",
+          "num": 19,
+          "q": "The regulatory mechanisms of gastrointestinal function involve both nervous and hormonal control. Which part of the enteric (intrinsic) nervous system controls motor activity in the gut wall?",
+          "options": [
+            "Submucous plexus",
+            "Myenteric plexus",
+            "Sympathetic trunk",
+            "Parasympathetic ganglia"
+          ],
+          "answer": 1,
+          "explanation": "Within the enteric nervous system, the myenteric (Auerbach's) plexus regulates smooth muscle motility along the gut wall."
+        },
+        {
+          "id": "l23_q20",
+          "num": 20,
+          "q": "Which branch of the extrinsic autonomic nervous system typically increases motor and secretory activity in the GIT?",
+          "options": [
+            "Sympathetic",
+            "Parasympathetic",
+            "Somatic",
+            "Enteric"
+          ],
+          "answer": 1,
+          "explanation": "Parasympathetic ('rest-and-digest') stimulation increases GI motility and digestive secretions, while sympathetic input generally inhibits them."
+        },
+        {
+          "id": "l23_q21",
+          "num": 21,
+          "q": "Gastrointestinal hormones are all polypeptides that circulate in the blood. If a hormone acts locally on nearby cells without passing into the blood, what type of secretion is this?",
+          "options": [
+            "Exocrine",
+            "Endocrine",
+            "Paracrine",
+            "Holocrine"
+          ],
+          "answer": 2,
+          "explanation": "Paracrine signaling involves chemical messengers diffusing locally through interstitial fluid to act on neighboring cells without entering blood."
+        },
+        {
+          "id": "l23_q22",
+          "num": 22,
+          "q": "When highly acidic chyme enters the duodenum from the stomach, which hormone is released to increase pancreatic bicarbonate secretion and protect the duodenal mucosa?",
+          "options": [
+            "Gastrin",
+            "Cholecystokinin (CCK)",
+            "Secretin",
+            "Motilin"
+          ],
+          "answer": 2,
+          "explanation": "Acidic chyme in the duodenum triggers S cells to release secretin, which stimulates pancreatic bicarbonate output to neutralize the acid."
+        }
+      ]
+    },
+    {
+      "id": "l24",
+      "code": "L24",
+      "week": "W9",
+      "department": "Clinical Physiology",
+      "title": "Urinary System",
+      "subtitle": "Kidney anatomy, nephron filtration/reabsorption, renal hormones & micturition",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l24_q1",
+          "num": 1,
+          "q": "The urinary system is the main excretory system. Which of the following correctly lists its components?",
+          "options": [
+            "1 kidney, 2 ureters, 1 urinary bladder, 2 urethras",
+            "2 kidneys, 2 ureters, 1 urinary bladder, 1 urethra",
+            "2 kidneys, 1 ureter, 2 urinary bladders, 1 urethra",
+            "2 kidneys, 2 ureters, 2 urinary bladders, 2 urethras"
+          ],
+          "answer": 1,
+          "explanation": "The human urinary system consists of two kidneys, two ureters, one urinary bladder, and one urethra."
+        },
+        {
+          "id": "l24_q2",
+          "num": 2,
+          "q": "What is the primary function of the urinary bladder?",
+          "options": [
+            "Secreting urine",
+            "Filtering blood",
+            "Collecting and storing urine",
+            "Transporting urine from the kidneys"
+          ],
+          "answer": 2,
+          "explanation": "The urinary bladder is a distensible muscular reservoir that collects and temporarily stores urine until micturition."
+        },
+        {
+          "id": "l24_q3",
+          "num": 3,
+          "q": "Which of the following is NOT a main function of the kidneys?",
+          "options": [
+            "Formation of urine and maintaining water balance",
+            "Production and secretion of erythropoietin",
+            "Synthesis and secretion of bile",
+            "Activation of vitamin D"
+          ],
+          "answer": 2,
+          "explanation": "Kidneys form urine, balance water, secrete erythropoietin, and activate Vitamin D—bile is synthesized by the liver."
+        },
+        {
+          "id": "l24_q4",
+          "num": 4,
+          "q": "What important enzyme is produced and secreted by the kidneys to help control blood pressure?",
+          "options": [
+            "Pepsin",
+            "Renin",
+            "Erythropoietin",
+            "Salivary amylase"
+          ],
+          "answer": 1,
+          "explanation": "Renal juxtaglomerular cells secrete the enzyme renin to activate the RAAS cascade and regulate blood pressure."
+        },
+        {
+          "id": "l24_q5",
+          "num": 5,
+          "q": "Anatomically, what structure lies directly superior to the right kidney?",
+          "options": [
+            "The stomach",
+            "The right adrenal gland",
+            "The spleen",
+            "The descending colon"
+          ],
+          "answer": 1,
+          "explanation": "The right adrenal (suprarenal) gland sits directly atop the superior pole of the right kidney."
+        },
+        {
+          "id": "l24_q6",
+          "num": 6,
+          "q": "Urine formed within the kidney passes through a renal papilla at the apex of a pyramid directly into which structure?",
+          "options": [
+            "The major calyx",
+            "The renal pelvis",
+            "The minor calyx",
+            "The ureter"
+          ],
+          "answer": 2,
+          "explanation": "Collecting ducts empty urine through the renal papilla directly into a cup-like minor calyx."
+        },
+        {
+          "id": "l24_q7",
+          "num": 7,
+          "q": "Two or three major calyces combine to form which funnel-shaped structure that narrows as it leaves the kidney?",
+          "options": [
+            "The renal papilla",
+            "The minor calyx",
+            "The renal pelvis",
+            "The collecting duct"
+          ],
+          "answer": 2,
+          "explanation": "Minor calyces merge into major calyces, and 2–3 major calyces unite to form the funnel-shaped renal pelvis leading to the ureter."
+        },
+        {
+          "id": "l24_q8",
+          "num": 8,
+          "q": "What is the basic functional unit of the kidney responsible for filtering blood and forming urine?",
+          "options": [
+            "The glomerulus",
+            "The nephron",
+            "The renal pyramid",
+            "The major calyx"
+          ],
+          "answer": 1,
+          "explanation": "The nephron (about 1 million per kidney) is the structural and functional unit that filters blood and forms urine."
+        },
+        {
+          "id": "l24_q9",
+          "num": 9,
+          "q": "The vascular component of a nephron includes the glomerulus. What is the glomerulus?",
+          "options": [
+            "A network of capillaries where filtration of blood takes place",
+            "The tube that conveys urine to the bladder",
+            "The site of water reabsorption in the medulla",
+            "The outer capsule of the kidney"
+          ],
+          "answer": 0,
+          "explanation": "The glomerulus is a high-pressure capillary tuft nestled inside Bowman's capsule where blood plasma is filtered."
+        },
+        {
+          "id": "l24_q10",
+          "num": 10,
+          "q": "What is the correct sequence of tubular components in a nephron through which filtered fluid passes?",
+          "options": [
+            "Loop of Henle → Proximal Convoluted Tubule → Bowman's Capsule → Distal Convoluted Tubule",
+            "Bowman's Capsule → Proximal Convoluted Tubule → Loop of Henle → Distal Convoluted Tubule",
+            "Bowman's Capsule → Distal Convoluted Tubule → Loop of Henle → Proximal Convoluted Tubule",
+            "Proximal Convoluted Tubule → Bowman's Capsule → Distal Convoluted Tubule → Loop of Henle"
+          ],
+          "answer": 1,
+          "explanation": "Filtrate flows sequentially through Bowman's capsule -> Proximal Convoluted Tubule -> Loop of Henle -> Distal Convoluted Tubule."
+        },
+        {
+          "id": "l24_q11",
+          "num": 11,
+          "q": "There are three processes involved in the formation of urine. What is the first step?",
+          "options": [
+            "Selective reabsorption",
+            "Selective secretion",
+            "Glomerular filtration",
+            "Tubular secretion"
+          ],
+          "answer": 2,
+          "explanation": "Urine formation begins with glomerular filtration, followed by selective tubular reabsorption and tubular secretion."
+        },
+        {
+          "id": "l24_q12",
+          "num": 12,
+          "q": "During glomerular filtration, which of the following components are considered \"nonfilterable\" and remain in the glomerular capillaries?",
+          "options": [
+            "Water and glucose",
+            "Blood cells and plasma proteins",
+            "Amino acids and salts",
+            "Urea and uric acid"
+          ],
+          "answer": 1,
+          "explanation": "Large blood cells and plasma proteins cannot pass across the healthy glomerular filtration membrane and remain in the blood."
+        },
+        {
+          "id": "l24_q13",
+          "num": 13,
+          "q": "Tubular reabsorption is a highly selective process. What percentage of filtered sodium (Na+) is typically reabsorbed in the Proximal Convoluted Tubule (PCT)?",
+          "options": [
+            "10%",
+            "35%",
+            "65%",
+            "100%"
+          ],
+          "answer": 2,
+          "explanation": "The Proximal Convoluted Tubule (PCT) performs bulk reabsorption, reclaiming ~65% of filtered Na+ (and water)."
+        },
+        {
+          "id": "l24_q14",
+          "num": 14,
+          "q": "Under normal physiological conditions, what percentage of filtered glucose and amino acids is reabsorbed in the PCT?",
+          "options": [
+            "50%",
+            "75%",
+            "90%",
+            "100%"
+          ],
+          "answer": 3,
+          "explanation": "In healthy individuals below the renal threshold, virtually 100% of filtered glucose and amino acids are reabsorbed in the PCT."
+        },
+        {
+          "id": "l24_q15",
+          "num": 15,
+          "q": "What is the primary purpose of tubular secretion?",
+          "options": [
+            "To move water back into the bloodstream",
+            "To eliminate wastes, excess ions (like H+), and drugs from the blood into the nephron",
+            "To filter large proteins out of the blood",
+            "To store urine before it enters the bladder"
+          ],
+          "answer": 1,
+          "explanation": "Tubular secretion actively transports metabolic wastes, excess H+/K+ ions, and drugs from peritubular blood into the tubular lumen."
+        },
+        {
+          "id": "l24_q16",
+          "num": 16,
+          "q": "Major metabolic wastes excreted by the kidneys include urea, creatinine, and uric acid. Where does creatinine originate?",
+          "options": [
+            "From amino acid breakdown in the liver",
+            "From the breakdown of nucleic acids (DNA and RNA)",
+            "From muscle metabolism (creatine phosphate breakdown)",
+            "From the breakdown of red blood cells"
+          ],
+          "answer": 2,
+          "explanation": "Creatinine is a nitrogenous waste generated at a steady rate from muscle creatine phosphate breakdown."
+        },
+        {
+          "id": "l24_q17",
+          "num": 17,
+          "q": "The maximum capacity for the reabsorption of a substance by the kidneys is known as the transport maximum or renal threshold. What happens in diabetes when blood glucose exceeds this threshold?",
+          "options": [
+            "Glucose is converted to urea",
+            "Glucose appears in the urine, a condition called glucosuria",
+            "The kidneys shut down filtration entirely",
+            "All glucose is forced back into the bloodstream regardless of concentration"
+          ],
+          "answer": 1,
+          "explanation": "When hyperglycemia in uncontrolled diabetes overwhelms tubular carriers (transport maximum), excess glucose spills into urine (glucosuria)."
+        },
+        {
+          "id": "l24_q18",
+          "num": 18,
+          "q": "Which hormone from the adrenal glands promotes Na+ reabsorption and K+ excretion at the Distal Convoluted Tubule (DCT)?",
+          "options": [
+            "Antidiuretic Hormone (ADH)",
+            "Aldosterone",
+            "Atrial Natriuretic Hormone (ANH)",
+            "Erythropoietin"
+          ],
+          "answer": 1,
+          "explanation": "Adrenal cortex hormone aldosterone acts on the DCT/collecting duct to boost Na+ reabsorption and promote K+ excretion."
+        },
+        {
+          "id": "l24_q19",
+          "num": 19,
+          "q": "What effect does Antidiuretic Hormone (ADH) have on the kidneys?",
+          "options": [
+            "It decreases water reabsorption, producing large volumes of dilute urine",
+            "It inhibits the release of renin",
+            "It increases water reabsorption in the DCT and collecting duct via aquaporins",
+            "It actively secretes sodium into the urine"
+          ],
+          "answer": 2,
+          "explanation": "ADH (vasopressin) inserts aquaporin water channels into the DCT and collecting duct, increasing water reabsorption to concentrate urine."
+        },
+        {
+          "id": "l24_q20",
+          "num": 20,
+          "q": "Which hormone is released by the heart when blood volume is high, acting to inhibit renin and aldosterone and causing Na+ and water excretion?",
+          "options": [
+            "Aldosterone",
+            "Antidiuretic Hormone (ADH)",
+            "Atrial Natriuretic Hormone (ANH)",
+            "Cortisol"
+          ],
+          "answer": 2,
+          "explanation": "Atrial Natriuretic Hormone (ANH/ANP) is released by stretched cardiac atria to inhibit renin/aldosterone and promote Na+ and water loss."
+        },
+        {
+          "id": "l24_q21",
+          "num": 21,
+          "q": "What is the effect of diuretic substances like caffeine or certain blood pressure medications?",
+          "options": [
+            "They increase urine production by reducing Na+ and water reabsorption",
+            "They completely stop glomerular filtration",
+            "They increase blood volume by maximizing water reabsorption",
+            "They cause the bladder to shrink"
+          ],
+          "answer": 0,
+          "explanation": "Diuretics (such as caffeine or antihypertensive diuretics) inhibit Na+ and water reabsorption, increasing urine output."
+        },
+        {
+          "id": "l24_q22",
+          "num": 22,
+          "q": "The wall of the ureter has three layers. Which layer is lined with transitional epithelium?",
+          "options": [
+            "Outer connective tissue coat",
+            "Middle smooth muscle layer",
+            "Inner mucosa (mucous membrane)",
+            "Serosa"
+          ],
+          "answer": 2,
+          "explanation": "The inner mucosa of the ureter is lined by stretchable transitional epithelium (urothelium)."
+        },
+        {
+          "id": "l24_q23",
+          "num": 23,
+          "q": "How is urine propelled through the ureters even when a person is lying down?",
+          "options": [
+            "Gravity pulls it into the bladder",
+            "Cilia sweep the urine along the lumen",
+            "High blood pressure forces it down",
+            "Peristaltic contractions of the smooth muscle push it toward the bladder"
+          ],
+          "answer": 3,
+          "explanation": "Smooth muscle walls of the ureters generate rhythmic peristaltic waves that propel urine to the bladder regardless of body position."
+        },
+        {
+          "id": "l24_q24",
+          "num": 24,
+          "q": "What feature of the urinary bladder mucosa allows it to stretch as it fills with urine?",
+          "options": [
+            "A thick layer of keratin",
+            "Rugae (folds) and transitional epithelium",
+            "Dense irregular connective tissue",
+            "Stratified squamous epithelium"
+          ],
+          "answer": 1,
+          "explanation": "Internal mucosal folds (rugae) combined with elastic transitional epithelium allow the bladder to expand smoothly as it fills."
+        },
+        {
+          "id": "l24_q25",
+          "num": 25,
+          "q": "The urinary bladder has two sphincters controlling urination (micturition). Which one is composed of skeletal muscle and is under voluntary control?",
+          "options": [
+            "Ureter valve",
+            "Internal sphincter",
+            "External sphincter",
+            "Urethral meatus"
+          ],
+          "answer": 2,
+          "explanation": "The external urethral sphincter consists of skeletal muscle under conscious (voluntary) somatic control."
+        },
+        {
+          "id": "l24_q26",
+          "num": 26,
+          "q": "At approximately what volume of urine do stretch receptors in the bladder send signals to the spinal cord to trigger the urge to urinate?",
+          "options": [
+            "50 mL",
+            "250 mL",
+            "500 mL",
+            "800 mL"
+          ],
+          "answer": 1,
+          "explanation": "At roughly 250 mL of urine, bladder wall stretch receptors fire signals to the spinal cord creating the conscious urge to urinate."
+        }
+      ]
+    },
+    {
+      "id": "l25",
+      "code": "L25",
+      "week": "W9",
+      "department": "Clinical Physiology",
+      "title": "Nervous System 1",
+      "subtitle": "Introduction to Neuroscience: CNS/PNS, myelination, action potentials & synapses",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l25_q1",
+          "num": 1,
+          "q": "Which of the following is NOT one of the three main steps of how the nervous system works?",
+          "options": [
+            "Sensory input",
+            "Integration",
+            "Motor output",
+            "Cellular respiration"
+          ],
+          "answer": 3,
+          "explanation": "The nervous system operates in three core steps—sensory input, integration, and motor output; cellular respiration is a general metabolic process."
+        },
+        {
+          "id": "l25_q2",
+          "num": 2,
+          "q": "What is the role of sensory input in the nervous system?",
+          "options": [
+            "It processes information in the brain",
+            "It acts on a target muscle or gland",
+            "It detects a stimulus from the outside or inside of the body using receptors",
+            "It connects different neurons together"
+          ],
+          "answer": 2,
+          "explanation": "Sensory input uses specialized peripheral receptors to detect physical or chemical stimuli from external or internal environments."
+        },
+        {
+          "id": "l25_q3",
+          "num": 3,
+          "q": "Which structures are primarily responsible for processing information (integration) in the nervous system?",
+          "options": [
+            "Muscles and glands",
+            "Brain and spinal cord circuits",
+            "Sensory receptors in the skin",
+            "Peripheral nerves"
+          ],
+          "answer": 1,
+          "explanation": "Integration takes place in neural circuits of the brain and spinal cord (CNS), which interpret inputs and decide on responses."
+        },
+        {
+          "id": "l25_q4",
+          "num": 4,
+          "q": "What is the target tissue that carries out a response during motor output called?",
+          "options": [
+            "A receptor",
+            "An effector",
+            "A ganglion",
+            "A sensory neuron"
+          ],
+          "answer": 1,
+          "explanation": "An effector (muscle or gland) is the target organ that executes a motor response commanded by the nervous system."
+        },
+        {
+          "id": "l25_q5",
+          "num": 5,
+          "q": "The Central Nervous System (CNS) is composed of which two structures?",
+          "options": [
+            "Brain and spinal cord",
+            "Brain and peripheral nerves",
+            "Spinal cord and ganglia",
+            "Ganglia and peripheral nerves"
+          ],
+          "answer": 0,
+          "explanation": "The Central Nervous System (CNS) consists strictly of the brain and the spinal cord."
+        },
+        {
+          "id": "l25_q6",
+          "num": 6,
+          "q": "What makes up the Peripheral Nervous System (PNS)?",
+          "options": [
+            "Only the brain",
+            "Only the spinal cord",
+            "Nerves and Ganglia",
+            "Only sensory receptors"
+          ],
+          "answer": 2,
+          "explanation": "The Peripheral Nervous System (PNS) encompasses all neural tissue outside the CNS—namely peripheral nerves and ganglia."
+        },
+        {
+          "id": "l25_q7",
+          "num": 7,
+          "q": "In the PNS, what is a bundle of axons called?",
+          "options": [
+            "A tract",
+            "A nerve",
+            "A ganglion",
+            "A synapse"
+          ],
+          "answer": 1,
+          "explanation": "In the PNS, a bundled cable of neuronal axons is termed a nerve (whereas in the CNS it is called a tract)."
+        },
+        {
+          "id": "l25_q8",
+          "num": 8,
+          "q": "What is a ganglion?",
+          "options": [
+            "A single nerve cell",
+            "A bundle of axons in the PNS",
+            "A cluster of neuronal cell bodies in the PNS",
+            "The insulating layer around an axon"
+          ],
+          "answer": 2,
+          "explanation": "A ganglion is a localized cluster of neuronal cell bodies situated in the PNS."
+        },
+        {
+          "id": "l25_q9",
+          "num": 9,
+          "q": "Direction in the nervous system is always relative to the CNS. What does \"Afferent\" mean?",
+          "options": [
+            "Carrying sensory information AWAY from the CNS",
+            "Carrying motor commands TOWARD the CNS",
+            "Carrying sensory information TOWARD the CNS",
+            "Processing information inside the CNS"
+          ],
+          "answer": 2,
+          "explanation": "Afferent ('arriving') pathways carry incoming sensory signals from peripheral receptors toward the CNS."
+        },
+        {
+          "id": "l25_q10",
+          "num": 10,
+          "q": "What does \"Efferent\" mean in the nervous system?",
+          "options": [
+            "Carrying sensory information TOWARD the CNS",
+            "Carrying motor commands AWAY from the CNS",
+            "Connecting two neurons together",
+            "Releasing neurotransmitters into a synapse"
+          ],
+          "answer": 1,
+          "explanation": "Efferent ('exiting') pathways conduct outgoing motor commands away from the CNS to peripheral effectors."
+        },
+        {
+          "id": "l25_q11",
+          "num": 11,
+          "q": "Somatic motor output targets which type of tissue?",
+          "options": [
+            "Smooth muscle",
+            "Cardiac muscle",
+            "Glands",
+            "Skeletal muscle"
+          ],
+          "answer": 3,
+          "explanation": "The somatic motor division delivers voluntary commands exclusively to skeletal muscle."
+        },
+        {
+          "id": "l25_q12",
+          "num": 12,
+          "q": "Autonomic motor output (which usually operates without deliberate control) targets which tissues?",
+          "options": [
+            "Skeletal muscle and bone",
+            "Smooth muscle, cardiac muscle, and glands",
+            "Only cardiac muscle",
+            "Sensory receptors"
+          ],
+          "answer": 1,
+          "explanation": "The autonomic motor division regulates involuntary targets: smooth muscle, cardiac muscle, and glands."
+        },
+        {
+          "id": "l25_q13",
+          "num": 13,
+          "q": "What are the short, branching structures extending from the cell body of a neuron that primarily receive inputs?",
+          "options": [
+            "Axons",
+            "Terminals",
+            "Dendrites",
+            "Myelin sheaths"
+          ],
+          "answer": 2,
+          "explanation": "Dendrites are branched extensions from the cell body specialized to receive incoming synaptic signals."
+        },
+        {
+          "id": "l25_q14",
+          "num": 14,
+          "q": "Which part of the neuron carries action potentials away from the cell body?",
+          "options": [
+            "Dendrite",
+            "Axon",
+            "Nucleus",
+            "Synapse"
+          ],
+          "answer": 1,
+          "explanation": "The axon conducts all-or-none electrical action potentials away from the soma toward axon terminals."
+        },
+        {
+          "id": "l25_q15",
+          "num": 15,
+          "q": "What is the role of an interneuron?",
+          "options": [
+            "It carries sensory information toward the CNS",
+            "It connects neurons and processes information within the CNS",
+            "It carries motor commands toward an effector",
+            "It wraps axons in myelin"
+          ],
+          "answer": 1,
+          "explanation": "Interneurons reside within the CNS to link sensory and motor neurons and perform complex information processing."
+        },
+        {
+          "id": "l25_q16",
+          "num": 16,
+          "q": "Which type of glial cell forms myelin in the Central Nervous System (CNS)?",
+          "options": [
+            "Astrocytes",
+            "Microglia",
+            "Schwann cells",
+            "Oligodendrocytes"
+          ],
+          "answer": 3,
+          "explanation": "Oligodendrocytes wrap myelin sheaths around multiple axons within the Central Nervous System (CNS)."
+        },
+        {
+          "id": "l25_q17",
+          "num": 17,
+          "q": "Which type of glial cell forms myelin in the Peripheral Nervous System (PNS)?",
+          "options": [
+            "Astrocytes",
+            "Microglia",
+            "Oligodendrocytes",
+            "Schwann cells"
+          ],
+          "answer": 3,
+          "explanation": "Schwann cells form insulating myelin sheaths around axons in the Peripheral Nervous System (PNS)."
+        },
+        {
+          "id": "l25_q18",
+          "num": 18,
+          "q": "What is the purpose of the myelin sheath around an axon?",
+          "options": [
+            "To produce neurotransmitters",
+            "To receive inputs from other neurons",
+            "To provide insulation and allow for faster conduction of electrical signals",
+            "To process sensory information"
+          ],
+          "answer": 2,
+          "explanation": "Myelin electrically insulates axons, enabling rapid saltatory conduction of nerve impulses."
+        },
+        {
+          "id": "l25_q19",
+          "num": 19,
+          "q": "What are the gaps between the myelin segments on an axon called?",
+          "options": [
+            "Synaptic clefts",
+            "Nodes of Ranvier",
+            "Dendritic spines",
+            "Axon terminals"
+          ],
+          "answer": 1,
+          "explanation": "Nodes of Ranvier are regular unmyelinated gaps between myelin segments where action potentials regenerate rapidly."
+        },
+        {
+          "id": "l25_q20",
+          "num": 20,
+          "q": "At the resting membrane potential, what is the relative charge inside the neuron compared to the outside?",
+          "options": [
+            "It is relatively positive",
+            "It is relatively negative",
+            "It is exactly neutral (0 mV)",
+            "It constantly fluctuates between positive and negative"
+          ],
+          "answer": 1,
+          "explanation": "At resting membrane potential (around -70 mV), the inside of a neuron is negatively charged relative to the outside."
+        },
+        {
+          "id": "l25_q21",
+          "num": 21,
+          "q": "At rest, how are sodium (Na+) and potassium (K+) ions distributed across the neuronal membrane?",
+          "options": [
+            "More sodium inside, more potassium outside",
+            "More sodium outside, more potassium inside",
+            "Equal amounts of both inside and outside",
+            "There are no ions inside the cell at rest"
+          ],
+          "answer": 1,
+          "explanation": "Na+/K+ ATPase pumps maintain high extracellular Na+ concentration outside the neuron and high intracellular K+ inside."
+        },
+        {
+          "id": "l25_q22",
+          "num": 22,
+          "q": "What happens to the action potential when a stronger input stimulus is applied to a neuron?",
+          "options": [
+            "The size (voltage) of the action potential increases",
+            "The frequency of the action potentials increases, while the size remains the same (all-or-none)",
+            "The action potential travels backward",
+            "The neuron stops firing"
+          ],
+          "answer": 1,
+          "explanation": "Because action potentials are all-or-none (fixed amplitude), neurons encode stronger stimuli by firing at a higher frequency."
+        },
+        {
+          "id": "l25_q23",
+          "num": 23,
+          "q": "During chemical transmission at a synapse, what does the sending (presynaptic) cell release into the synaptic cleft?",
+          "options": [
+            "Calcium ions",
+            "Action potentials",
+            "Neurotransmitters",
+            "Receptors"
+          ],
+          "answer": 2,
+          "explanation": "At chemical synapses, presynaptic terminals release chemical messengers called neurotransmitters into the synaptic cleft."
+        },
+        {
+          "id": "l25_q24",
+          "num": 24,
+          "q": "What specific ion must enter the presynaptic terminal to trigger the fusion of vesicles and release of neurotransmitters?",
+          "options": [
+            "Sodium",
+            "Potassium",
+            "Calcium",
+            "Chloride"
+          ],
+          "answer": 2,
+          "explanation": "Action potential depolarization opens voltage-gated Ca2+ channels; Ca2+ influx triggers synaptic vesicles to fuse and release neurotransmitter."
+        },
+        {
+          "id": "l25_q25",
+          "num": 25,
+          "q": "What happens to neurotransmitters after they bind to receptors on the postsynaptic target cell?",
+          "options": [
+            "They are permanently attached to the receptor",
+            "They enter the target cell and become part of its DNA",
+            "They undergo uptake or breakdown to help end the signal (clearance)",
+            "They travel back up the axon to the cell body"
+          ],
+          "answer": 2,
+          "explanation": "To terminate signaling cleanly, neurotransmitters are rapidly cleared from the synaptic cleft via reuptake, enzymatic breakdown, or diffusion."
+        }
+      ]
+    },
+    {
+      "id": "l26",
+      "code": "L26",
+      "week": "W9",
+      "department": "Clinical Physiology",
+      "title": "Nervous System 2",
+      "subtitle": "Introduction to Sensation: sensory receptors, transduction, adaptation & proprioception",
+      "tag": "SDL",
+      "questions": [
+        {
+          "id": "l26_q1",
+          "num": 1,
+          "q": "What is the difference between sensation and perception?",
+          "options": [
+            "They are the exact same thing",
+            "Perception is when receptors detect something; Sensation is when the brain understands it",
+            "Sensation is when sensory receptors detect something (like heat); Perception is when the brain understands what that sensation means",
+            "Sensation only happens in the brain; Perception only happens in the skin"
+          ],
+          "answer": 2,
+          "explanation": "Sensation is the initial detection of a stimulus by peripheral receptors, while perception is the brain's conscious interpretation of it."
+        },
+        {
+          "id": "l26_q2",
+          "num": 2,
+          "q": "Which type of sensory receptor detects touch, pressure, and vibration?",
+          "options": [
+            "Thermoreceptors",
+            "Nociceptors",
+            "Proprioceptors",
+            "Mechanoreceptors"
+          ],
+          "answer": 3,
+          "explanation": "Mechanoreceptors respond to physical mechanical deformation such as touch, pressure, stretch, and vibration."
+        },
+        {
+          "id": "l26_q3",
+          "num": 3,
+          "q": "Which type of sensory receptor detects harmful stimuli (pain)?",
+          "options": [
+            "Mechanoreceptors",
+            "Thermoreceptors",
+            "Nociceptors",
+            "Proprioceptors"
+          ],
+          "answer": 2,
+          "explanation": "Nociceptors are specialized sensory receptors activated by tissue-damaging or potentially harmful stimuli (pain)."
+        },
+        {
+          "id": "l26_q4",
+          "num": 4,
+          "q": "What is sensory transduction?",
+          "options": [
+            "The process of a neurotransmitter crossing the synaptic cleft",
+            "The conversion of a stimulus (like pressure or heat) into an electrical signal by a sensory receptor",
+            "The conscious realization that a cup is hot",
+            "The movement of a muscle in response to a reflex"
+          ],
+          "answer": 1,
+          "explanation": "Sensory transduction is the conversion of physical/chemical stimulus energy (heat, pressure, light) into a neural electrical signal."
+        },
+        {
+          "id": "l26_q5",
+          "num": 5,
+          "q": "What phenomenon occurs when you become less sensitive to a stimulus that stays the same (e.g., no longer feeling a watch on your wrist after wearing it for a while)?",
+          "options": [
+            "Sensory transduction",
+            "Tactile discrimination",
+            "Proprioception",
+            "Sensory adaptation"
+          ],
+          "answer": 3,
+          "explanation": "Sensory adaptation occurs when receptors reduce firing during a constant, unchanging stimulus so your brain tunes out background input."
+        },
+        {
+          "id": "l26_q6",
+          "num": 6,
+          "q": "Why do fingertips have better tactile discrimination (the ability to tell two nearby touches apart) than the skin on your back?",
+          "options": [
+            "Fingertips have fewer receptors and larger receptive fields",
+            "Fingertips have many receptors with small receptive fields",
+            "The back has more thermoreceptors than mechanoreceptors",
+            "The back lacks a sensory transduction pathway"
+          ],
+          "answer": 1,
+          "explanation": "Fingertips pack dense mechanoreceptors with very small receptive fields, enabling sharp two-point tactile discrimination."
+        },
+        {
+          "id": "l26_q7",
+          "num": 7,
+          "q": "What is proprioception?",
+          "options": [
+            "The ability to sense the temperature of an object",
+            "The ability to adapt to a constant smell",
+            "The awareness of where body parts are and how they move without looking, using receptors in muscles, tendons, and joints",
+            "The sharp sensation of pain after an injury"
+          ],
+          "answer": 2,
+          "explanation": "Proprioception uses stretch/position receptors in muscles, tendons, and joints to inform the brain of body posture and movement without vision."
+        }
+      ]
+    },
+    {
+      "id": "l27",
+      "code": "L27",
+      "week": "W10",
+      "department": "Clinical Physiology",
+      "title": "Hormones & Endocrine System",
+      "subtitle": "Endocrine glands, hormone classes, receptors, stimuli & feedback loops",
+      "tag": "Online",
+      "questions": [
+        {
+          "id": "l27_q1",
+          "num": 1,
+          "q": "Which of the following best describes the endocrine system?",
+          "options": [
+            "A network of ducts and channels connecting organs directly",
+            "A network of ductless glands and hormone-secreting cells that release hormones into the blood",
+            "A system that produces responses with a faster onset and shorter duration than the nervous system",
+            "A system strictly controlled by conscious thought"
+          ],
+          "answer": 1,
+          "explanation": "The endocrine system consists of ductless glands and specialized cells that secrete hormones directly into the bloodstream for slower, longer-lasting control."
+        },
+        {
+          "id": "l27_q2",
+          "num": 2,
+          "q": "What is one of the key functions of the endocrine system?",
+          "options": [
+            "Digesting food in the stomach",
+            "Regulating growth, development, and metabolism",
+            "Filtering blood to produce urine",
+            "Transporting oxygen to tissues"
+          ],
+          "answer": 1,
+          "explanation": "Endocrine hormones coordinate long-term physiological processes including growth, development, metabolism, and homeostasis."
+        },
+        {
+          "id": "l27_q3",
+          "num": 3,
+          "q": "Which endocrine gland links the nervous and endocrine systems and regulates pituitary hormone secretion?",
+          "options": [
+            "Pineal gland",
+            "Thyroid gland",
+            "Hypothalamus",
+            "Thymus"
+          ],
+          "answer": 2,
+          "explanation": "The hypothalamus bridges the nervous and endocrine systems by controlling hormone release from the pituitary gland."
+        },
+        {
+          "id": "l27_q4",
+          "num": 4,
+          "q": "Which endocrine gland secretes melatonin to help regulate circadian rhythms?",
+          "options": [
+            "Pineal gland",
+            "Parathyroid glands",
+            "Pancreas",
+            "Adrenal glands"
+          ],
+          "answer": 0,
+          "explanation": "The pineal gland secretes melatonin in response to darkness to synchronize daily circadian sleep-wake rhythms."
+        },
+        {
+          "id": "l27_q5",
+          "num": 5,
+          "q": "What is a hormone?",
+          "options": [
+            "A red blood cell responsible for carrying oxygen",
+            "A chemical messenger secreted by endocrine cells into extracellular fluid, transported in the blood, that acts on specific target cells",
+            "An electrical impulse generated by the brain",
+            "An enzyme that breaks down proteins in the digestive tract"
+          ],
+          "answer": 1,
+          "explanation": "A hormone is a blood-borne chemical messenger secreted by endocrine cells that alters the activity of specific distant target cells."
+        },
+        {
+          "id": "l27_q6",
+          "num": 6,
+          "q": "What is a key property of hormones regarding their effective concentration?",
+          "options": [
+            "They are only effective at very high concentrations",
+            "They are effective at very low concentrations (pico- to nanomolar)",
+            "They must be present in equal volume to blood plasma",
+            "They have no physiological effect until they accumulate for weeks"
+          ],
+          "answer": 1,
+          "explanation": "Hormones are extraordinarily potent, exerting strong biological effects at minuscule pico- to nanomolar blood concentrations."
+        },
+        {
+          "id": "l27_q7",
+          "num": 7,
+          "q": "Hormones act on specific target cells because:",
+          "options": [
+            "Only target cells have specific receptors for that hormone",
+            "They physically cannot touch non-target cells",
+            "Non-target cells lack a cell membrane",
+            "Hormones are repelled by non-target cells"
+          ],
+          "answer": 0,
+          "explanation": "Hormone specificity is determined by receptors—only target cells expressing matching receptors can respond to a given hormone."
+        },
+        {
+          "id": "l27_q8",
+          "num": 8,
+          "q": "How is hormone secretion often regulated to maintain appropriate levels?",
+          "options": [
+            "Through a constant, uninterrupted flow",
+            "In a regulated, often pulsatile manner",
+            "By conscious control only",
+            "By accumulating in the liver until needed"
+          ],
+          "answer": 1,
+          "explanation": "Most endocrine glands release hormones in regulated, often pulsatile bursts rather than continuous unregulated floods."
+        },
+        {
+          "id": "l27_q9",
+          "num": 9,
+          "q": "Which mode of hormonal signaling involves chemical messengers acting on the same cell that secreted them?",
+          "options": [
+            "Paracrine",
+            "Endocrine",
+            "Autocrine",
+            "Exocrine"
+          ],
+          "answer": 2,
+          "explanation": "In autocrine signaling, a cell secretes a chemical messenger that binds receptors on the very same cell."
+        },
+        {
+          "id": "l27_q10",
+          "num": 10,
+          "q": "Which mode of hormonal signaling involves chemical messengers acting on nearby cells?",
+          "options": [
+            "Paracrine",
+            "Endocrine",
+            "Autocrine",
+            "Holocrine"
+          ],
+          "answer": 0,
+          "explanation": "In paracrine signaling, secreted messengers diffuse locally to act on adjacent neighboring cells."
+        },
+        {
+          "id": "l27_q11",
+          "num": 11,
+          "q": "Epinephrine, norepinephrine, and thyroid hormones are derived from which class of molecules?",
+          "options": [
+            "Steroids",
+            "Amino acids (specifically tyrosine or tryptophan)",
+            "Peptides",
+            "Carbohydrates"
+          ],
+          "answer": 1,
+          "explanation": "Amine hormones—including catecholamines (epinephrine, norepinephrine) and thyroid hormones—are synthesized from amino acids (tyrosine/tryptophan)."
+        },
+        {
+          "id": "l27_q12",
+          "num": 12,
+          "q": "Which of the following is a steroid hormone derived from cholesterol?",
+          "options": [
+            "Insulin",
+            "Epinephrine",
+            "Cortisol",
+            "Growth hormone (GH)"
+          ],
+          "answer": 2,
+          "explanation": "Cortisol (along with aldosterone, estrogen, progesterone, and testosterone) is a lipid-soluble steroid hormone derived from cholesterol."
+        },
+        {
+          "id": "l27_q13",
+          "num": 13,
+          "q": "Water-soluble hormones, such as peptide and protein hormones, typically bind to which type of receptor?",
+          "options": [
+            "Intracellular receptors",
+            "Cell-surface receptors on the plasma membrane",
+            "Receptors inside the nucleus",
+            "Receptors on the mitochondria"
+          ],
+          "answer": 1,
+          "explanation": "Hydrophilic (water-soluble) peptide/protein hormones cannot cross lipid bilayers, so they bind cell-surface plasma membrane receptors."
+        },
+        {
+          "id": "l27_q14",
+          "num": 14,
+          "q": "Lipid-soluble hormones, such as steroid and thyroid hormones, typically bind to which type of receptor?",
+          "options": [
+            "Cell-surface receptors",
+            "Intracellular receptors in the cytoplasm or nucleus",
+            "Receptors on the rough endoplasmic reticulum",
+            "Receptors floating freely in the blood"
+          ],
+          "answer": 1,
+          "explanation": "Lipophilic steroid and thyroid hormones diffuse readily across cell membranes to bind intracellular cytoplasmic or nuclear receptors."
+        },
+        {
+          "id": "l27_q15",
+          "num": 15,
+          "q": "How do lipid-soluble hormones typically travel in the blood?",
+          "options": [
+            "Dissolved freely in the plasma",
+            "Bound reversibly to plasma transport proteins",
+            "Encased in red blood cells",
+            "Carried by platelets"
+          ],
+          "answer": 1,
+          "explanation": "Because lipid-soluble hormones dissolve poorly in watery plasma, they circulate reversibly bound to plasma transport proteins."
+        },
+        {
+          "id": "l27_q16",
+          "num": 16,
+          "q": "Which type of stimulus involves changes in blood levels of ions or nutrients (e.g., increased blood glucose) stimulating hormone secretion?",
+          "options": [
+            "Humoral stimuli",
+            "Hormonal stimuli",
+            "Neural stimuli",
+            "Somatic stimuli"
+          ],
+          "answer": 0,
+          "explanation": "Humoral stimuli directly trigger hormone secretion in response to shifting blood concentrations of ions or nutrients (e.g., glucose -> insulin)."
+        },
+        {
+          "id": "l27_q17",
+          "num": 17,
+          "q": "Which type of stimulus involves one hormone stimulating another endocrine gland to secrete its hormone?",
+          "options": [
+            "Humoral stimuli",
+            "Hormonal stimuli",
+            "Neural stimuli",
+            "Mechanical stimuli"
+          ],
+          "answer": 1,
+          "explanation": "Hormonal stimuli occur when a tropic hormone from one endocrine gland (e.g., pituitary TSH) triggers another gland (thyroid) to secrete."
+        },
+        {
+          "id": "l27_q18",
+          "num": 18,
+          "q": "Which feedback mechanism helps maintain hormone levels within an appropriate range (homeostasis) by inhibiting further secretion when levels rise?",
+          "options": [
+            "Positive feedback",
+            "Negative feedback",
+            "Neutral feedback",
+            "Feedforward regulation"
+          ],
+          "answer": 1,
+          "explanation": "Negative feedback restores homeostasis by shutting off further hormone secretion once levels or physiological effects reach target range."
+        },
+        {
+          "id": "l27_q19",
+          "num": 19,
+          "q": "Which feedback mechanism reinforces or amplifies the original stimulus until a specific endpoint is reached (e.g., oxytocin release during labor)?",
+          "options": [
+            "Positive feedback",
+            "Negative feedback",
+            "Somatic feedback",
+            "Autonomic feedback"
+          ],
+          "answer": 0,
+          "explanation": "Positive feedback amplifies a response progressively until a decisive endpoint completes it, such as oxytocin surging during childbirth."
+        }
+      ]
+    },
+    {
+      "id": "l28",
+      "code": "L28",
+      "week": "W10",
+      "department": "Clinical Physiology",
+      "title": "Reproduction",
+      "subtitle": "Female & male reproductive anatomy, menstrual cycle, lactation & hormones",
+      "tag": "SDL",
+      "questions": [
+        {
+          "id": "l28_q1",
+          "num": 1,
+          "q": "What is the perineum in the female reproductive system?",
+          "options": [
+            "The muscular layer of the uterus",
+            "The funnel-shaped end of the fallopian tube",
+            "The area between the vaginal orifice and the anus",
+            "The outer layer of the ovary"
+          ],
+          "answer": 2,
+          "explanation": "In females, the perineum anatomically designates the diamond-shaped region between the vaginal opening and the anus."
+        },
+        {
+          "id": "l28_q2",
+          "num": 2,
+          "q": "Which part of the uterus opens into the vagina?",
+          "options": [
+            "The fundus",
+            "The body",
+            "The cervix (neck)",
+            "The isthmus"
+          ],
+          "answer": 2,
+          "explanation": "The cervix is the narrow inferior neck of the uterus that projects into and opens into the vagina."
+        },
+        {
+          "id": "l28_q3",
+          "num": 3,
+          "q": "The uterus contains and nourishes the embryo until birth. Which specific layer of the uterus undergoes cyclic changes during the menstrual cycle?",
+          "options": [
+            "Myometrium",
+            "Endometrium",
+            "Perimetrium",
+            "Cervix"
+          ],
+          "answer": 1,
+          "explanation": "The inner mucosal layer—the endometrium—thickens cyclically and sheds during menstruation if implantation does not occur."
+        },
+        {
+          "id": "l28_q4",
+          "num": 4,
+          "q": "What are the fingerlike projections at the edges of the infundibulum (the part of the fallopian tube closer to the ovary) called?",
+          "options": [
+            "Cilia",
+            "Fimbriae",
+            "Ampullae",
+            "Isthmi"
+          ],
+          "answer": 1,
+          "explanation": "Fimbriae are delicate finger-like projections fringing the infundibulum that sweep the ovulated oocyte into the fallopian tube."
+        },
+        {
+          "id": "l28_q5",
+          "num": 5,
+          "q": "Which part of the fallopian tube is the wider section leading from the infundibulum?",
+          "options": [
+            "Isthmus",
+            "Ampulla",
+            "Fundus",
+            "Cervix"
+          ],
+          "answer": 1,
+          "explanation": "The ampulla is the widened middle segment of the uterine tube extending from the infundibulum (and the typical site of fertilization)."
+        },
+        {
+          "id": "l28_q6",
+          "num": 6,
+          "q": "The ovaries are the primary female sex organs. What two main functions do they perform?",
+          "options": [
+            "Produce female gametes (ova) and secrete ovarian hormones (estrogen & progesterone)",
+            "Produce breast milk and regulate body temperature",
+            "Nourish the embryo and shed the uterine lining",
+            "Produce testosterone and sperm"
+          ],
+          "answer": 0,
+          "explanation": "Ovaries serve dual roles as primary female gonads: producing ova (gametes) and secreting estrogen and progesterone."
+        },
+        {
+          "id": "l28_q7",
+          "num": 7,
+          "q": "What stimulates the increased secretion of milk during lactation?",
+          "options": [
+            "Estrogen",
+            "Progesterone",
+            "Prolactin",
+            "Oxytocin"
+          ],
+          "answer": 2,
+          "explanation": "Anterior pituitary prolactin stimulates mammary alveolar cells to synthesize and increase milk production during lactation."
+        },
+        {
+          "id": "l28_q8",
+          "num": 8,
+          "q": "Which hormone is responsible for milk ejection during suckling?",
+          "options": [
+            "Prolactin",
+            "Estrogen",
+            "Progesterone",
+            "Oxytocin"
+          ],
+          "answer": 3,
+          "explanation": "Posterior pituitary oxytocin triggers myoepithelial contraction for milk ejection ('let-down' reflex) in response to infant suckling."
+        },
+        {
+          "id": "l28_q9",
+          "num": 9,
+          "q": "The reproductive (menstrual) cycle is controlled by a monthly hormonal cycle involving which three structures?",
+          "options": [
+            "Hypothalamus, anterior pituitary, and ovary",
+            "Thyroid, adrenal gland, and uterus",
+            "Posterior pituitary, hypothalamus, and fallopian tubes",
+            "Ovary, uterus, and vagina"
+          ],
+          "answer": 0,
+          "explanation": "The monthly menstrual cycle is governed by the HPO axis: hypothalamus (GnRH), anterior pituitary (FSH/LH), and ovaries (estrogen/progesterone)."
+        },
+        {
+          "id": "l28_q10",
+          "num": 10,
+          "q": "What are the two phases of the ovarian cycle?",
+          "options": [
+            "Menstrual phase and Proliferative phase",
+            "Follicular phase and Luteal phase",
+            "Estrogen phase and Progesterone phase",
+            "Maturation phase and Degradation phase"
+          ],
+          "answer": 1,
+          "explanation": "The ovarian cycle divides into the pre-ovulatory Follicular phase and the post-ovulatory Luteal phase."
+        },
+        {
+          "id": "l28_q11",
+          "num": 11,
+          "q": "Which hormone triggers the mid-cycle surge that stimulates ovulation?",
+          "options": [
+            "Follicle-stimulating hormone (FSH)",
+            "Estrogen",
+            "Luteinizing hormone (LH)",
+            "Progesterone"
+          ],
+          "answer": 2,
+          "explanation": "A sharp mid-cycle surge of Luteinizing Hormone (LH) triggers follicular rupture and release of the oocyte (ovulation)."
+        },
+        {
+          "id": "l28_q12",
+          "num": 12,
+          "q": "Which hormone is primarily responsible for the development of secondary sexual characteristics at puberty in females?",
+          "options": [
+            "Progesterone",
+            "Luteinizing hormone (LH)",
+            "Estrogen",
+            "Prolactin"
+          ],
+          "answer": 2,
+          "explanation": "Estrogen drives maturation of female reproductive organs and development of female secondary sexual characteristics at puberty."
+        },
+        {
+          "id": "l28_q13",
+          "num": 13,
+          "q": "In the male reproductive system, where are the testes located to maintain an optimal temperature for spermatogenesis?",
+          "options": [
+            "Inside the abdominal cavity",
+            "Within an external sac called the scrotum",
+            "Behind the prostate gland",
+            "Within the pelvic bone"
+          ],
+          "answer": 1,
+          "explanation": "Testes reside outside the abdomen inside the scrotum to keep developing sperm cooler than core body temperature."
+        },
+        {
+          "id": "l28_q14",
+          "num": 14,
+          "q": "Which tubules within the testes are the actual structural and functional units where sperm are produced?",
+          "options": [
+            "Seminiferous tubules",
+            "Epididymis tubules",
+            "Vas deferens tubules",
+            "Ejaculatory ducts"
+          ],
+          "answer": 0,
+          "explanation": "Spermatogenesis occurs continuously inside the tightly coiled seminiferous tubules of the testes."
+        },
+        {
+          "id": "l28_q15",
+          "num": 15,
+          "q": "What happens when the vas deferens unites with the seminal vesicle?",
+          "options": [
+            "It forms the urethra",
+            "It forms the ejaculatory duct",
+            "It forms the prostate gland",
+            "It forms the Cowper gland"
+          ],
+          "answer": 1,
+          "explanation": "Each vas deferens merges with the duct of a seminal vesicle to form an ejaculatory duct entering the prostate."
+        },
+        {
+          "id": "l28_q16",
+          "num": 16,
+          "q": "The fluid from which structure forms more than 60% of the semen and provides nutrients for the sperm?",
+          "options": [
+            "Prostate gland",
+            "Cowper gland",
+            "Seminal vesicle",
+            "Epididymis"
+          ],
+          "answer": 2,
+          "explanation": "Seminal vesicles contribute over 60% of semen volume, supplying fructose and nutrients to energize sperm."
+        },
+        {
+          "id": "l28_q17",
+          "num": 17,
+          "q": "Which male gland secretes an alkaline fluid that forms about 30% of the semen?",
+          "options": [
+            "Seminal vesicle",
+            "Cowper gland",
+            "Prostate gland",
+            "Testis"
+          ],
+          "answer": 2,
+          "explanation": "The prostate gland adds a milky, mildly alkaline fluid (~30% of semen) that helps neutralize acidic vaginal secretions."
+        },
+        {
+          "id": "l28_q18",
+          "num": 18,
+          "q": "In the seminiferous epithelium, which cells provide nutrition and shape to the developing germ cells and spermatozoa?",
+          "options": [
+            "Spermatogonia",
+            "Leydig cells",
+            "Sertoli cells",
+            "Red blood cells"
+          ],
+          "answer": 2,
+          "explanation": "Sertoli (sustentacular) cells nurse, nourish, protect, and physically support developing germ cells inside seminiferous tubules."
+        },
+        {
+          "id": "l28_q19",
+          "num": 19,
+          "q": "Which cells in the testes synthesize and secrete male sex hormones (androgens), primarily testosterone?",
+          "options": [
+            "Sertoli cells",
+            "Spermatogonia",
+            "Leydig cells",
+            "Epithelial cells"
+          ],
+          "answer": 2,
+          "explanation": "Interstitial Leydig cells situated between seminiferous tubules synthesize and secrete male androgens, principally testosterone."
+        },
+        {
+          "id": "l28_q20",
+          "num": 20,
+          "q": "What is the clinical term for undescended testes, which can cause infertility and increase the risk of testicular cancer if not surgically corrected?",
+          "options": [
+            "Spermatogenesis",
+            "Cryptorchidism",
+            "Endometriosis",
+            "Prostatitis"
+          ],
+          "answer": 1,
+          "explanation": "Cryptorchidism is the failure of one or both testes to descend into the scrotum, risking infertility and testicular cancer if uncorrected."
+        },
+        {
+          "id": "l28_q21",
+          "num": 21,
+          "q": "What is the optimal temperature required for spermatogenesis, explaining why the testes are located in the scrotum?",
+          "options": [
+            "37 degrees Celsius (normal body temperature)",
+            "About 32 degrees Celsius (2.0-2.5°C lower than body temperature)",
+            "40 degrees Celsius",
+            "25 degrees Celsius"
+          ],
+          "answer": 1,
+          "explanation": "Normal spermatogenesis requires ~32°C—about 2.0–2.5°C cooler than 37°C core body temperature."
+        },
+        {
+          "id": "l28_q22",
+          "num": 22,
+          "q": "The release of Follicle-Stimulating Hormone (FSH) in males is stimulated by GnRH and inhibited by which substance?",
+          "options": [
+            "Testosterone",
+            "Estrogen",
+            "Inhibin",
+            "Progesterone"
+          ],
+          "answer": 2,
+          "explanation": "Sertoli cells secrete the hormone inhibin, which selectively feeds back to inhibit anterior pituitary FSH release."
+        },
+        {
+          "id": "l28_q23",
+          "num": 23,
+          "q": "The release of Luteinizing Hormone (LH) in males is stimulated by GnRH and inhibited by which substance?",
+          "options": [
+            "Inhibin",
+            "Testosterone",
+            "Aldosterone",
+            "Prolactin"
+          ],
+          "answer": 1,
+          "explanation": "Rising blood testosterone exerts negative feedback on the hypothalamus and pituitary to curb LH secretion."
+        },
+        {
+          "id": "l28_q24",
+          "num": 24,
+          "q": "Which of the following is NOT a function of testosterone?",
+          "options": [
+            "Reproductive organ growth during embryogenesis and puberty",
+            "Development of secondary sexual characters during puberty",
+            "Anabolic functions and muscle growth",
+            "Secretion of breast milk"
+          ],
+          "answer": 3,
+          "explanation": "Testosterone supports male reproductive development, secondary sex traits, and muscle anabolism—breast milk secretion is driven by prolactin."
+        }
+      ]
+    },
+    {
+      "id": "l29",
+      "code": "L29",
+      "week": "W10",
+      "department": "Genetics Medicine",
+      "title": "DNA Structure and Replication Mechanisms",
+      "subtitle": "Nucleotides, base pairing, antiparallel strands & replication enzymes",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l29_q1",
+          "num": 1,
+          "q": "What does DNA stand for?",
+          "options": [
+            "Deoxyribonucleic acid",
+            "Diribonucleic acid",
+            "Deoxyribose nitrogen acid",
+            "Double nucleic acid"
+          ],
+          "answer": 0,
+          "explanation": "DNA stands for deoxyribonucleic acid, the hereditary double-stranded nucleic acid storing genetic instructions."
+        },
+        {
+          "id": "l29_q2",
+          "num": 2,
+          "q": "Within the genetic material, how is information organized?",
+          "options": [
+            "As free-floating bases in the cytoplasm",
+            "As genes, which are short segments of DNA containing instructions for a specific trait",
+            "As long chains of amino acids",
+            "As single-stranded RNA loops"
+          ],
+          "answer": 1,
+          "explanation": "Genetic information along DNA is organized into discrete functional segments called genes, each coding for a trait or product."
+        },
+        {
+          "id": "l29_q3",
+          "num": 3,
+          "q": "Which of the following is NOT one of the three primary functions of DNA?",
+          "options": [
+            "Replicate, to allow for cell division",
+            "Store information",
+            "Undergo change (mutation) to provide genetic variability",
+            "Directly synthesize glucose for cellular energy"
+          ],
+          "answer": 3,
+          "explanation": "DNA stores genetic data, replicates accurately for cell division, and mutates to allow variability—it does not directly synthesize glucose."
+        },
+        {
+          "id": "l29_q4",
+          "num": 4,
+          "q": "DNA is composed of two strands that spiral about each other. What is each individual strand called?",
+          "options": [
+            "A polypeptide",
+            "A polynucleotide",
+            "A polysaccharide",
+            "A polymerase"
+          ],
+          "answer": 1,
+          "explanation": "Each individual DNA strand is a polynucleotide chain formed by linking nucleotides via phosphodiester bonds."
+        },
+        {
+          "id": "l29_q5",
+          "num": 5,
+          "q": "A nucleotide is the building block of DNA. What are its three subunits?",
+          "options": [
+            "Phosphoric acid (phosphate), a pentose sugar (deoxyribose), and a nitrogen-containing base",
+            "Phosphoric acid, a hexose sugar, and an amino acid",
+            "Ribose, a phosphate, and a peptide bond",
+            "Deoxyribose, a hydrogen bond, and a pyrimidine"
+          ],
+          "answer": 0,
+          "explanation": "Every DNA nucleotide consists of three subunits: a phosphate group, a 5-carbon deoxyribose sugar, and a nitrogenous base."
+        },
+        {
+          "id": "l29_q6",
+          "num": 6,
+          "q": "Which of the following nitrogenous bases are classified as purines (two rings)?",
+          "options": [
+            "Cytosine and Thymine",
+            "Adenine and Guanine",
+            "Adenine and Thymine",
+            "Guanine and Cytosine"
+          ],
+          "answer": 1,
+          "explanation": "Adenine (A) and Guanine (G) are purines characterized by a double-ring nitrogenous base structure."
+        },
+        {
+          "id": "l29_q7",
+          "num": 7,
+          "q": "Which of the following nitrogenous bases are classified as pyrimidines (one ring)?",
+          "options": [
+            "Cytosine and Thymine",
+            "Adenine and Guanine",
+            "Adenine and Uracil",
+            "Guanine and Thymine"
+          ],
+          "answer": 0,
+          "explanation": "Cytosine (C) and Thymine (T) (and Uracil in RNA) are pyrimidines characterized by a single-ring structure."
+        },
+        {
+          "id": "l29_q8",
+          "num": 8,
+          "q": "How are the two strands of the DNA double helix held together?",
+          "options": [
+            "By covalent bonds between the sugars",
+            "By hydrogen bonding between complementary bases",
+            "By ionic bonds between phosphates",
+            "By magnetic attraction between purines"
+          ],
+          "answer": 1,
+          "explanation": "Complementary bases on opposite strands hold the two strands of the DNA double helix together via hydrogen bonds."
+        },
+        {
+          "id": "l29_q9",
+          "num": 9,
+          "q": "In the complementary base pairing of DNA, how many hydrogen bonds form between Adenine (A) and Thymine (T)?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explanation": "Adenine always pairs with Thymine via exactly 2 hydrogen bonds."
+        },
+        {
+          "id": "l29_q10",
+          "num": 10,
+          "q": "In the complementary base pairing of DNA, how many hydrogen bonds form between Guanine (G) and Cytosine (C)?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "Guanine always pairs with Cytosine via 3 hydrogen bonds, making G-C rich regions slightly more stable."
+        },
+        {
+          "id": "l29_q11",
+          "num": 11,
+          "q": "The two strands of DNA are described as \"antiparallel.\" What does this mean?",
+          "options": [
+            "They are completely identical in base sequence.",
+            "They run in opposite directions; one is read 5'->3' while its partner runs 3'->5'.",
+            "They occasionally cross over each other like an 'X'.",
+            "They repel each other chemically."
+          ],
+          "answer": 1,
+          "explanation": "Antiparallel means the two complementary DNA strands run in opposite chemical orientations: one 5'->3' and the other 3'->5'."
+        },
+        {
+          "id": "l29_q12",
+          "num": 12,
+          "q": "When visualizing the \"DNA Ladder,\" what makes up the supports (the sides) of the ladder?",
+          "options": [
+            "The paired bases",
+            "The hydrogen bonds",
+            "The sugar-phosphate backbones",
+            "The purine rings"
+          ],
+          "answer": 2,
+          "explanation": "In the twisted-ladder analogy, the alternating deoxyribose sugars and phosphate groups form the sturdy outer rails (backbones)."
+        },
+        {
+          "id": "l29_q13",
+          "num": 13,
+          "q": "When visualizing the \"DNA Ladder,\" what makes up the rungs (the steps) of the ladder?",
+          "options": [
+            "The sugar-phosphate backbones",
+            "The paired bases",
+            "The 5' and 3' ends",
+            "The helicase enzymes"
+          ],
+          "answer": 1,
+          "explanation": "Hydrogen-bonded complementary nitrogenous base pairs project inward to form the horizontal rungs (steps) of the DNA ladder."
+        },
+        {
+          "id": "l29_q14",
+          "num": 14,
+          "q": "DNA replication is termed \"semiconservative.\" What does this signify?",
+          "options": [
+            "The original double helix remains entirely intact, and a completely new double helix is formed from scratch.",
+            "The original DNA is broken into small pieces, mixed with new pieces, and reassembled.",
+            "Each new double helix has one original (parental) strand and one newly synthesized strand.",
+            "DNA replication only occurs in half of the cell's chromosomes at a time."
+          ],
+          "answer": 2,
+          "explanation": "Semiconservative replication ensures each daughter double helix retains one original parental strand paired with one newly built strand."
+        },
+        {
+          "id": "l29_q15",
+          "num": 15,
+          "q": "During which phase of the cell cycle does DNA replication occur?",
+          "options": [
+            "G1 phase",
+            "S phase of interphase",
+            "G2 phase",
+            "M phase (Mitosis)"
+          ],
+          "answer": 1,
+          "explanation": "Cells duplicate their entire DNA genome during the S (synthesis) phase of interphase prior to division."
+        },
+        {
+          "id": "l29_q16",
+          "num": 16,
+          "q": "What is the specific function of the enzyme DNA helicase during replication?",
+          "options": [
+            "It adds new complementary nucleotides to the growing strand.",
+            "It unwinds and \"unzips\" the double-stranded DNA by breaking the hydrogen bonds between paired bases.",
+            "It seals any breaks in the sugar-phosphate backbone.",
+            "It synthesizes short RNA primers."
+          ],
+          "answer": 1,
+          "explanation": "DNA helicase unwinds and unzips the double helix by breaking hydrogen bonds between complementary bases at the replication fork."
+        },
+        {
+          "id": "l29_q17",
+          "num": 17,
+          "q": "What is the specific function of the enzyme DNA primase?",
+          "options": [
+            "It breaks the hydrogen bonds to open the helix.",
+            "It lays down short RNA primers on each template strand to initiate synthesis.",
+            "It pairs new DNA nucleotides by complementary base pairing.",
+            "It connects Okazaki fragments."
+          ],
+          "answer": 1,
+          "explanation": "DNA primase synthesizes short complementary RNA primers so DNA polymerase has a free 3' end to start adding nucleotides."
+        },
+        {
+          "id": "l29_q18",
+          "num": 18,
+          "q": "Which enzyme is responsible for positioning and joining new complementary DNA nucleotides into place?",
+          "options": [
+            "DNA helicase",
+            "DNA ligase",
+            "DNA polymerase",
+            "DNA topoisomerase"
+          ],
+          "answer": 2,
+          "explanation": "DNA polymerase reads each template strand and catalyzes joining of complementary DNA nucleotides into the new strand."
+        },
+        {
+          "id": "l29_q19",
+          "num": 19,
+          "q": "Because DNA polymerase can only add nucleotides in one direction, DNA synthesis occurs differently on the two strands. How is the leading strand synthesized?",
+          "options": [
+            "It is made in short, disconnected segments.",
+            "It is synthesized continuously in the same direction that the replication fork opens (following helicase).",
+            "It is synthesized backwards, away from the replication fork.",
+            "It does not require a primer."
+          ],
+          "answer": 1,
+          "explanation": "Because DNA polymerase only builds 5'->3', the leading strand is synthesized smoothly and continuously toward the opening replication fork."
+        },
+        {
+          "id": "l29_q20",
+          "num": 20,
+          "q": "How is the lagging strand synthesized during DNA replication?",
+          "options": [
+            "It is synthesized continuously in one long piece.",
+            "It must wait for the DNA to unwind and is formed in short segments called Okazaki fragments.",
+            "It is synthesized without the use of DNA polymerase.",
+            "It uses RNA nucleotides instead of DNA nucleotides."
+          ],
+          "answer": 1,
+          "explanation": "Running opposite to fork opening, the lagging strand must be synthesized discontinuously in short 5'->3' segments called Okazaki fragments."
+        },
+        {
+          "id": "l29_q21",
+          "num": 21,
+          "q": "What is the specific function of the enzyme DNA ligase in replication?",
+          "options": [
+            "It unzips the DNA double helix.",
+            "It acts as a primer for DNA polymerase.",
+            "It seals the gaps and breaks in the sugar-phosphate backbone, joining Okazaki fragments together.",
+            "It checks for and removes mutated bases."
+          ],
+          "answer": 2,
+          "explanation": "DNA ligase seals remaining nicks in the sugar-phosphate backbone, fusing adjacent Okazaki fragments into one continuous strand."
+        },
+        {
+          "id": "l29_q22",
+          "num": 22,
+          "q": "What is the final result of a complete DNA replication process?",
+          "options": [
+            "One double helix that is twice as long as the original",
+            "Two double helices that are identical to each other and to the original DNA molecule",
+            "Four single-stranded DNA molecules",
+            "Two double helices that contain completely different genetic information"
+          ],
+          "answer": 1,
+          "explanation": "Complete semiconservative replication yields two identical DNA double helices, each identical to the original parent molecule."
+        }
+      ]
+    },
+    {
+      "id": "l30",
+      "code": "L30",
+      "week": "W10",
+      "department": "Genetics Medicine",
+      "title": "RNA: Structure, Types, and Biological Functions",
+      "subtitle": "RNA vs. DNA, mRNA, rRNA, tRNA & regulatory small RNAs (snRNA, miRNA, siRNA)",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l30_q1",
+          "num": 1,
+          "q": "How does the basic structure of RNA differ from DNA?",
+          "options": [
+            "RNA is typically double-stranded while DNA is single-stranded.",
+            "RNA is typically a single-stranded nucleic acid, whereas DNA is double-stranded.",
+            "RNA contains the sugar deoxyribose.",
+            "RNA does not contain any phosphate groups."
+          ],
+          "answer": 1,
+          "explanation": "RNA is normally a single-stranded nucleic acid, contrasting with the double-stranded helical structure of DNA."
+        },
+        {
+          "id": "l30_q2",
+          "num": 2,
+          "q": "Which sugar is found in the nucleotides that make up RNA?",
+          "options": [
+            "Deoxyribose",
+            "Glucose",
+            "Ribose",
+            "Fructose"
+          ],
+          "answer": 2,
+          "explanation": "RNA nucleotides incorporate the 5-carbon sugar ribose (which has an -OH group at the 2' carbon, unlike DNA's deoxyribose)."
+        },
+        {
+          "id": "l30_q3",
+          "num": 3,
+          "q": "In RNA, which base replaces the thymine (T) found in DNA?",
+          "options": [
+            "Adenine (A)",
+            "Cytosine (C)",
+            "Guanine (G)",
+            "Uracil (U)"
+          ],
+          "answer": 3,
+          "explanation": "RNA uses the pyrimidine base Uracil (U) in place of DNA's Thymine (T)."
+        },
+        {
+          "id": "l30_q4",
+          "num": 4,
+          "q": "What is the complementary base pairing rule in RNA?",
+          "options": [
+            "C pairs with A, and G pairs with U",
+            "C pairs with G, and A pairs with U",
+            "A pairs with T, and C pairs with G",
+            "U pairs with T, and C pairs with G"
+          ],
+          "answer": 1,
+          "explanation": "In RNA base pairing, Cytosine pairs with Guanine (C-G) and Adenine pairs with Uracil (A-U)."
+        },
+        {
+          "id": "l30_q5",
+          "num": 5,
+          "q": "Which of the following is considered a coding RNA?",
+          "options": [
+            "Ribosomal RNA (rRNA)",
+            "Transfer RNA (tRNA)",
+            "Messenger RNA (mRNA)",
+            "Small nuclear RNA (snRNA)"
+          ],
+          "answer": 2,
+          "explanation": "Messenger RNA (mRNA) is the coding RNA that carries actual codon sequences translated into polypeptide chains."
+        },
+        {
+          "id": "l30_q6",
+          "num": 6,
+          "q": "What is the primary role of Messenger RNA (mRNA) in protein synthesis?",
+          "options": [
+            "It forms the core structure of the ribosome.",
+            "It delivers specific amino acids to the ribosome.",
+            "It carries genetic information from DNA in the nucleus to the ribosomes in the cytoplasm.",
+            "It regulates gene expression by degrading other RNAs."
+          ],
+          "answer": 2,
+          "explanation": "mRNA acts as the mobile genetic transcript carrying instructions copied from nuclear DNA out to cytoplasmic ribosomes."
+        },
+        {
+          "id": "l30_q7",
+          "num": 7,
+          "q": "Where is Ribosomal RNA (rRNA) produced?",
+          "options": [
+            "In the cytoplasm",
+            "In the mitochondria",
+            "In the nucleolus of the nucleus",
+            "On the rough endoplasmic reticulum"
+          ],
+          "answer": 2,
+          "explanation": "Ribosomal RNA (rRNA) is transcribed and assembled with ribosomal proteins inside the nucleolus of the nucleus."
+        },
+        {
+          "id": "l30_q8",
+          "num": 8,
+          "q": "What happens to rRNA after it joins with specific proteins?",
+          "options": [
+            "It forms the large and small subunits of ribosomes, which act as the workbench for protein synthesis.",
+            "It degrades mRNA transcripts.",
+            "It transports amino acids through the cytoplasm.",
+            "It forms the cell membrane."
+          ],
+          "answer": 0,
+          "explanation": "rRNA combines with structural proteins to build the large and small ribosomal subunits that serve as protein-synthesis workbenches."
+        },
+        {
+          "id": "l30_q9",
+          "num": 9,
+          "q": "What is the specific function of Transfer RNA (tRNA)?",
+          "options": [
+            "It splices mRNA before export from the nucleus.",
+            "It transfers amino acids to the ribosomes to be bonded together into a protein.",
+            "It unzips the DNA double helix.",
+            "It serves as the template for transcription."
+          ],
+          "answer": 1,
+          "explanation": "Transfer RNA (tRNA) acts as an adaptor molecule that ferries specific amino acids to the ribosome according to mRNA codons."
+        },
+        {
+          "id": "l30_q10",
+          "num": 10,
+          "q": "How many different types of tRNA molecules must function in the cell to properly make a protein?",
+          "options": [
+            "Exactly 4 (one for each base)",
+            "At least 20 (one for each type of amino acid)",
+            "Only 1 universal tRNA",
+            "Hundreds of thousands"
+          ],
+          "answer": 1,
+          "explanation": "Because proteins are built from 20 standard amino acids, cells require at least 20 distinct tRNA types (at least one per amino acid)."
+        },
+        {
+          "id": "l30_q11",
+          "num": 11,
+          "q": "What is the role of Small nuclear RNA (snRNA)?",
+          "options": [
+            "It translates mRNA into a polypeptide chain.",
+            "It is involved in splicing mRNA before export from the nucleus to the cytoplasm.",
+            "It modifies ribosomal RNAs within the nucleolus.",
+            "It binds to mRNA and prepares it for degradation."
+          ],
+          "answer": 1,
+          "explanation": "Small nuclear RNA (snRNA) complexes with proteins (forming spliceosomes) to splice introns out of pre-mRNA inside the nucleus."
+        },
+        {
+          "id": "l30_q12",
+          "num": 12,
+          "q": "Which small RNA attaches to mRNAs in the cytoplasm to prevent unnecessary translation?",
+          "options": [
+            "Small nucleolar RNA (snoRNA)",
+            "MicroRNA (miRNA)",
+            "Small interfering RNA (siRNA)",
+            "Transfer RNA (tRNA)"
+          ],
+          "answer": 1,
+          "explanation": "MicroRNAs (miRNAs) bind complementary target mRNAs in the cytoplasm to block or silence unnecessary protein translation."
+        },
+        {
+          "id": "l30_q13",
+          "num": 13,
+          "q": "What is the function of Small interfering RNA (siRNA)?",
+          "options": [
+            "It is double-stranded; it binds mRNA and prepares it for degradation or blocks translation.",
+            "It modifies rRNA in the nucleolus.",
+            "It carries the genetic code to the ribosome.",
+            "It links amino acids together via peptide bonds."
+          ],
+          "answer": 0,
+          "explanation": "Double-stranded small interfering RNAs (siRNAs) guide complexes to complementary mRNAs to trigger cleavage/degradation or block translation."
+        },
+        {
+          "id": "l30_q14",
+          "num": 14,
+          "q": "Which of the following statements accurately describes a key difference between DNA and RNA?",
+          "options": [
+            "DNA is found only in mitochondria, while RNA is found only in the nucleus.",
+            "DNA stores genetic information, while RNA assists in the processing of genetic information and is involved in gene regulation.",
+            "DNA is composed of nucleotides, but RNA is composed of amino acids.",
+            "DNA bases are A, U, C, G, while RNA bases are A, T, C, G."
+          ],
+          "answer": 1,
+          "explanation": "DNA serves as the archival master blueprint, whereas RNA executes genetic processing, protein synthesis, and gene expression regulation."
+        },
+        {
+          "id": "l30_q15",
+          "num": 15,
+          "q": "What components make up the backbone of an RNA molecule?",
+          "options": [
+            "Alternating sugars and bases",
+            "Alternating phosphates and bases",
+            "A sugar-phosphate backbone",
+            "Complementary base pairs"
+          ],
+          "answer": 2,
+          "explanation": "Like DNA, RNA strands are linked covalently through an alternating sugar (ribose) and phosphate backbone."
+        }
+      ]
+    },
+    {
+      "id": "l31",
+      "code": "L31",
+      "week": "W11",
+      "department": "Genetics Medicine",
+      "title": "Gene Expression: From DNA to Protein",
+      "subtitle": "Central dogma, codons, transcription, splicing, translation & gene regulation",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l31_q1",
+          "num": 1,
+          "q": "According to the Central Dogma of molecular biology, what is the correct unidirectional flow of genetic information in a cell?",
+          "options": [
+            "RNA → DNA → Protein",
+            "DNA → Protein → RNA",
+            "DNA → RNA → Protein",
+            "Protein → RNA → DNA"
+          ],
+          "answer": 2,
+          "explanation": "The Central Dogma states that DNA provides the blueprint, which is transcribed into RNA, and that RNA is then translated into a functional protein. (Retroviruses are a rare exception)."
+        },
+        {
+          "id": "l31_q2",
+          "num": 2,
+          "q": "Proteins are polymers made of amino acid subunits. Which level of protein structure is defined strictly by the sequence of these amino acids?",
+          "options": [
+            "Primary Structure",
+            "Secondary Structure",
+            "Tertiary Structure",
+            "Quaternary Structure"
+          ],
+          "answer": 0,
+          "explanation": "The primary structure is the linear sequence of amino acids held together by peptide bonds. This sequence ultimately dictates how the protein will fold into its secondary and tertiary structures."
+        },
+        {
+          "id": "l31_q3",
+          "num": 3,
+          "q": "The genetic code is read in 3-base sequences on an mRNA molecule. What are these sequences called?",
+          "options": [
+            "Anticodons",
+            "Codons",
+            "Introns",
+            "Exons"
+          ],
+          "answer": 1,
+          "explanation": "A codon is a triplet of nucleotides on the mRNA that codes for one specific amino acid during protein synthesis."
+        },
+        {
+          "id": "l31_q4",
+          "num": 4,
+          "q": "Which of the following codons serves as the \"Start\" codon, signaling the beginning of protein synthesis and coding for the amino acid methionine?",
+          "options": [
+            "UAA",
+            "UAG",
+            "UGA",
+            "AUG"
+          ],
+          "answer": 3,
+          "explanation": "AUG is the universal start codon. UAA, UAG, and UGA are the three stop codons that signal the end of translation."
+        },
+        {
+          "id": "l31_q5",
+          "num": 5,
+          "q": "The genetic code is described as \"redundant\" because 64 possible codons code for only 20 amino acids. What is the biological advantage of this redundancy?",
+          "options": [
+            "It allows proteins to be synthesized much faster",
+            "It helps protect the organism against harmful effects of DNA mutations",
+            "It allows DNA to be replicated without enzymes",
+            "It prevents alternative splicing"
+          ],
+          "answer": 1,
+          "explanation": "Because most amino acids are represented by multiple codons (e.g., Leucine has 6), a minor mutation in the third base of a codon often still codes for the exact same amino acid, causing no harm to the final protein."
+        },
+        {
+          "id": "l31_q6",
+          "num": 6,
+          "q": "What is the definition of transcription, and where does it occur in a eukaryotic cell?",
+          "options": [
+            "Synthesizing protein from RNA; occurs in the cytoplasm",
+            "Making a faithful copy of DNA into mRNA; occurs in the nucleus",
+            "Replicating DNA to divide the cell; occurs in the nucleus",
+            "Modifying proteins for transport; occurs in the Golgi apparatus"
+          ],
+          "answer": 1,
+          "explanation": "Transcription is the process of copying the genetic information from a DNA template into a complementary messenger RNA (mRNA) strand inside the nucleus."
+        },
+        {
+          "id": "l31_q7",
+          "num": 7,
+          "q": "During the initiation phase of transcription, which enzyme is responsible for opening up the DNA helix?",
+          "options": [
+            "DNA Polymerase",
+            "Helicase",
+            "RNA Polymerase",
+            "DNA Ligase"
+          ],
+          "answer": 2,
+          "explanation": "RNA Polymerase binds to the promoter region, opens the double helix, and begins joining RNA nucleotides complementary to the DNA template strand."
+        },
+        {
+          "id": "l31_q8",
+          "num": 8,
+          "q": "Before the pre-mRNA leaves the nucleus, it undergoes processing. What modifications are added to the ends of the mRNA to ensure stability and protection?",
+          "options": [
+            "A 3' cap and a 5' poly-A tail",
+            "A 5' cap (altered guanine) and a 3' poly-A tail (multiple adenosines)",
+            "An intron tail and an exon cap",
+            "A spliceosome cap and a promoter tail"
+          ],
+          "answer": 1,
+          "explanation": "The 5' cap helps the ribosome bind to the mRNA later, while the 3' poly-A tail protects the mRNA from rapid degradation during transport into the cytoplasm."
+        },
+        {
+          "id": "l31_q9",
+          "num": 9,
+          "q": "During pre-mRNA splicing, which regions are removed, and which coding regions are joined together by the spliceosome?",
+          "options": [
+            "Exons are removed; introns are joined",
+            "Codons are removed; anticodons are joined",
+            "Introns (non-coding) are removed; exons (coding) are joined",
+            "Promoters are removed; terminators are joined"
+          ],
+          "answer": 2,
+          "explanation": "Introns are intervening, non-coding sequences that must be spliced out. The remaining expressed sequences (exons) are fused together to form the mature mRNA."
+        },
+        {
+          "id": "l31_q10",
+          "num": 10,
+          "q": "How can human cells produce approximately 100,000 different proteins from only about 20,000 genes?",
+          "options": [
+            "By reversing the transcription process",
+            "Through alternative splicing of the pre-mRNA",
+            "By translating introns instead of exons",
+            "By combining multiple entire genes into one mRNA"
+          ],
+          "answer": 1,
+          "explanation": "Alternative splicing allows a single pre-mRNA transcript to be spliced in various combinations (skipping certain exons), resulting in different mature mRNAs and, consequently, different protein products."
+        },
+        {
+          "id": "l31_q11",
+          "num": 11,
+          "q": "Where does translation occur, and what is its primary purpose?",
+          "options": [
+            "In the nucleus; to copy DNA",
+            "In the cytoplasm at the ribosome; to synthesize a polypeptide from mRNA",
+            "In the mitochondria; to generate ATP",
+            "In the smooth ER; to synthesize lipids"
+          ],
+          "answer": 1,
+          "explanation": "Translation translates the nucleotide \"language\" of mRNA into the amino acid \"language\" of proteins, facilitated by ribosomes in the cytoplasm."
+        },
+        {
+          "id": "l31_q12",
+          "num": 12,
+          "q": "A ribosome has three specific binding sites for tRNA molecules. What are they?",
+          "options": [
+            "A (Arrival), P (Polypeptide), E (Exit)",
+            "S (Start), M (Middle), F (Finish)",
+            "X, Y, Z",
+            "I (Initiation), E (Elongation), T (Termination)"
+          ],
+          "answer": 0,
+          "explanation": "The A-site accepts incoming tRNA carrying new amino acids, the P-site holds the growing polypeptide chain, and the E-site is where empty tRNA exits the ribosome."
+        },
+        {
+          "id": "l31_q13",
+          "num": 13,
+          "q": "What is the specific role of transfer RNA (tRNA) in translation?",
+          "options": [
+            "It acts as the template containing the codons",
+            "It makes up the structural subunits of the ribosome",
+            "It carries specific amino acids and uses its anticodon to pair with the mRNA codon",
+            "It unwinds the DNA in the nucleus"
+          ],
+          "answer": 2,
+          "explanation": "tRNA is the molecular bridge; one end binds a specific amino acid, and the other end features an anticodon that perfectly pairs with the complementary codon on the mRNA."
+        },
+        {
+          "id": "l31_q14",
+          "num": 14,
+          "q": "During the Termination stage of translation, what happens when the ribosome encounters a stop codon (e.g., UAA)?",
+          "options": [
+            "A special tRNA carrying a \"stop\" amino acid binds to the A site",
+            "The ribosome skips the codon and continues translating",
+            "A release factor binds to the site, hydrolyzing the bond and releasing the polypeptide",
+            "The mRNA reverses direction"
+          ],
+          "answer": 2,
+          "explanation": "There are no tRNAs for stop codons. Instead, a protein called a release factor enters the A-site, cutting the finished protein free and causing the ribosome to break apart."
+        },
+        {
+          "id": "l31_q15",
+          "num": 15,
+          "q": "Gene expression is highly regulated to ensure cells only express the genes they need. The uncoiling of chromosomes and histones to make DNA accessible is an example of which level of control?",
+          "options": [
+            "Pre-transcriptional control",
+            "Transcriptional control",
+            "Translational control",
+            "Post-translational control"
+          ],
+          "answer": 0,
+          "explanation": "Before transcription can even begin, the densely packed chromatin must be physically unwound (pre-transcriptional) to expose the genes to RNA polymerase."
+        },
+        {
+          "id": "l31_q16",
+          "num": 16,
+          "q": "What is the role of transcription factors in Transcriptional Control?",
+          "options": [
+            "They slice out introns from mRNA",
+            "They are DNA-binding proteins that regulate which genes are transcribed and fine-tune the rate",
+            "They transport mRNA out of the nucleus",
+            "They fold the finished protein into its 3D shape"
+          ],
+          "answer": 1,
+          "explanation": "Transcription factors determine a cell's specialization by acting as the molecular switches that turn specific genes on or off at the DNA level."
+        },
+        {
+          "id": "l31_q17",
+          "num": 17,
+          "q": "Small RNA molecules like microRNAs (miRNAs) and small interfering RNAs (siRNAs) regulate gene expression by inhibiting translation or marking mRNA for destruction. What level of control is this?",
+          "options": [
+            "Transcriptional control",
+            "Post-transcriptional control",
+            "Translational control",
+            "Post-translational control"
+          ],
+          "answer": 2,
+          "explanation": "Because this regulation occurs in the cytoplasm and targets the mRNA's ability to be read by the ribosome, it is a form of translational control."
+        },
+        {
+          "id": "l31_q18",
+          "num": 18,
+          "q": "What is Post-translational control?",
+          "options": [
+            "Adding a 5' cap to mRNA",
+            "Changes made to the polypeptide after synthesis to make it biologically functional, or regulating its final activity",
+            "Unwinding DNA histones",
+            "Binding of RNA polymerase"
+          ],
+          "answer": 1,
+          "explanation": "Even after a protein is synthesized, it may need to be folded, cleaved, or tagged (post-translational) before it becomes active, and its activity can be managed via feedback control."
+        }
+      ]
+    },
+    {
+      "id": "l32",
+      "code": "L32",
+      "week": "W11",
+      "department": "Genetics Medicine",
+      "title": "Introduction to Biotechnology",
+      "subtitle": "DNA sequencing, PCR, STRs, cloning, CRISPR-Cas9 & transgenic organisms",
+      "tag": "Flipped Class",
+      "questions": [
+        {
+          "id": "l32_q1",
+          "num": 1,
+          "q": "How is Biotechnology broadly defined?",
+          "options": [
+            "The study of microscopic lifeforms in harsh environments",
+            "The use of natural biological systems to create a product or achieve some other end desired by humans",
+            "The classification of diseases",
+            "The study of cell cycle checkpoints"
+          ],
+          "answer": 1,
+          "explanation": "Biotechnology takes biological processes, organisms, or systems and engineers them to manufacture products or solve human problems (e.g., medicine, agriculture)."
+        },
+        {
+          "id": "l32_q2",
+          "num": 2,
+          "q": "What is the primary purpose of DNA Sequencing?",
+          "options": [
+            "To mass-produce human insulin in bacteria",
+            "To cut DNA at very specific recognition sites",
+            "To determine the precise order of nucleotides (A, T, C, G) in a DNA molecule",
+            "To create a clone of an adult animal"
+          ],
+          "answer": 2,
+          "explanation": "DNA sequencing literally \"reads\" the genetic blueprint, allowing scientists to identify disease-causing alleles or study evolutionary ancestry."
+        },
+        {
+          "id": "l32_q3",
+          "num": 3,
+          "q": "In the process of DNA sequencing, what special type of nucleotide is used during the sequencing reaction that halts DNA synthesis?",
+          "options": [
+            "Standard RNA nucleotides",
+            "Fluorescently-labelled, chain-terminating ddNTPs (dye-terminators)",
+            "Unlabeled dNTPs",
+            "Uracil nucleotides"
+          ],
+          "answer": 1,
+          "explanation": "Dye-terminator nucleotides lack a chemical group needed to add the next base. When incorporated, they stop the chain and provide a specific fluorescent color flag for that specific ending letter (A, T, C, or G)."
+        },
+        {
+          "id": "l32_q4",
+          "num": 4,
+          "q": "During DNA sequencing, how does the automated machine separate the generated DNA fragments to read the sequence?",
+          "options": [
+            "By sorting them based on electrical charge alone",
+            "By size separation using capillary gel electrophoresis",
+            "By weighing the fragments on a micro-scale",
+            "By using magnetic beads"
+          ],
+          "answer": 1,
+          "explanation": "Capillary gel electrophoresis pulls the fragments through a gel; the smallest fragments move the fastest, allowing a laser to read the fluorescent colors in exact order from shortest to longest."
+        },
+        {
+          "id": "l32_q5",
+          "num": 5,
+          "q": "What is the primary function of the Polymerase Chain Reaction (PCR)?",
+          "options": [
+            "To sequence an entire human genome in one pass",
+            "To act as a \"molecular photocopy machine,\" amplifying a specific DNA sequence into millions of copies",
+            "To translate mRNA into proteins inside a test tube",
+            "To splice introns out of pre-mRNA"
+          ],
+          "answer": 1,
+          "explanation": "PCR takes a minuscule, undetectable trace of DNA (like from a crime scene) and exponentially amplifies it so there is enough physical material to analyze or test."
+        },
+        {
+          "id": "l32_q6",
+          "num": 6,
+          "q": "Which of the following is NOT a necessary component for a PCR reaction?",
+          "options": [
+            "Target DNA template",
+            "Taq DNA Polymerase",
+            "Primers and Nucleotides",
+            "Reverse Transcriptase"
+          ],
+          "answer": 3,
+          "explanation": "Reverse Transcriptase is used to turn RNA into cDNA. Standard PCR only requires a DNA template, heat-stable Taq polymerase, targeted primers, and free nucleotides."
+        },
+        {
+          "id": "l32_q7",
+          "num": 7,
+          "q": "The PCR cycle consists of three steps: Denaturation, Annealing, and Extension. What happens during Denaturation (92-95°C)?",
+          "options": [
+            "Primers bind to the DNA",
+            "High heat breaks the hydrogen bonds, creating two single-stranded DNA templates",
+            "Taq polymerase builds the new DNA strand",
+            "The DNA forms a double helix"
+          ],
+          "answer": 1,
+          "explanation": "In the absence of helicase enzymes, PCR uses intense heat to melt the double-stranded DNA apart so it can be copied."
+        },
+        {
+          "id": "l32_q8",
+          "num": 8,
+          "q": "During the Annealing phase of PCR (50-60°C), what critical action occurs?",
+          "options": [
+            "Taq polymerase degrades the DNA",
+            "The temperature is lowered, allowing primers to bind (hybridize) to their complementary sequences",
+            "The hydrogen bonds permanently seal",
+            "The DNA strands are cut into fragments"
+          ],
+          "answer": 1,
+          "explanation": "The temperature must drop just enough so that the synthetic primers can find and attach to the specific start and end points of the target DNA sequence."
+        },
+        {
+          "id": "l32_q9",
+          "num": 9,
+          "q": "DNA Fingerprinting (profiling) is heavily used in forensics and paternity testing. What specific DNA elements are typically analyzed to create a unique profile?",
+          "options": [
+            "Exons coding for vital proteins",
+            "Short Tandem Repeats (STRs), which are short, noncoding, repeated DNA sequences",
+            "The SRY gene",
+            "Ribosomal RNA sequences"
+          ],
+          "answer": 1,
+          "explanation": "STRs (like CATGCATGCATG) vary wildly in their repeat numbers from person to person. By checking multiple STR loci, scientists can create a statistically unique \"fingerprint.\""
+        },
+        {
+          "id": "l32_q10",
+          "num": 10,
+          "q": "Gene cloning relies on creating Recombinant DNA (rDNA). What is Recombinant DNA?",
+          "options": [
+            "DNA that has been completely synthesized from scratch in a lab",
+            "A DNA molecule that contains genetic material from more than one source (e.g., human and bacterial)",
+            "DNA that lacks any mutations",
+            "DNA made entirely of RNA"
+          ],
+          "answer": 1,
+          "explanation": "Recombinant DNA is a hybrid molecule, typically created by splicing a gene of interest (like human insulin) into a bacterial vector."
+        },
+        {
+          "id": "l32_q11",
+          "num": 11,
+          "q": "In gene cloning, what are Plasmids used for?",
+          "options": [
+            "They act as molecular scissors to cut DNA",
+            "They act as vectors to transfer foreign genes into a bacterial host",
+            "They glue DNA fragments together",
+            "They convert RNA back into DNA"
+          ],
+          "answer": 1,
+          "explanation": "Plasmids are small, circular DNA rings naturally found in bacteria. Scientists use them as delivery vehicles (vectors) to sneak foreign genes into host cells."
+        },
+        {
+          "id": "l32_q12",
+          "num": 12,
+          "q": "Which enzyme acts as \"molecular scissors,\" cutting DNA at specific sequences to create \"sticky ends\" for gene insertion?",
+          "options": [
+            "DNA Ligase",
+            "RNA Polymerase",
+            "Restriction Enzymes (e.g., EcoRI)",
+            "Reverse Transcriptase"
+          ],
+          "answer": 2,
+          "explanation": "Restriction enzymes target specific palindromic sequences and cut them in a staggered way, leaving overhanging \"sticky ends\" that easily bond with matching DNA fragments."
+        },
+        {
+          "id": "l32_q13",
+          "num": 13,
+          "q": "Once the DNA has been cut by restriction enzymes, which enzyme acts as the \"glue\" to seal the foreign DNA into the plasmid gaps?",
+          "options": [
+            "Taq Polymerase",
+            "DNA Ligase",
+            "Helicase",
+            "Cas9"
+          ],
+          "answer": 1,
+          "explanation": "DNA Ligase finalizes the recombinant DNA molecule by permanently sealing the sugar-phosphate backbone between the foreign gene and the plasmid."
+        },
+        {
+          "id": "l32_q14",
+          "num": 14,
+          "q": "If a scientist wants to clone a human gene into bacteria, they must use an enzyme to convert human mRNA into complementary DNA (cDNA) without introns. What is this enzyme?",
+          "options": [
+            "DNA Polymerase III",
+            "Reverse Transcriptase",
+            "Spliceosome",
+            "Cas9"
+          ],
+          "answer": 1,
+          "explanation": "Bacteria cannot splice out human introns. By using Reverse Transcriptase, scientists turn mature (already spliced) mRNA back into a clean DNA gene (cDNA) that the bacteria can easily read."
+        },
+        {
+          "id": "l32_q15",
+          "num": 15,
+          "q": "What is the difference between Reproductive cloning and Therapeutic cloning?",
+          "options": [
+            "Reproductive cloning produces identical specialized tissues; Therapeutic cloning produces a full animal",
+            "Reproductive cloning produces a genetically identical individual; Therapeutic cloning produces embryonic stem cells to generate specialized tissue cells",
+            "Reproductive cloning requires sperm; Therapeutic cloning does not",
+            "They are two names for the exact same process"
+          ],
+          "answer": 1,
+          "explanation": "Reproductive cloning implants the enucleated egg into a surrogate to birth a clone (like Dolly the sheep). Therapeutic cloning harvests the resulting stem cells in a petri dish to grow replacement tissues (like nerve or muscle cells)."
+        },
+        {
+          "id": "l32_q16",
+          "num": 16,
+          "q": "How does the CRISPR-Cas9 genome editing system locate the specific target gene it needs to cut?",
+          "options": [
+            "It cuts DNA randomly until it finds the right gene",
+            "A guide RNA (gRNA) acts like a GPS, binding to a complementary sequence on the target gene",
+            "It relies on the cell's natural ribosomes to find the gene",
+            "It seeks out uracil bases in the DNA"
+          ],
+          "answer": 1,
+          "explanation": "The gRNA is custom-designed to match the target DNA perfectly. It escorts the Cas9 \"molecular scissors\" directly to the exact spot in the genome that needs editing."
+        },
+        {
+          "id": "l32_q17",
+          "num": 17,
+          "q": "How is CRISPR technology currently being proposed to fight Sickle Cell Disease in humans?",
+          "options": [
+            "By injecting the Cas9 enzyme directly into the bloodstream",
+            "By removing blood cells from bone marrow, editing the genes ex vivo to make normal hemoglobin, and reinserting the cells",
+            "By creating a transgenic animal to produce hemoglobin in its milk",
+            "By using a vaccine that contains edited DNA"
+          ],
+          "answer": 1,
+          "explanation": "This ex vivo (outside the body) therapy takes the patient's own defective bone marrow cells, fixes the genetic typo using CRISPR, and transplants the now-healthy cells back into the patient."
+        },
+        {
+          "id": "l32_q18",
+          "num": 18,
+          "q": "What is a transgenic organism?",
+          "options": [
+            "An organism that has mutated naturally in the wild",
+            "An organism that has had a foreign gene inserted into its genome",
+            "A clone created through reproductive cloning",
+            "A cell that has undergone apoptosis"
+          ],
+          "answer": 1,
+          "explanation": "Also known as GMOs, transgenic organisms (like bacteria producing human insulin or plants resisting herbicides) have been engineered to contain and express DNA from a completely different species."
+        },
+        {
+          "id": "l32_q19",
+          "num": 19,
+          "q": "\"Gene pharming\" is a biotechnology application that involves:",
+          "options": [
+            "Growing crops that are resistant to insects",
+            "Using transgenic animals to produce pharmaceuticals, often secreted in their milk",
+            "Culturing bacteria to clean up environmental oil spills",
+            "Creating mouse models to study human diseases"
+          ],
+          "answer": 1,
+          "explanation": "Scientists can insert a human gene for a medicinal protein into a farm animal's DNA alongside the promoter for milk production, causing the animal to produce large quantities of the drug in its milk."
+        }
+      ]
+    },
+    {
+      "id": "l33",
+      "code": "L33",
+      "week": "W11",
+      "department": "Microbiology & Immunology",
+      "title": "Bacterial Structure",
+      "subtitle": "Morphology, Gram-positive vs. Gram-negative walls, LPS, capsules & endospores",
+      "tag": "SDL",
+      "questions": [
+        {
+          "id": "l33_q1",
+          "num": 1,
+          "q": "Which of the following best describes the \"cocci\" bacterial shape?",
+          "options": [
+            "Rod-shaped",
+            "Spherical",
+            "Curved rods",
+            "Spiral forms"
+          ],
+          "answer": 1,
+          "explanation": "Cocci are spherical or roughly spherical bacteria."
+        },
+        {
+          "id": "l33_q2",
+          "num": 2,
+          "q": "If a bacterium is rod-shaped, what morphology is it exhibiting?",
+          "options": [
+            "Coccus",
+            "Bacillus",
+            "Vibrio",
+            "Spirochete"
+          ],
+          "answer": 1,
+          "explanation": "Bacillus refers to a bacterium with a rod-shaped morphology."
+        },
+        {
+          "id": "l33_q3",
+          "num": 3,
+          "q": "A grouping of four spherical cells arranged in a square is known as a:",
+          "options": [
+            "Diplococcus",
+            "Streptococcus",
+            "Tetrad",
+            "Staphylococcus"
+          ],
+          "answer": 2,
+          "explanation": "A tetrad is an arrangement of four cocci in a square shape."
+        },
+        {
+          "id": "l33_q4",
+          "num": 4,
+          "q": "What arrangement is characteristic of a \"Staphylococcus\"?",
+          "options": [
+            "Chain of cocci",
+            "Pair of two cocci",
+            "Cluster of cocci",
+            "Single rod"
+          ],
+          "answer": 2,
+          "explanation": "Staphylococcus bacteria characteristically divide in multiple planes to form irregular, grape-like clusters."
+        },
+        {
+          "id": "l33_q5",
+          "num": 5,
+          "q": "Which structure is responsible for maintaining the shape of a bacterial cell?",
+          "options": [
+            "Cytoplasm",
+            "Cell wall",
+            "Ribosome",
+            "Nucleoid"
+          ],
+          "answer": 1,
+          "explanation": "The cell wall provides rigidity and structure, defining the bacterium's shape."
+        },
+        {
+          "id": "l33_q6",
+          "num": 6,
+          "q": "Which of the following is considered an \"essential component\" present in all bacterial cells?",
+          "options": [
+            "Capsule",
+            "Flagellum",
+            "Ribosome",
+            "Spore"
+          ],
+          "answer": 2,
+          "explanation": "Ribosomes are essential for protein synthesis and are found in all bacterial cells."
+        },
+        {
+          "id": "l33_q7",
+          "num": 7,
+          "q": "Which of the following is a \"non-essential component\" that some bacteria may possess?",
+          "options": [
+            "Cell wall",
+            "Cytoplasmic membrane",
+            "Nucleoid",
+            "Plasmid"
+          ],
+          "answer": 3,
+          "explanation": "Plasmids carry extra-chromosomal DNA (like antibiotic resistance genes) but are not strictly essential for basic survival."
+        },
+        {
+          "id": "l33_q8",
+          "num": 8,
+          "q": "The bacterial cell wall provides structural integrity and rigidity. What is the primary polymer that makes up the bacterial cell wall?",
+          "options": [
+            "Cellulose",
+            "Chitin",
+            "Peptidoglycan",
+            "Phospholipid"
+          ],
+          "answer": 2,
+          "explanation": "Peptidoglycan is the defining polymer that constitutes the rigid bacterial cell wall."
+        },
+        {
+          "id": "l33_q9",
+          "num": 9,
+          "q": "Peptidoglycan is made up of a polysaccharide backbone consisting of alternating residues. What are these residues?",
+          "options": [
+            "Glucose and Fructose",
+            "N-acetylmuramic acid (NAM) and N-acetylglucosamine (NAG)",
+            "Ribose and Deoxyribose",
+            "Actin and Myosin"
+          ],
+          "answer": 1,
+          "explanation": "NAM and NAG are the two alternating amino sugars that form the rigid backbone of peptidoglycan."
+        },
+        {
+          "id": "l33_q10",
+          "num": 10,
+          "q": "Which characteristic is true of a Gram-Positive cell wall?",
+          "options": [
+            "It has a thin peptidoglycan layer.",
+            "It contains an outer membrane with Lipopolysaccharide (LPS).",
+            "It contains a thick peptidoglycan layer and teichoic acids.",
+            "It appears pink/red after Gram staining."
+          ],
+          "answer": 2,
+          "explanation": "Gram-positive bacteria have a thick, multi-layered peptidoglycan wall embedded with teichoic acids."
+        },
+        {
+          "id": "l33_q11",
+          "num": 11,
+          "q": "What is the function of Teichoic acids in a Gram-Positive cell wall?",
+          "options": [
+            "They form the flagellum for motility.",
+            "They induce inflammation and septic shock and mediate attachment.",
+            "They store energy for the cell.",
+            "They produce antibiotic resistance."
+          ],
+          "answer": 1,
+          "explanation": "Teichoic acids serve as surface antigens, mediate cell attachment, and can trigger inflammatory responses."
+        },
+        {
+          "id": "l33_q12",
+          "num": 12,
+          "q": "Which characteristic defines a Gram-Negative cell wall?",
+          "options": [
+            "It lacks a periplasmic space.",
+            "It stains purple after Gram staining.",
+            "It has a thick peptidoglycan layer with lipoteichoic acids.",
+            "It has a thin peptidoglycan layer and an outer membrane containing Lipopolysaccharide (LPS)."
+          ],
+          "answer": 3,
+          "explanation": "Gram-negative walls are structurally complex, featuring a thin peptidoglycan layer surrounded by a toxic LPS-containing outer membrane."
+        },
+        {
+          "id": "l33_q13",
+          "num": 13,
+          "q": "What is the space called that lies between the outer membrane layer and the cytoplasmic membrane in Gram-Negative bacteria?",
+          "options": [
+            "Nucleoid",
+            "Inclusion body",
+            "Periplasmic space",
+            "Mesosome"
+          ],
+          "answer": 2,
+          "explanation": "The periplasmic space is a gel-filled matrix containing enzymes, located between the inner and outer membranes."
+        },
+        {
+          "id": "l33_q14",
+          "num": 14,
+          "q": "The Lipopolysaccharide (LPS) found in Gram-Negative bacteria is also known as:",
+          "options": [
+            "Exotoxin",
+            "Endotoxin",
+            "Peptidoglycan",
+            "Teichoic acid"
+          ],
+          "answer": 1,
+          "explanation": "LPS is famously known as endotoxin because it is an integral structural part of the cell wall that releases toxins upon cell death."
+        },
+        {
+          "id": "l33_q15",
+          "num": 15,
+          "q": "Which component of the Lipopolysaccharide (LPS) is primarily responsible for its endotoxin activity (triggering strong immune responses like fever and shock)?",
+          "options": [
+            "Core polysaccharide",
+            "O antigen",
+            "Lipid A",
+            "Porin protein"
+          ],
+          "answer": 2,
+          "explanation": "Lipid A is the toxic, inner-most lipid component of the LPS molecule that triggers extreme immune responses."
+        },
+        {
+          "id": "l33_q16",
+          "num": 16,
+          "q": "Why do Gram-Negative bacteria typically appear pink/red after Gram staining?",
+          "options": [
+            "They have a thick peptidoglycan layer that traps the crystal violet dye.",
+            "They lack a cell wall entirely.",
+            "They have a thin peptidoglycan layer and an outer membrane, causing the crystal violet to wash out and take up the counterstain.",
+            "Their ribosomes specifically bind to the pink dye."
+          ],
+          "answer": 2,
+          "explanation": "The alcohol wash easily breaches the thin peptidoglycan layer, allowing the primary purple dye to escape so the cells absorb the pink safranin counterstain."
+        },
+        {
+          "id": "l33_q17",
+          "num": 17,
+          "q": "Which of the following is an example of a Gram-Positive bacterium?",
+          "options": [
+            "Escherichia coli",
+            "Salmonella enterica",
+            "Staphylococcus aureus",
+            "Neisseria gonorrhoeae"
+          ],
+          "answer": 2,
+          "explanation": "Staphylococcus aureus has a thick peptidoglycan wall, staining deep purple as a Gram-positive coccus."
+        },
+        {
+          "id": "l33_q18",
+          "num": 18,
+          "q": "What makes Mycoplasma pneumoniae unique compared to most other bacteria?",
+          "options": [
+            "It has a completely impenetrable outer membrane.",
+            "It completely lacks a cell wall and peptidoglycan, making it highly pleomorphic.",
+            "It is the only bacterium that undergoes meiosis.",
+            "It forms extremely large spores."
+          ],
+          "answer": 1,
+          "explanation": "Mycoplasma species are unique because they naturally lack a rigid cell wall, leading to variable (pleomorphic) shapes."
+        },
+        {
+          "id": "l33_q19",
+          "num": 19,
+          "q": "Because Mycoplasma species lack a cell wall, how do they maintain membrane stability?",
+          "options": [
+            "By synthesizing a double layer of peptidoglycan.",
+            "By using an extremely thick capsule.",
+            "Their plasma membrane contains sterols (cholesterol).",
+            "By forming a rigid crystalline structure in the cytoplasm."
+          ],
+          "answer": 2,
+          "explanation": "To compensate for the missing cell wall, Mycoplasma incorporates rigid sterols into their plasma membrane to prevent lysis."
+        },
+        {
+          "id": "l33_q20",
+          "num": 20,
+          "q": "Mycobacteria (e.g., Mycobacterium tuberculosis) cannot be effectively Gram-stained. Why?",
+          "options": [
+            "They have no genetic material.",
+            "They lack a plasma membrane.",
+            "They have a high concentration of lipids called mycolic acids in their cell wall, making them \"acid-fast.\"",
+            "They are exclusively intracellular viruses."
+          ],
+          "answer": 2,
+          "explanation": "The waxy mycolic acids repel traditional Gram stains, requiring a specialized acid-fast staining technique for visualization."
+        },
+        {
+          "id": "l33_q21",
+          "num": 21,
+          "q": "What is the bacterial structure that lies external to the cell wall, usually consists of polysaccharides, and protects the bacteria against phagocytosis?",
+          "options": [
+            "Flagellum",
+            "Nucleoid",
+            "Ribosome",
+            "Capsule"
+          ],
+          "answer": 3,
+          "explanation": "The capsule is a thick, highly organized protective layer that helps bacteria evade host immune system phagocytes."
+        },
+        {
+          "id": "l33_q22",
+          "num": 22,
+          "q": "What is a key function of the bacterial Glycocalyx (slime layer)?",
+          "options": [
+            "It acts as the primary site of ATP production.",
+            "It helps a cell adhere to surfaces and provides protection against drying out and phagocytosis.",
+            "It propels the bacterium through liquid environments.",
+            "It transfers DNA between bacteria."
+          ],
+          "answer": 1,
+          "explanation": "The glycocalyx is a sticky external coat that facilitates biofilm formation, adhesion, and protects against desiccation."
+        },
+        {
+          "id": "l33_q23",
+          "num": 23,
+          "q": "Which bacterial appendages are short, thin protein fibers that primarily help bacteria adhere to host cells and surfaces?",
+          "options": [
+            "Flagella",
+            "Fimbriae",
+            "Endospores",
+            "Ribosomes"
+          ],
+          "answer": 1,
+          "explanation": "Fimbriae are bristle-like appendages exclusively used for strong attachment to surfaces or host tissues."
+        },
+        {
+          "id": "l33_q24",
+          "num": 24,
+          "q": "Which structure is a longer protein fiber involved in conjugation, allowing the transfer of genetic material (plasmid DNA) from one bacterium to another?",
+          "options": [
+            "Flagellum",
+            "Sex pilus",
+            "Fimbriae",
+            "Capsule"
+          ],
+          "answer": 1,
+          "explanation": "The sex pilus acts as a conjugation tube, pulling bacteria together to exchange genetic material like antibiotic resistance plasmids."
+        },
+        {
+          "id": "l33_q25",
+          "num": 25,
+          "q": "What is the primary function of the bacterial flagellum?",
+          "options": [
+            "DNA transfer",
+            "Phagocytosis",
+            "Motility (allowing movement toward favorable substances and away from harmful ones)",
+            "Protein synthesis"
+          ],
+          "answer": 2,
+          "explanation": "Flagella are whip-like rotary motors that propel bacteria through liquid environments (chemotaxis)."
+        },
+        {
+          "id": "l33_q26",
+          "num": 26,
+          "q": "Which structural component anchors the flagellum to the cell envelope?",
+          "options": [
+            "Filament",
+            "Hook",
+            "Basal body",
+            "Tip"
+          ],
+          "answer": 2,
+          "explanation": "The basal body consists of a rod and a series of rings that embed deep into the cell wall and membrane to anchor the motor."
+        },
+        {
+          "id": "l33_q27",
+          "num": 27,
+          "q": "A bacterium with flagella distributed over its entire surface is described as having which flagellar arrangement?",
+          "options": [
+            "Monotrichous",
+            "Lophotrichous",
+            "Amphitrichous",
+            "Peritrichous"
+          ],
+          "answer": 3,
+          "explanation": "Peritrichous means having flagella projecting from all over the entire surface of the cell."
+        },
+        {
+          "id": "l33_q28",
+          "num": 28,
+          "q": "What are bacterial endospores?",
+          "options": [
+            "Specialized reproductive cells used to multiply rapidly.",
+            "Organelles used for photosynthesis.",
+            "Highly resistant dormant structures formed for survival during unfavorable environmental conditions.",
+            "Exotoxins released to kill rival bacteria."
+          ],
+          "answer": 2,
+          "explanation": "Endospores are virtually indestructible, dormant states designed purely to survive heat, radiation, and chemicals, not to reproduce."
+        },
+        {
+          "id": "l33_q29",
+          "num": 29,
+          "q": "Is endospore formation considered a mechanism of reproduction?",
+          "options": [
+            "Yes, one bacterium forms many spores to multiply.",
+            "No, it is strictly a survival mechanism, not reproduction.",
+            "Yes, but only in Gram-Negative bacteria.",
+            "Yes, it is the primary way bacteria share plasmids."
+          ],
+          "answer": 1,
+          "explanation": "One vegetative cell produces exactly one endospore. Since there is no increase in cell numbers, it is a survival mechanism, not reproduction."
+        }
+      ]
+    },
+    {
+      "id": "l35",
+      "code": "L35",
+      "week": "W13",
+      "department": "Microbiology & Immunology",
+      "title": "Bacterial Genetics",
+      "subtitle": "Bacterial chromosome, plasmids, transposons, phages & prokaryotic replication",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l35_q1",
+          "num": 1,
+          "q": "Which of the following is a characteristic of prokaryotic cells (like bacteria) at the DNA level?",
+          "options": [
+            "They are diploid (two sets of chromosomes).",
+            "They possess a single circular chromosome and are haploid.",
+            "Transcription occurs inside a membrane-bound nucleus.",
+            "They have multiple linear chromosomes."
+          ],
+          "answer": 1,
+          "explanation": "Prokaryotes typically possess only one main circular chromosome, meaning they only have one copy of each gene (haploid)."
+        },
+        {
+          "id": "l35_q2",
+          "num": 2,
+          "q": "In prokaryotic cells, where do transcription and translation occur?",
+          "options": [
+            "Transcription in the nucleus, translation in the cytoplasm.",
+            "Both occur exclusively in the mitochondria.",
+            "They are coupled and both occur in the cytoplasm since there is no nucleus.",
+            "Transcription occurs in the plasmid, translation in the cell wall."
+          ],
+          "answer": 2,
+          "explanation": "Because prokaryotes lack a nuclear membrane, mRNA is immediately translated by ribosomes in the cytoplasm as soon as it is transcribed."
+        },
+        {
+          "id": "l35_q3",
+          "num": 3,
+          "q": "What is the definition of a gene?",
+          "options": [
+            "The entire fluid inside the cell.",
+            "The protective outer layer of a bacterium.",
+            "A unit of heredity; a segment of DNA that carries information for a specific function or structure.",
+            "A protein used for motility."
+          ],
+          "answer": 2,
+          "explanation": "A gene is a discrete sequence of DNA nucleotides that codes for a specific functional product, usually a protein."
+        },
+        {
+          "id": "l35_q4",
+          "num": 4,
+          "q": "Describe the structure of a bacterial chromosome.",
+          "options": [
+            "Multiple, linear strands of RNA.",
+            "A single circular molecule of double-stranded DNA located in the nucleoid region.",
+            "A small, non-essential protein ring.",
+            "A rigid layer of peptidoglycan."
+          ],
+          "answer": 1,
+          "explanation": "The bacterial chromosome is a massive, tightly supercoiled, double-stranded circular DNA molecule housed in the nucleoid space."
+        },
+        {
+          "id": "l35_q5",
+          "num": 5,
+          "q": "A nucleotide is composed of which three parts?",
+          "options": [
+            "A phosphate group, a pentose sugar, and a nitrogenous base",
+            "A sulfate group, a hexose sugar, and an amino acid",
+            "A lipid tail, a glycerol head, and a protein",
+            "A purine, a pyrimidine, and a peptide bond"
+          ],
+          "answer": 0,
+          "explanation": "Every nucleic acid building block (nucleotide) requires a 5-carbon sugar, a phosphate backbone, and a specific nitrogenous base."
+        },
+        {
+          "id": "l35_q6",
+          "num": 6,
+          "q": "Which nitrogenous bases are found in DNA?",
+          "options": [
+            "Adenine, Uracil, Cytosine, Guanine",
+            "Adenine, Thymine, Cytosine, Guanine",
+            "Thymine, Uracil, Cytosine, Guanine",
+            "Adenine, Thymine, Ribose, Phosphate"
+          ],
+          "answer": 1,
+          "explanation": "DNA strictly utilizes Adenine (A), Thymine (T), Cytosine (C), and Guanine (G). Uracil is exclusively used in RNA."
+        },
+        {
+          "id": "l35_q7",
+          "num": 7,
+          "q": "According to complementary base pairing in DNA, how do the bases pair up?",
+          "options": [
+            "Adenine pairs with Cytosine; Guanine pairs with Thymine",
+            "Adenine pairs with Guanine; Cytosine pairs with Thymine",
+            "Adenine pairs with Thymine (2 hydrogen bonds); Guanine pairs with Cytosine (3 hydrogen bonds)",
+            "Adenine pairs with Uracil; Guanine pairs with Cytosine"
+          ],
+          "answer": 2,
+          "explanation": "Base pairing is strictly A to T (via 2 hydrogen bonds) and G to C (via 3 stronger hydrogen bonds)."
+        },
+        {
+          "id": "l35_q8",
+          "num": 8,
+          "q": "What is a bacterial plasmid?",
+          "options": [
+            "The main chromosome essential for survival.",
+            "A small, circular, extra-chromosomal, double-stranded DNA molecule that can replicate by itself.",
+            "A protein channel in the outer membrane.",
+            "A viral particle that kills the bacterium."
+          ],
+          "answer": 1,
+          "explanation": "Plasmids are mobile, independent rings of DNA that replicate autonomously alongside the main chromosome."
+        },
+        {
+          "id": "l35_q9",
+          "num": 9,
+          "q": "Are plasmids considered essential for cellular survival?",
+          "options": [
+            "Yes, the cell will die immediately without them.",
+            "No, they usually carry non-essential genes (like antibiotic resistance) that provide an advantage, but are not required for basic survival.",
+            "Yes, they contain the only copy of ribosomal RNA genes.",
+            "No, they are only found in dead bacteria."
+          ],
+          "answer": 1,
+          "explanation": "Plasmids do not carry \"housekeeping\" genes necessary for survival; instead, they carry \"bonus\" genes that provide environmental advantages."
+        },
+        {
+          "id": "l35_q10",
+          "num": 10,
+          "q": "What is a transposon?",
+          "options": [
+            "A completely separate, large circular DNA molecule.",
+            "A virus that infects bacteria.",
+            "A non-replicating small DNA fragment (a \"jumping gene\") that can transfer from one site to another within the genome.",
+            "A type of structural protein in the cell wall."
+          ],
+          "answer": 2,
+          "explanation": "Transposons are genetic elements capable of excising themselves and hopping to completely different locations on the chromosome or a plasmid."
+        },
+        {
+          "id": "l35_q11",
+          "num": 11,
+          "q": "What is a bacteriophage?",
+          "options": [
+            "A white blood cell that eats bacteria.",
+            "A virus that specifically infects bacteria.",
+            "A specialized organelle inside the bacterium.",
+            "An antibiotic drug."
+          ],
+          "answer": 1,
+          "explanation": "A bacteriophage (phage) is a highly specialized virus designed exclusively to latch onto and inject genetic material into bacterial cells."
+        },
+        {
+          "id": "l35_q12",
+          "num": 12,
+          "q": "During bacteriophage replication, what genetic material is typically inserted into the bacterial cell?",
+          "options": [
+            "Only the protein capsid",
+            "Only the viral nucleic acid (mostly DNA, rarely RNA)",
+            "The entire intact virus",
+            "A bacterial plasmid"
+          ],
+          "answer": 1,
+          "explanation": "The viral capsid remains attached to the outside of the cell like a syringe, injecting only the dangerous viral nucleic acid inside."
+        },
+        {
+          "id": "l35_q13",
+          "num": 13,
+          "q": "DNA replication requires several specific enzymes. What is the role of DNA Helicase?",
+          "options": [
+            "It adds new nucleotides to the growing DNA strand.",
+            "It unwinds and unzips the double-stranded DNA, creating a replication fork.",
+            "It synthesizes an RNA primer.",
+            "It seals gaps between Okazaki fragments."
+          ],
+          "answer": 1,
+          "explanation": "Helicase forces the two DNA strands apart by breaking their hydrogen bonds, exposing the bases so they can be copied."
+        },
+        {
+          "id": "l35_q14",
+          "num": 14,
+          "q": "What is the role of DNA Primase in replication?",
+          "options": [
+            "It stabilizes the unwound DNA strands.",
+            "It joins the DNA backbone together.",
+            "It synthesizes a short RNA primer to provide a starting point for DNA polymerase.",
+            "It destroys the original template strand."
+          ],
+          "answer": 2,
+          "explanation": "DNA Polymerase cannot start from scratch; it needs Primase to lay down a brief RNA foundation to build upon."
+        },
+        {
+          "id": "l35_q15",
+          "num": 15,
+          "q": "Which enzyme is known as \"the builder\" because it synthesizes the new DNA copy by adding complementary nucleotides to the 3' end of the growing strand?",
+          "options": [
+            "Helicase",
+            "Ligase",
+            "Primase",
+            "DNA Polymerase"
+          ],
+          "answer": 3,
+          "explanation": "DNA Polymerase acts as the primary construction crew, rapidly matching and attaching complementary DNA nucleotides."
+        },
+        {
+          "id": "l35_q16",
+          "num": 16,
+          "q": "In DNA replication, one strand is synthesized continuously in the same direction as the replication fork opens. What is this strand called?",
+          "options": [
+            "The lagging strand",
+            "The Okazaki strand",
+            "The leading strand",
+            "The template strand"
+          ],
+          "answer": 2,
+          "explanation": "The leading strand is built seamlessly and continuously without interruption because it moves uniformly toward the opening fork."
+        },
+        {
+          "id": "l35_q17",
+          "num": 17,
+          "q": "The lagging strand is synthesized discontinuously in short segments. What are these fragments called?",
+          "options": [
+            "Plasmid fragments",
+            "Okazaki fragments",
+            "Transposon fragments",
+            "Primer fragments"
+          ],
+          "answer": 1,
+          "explanation": "Because the lagging strand opens backwards, it must be synthesized in stuttering chunks, named Okazaki fragments after their discoverer."
+        },
+        {
+          "id": "l35_q18",
+          "num": 18,
+          "q": "Which enzyme is responsible for sealing the gaps between Okazaki fragments to make one complete, continuous DNA strand?",
+          "options": [
+            "DNA Helicase",
+            "DNA Primase",
+            "DNA Ligase",
+            "DNA Polymerase"
+          ],
+          "answer": 2,
+          "explanation": "DNA Ligase functions as the molecular glue, sealing the broken sugar-phosphate backbone sections between the Okazaki chunks."
+        },
+        {
+          "id": "l35_q19",
+          "num": 19,
+          "q": "Gene expression is the process by which information encoded in DNA is used to produce a functional product (usually a protein). What are the two main stages of this process?",
+          "options": [
+            "Replication and Mitosis",
+            "Transcription (DNA → RNA) and Translation (RNA → Protein)",
+            "Mutation and Adaptation",
+            "Conjugation and Transformation"
+          ],
+          "answer": 1,
+          "explanation": "Gene expression requires transcribing the DNA code into an RNA message, and translating that RNA message into a functional protein."
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "code": "L34",
+      "week": "W11",
+      "department": "Microbiology & Immunology",
+      "title": "Growth & Nutrition",
+      "tag": ""
+    },
+    {
+      "code": "L36",
+      "week": "W13",
+      "department": "Microbiology & Immunology",
+      "title": "Human Microbiota",
+      "tag": ""
+    },
+    {
+      "code": "L37",
+      "week": "W13",
+      "department": "Microbiology & Immunology",
+      "title": "Host-Parasite Interaction",
+      "tag": ""
+    },
+    {
+      "code": "L38",
+      "week": "W13",
+      "department": "Microbiology & Immunology",
+      "title": "Principles of Microbial Pathogenesis",
+      "tag": ""
+    },
+    {
+      "code": "L39",
+      "week": "W14",
+      "department": "Microbiology & Immunology",
+      "title": "Introduction to Antimicrobial Agents",
+      "tag": "Online"
+    },
+    {
+      "code": "L40",
+      "week": "W14",
+      "department": "Microbiology & Immunology",
+      "title": "Emerging Infectious Diseases and One Health",
+      "tag": "Online"
+    },
+    {
+      "code": "L41",
+      "week": "W14",
+      "department": "Microbiology & Immunology",
+      "title": "Introduction to the Immune System",
+      "tag": "SDL"
+    },
+    {
+      "code": "L42",
+      "week": "W14",
+      "department": "Microbiology & Immunology",
+      "title": "Innate and Adaptive Immunity",
+      "tag": ""
+    },
+    {
+      "code": "L43",
+      "week": "W15",
+      "department": "Microbiology & Immunology",
+      "title": "Antigens and Antibodies (Introductory Concepts)",
+      "tag": ""
+    },
+    {
+      "code": "L44",
+      "week": "W15",
+      "department": "Microbiology & Immunology",
+      "title": "Vaccination and Immunization",
+      "tag": ""
+    }
+  ]
+};
