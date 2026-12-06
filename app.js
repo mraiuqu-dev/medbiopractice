@@ -61,7 +61,11 @@
     const grid = el("subjectGrid");
     grid.innerHTML = SUBJECTS.map(s => {
       const st = subjStats(s), n = (s.lectures || []).length, pct = st.total ? Math.round(st.answered/st.total*100) : 0;
-      return `<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n?"status-live":"status-soon"}">${n?`${n} Lectures · ${st.total} Qs`:"Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n?`<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered?Math.round(st.correct/st.answered*100)+"% acc":"Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>`:""}<div class="subject-card-footer"><span>${n?"Enter Quiz Bank →":"Open Subject →"}</span></div></article>`;
+      const drv = DRIVE_LINKS[s.id] || {};
+      const drvBar = isUrl(drv.url)
+        ? `<div class="subject-drive-bar"><span>Google Drive (Summaries + same PDF testbanks):</span><a href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a></div>`
+        : `<div class="subject-drive-bar"><span>Google Drive (${esc(drv.linkText || s.name)} — Summaries + PDFs):</span><span>Add URL in data/drive-links.js</span></div>`;
+      return `<div class="subject-wrap">${drvBar}<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n?"status-live":"status-soon"}">${n?`${n} Lectures · ${st.total} Qs`:"Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n?`<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered?Math.round(st.correct/st.answered*100)+"% acc":"Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>`:""}<div class="subject-card-footer"><span>${n?"Enter Interactive Quizzes →":"Open Interactive Quizzes →"}</span></div></article></div>`;
     }).join("");
     grid.querySelectorAll(".subject-card").forEach(c => c.addEventListener("click", () => { currentSubjectId = c.getAttribute("data-subj"); activeDept = "All"; searchQuery = ""; el("searchInput").value = ""; renderDashboard(); }));
     const mb = DRIVE_LINKS.phy101 || {}, cp = DRIVE_LINKS.cpit110 || {}, btns = [];
@@ -75,8 +79,14 @@
     el("landingView").classList.add("hidden"); el("dashboardView").classList.remove("hidden"); el("quizView").classList.add("hidden"); el("switchSubjectBtn").classList.remove("hidden");
     el("brandBadge").textContent = s.badge; el("headerTitle").textContent = s.fullName; el("headerSub").textContent = s.tagline;
     el("bannerTitle").textContent = s.objectiveTitle; el("bannerNote").textContent = s.objectiveNote;
-    const drv = DRIVE_LINKS[s.id] || {}, bl = el("bannerDriveLink");
+    const drv = DRIVE_LINKS[s.id] || {}, bl = el("bannerDriveLink"), ab = el("aboveQuizDriveBox");
     if (isUrl(drv.url)) { bl.href = drv.url; bl.textContent = drv.label || "Open Google Drive"; bl.classList.remove("hidden"); } else bl.classList.add("hidden");
+    if (ab) {
+      ab.classList.remove("hidden");
+      ab.innerHTML = isUrl(drv.url)
+        ? `<div class="above-quiz-drive-text"><strong>Google Drive — Summaries + Same PDF Testbanks</strong><span>${esc(drv.note || "The same test banks in this website are from the PDFs here.")}</span></div><a class="drive-inline-link" href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a>`
+        : `<div class="above-quiz-drive-text"><strong>Google Drive — Summaries + Same PDF Testbanks (${esc(drv.linkText || s.name)})</strong><span>Paste your ${esc(s.code)} Drive link in data/drive-links.js to activate this link.</span></div>`;
+    }
     const lecs = s.lectures || [], hasL = lecs.length > 0;
     el("statsGrid").classList.toggle("hidden", !hasL); el("toolbar").classList.toggle("hidden", !hasL); el("emptySubjectCard").classList.toggle("hidden", hasL);
     if (hasL) {

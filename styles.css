@@ -1213,3 +1213,18 @@ body {
 .empty-subject-card{background:var(--surface);border:2px dashed var(--border-strong);border-radius:14px;padding:32px 20px;text-align:center;margin-bottom:20px}
 .lecture-card{cursor:pointer}
 @media(max-width:760px){.subject-grid{grid-template-columns:1fr}}
+
+/* === CODE WRAP === */
+.q-stem,.option-btn span:last-child,.mistake-item-q{white-space:pre-wrap}
+
+
+/* === ABOVE-QUIZ DRIVE BAR === */
+.above-quiz-drive{background:var(--surface);border:1.5px solid var(--cyan);border-left:5px solid var(--royal);border-radius:12px;padding:13px 16px;margin-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-shadow:var(--shadow-sm)}
+.above-quiz-drive-text{font-size:.88rem;color:var(--text)}
+.above-quiz-drive-text span{color:var(--text-muted);display:block;font-size:.81rem;margin-top:2px}
+.drive-inline-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:9px;background:linear-gradient(135deg,var(--royal),var(--purple));color:#fff;font-weight:700;font-size:.85rem;text-decoration:none;white-space:nowrap}
+.drive-inline-link:hover{filter:brightness(1.08)}
+.subject-wrap{display:flex;flex-direction:column;gap:8px}
+.subject-drive-bar{background:var(--surface);border:1.5px solid var(--border);border-left:4px solid var(--cyan);border-radius:11px;padding:10px 14px;font-size:.82rem;color:var(--text-muted);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.subject-drive-bar a{color:var(--royal);font-weight:700;text-decoration:underline}
+[data-theme="dark"] .subject-drive-bar a{color:#67e8f9}
