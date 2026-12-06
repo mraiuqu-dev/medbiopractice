@@ -65,7 +65,7 @@
       const st = subjStats(s), n = (s.lectures || []).length, pct = st.total ? Math.round(st.answered/st.total*100) : 0;
       const drv = DRIVE_LINKS[s.id] || {};
       const drvBar = isUrl(drv.url)
-        ? `<div class="subject-drive-bar"><span>Same PDF testbanks + slide summaries (Google Drive):</span><a href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a></div>`
+        ? `<div class="subject-drive-bar"><span>${esc(drv.barLabel || "Same PDF testbanks + slide summaries (Google Drive):")}</span><a href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a></div>`
         : `<div class="subject-drive-bar"><span>Google Drive (${esc(drv.linkText || s.name)} — Summaries + PDFs):</span><span>Add URL in data/drive-links.js</span></div>`;
       return `<div class="subject-wrap">${drvBar}<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n?"status-live":"status-soon"}">${n?`${n} Lectures · ${st.total} Qs`:"Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n?`<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered?Math.round(st.correct/st.answered*100)+"% acc":"Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>`:""}<div class="subject-card-footer"><span>${n?"Enter Interactive Quizzes →":"Open Interactive Quizzes →"}</span></div></article></div>`;
     }).join("");
