@@ -1,8 +1,10 @@
 (function () {
   "use strict";
-  const STORAGE_KEY = "medbio_quizbank_v1", THEME_KEY = "medbio_quizbank_theme", LETTERS = ["A","B","C","D"];
+  const STORAGE_KEY = "medbio_quizbank_v1", THEME_KEY = "medbio_quizbank_theme", LETTERS = ["A","B","C","D"], AR_LETTERS = ["أ","ب","ج","د"];
+  const getLetters = () => (SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl) ? AR_LETTERS : LETTERS;
+  const isRtlSubj = () => Boolean(SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl);
   const DRIVE_LINKS = window.DRIVE_LINKS || {};
-  const SUBJECTS = [window.SUBJECT_PHY101, window.SUBJECT_CPIT110].filter(Boolean);
+  const SUBJECTS = [window.SUBJECT_PHY101, window.SUBJECT_CPIT110, window.SUBJECT_ISLAMIC101].filter(Boolean);
   const SUBJECT_MAP = {}, LECTURE_MAP = {}, QUESTION_MAP = {};
   SUBJECTS.forEach(s => {
     SUBJECT_MAP[s.id] = s;
@@ -38,7 +40,7 @@
   let session = { mode:"lecture", lectureId:null, title:"", kicker:"", questionIds:[], sessionAnswers:{}, index:0, shuffle:false, hideOptional:false };
   const el = id => document.getElementById(id);
   const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-  const isUrl = u => typeof u === "string" && /^https?:\/\//i.test(u.trim());
+  const isUrl = u => typeof u === "string" && /^(https?:\/\/|\.\/)/i.test(u.trim());
   const shuffleArr = a => { const c = a.slice(); for (let i = c.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [c[i], c[j]] = [c[j], c[i]]; } return c; };
   const deptCls = d => { const x = d.toLowerCase(); return x.includes("micro") ? "dept-micro" : (x.includes("phys") || x.includes("python")) ? "dept-phys" : (x.includes("gen") || x.includes("logic")) ? "dept-gen" : "dept-anat"; };
 
@@ -56,7 +58,7 @@
 
   function renderLanding() {
     currentSubjectId = null;
-    el("landingView").classList.remove("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.add("hidden"); el("switchSubjectBtn").classList.add("hidden");
+    el("dashboardView").dir = "ltr"; el("quizView").dir = "ltr"; el("landingView").classList.remove("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.add("hidden"); el("switchSubjectBtn").classList.add("hidden");
     el("brandBadge").textContent = "SH"; el("headerTitle").textContent = "First Year Study Hub"; el("headerSub").textContent = "Slide-Aligned Interactive Test Banks · Saved on Your Device";
     const grid = el("subjectGrid");
     grid.innerHTML = SUBJECTS.map(s => {
@@ -68,15 +70,16 @@
       return `<div class="subject-wrap">${drvBar}<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n?"status-live":"status-soon"}">${n?`${n} Lectures · ${st.total} Qs`:"Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n?`<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered?Math.round(st.correct/st.answered*100)+"% acc":"Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>`:""}<div class="subject-card-footer"><span>${n?"Enter Interactive Quizzes →":"Open Interactive Quizzes →"}</span></div></article></div>`;
     }).join("");
     grid.querySelectorAll(".subject-card").forEach(c => c.addEventListener("click", () => { currentSubjectId = c.getAttribute("data-subj"); activeDept = "All"; searchQuery = ""; el("searchInput").value = ""; renderDashboard(); }));
-    const mb = DRIVE_LINKS.phy101 || {}, cp = DRIVE_LINKS.cpit110 || {}, btns = [];
+    const mb = DRIVE_LINKS.phy101 || {}, cp = DRIVE_LINKS.cpit110 || {}, isl = DRIVE_LINKS.islamic101 || {}, btns = [];
     if (isUrl(mb.url)) btns.push(`<a class="btn btn-primary btn-sm" href="${esc(mb.url)}" target="_blank" rel="noopener noreferrer">${esc(mb.label || "Medical Biology Drive")}</a>`);
     if (isUrl(cp.url)) btns.push(`<a class="btn btn-outline btn-sm" href="${esc(cp.url)}" target="_blank" rel="noopener noreferrer">${esc(cp.label || "CPIT110 Drive")}</a>`);
+    if (isUrl(isl.url)) btns.push(`<a class="btn btn-outline btn-sm" href="${esc(isl.url)}" target="_blank" rel="noopener noreferrer">${esc(isl.label || "ملخص الثقافة الإسلامية")}</a>`);
     el("driveHubBox").innerHTML = `<div><strong>Google Drive — Slide Summaries & PDFs</strong><div class="stat-meta">Want summaries for each slide or printable PDF test banks? Open your subject folder:</div></div><div class="drive-hub-btns">${btns.length ? btns.join("") : '<span class="stat-meta">Paste your Drive links in data/drive-links.js</span>'}</div>`;
   }
 
   function renderDashboard() {
     const s = SUBJECT_MAP[currentSubjectId]; if (!s) return renderLanding();
-    el("landingView").classList.add("hidden"); el("dashboardView").classList.remove("hidden"); el("quizView").classList.add("hidden"); el("switchSubjectBtn").classList.remove("hidden");
+    const _dir = s.rtl ? "rtl" : "ltr"; el("dashboardView").dir = _dir; el("quizView").dir = _dir; el("landingView").classList.add("hidden"); el("dashboardView").classList.remove("hidden"); el("quizView").classList.add("hidden"); el("switchSubjectBtn").classList.remove("hidden");
     el("brandBadge").textContent = s.badge; el("headerTitle").textContent = s.fullName; el("headerSub").textContent = s.tagline;
     el("bannerTitle").textContent = s.objectiveTitle; el("bannerNote").textContent = s.objectiveNote;
     const drv = DRIVE_LINKS[s.id] || {}, bl = el("bannerDriveLink"), ab = el("aboveQuizDriveBox");
@@ -169,10 +172,10 @@
     el("studyNoteBanner").classList.toggle("hidden", !q.note); if (q.note) el("studyNoteBanner").textContent = q.note;
     el("flagBtn").classList.toggle("flagged", !!state.bookmarks[qid]); el("flagBtnText").textContent = state.bookmarks[qid] ? "Flagged" : "Flag";
     el("qStem").textContent = q.q;
-    el("optionsList").innerHTML = q.options.map((t, idx) => { const c = ["option-btn"]; if (rec) { if (idx===q.answer) c.push("opt-correct"); else if (idx===rec.selected && !rec.correct) c.push("opt-wrong"); else c.push("opt-dimmed"); } return `<button class="${c.join(" ")}" data-o="${idx}" ${rec?"disabled":""}><span class="opt-letter">${LETTERS[idx]}</span><span>${esc(t)}</span></button>`; }).join("");
+    el("optionsList").innerHTML = q.options.map((t, idx) => { const c = ["option-btn"]; if (rec) { if (idx===q.answer) c.push("opt-correct"); else if (idx===rec.selected && !rec.correct) c.push("opt-wrong"); else c.push("opt-dimmed"); } return `<button class="${c.join(" ")}" data-o="${idx}" ${rec?"disabled":""}><span class="opt-letter">${getLetters()[idx]}</span><span>${esc(t)}</span></button>`; }).join("");
     if (!rec) el("optionsList").querySelectorAll(".option-btn").forEach(b => b.addEventListener("click", () => { setRec(qid, +b.getAttribute("data-o")); renderQ(); }));
     const eb = el("explanationBox");
-    if (rec) { eb.classList.remove("hidden","is-correct","is-wrong"); eb.classList.add(rec.correct?"is-correct":"is-wrong"); el("expVerdict").textContent = rec.correct ? "✓ Correct!" : "✕ Incorrect — Added to Mistakes"; el("expKey").textContent = `Correct Answer: ${LETTERS[q.answer]}`; el("expBody").textContent = q.explanation || `Correct answer: ${LETTERS[q.answer]}.`; } else eb.classList.add("hidden");
+    if (rec) { eb.classList.remove("hidden","is-correct","is-wrong"); eb.classList.add(rec.correct?"is-correct":"is-wrong"); el("expVerdict").textContent = isRtlSubj() ? (rec.correct ? "✓ إجابة صحيحة!" : "✕ إجابة خاطئة — أُضيفت لقائمة الأخطاء") : (rec.correct ? "✓ Correct!" : "✕ Incorrect — Added to Mistakes"); el("expKey").textContent = isRtlSubj() ? `الإجابة الصحيحة: ${getLetters()[q.answer]}` : `Correct Answer: ${getLetters()[q.answer]}`; el("expBody").textContent = q.explanation || `Correct answer: ${getLetters()[q.answer]}.`; } else eb.classList.add("hidden");
     el("prevBtn").disabled = session.index === 0; el("nextBtn").textContent = session.index === total - 1 ? "Finish & View Results →" : "Next Question →";
   }
 
@@ -191,7 +194,7 @@
     if (unIdx.length) { cu.textContent = `Finish Unanswered (${unIdx.length})`; cu.onclick = () => { session.index = unIdx[0]; el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden"); renderQ(); }; }
     const rf = el("retakeFullBtn"); rf.classList.toggle("hidden", !session.lectureId); rf.onclick = () => resetLec(true);
     el("mistakesReviewWrap").classList.toggle("hidden", !ms.length);
-    el("mistakesReviewList").innerHTML = ms.map(({q,r}, i) => `<div class="mistake-item"><div class="mistake-item-q">${i+1}. ${esc(q.q)}</div><div class="mistake-item-row mistake-yours">Your answer: ${LETTERS[r.selected]}. ${esc(q.options[r.selected])}</div><div class="mistake-item-row mistake-correct">Correct: ${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</div><div class="mistake-exp"><strong>Explanation:</strong> ${esc(q.explanation || "")}</div></div>`).join("");
+    el("mistakesReviewList").innerHTML = ms.map(({q,r}, i) => `<div class="mistake-item"><div class="mistake-item-q">${i+1}. ${esc(q.q)}</div><div class="mistake-item-row mistake-yours">Your answer: ${getLetters()[r.selected]}. ${esc(q.options[r.selected])}</div><div class="mistake-item-row mistake-correct">Correct: ${getLetters()[q.answer]}. ${esc(q.options[q.answer])}</div><div class="mistake-exp"><strong>Explanation:</strong> ${esc(q.explanation || "")}</div></div>`).join("");
   }
 
   function resetLec(skip) {

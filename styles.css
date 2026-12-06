@@ -1228,3 +1228,18 @@ body {
 .subject-drive-bar{background:var(--surface);border:1.5px solid var(--border);border-left:4px solid var(--cyan);border-radius:11px;padding:10px 14px;font-size:.82rem;color:var(--text-muted);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
 .subject-drive-bar a{color:var(--royal);font-weight:700;text-decoration:underline}
 [data-theme="dark"] .subject-drive-bar a{color:#67e8f9}
+
+
+/* === V3 ISLAMIC RTL & 3-SUBJECT GRID === */
+.subject-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.subject-card.accent-isls{border-top-color:#059669}
+.subject-card.accent-isls .subject-code-pill{background:linear-gradient(135deg,#065f46,#059669)}
+.subject-card.accent-isls h3,.subject-card.accent-isls p{direction:rtl;text-align:right}
+[dir="rtl"] .option-btn{text-align:right}
+[dir="rtl"] .drive-banner,[dir="rtl"] .above-quiz-drive,[dir="rtl"] .question-card,[dir="rtl"] .summary-card,[dir="rtl"] .lecture-card{text-align:right}
+[dir="rtl"] .above-quiz-drive{border-left:1.5px solid var(--cyan);border-right:5px solid #059669}
+[dir="rtl"] .explanation-box{border-left:1.5px solid var(--cyan);border-right:5px solid var(--royal)}
+[dir="rtl"] .explanation-box.is-correct{border-right-color:var(--success)}
+[dir="rtl"] .explanation-box.is-wrong{border-right-color:var(--danger)}
+[dir="rtl"] .mistake-item{border-left:1.5px solid var(--border);border-right:4px solid var(--danger)}
+[dir="rtl"] .option-btn:hover:not(:disabled){transform:translateX(-2px)}
