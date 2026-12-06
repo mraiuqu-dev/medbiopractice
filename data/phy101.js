@@ -9769,6 +9769,602 @@ window.SUBJECT_PHY101 = {
       ]
     },
     {
+      "id": "l34",
+      "code": "L34",
+      "week": "W11",
+      "department": "Microbiology & Immunology",
+      "title": "Growth & Nutrition",
+      "subtitle": "Binary fission, generation time, growth curve, measuring growth, O2/pH/temp & nutrition",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l34_q1",
+          "num": 1,
+          "q": "How is bacterial growth formally defined in microbiology?",
+          "options": [
+            "An increase in the physical size of an individual bacterial cell",
+            "An increase in the number of bacteria in a population rather than in the size of individual cells",
+            "The formation of a protective capsule around a bacterial cell",
+            "The conversion of a bacterium into a dormant endospore"
+          ],
+          "answer": 1,
+          "explanation": "In microbiology, bacterial growth refers to an increase in the total number of cells in a population rather than an individual cell simply growing larger."
+        },
+        {
+          "id": "l34_q2",
+          "num": 2,
+          "q": "Bacterial population growth occurs geometrically (exponentially) through which primary process of cell division?",
+          "options": [
+            "Mitosis",
+            "Meiosis",
+            "Binary fission",
+            "Budding"
+          ],
+          "answer": 2,
+          "explanation": "Bacteria reproduce asexually via binary fission, where each cell divides into two daughter cells, causing geometric (exponential) population growth."
+        },
+        {
+          "id": "l34_q3",
+          "num": 3,
+          "q": "Bacterial growth takes place at two levels. Which of the following correctly describes these two levels?",
+          "options": [
+            "Sporulation and germination",
+            "Increase in individual cell size in preparation for division, and increase in population size following division",
+            "DNA transcription and protein translation",
+            "Aerobic respiration and anaerobic fermentation"
+          ],
+          "answer": 1,
+          "explanation": "Bacterial growth occurs at two linked levels: an individual cell enlarges to prepare for division, and population size doubles once division completes."
+        },
+        {
+          "id": "l34_q4",
+          "num": 4,
+          "q": "During binary fission, what happens immediately after the bacterial DNA attaches to the cell membrane?",
+          "options": [
+            "A cross wall (septum) immediately splits the cell before DNA is copied",
+            "The bacterial DNA begins to replicate itself",
+            "The cell shrinks to half its normal size",
+            "The cell enters the death phase"
+          ],
+          "answer": 1,
+          "explanation": "Once the circular chromosome anchors to the plasma membrane, DNA replication begins immediately so each daughter cell inherits a full genome copy."
+        },
+        {
+          "id": "l34_q5",
+          "num": 5,
+          "q": "Which of the following correctly lists the chronological sequence of events in bacterial binary fission?",
+          "options": [
+            "Septum formation → DNA replication → Cell elongation → Cell separation",
+            "DNA replication → Cell elongation → Septum formation → Completion of septum with distinct walls → Cell separation",
+            "Cell separation → DNA replication → Septum formation → Cell elongation",
+            "Cell elongation → Cell separation → DNA replication → Septum formation"
+          ],
+          "answer": 1,
+          "explanation": "Binary fission proceeds sequentially: DNA replication → cell elongation → septum formation → completion of septum with distinct cell walls → cell separation."
+        },
+        {
+          "id": "l34_q6",
+          "num": 6,
+          "q": "Under favorable conditions, how long does it typically take for newly formed daughter cells of fast-growing bacteria to grow to maturity during binary fission?",
+          "options": [
+            "2 to 5 minutes",
+            "20 to 30 minutes",
+            "4 to 6 hours",
+            "20 days"
+          ],
+          "answer": 1,
+          "explanation": "Under optimal nutrient and temperature conditions, fast-growing bacteria typically mature and complete a round of binary fission in 20 to 30 minutes."
+        },
+        {
+          "id": "l34_q7",
+          "num": 7,
+          "q": "What is meant by the \"generation time\" (or doubling time) of a bacterium?",
+          "options": [
+            "The total lifespan of a bacterial colony in a petri dish",
+            "The time required for a bacterium to adapt to a new culture medium",
+            "The time taken by a particular organism to double its number",
+            "The time required for bacterial spores to germinate"
+          ],
+          "answer": 2,
+          "explanation": "Generation time (doubling time) is the specific interval required for a bacterial population to double in cell number."
+        },
+        {
+          "id": "l34_q8",
+          "num": 8,
+          "q": "Which pair of bacteria has a generation time of approximately 20 minutes, allowing disease to develop in just a few hours?",
+          "options": [
+            "Mycobacterium tuberculosis and Mycobacterium leprae",
+            "Escherichia coli and Vibrio cholerae",
+            "Clostridium tetani and Clostridium botulinum",
+            "Neisseria gonorrhoeae and Haemophilus influenzae"
+          ],
+          "answer": 1,
+          "explanation": "Escherichia coli and Vibrio cholerae divide rapidly (~20-minute generation time), allowing acute clinical symptoms to emerge within hours."
+        },
+        {
+          "id": "l34_q9",
+          "num": 9,
+          "q": "What is the approximate generation time of Mycobacterium tuberculosis, explaining why the disease develops over months?",
+          "options": [
+            "20 minutes",
+            "2 hours",
+            "20 hours",
+            "20 days"
+          ],
+          "answer": 2,
+          "explanation": "Mycobacterium tuberculosis divides slowly with a ~20-hour generation time, explaining why tuberculosis develops gradually over months."
+        },
+        {
+          "id": "l34_q10",
+          "num": 10,
+          "q": "Which pathogen has an extremely long generation time of approximately 20 days, causing disease to develop over years?",
+          "options": [
+            "Vibrio cholerae",
+            "Staphylococcus aureus",
+            "Mycobacterium leprae",
+            "Pseudomonas aeruginosa"
+          ],
+          "answer": 2,
+          "explanation": "Mycobacterium leprae has an exceptionally slow generation time of ~20 days, causing leprosy to progress slowly over years."
+        },
+        {
+          "id": "l34_q11",
+          "num": 11,
+          "q": "If you start with 4 bacteria and they have a generation time of 20 minutes, how many generations will occur after 2 hours?",
+          "options": [
+            "3 generations",
+            "4 generations",
+            "6 generations",
+            "8 generations"
+          ],
+          "answer": 2,
+          "explanation": "2 hours equals 120 minutes; dividing 120 minutes by a 20-minute generation time gives 120 / 20 = 6 generations."
+        },
+        {
+          "id": "l34_q12",
+          "num": 12,
+          "q": "What does a bacterial growth curve graphically represent?",
+          "options": [
+            "The size of a single bacterial cell measured over time",
+            "The changes in the number of a bacterial population (log) over time in a culture",
+            "The concentration of oxygen consumed by a single bacterium",
+            "The rate of DNA mutation across different temperatures"
+          ],
+          "answer": 1,
+          "explanation": "A bacterial growth curve plots the logarithm (log) of bacterial cell numbers against time to visualize population dynamics in a closed culture."
+        },
+        {
+          "id": "l34_q13",
+          "num": 13,
+          "q": "What are the four characteristic phases of the bacterial growth curve in correct chronological order?",
+          "options": [
+            "Log phase, Lag phase, Death phase, Stationary phase",
+            "Lag phase, Log (exponential) phase, Stationary phase, Death (decline) phase",
+            "Stationary phase, Lag phase, Log phase, Death phase",
+            "Lag phase, Stationary phase, Log phase, Death phase"
+          ],
+          "answer": 1,
+          "explanation": "A standard closed-culture growth curve progresses through four sequential phases: Lag → Log (exponential) → Stationary → Death (decline)."
+        },
+        {
+          "id": "l34_q14",
+          "num": 14,
+          "q": "During which phase of the bacterial growth curve are cells metabolically active and synthesizing RNA, enzymes, and co-enzymes to adapt to a new environment, yet NOT dividing?",
+          "options": [
+            "Lag phase",
+            "Log phase",
+            "Stationary phase",
+            "Death phase"
+          ],
+          "answer": 0,
+          "explanation": "During the lag phase, bacteria do not divide yet; they are metabolically active synthesizing RNA, enzymes, and co-enzymes to adapt to the fresh medium."
+        },
+        {
+          "id": "l34_q15",
+          "num": 15,
+          "q": "In which phase of the bacterial growth curve is the generation time accurately calculated?",
+          "options": [
+            "Lag phase",
+            "Log (exponential) phase",
+            "Stationary phase",
+            "Survival phase"
+          ],
+          "answer": 1,
+          "explanation": "Generation time is calculated during the log (exponential) phase because cells are dividing at a steady, maximum constant rate."
+        },
+        {
+          "id": "l34_q16",
+          "num": 16,
+          "q": "Which of the following best characterizes the Log (exponential) phase of bacterial growth?",
+          "options": [
+            "Cell size increases, but cell number remains unchanged",
+            "Cells divide at a constant, maximum rate with highest metabolic activity, and new cells produced outnumber cells dying",
+            "The number of cells produced equals the number of cells dying",
+            "Cells undergo rapid lysis due to autolytic enzymes"
+          ],
+          "answer": 1,
+          "explanation": "In the log phase, metabolic activity peaks and cells divide at a constant maximum rate where new cells greatly outnumber dying cells."
+        },
+        {
+          "id": "l34_q17",
+          "num": 17,
+          "q": "What happens to the bacterial population during the Stationary phase (idio phase)?",
+          "options": [
+            "The population doubles at its fastest possible rate",
+            "The number of cells produced is approximately equal to the number of cells dying, stabilizing population size",
+            "All bacteria immediately die due to lack of oxygen",
+            "Bacteria have not yet begun synthesizing enzymes"
+          ],
+          "answer": 1,
+          "explanation": "During the stationary (idio) phase, the rate of new cell division roughly equals the rate of cell death, creating a flat population plateau."
+        },
+        {
+          "id": "l34_q18",
+          "num": 18,
+          "q": "Which two factors primarily induce the transition from the Log phase into the Stationary phase?",
+          "options": [
+            "Excess water and low temperature",
+            "Depletion of nutrients in the medium and accumulation of toxic metabolic waste",
+            "High oxygen levels and neutral pH",
+            "Absence of plasmids and loss of flagella"
+          ],
+          "answer": 1,
+          "explanation": "Nutrient exhaustion and the buildup of toxic metabolic waste products halt exponential growth and push the culture into the stationary phase."
+        },
+        {
+          "id": "l34_q19",
+          "num": 19,
+          "q": "Which phase of the bacterial growth curve reflects the metabolic state of the majority of bacteria in nature and is associated with the production of secondary metabolites and stress proteins?",
+          "options": [
+            "Lag phase",
+            "Log phase",
+            "Stationary phase",
+            "Death phase"
+          ],
+          "answer": 2,
+          "explanation": "Most bacteria in natural habitats live under nutrient limitation akin to the stationary phase, expressing stress proteins and secondary metabolites."
+        },
+        {
+          "id": "l34_q20",
+          "num": 20,
+          "q": "What occurs during the Death (decline) phase of the bacterial growth curve?",
+          "options": [
+            "The number of cells dying is greater than the number of cells produced, and cell lysis occurs due to autolytic enzymes",
+            "Bacteria adapt to fresh nutrients and prepare to divide",
+            "The growth rate equals the death rate",
+            "DNA replication reaches its maximum velocity"
+          ],
+          "answer": 0,
+          "explanation": "In the death (decline) phase, dying cells outnumber dividing cells and autolytic enzymes break down aging bacteria."
+        },
+        {
+          "id": "l34_q21",
+          "num": 21,
+          "q": "How do a small number of spore-forming bacteria persist during the survival (long-term stationary) phase following the death phase?",
+          "options": [
+            "They divide more rapidly than non-spore-forming bacteria",
+            "Their endospores withstand harsh conditions and can germinate into vegetative cells when transferred to a favorable environment",
+            "They switch from heterotrophic to phototrophic metabolism",
+            "They fuse together into multicellular organisms"
+          ],
+          "answer": 1,
+          "explanation": "Spore-forming bacteria survive extreme depletion by forming dormant endospores that can later germinate back into vegetative cells when conditions improve."
+        },
+        {
+          "id": "l34_q22",
+          "num": 22,
+          "q": "Quantitative measurement of bacterial growth can be categorized into three main types of measurement. What are they?",
+          "options": [
+            "Cell shape, cell color, and cell motility",
+            "Cell count, cell mass, and cell activity",
+            "Temperature, pH, and osmotic pressure",
+            "Lag time, log rate, and death rate"
+          ],
+          "answer": 1,
+          "explanation": "Bacterial growth is quantified using three main approaches: cell count (number), cell mass (weight/turbidity), and cell activity (metabolic output)."
+        },
+        {
+          "id": "l34_q23",
+          "num": 23,
+          "q": "Which instrument is used to perform a direct total cell count of bacteria under a microscope?",
+          "options": [
+            "Spectrophotometer",
+            "Autoclave",
+            "Petroff-Hausser counting chamber",
+            "Colony counter"
+          ],
+          "answer": 2,
+          "explanation": "A Petroff-Hausser counting chamber is a specialized gridded microscope slide used to perform direct total bacterial cell counts."
+        },
+        {
+          "id": "l34_q24",
+          "num": 24,
+          "q": "What is a major limitation of performing a total cell count using a Petroff-Hausser counting chamber?",
+          "options": [
+            "It only counts living cells and ignores dead cells",
+            "It cannot distinguish between live and dead cells, and cannot be used on low cell density suspensions",
+            "It requires incubating the bacteria for 48 hours before counting",
+            "It can only be used for obligate anaerobes"
+          ],
+          "answer": 1,
+          "explanation": "Direct microscopic counting with a Petroff-Hausser chamber cannot tell live from dead cells and is inaccurate when bacterial concentrations are too low."
+        },
+        {
+          "id": "l34_q25",
+          "num": 25,
+          "q": "What is the primary purpose of performing a viable cell count (plate count) using serial dilutions?",
+          "options": [
+            "To measure the dry weight of dead bacterial cells",
+            "To determine the number of living bacteria in a sample as colony-forming units per milliliter (CFU/ml)",
+            "To measure the amount of light transmitted through a broth culture",
+            "To detect the presence of organic acids in the medium"
+          ],
+          "answer": 1,
+          "explanation": "Viable plate counting using serial dilutions quantifies living, reproducing bacteria expressed as colony-forming units per milliliter (CFU/ml)."
+        },
+        {
+          "id": "l34_q26",
+          "num": 26,
+          "q": "If a 1:10,000 dilution plate yields 32 bacterial colonies (from 1 ml plated), what is the estimated concentration of viable bacteria in the original sample?",
+          "options": [
+            "3,200 bacteria/ml",
+            "32,000 bacteria/ml",
+            "320,000 bacteria/ml",
+            "3,200,000 bacteria/ml"
+          ],
+          "answer": 2,
+          "explanation": "Multiply colonies counted by the dilution factor: 32 colonies × 10,000 = 320,000 viable bacteria/ml (CFU/ml)."
+        },
+        {
+          "id": "l34_q27",
+          "num": 27,
+          "q": "What is a notable limitation of the viable plate count method?",
+          "options": [
+            "It counts both dead and living bacteria together",
+            "It gives an underestimation of bacterial numbers if cells are clumped together or arranged in chains",
+            "It cannot be used on heterotrophic bacteria",
+            "It requires a spectrophotometer to read the colonies"
+          ],
+          "answer": 1,
+          "explanation": "Because a clump or chain of multiple bacteria grows into a single visible colony, viable plate counts underestimate true cell numbers in clumped cultures."
+        },
+        {
+          "id": "l34_q28",
+          "num": 28,
+          "q": "How does a spectrophotometer indirectly measure bacterial cell mass via turbidity?",
+          "options": [
+            "By weighing the dried bacterial pellet after centrifugation",
+            "By measuring the amount of light transmitted through the culture, where a denser culture transmits less light (Beer-Lambert's law)",
+            "By measuring the nitrogen content of the bacterial cell walls",
+            "By counting individual cells passing through an electrical aperture"
+          ],
+          "answer": 1,
+          "explanation": "Following Beer-Lambert's law, a spectrophotometer passes light through broth—denser bacterial suspensions scatter more light and transmit less."
+        },
+        {
+          "id": "l34_q29",
+          "num": 29,
+          "q": "In spectrophotometric turbidity measurements, how is bacterial growth normally expressed, and what is a key limitation?",
+          "options": [
+            "Expressed as CFU/ml; inaccurate at low temperatures",
+            "Expressed as optical density (OD); becomes inaccurate when cell density is too high",
+            "Expressed as pH units; only works for acidophiles",
+            "Expressed as generation time; only works during the lag phase"
+          ],
+          "answer": 1,
+          "explanation": "Turbidity is reported as optical density (OD), which tracks biomass rapidly but loses linear accuracy when cell density becomes very high."
+        },
+        {
+          "id": "l34_q30",
+          "num": 30,
+          "q": "How does the \"cell activity\" method indirectly estimate a bacterial population?",
+          "options": [
+            "By measuring the speed of flagellar movement under a microscope",
+            "By measuring a specific chemical change in a medium constituent, such as the amount of organic acid produced from glucose fermentation",
+            "By counting colonies under dark-field illumination",
+            "By weighing the total dry biomass of the culture"
+          ],
+          "answer": 1,
+          "explanation": "Cell activity methods estimate population size indirectly by measuring chemical changes in the medium, such as organic acid generated during glucose fermentation."
+        },
+        {
+          "id": "l34_q31",
+          "num": 31,
+          "q": "Based on their source of energy, how are phototrophs and chemotrophs differentiated?",
+          "options": [
+            "Phototrophs obtain energy from chemical reactions, while chemotrophs obtain energy from sunlight",
+            "Phototrophs obtain energy from sunlight (e.g., Rhodospirillum rubrum), while chemotrophs obtain energy from chemical reactions (e.g., E. coli)",
+            "Phototrophs require oxygen, while chemotrophs are killed by oxygen",
+            "Phototrophs use CO2 as a carbon source, while chemotrophs only use nitrogen"
+          ],
+          "answer": 1,
+          "explanation": "Phototrophs harvest energy from sunlight (e.g., Rhodospirillum rubrum), whereas chemotrophs derive energy from chemical reactions (e.g., E. coli)."
+        },
+        {
+          "id": "l34_q32",
+          "num": 32,
+          "q": "Why do microorganisms that use molecular oxygen (aerobic respiration) have a metabolic advantage over anaerobes?",
+          "options": [
+            "They do not need water to grow",
+            "They produce more energy from nutrients than anaerobes",
+            "They can survive temperatures above 110 degrees Celsius",
+            "They never enter the stationary phase"
+          ],
+          "answer": 1,
+          "explanation": "Aerobic respiration using molecular oxygen extracts far more ATP energy per nutrient molecule than anaerobic fermentation or respiration."
+        },
+        {
+          "id": "l34_q33",
+          "num": 33,
+          "q": "Which group of bacteria is completely dependent on atmospheric oxygen for growth and possesses detoxifying enzymes like catalase and superoxide dismutase (SOD)?",
+          "options": [
+            "Obligate anaerobes (e.g., Clostridium tetani)",
+            "Obligate aerobes (e.g., Pseudomonas aeruginosa, Mycobacterium tuberculosis)",
+            "Aerotolerant anaerobes (e.g., Lactobacillus)",
+            "Microaerophiles (e.g., Campylobacter jejuni)"
+          ],
+          "answer": 1,
+          "explanation": "Obligate aerobes (e.g., Pseudomonas aeruginosa, M. tuberculosis) strictly require O2 and carry catalase and SOD to detoxify reactive oxygen byproducts."
+        },
+        {
+          "id": "l34_q34",
+          "num": 34,
+          "q": "Why are obligate anaerobes (such as Clostridium tetani and Clostridium botulinum) inhibited or killed in the presence of oxygen?",
+          "options": [
+            "They lack a cell wall to protect them from air pressure",
+            "They lack detoxifying enzymes (such as catalase and SOD) needed to neutralize toxic oxygen byproducts",
+            "Oxygen causes their ribosomes to fuse together",
+            "They can only grow in high-salt environments"
+          ],
+          "answer": 1,
+          "explanation": "Obligate anaerobes (e.g., Clostridium tetani, C. botulinum) lack catalase and superoxide dismutase (SOD), so toxic oxygen radicals damage or kill them."
+        },
+        {
+          "id": "l34_q35",
+          "num": 35,
+          "q": "Which type of bacteria can grow both in the presence of oxygen and in the absence of oxygen, making them highly adaptable (e.g., E. coli and Staphylococcus aureus)?",
+          "options": [
+            "Obligate aerobes",
+            "Obligate anaerobes",
+            "Facultative anaerobes",
+            "Microaerophiles"
+          ],
+          "answer": 2,
+          "explanation": "Facultative anaerobes (e.g., E. coli, S. aureus) can perform aerobic respiration when O2 is present and switch to anaerobic pathways when O2 is absent."
+        },
+        {
+          "id": "l34_q36",
+          "num": 36,
+          "q": "How do aerotolerant anaerobes (e.g., Lactobacillus and Streptococcus) differ from facultative anaerobes?",
+          "options": [
+            "Aerotolerant anaerobes are killed by even trace amounts of oxygen",
+            "Aerotolerant anaerobes do not use oxygen (relying only on fermentation), yet can grow equally well in the presence of oxygen",
+            "Aerotolerant anaerobes require 20% atmospheric oxygen to survive",
+            "Aerotolerant anaerobes require elevated carbon dioxide levels"
+          ],
+          "answer": 1,
+          "explanation": "Aerotolerant anaerobes (e.g., Lactobacillus, Streptococcus) rely strictly on fermentation without using O2, yet tolerate oxygen without being harmed."
+        },
+        {
+          "id": "l34_q37",
+          "num": 37,
+          "q": "Microaerophiles, such as Campylobacter jejuni and Helicobacter pylori, require what specific oxygen concentration for optimal growth?",
+          "options": [
+            "0% oxygen",
+            "2% to 10% oxygen (damaged by normal 20% atmospheric oxygen)",
+            "20% atmospheric oxygen",
+            "50% to 75% oxygen"
+          ],
+          "answer": 1,
+          "explanation": "Microaerophiles like Campylobacter jejuni and Helicobacter pylori grow best at low O2 levels (2%–10%) and are inhibited by normal 20% atmospheric oxygen."
+        },
+        {
+          "id": "l34_q38",
+          "num": 38,
+          "q": "What are capnophilic microorganisms (such as Neisseria gonorrhoeae and Haemophilus influenzae)?",
+          "options": [
+            "Bacteria that thrive in freezing temperatures",
+            "Microorganisms that grow best in an atmosphere with increased carbon dioxide (CO2)",
+            "Bacteria that require 20% to 30% salt concentration",
+            "Organisms that obtain energy strictly from sunlight"
+          ],
+          "answer": 1,
+          "explanation": "Capnophiles (e.g., Neisseria gonorrhoeae, Haemophilus influenzae) require elevated carbon dioxide (CO2) concentrations for optimal growth."
+        },
+        {
+          "id": "l34_q39",
+          "num": 39,
+          "q": "Why does temperature have such a profound effect on microorganism viability and growth?",
+          "options": [
+            "Because bacterial DNA melts at 20 degrees Celsius",
+            "Primarily because enzyme-catalyzed reactions are sensitive to temperature",
+            "Because temperature directly alters the number of chromosomes in the nucleoid",
+            "Because water cannot enter the cell above 37 degrees Celsius"
+          ],
+          "answer": 1,
+          "explanation": "Temperature strongly governs microbial survival and growth rate because enzyme-catalyzed biochemical reactions are highly temperature-sensitive."
+        },
+        {
+          "id": "l34_q40",
+          "num": 40,
+          "q": "Which temperature classification includes the majority of human pathogens, with an optimal growth temperature range of 20 to 40 degrees Celsius?",
+          "options": [
+            "Psychrophiles (optimal at 15 degrees Celsius or lower)",
+            "Mesophiles",
+            "Thermophiles (optimal at 55 to 75 degrees Celsius)",
+            "Hyperthermophiles (optimal at 80 degrees Celsius or higher)"
+          ],
+          "answer": 1,
+          "explanation": "Mesophiles grow optimally between 20°C and 40°C—matching human body temperature (37°C)—and therefore include most human pathogens."
+        },
+        {
+          "id": "l34_q41",
+          "num": 41,
+          "q": "What is the preferred pH range for most bacteria, and which classification covers organisms growing optimally between pH 5.5 and 8.0?",
+          "options": [
+            "Acidic (pH 1 to 3); Acidophilic",
+            "Neutral (pH 6.5 to 7.5); Neutrophilic",
+            "Alkaline (pH 9 to 11); Alkalophilic / Basophilic",
+            "Highly acidic (pH 0 to 2); Halophilic"
+          ],
+          "answer": 1,
+          "explanation": "Most bacteria prefer a neutral pH around 6.5–7.5; organisms thriving across pH 5.5–8.0 are classified as neutrophiles."
+        },
+        {
+          "id": "l34_q42",
+          "num": 42,
+          "q": "Molds and yeasts can grow across a wider pH range than most bacteria, but what pH range do they generally prefer?",
+          "options": [
+            "pH 1 to 2",
+            "pH 5 to 6",
+            "pH 7.5 to 8.5",
+            "pH 9 to 10.5"
+          ],
+          "answer": 1,
+          "explanation": "Fungi (molds and yeasts) tolerate broader pH ranges than most bacteria and generally prefer slightly acidic conditions around pH 5 to 6."
+        },
+        {
+          "id": "l34_q43",
+          "num": 43,
+          "q": "Most bacteria require an isotonic or hypotonic environment. How are obligate halophiles (e.g., bacteria in the Dead Sea) classified regarding salt concentration?",
+          "options": [
+            "They are killed by any salt concentration above 0.5%",
+            "They do not require high salt, but tolerate 2% salt or more",
+            "They require very high salt concentrations of 20% to 30%",
+            "They only require 3.5% salt like standard ocean water"
+          ],
+          "answer": 2,
+          "explanation": "Obligate halophiles (such as microbes inhabiting the Dead Sea) strictly require extreme salt concentrations of 20% to 30% NaCl to survive."
+        },
+        {
+          "id": "l34_q44",
+          "num": 44,
+          "q": "How does Mannitol Salt Agar (MSA), which contains approximately 7.5% NaCl, act as both a selective and differential medium?",
+          "options": [
+            "The high salt inhibits Staphylococcus while allowing E. coli to grow; mannitol fermentation turns E. coli yellow",
+            "The high salt creates high osmotic pressure that selects for salt-tolerant Staphylococcus (inhibiting E. coli), and mannitol fermentation differentiates S. aureus (yellow) from S. epidermidis (pink/red)",
+            "The low salt concentration selects for obligate halophiles, and glucose fermentation turns all colonies blue",
+            "It contains antibiotics that kill Gram-positive bacteria while turning Gram-negative bacteria pink"
+          ],
+          "answer": 1,
+          "explanation": "MSA's 7.5% NaCl selects for salt-tolerant Staphylococcus while inhibiting E. coli, and mannitol fermentation turns S. aureus yellow while S. epidermidis stays pink/red."
+        },
+        {
+          "id": "l34_q45",
+          "num": 45,
+          "q": "Based on their source of carbon, how are autotrophs and heterotrophs distinguished, and which group includes most medically important bacteria?",
+          "options": [
+            "Autotrophs use organic compounds, while heterotrophs use CO2; most medically important bacteria are autotrophs",
+            "Autotrophs use CO2 as their major carbon source (e.g., Cyanobacteria), while heterotrophs use organic compounds produced by other organisms; most medically important bacteria (e.g., E. coli, S. aureus) are heterotrophs",
+            "Both autotrophs and heterotrophs exclusively use inorganic minerals as their carbon source",
+            "Autotrophs do not require carbon, while heterotrophs require carbon only during the stationary phase"
+          ],
+          "answer": 1,
+          "explanation": "Autotrophs fix inorganic CO2 (e.g., Cyanobacteria), whereas heterotrophs consume organic carbon—and most medically important pathogens (E. coli, S. aureus) are heterotrophs."
+        }
+      ]
+    },
+    {
       "id": "l35",
       "code": "L35",
       "week": "W13",
@@ -10025,23 +10621,605 @@ window.SUBJECT_PHY101 = {
           "explanation": "Gene expression requires transcribing the DNA code into an RNA message, and translating that RNA message into a functional protein."
         }
       ]
-    }
-  ],
-  "upcoming": [
-    {
-      "code": "L34",
-      "week": "W11",
-      "department": "Microbiology & Immunology",
-      "title": "Growth & Nutrition",
-      "tag": ""
     },
     {
+      "id": "l36",
       "code": "L36",
       "week": "W13",
       "department": "Microbiology & Immunology",
       "title": "Human Microbiota",
-      "tag": ""
-    },
+      "subtitle": "Anatomic distribution, competitive exclusion, lifespan factors, dysbiosis, probiotics & FMT",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l36_q1",
+          "num": 1,
+          "q": "How is the term \"normal microbiota\" formally defined?",
+          "options": [
+            "Exclusively pathogenic bacteria that reside temporarily in the human gut",
+            "The collection of microorganisms—including bacteria, fungi, viruses, and archaea—that naturally live on and inside the human body without causing disease under normal conditions",
+            "Only beneficial bacteria acquired through probiotic supplements during adulthood",
+            "Microorganisms found solely on the outer surface of the skin"
+          ],
+          "answer": 1,
+          "explanation": "Normal microbiota refers to the diverse community of bacteria, fungi, viruses, and archaea living naturally on and inside the human body without causing disease under normal conditions."
+        },
+        {
+          "id": "l36_q2",
+          "num": 2,
+          "q": "Which of the following groups of microorganisms are included in the human normal microbiota?",
+          "options": [
+            "Bacteria only",
+            "Bacteria and fungi only",
+            "Bacteria, fungi, viruses, and archaea",
+            "Viruses and parasites only"
+          ],
+          "answer": 2,
+          "explanation": "The human normal microbiota spans all four major microbial groups—bacteria, fungi, viruses, and archaea—not just bacteria alone."
+        },
+        {
+          "id": "l36_q3",
+          "num": 3,
+          "q": "What are the four major categories of significance that normal microbiota play in human health?",
+          "options": [
+            "Protection against pathogens, immune system development/regulation, metabolic functions, and maintaining physiological balance",
+            "Red blood cell production, blood clotting, nerve conduction, and muscle contraction",
+            "DNA replication, mitosis, bone mineralization, and gas exchange",
+            "Toxin synthesis, tissue invasion, immune evasion, and antibiotic resistance"
+          ],
+          "answer": 0,
+          "explanation": "Normal microbiota supports host health across four core pillars: pathogen defense, immune system development/regulation, metabolic functions, and physiological homeostasis."
+        },
+        {
+          "id": "l36_q4",
+          "num": 4,
+          "q": "According to the mechanism of protection versus disease on mucosal surfaces, which of the following factors can allow pathologic flora to cause disease?",
+          "options": [
+            "Normal layer formation and immune stimulation by resident flora",
+            "Large inoculum, antimicrobial drugs, altered host factors, or physical destruction of barriers",
+            "Production of vitamin K and short-chain fatty acids",
+            "High dietary fiber intake and narrow-spectrum antibiotics"
+          ],
+          "answer": 1,
+          "explanation": "Pathologic flora can overcome mucosal defenses when there is a large infectious inoculum, antibiotic disruption, altered host immunity/factors, or physical barrier breakdown."
+        },
+        {
+          "id": "l36_q5",
+          "num": 5,
+          "q": "Which of the following microorganisms are normal residents of the human skin microbiota?",
+          "options": [
+            "Bacteroides species, Escherichia coli, and Methanobrevibacter smithii",
+            "Staphylococcus epidermidis, Cutibacterium acnes, Corynebacterium species, and Malassezia species",
+            "Streptococcus mutans, Veillonella, Prevotella, and Fusobacterium",
+            "Lactobacillus species and Gardnerella vaginalis"
+          ],
+          "answer": 1,
+          "explanation": "Healthy skin flora is dominated by Staphylococcus epidermidis, Cutibacterium acnes, Corynebacterium species, and the commensal yeast Malassezia."
+        },
+        {
+          "id": "l36_q6",
+          "num": 6,
+          "q": "Which fungal genus is specifically identified as part of the normal skin microbiota?",
+          "options": [
+            "Candida",
+            "Aspergillus",
+            "Malassezia",
+            "Penicillium"
+          ],
+          "answer": 2,
+          "explanation": "Malassezia is a lipid-dependent fungal (yeast) genus that normally resides harmlessly on human skin."
+        },
+        {
+          "id": "l36_q7",
+          "num": 7,
+          "q": "Which of the following organisms are characteristic of the normal oral cavity microbiota?",
+          "options": [
+            "Streptococcus species (such as S. mutans and S. salivarius), Actinomyces, and anaerobes like Veillonella, Prevotella, and Fusobacterium",
+            "Cutibacterium acnes and Malassezia species",
+            "Methanobrevibacter smithii and Bifidobacterium exclusively",
+            "Staphylococcus aureus and Salmonella species"
+          ],
+          "answer": 0,
+          "explanation": "The oral cavity houses streptococci (S. mutans, S. salivarius), Actinomyces, and anaerobic genera including Veillonella, Prevotella, and Fusobacterium."
+        },
+        {
+          "id": "l36_q8",
+          "num": 8,
+          "q": "Which microbial groups are listed as major constituents of the gastrointestinal tract microbiota?",
+          "options": [
+            "Bacteroides species, Firmicutes (e.g., Clostridium, Lactobacillus), Bifidobacterium, E. coli (minor component), and the archaeon Methanobrevibacter smithii",
+            "Cutibacterium acnes and Malassezia species",
+            "Neisseria species and Haemophilus species",
+            "Gardnerella vaginalis and Candida albicans"
+          ],
+          "answer": 0,
+          "explanation": "The gut microbiome is rich in Bacteroides, Firmicutes (Clostridium, Lactobacillus), Bifidobacterium, minor populations of E. coli, and the archaeon Methanobrevibacter smithii."
+        },
+        {
+          "id": "l36_q9",
+          "num": 9,
+          "q": "In the gastrointestinal tract microbiota, which archaeon is specifically noted as a resident?",
+          "options": [
+            "Clostridium difficile",
+            "Methanobrevibacter smithii",
+            "Malassezia furfur",
+            "Staphylococcus epidermidis"
+          ],
+          "answer": 1,
+          "explanation": "Methanobrevibacter smithii is the primary methane-producing archaeon inhabiting the human gastrointestinal tract."
+        },
+        {
+          "id": "l36_q10",
+          "num": 10,
+          "q": "How is Escherichia coli characterized within the normal gastrointestinal tract microbiota?",
+          "options": [
+            "As the sole bacterial species present in the colon",
+            "As a minor component of the gastrointestinal microbiota",
+            "As an obligate fungal pathogen",
+            "As the dominant organism in the female genital tract"
+          ],
+          "answer": 1,
+          "explanation": "Despite being widely studied, Escherichia coli makes up only a minor fraction of the overall gastrointestinal tract microbiota."
+        },
+        {
+          "id": "l36_q11",
+          "num": 11,
+          "q": "Which microorganisms are commonly carried as normal microbiota in the upper respiratory tract?",
+          "options": [
+            "Streptococcus pneumoniae, Corynebacterium species, Neisseria species, and Haemophilus species",
+            "Bacteroides species and Methanobrevibacter smithii",
+            "Gardnerella vaginalis and Lactobacillus species",
+            "Clostridium difficile and Salmonella"
+          ],
+          "answer": 0,
+          "explanation": "Upper respiratory mucosa commonly harbors Streptococcus pneumoniae, Corynebacterium, Neisseria, and Haemophilus species as commensal colonizers."
+        },
+        {
+          "id": "l36_q12",
+          "num": 12,
+          "q": "Which bacterial genus dominates the healthy female genital tract microbiota and helps maintain an acidic pH?",
+          "options": [
+            "Gardnerella",
+            "Candida",
+            "Lactobacillus",
+            "Escherichia"
+          ],
+          "answer": 2,
+          "explanation": "Lactobacillus species dominate the healthy female genital tract, producing lactic acid to keep vaginal pH acidic and protective."
+        },
+        {
+          "id": "l36_q13",
+          "num": 13,
+          "q": "Besides Lactobacillus, which two organisms may be present in the female genital tract in small amounts or as opportunistic residents?",
+          "options": [
+            "Cutibacterium acnes and Malassezia",
+            "Gardnerella vaginalis (in small amounts) and Candida albicans (opportunistic)",
+            "Actinomyces and Fusobacterium",
+            "Streptococcus pneumoniae and Haemophilus"
+          ],
+          "answer": 1,
+          "explanation": "Alongside dominant Lactobacillus, healthy vaginal flora may carry small amounts of Gardnerella vaginalis and opportunistic Candida albicans kept in check."
+        },
+        {
+          "id": "l36_q14",
+          "num": 14,
+          "q": "What is \"competitive exclusion\" as a protective role of the normal microbiota?",
+          "options": [
+            "The immune system destroying all resident bacteria in the gut",
+            "Normal microbiota competing with pathogens for nutrients and attachment sites while occupying ecological niches",
+            "Pathogens using toxins to eliminate commensal microbes",
+            "Antibiotics selectively removing only fungal organisms"
+          ],
+          "answer": 1,
+          "explanation": "Competitive exclusion protects the host as resident microbiota occupy mucosal niches and consume available nutrients and binding sites, blocking pathogen colonization."
+        },
+        {
+          "id": "l36_q15",
+          "num": 15,
+          "q": "How do vaginal Lactobacillus species chemically protect against pathogens?",
+          "options": [
+            "By raising the vaginal pH to an alkaline level",
+            "By producing antimicrobial substances such as lactic acid (organic acid), hydrogen peroxide, bacteriocins, and biosurfactants that lower pH and inhibit pathogens",
+            "By consuming epithelial mucus to dry out the mucosal surface",
+            "By directly phagocytizing invading viruses"
+          ],
+          "answer": 1,
+          "explanation": "Vaginal Lactobacillus chemically inhibits pathogens by secreting lactic acid (lowering pH), hydrogen peroxide, bacteriocins, and biosurfactants."
+        },
+        {
+          "id": "l36_q16",
+          "num": 16,
+          "q": "Which antimicrobial substances do normal skin microbiota produce to restrict pathogen growth?",
+          "options": [
+            "Hydrochloric acid and pepsin",
+            "Bacteriocins and fatty acids",
+            "Bile salts and pancreatic enzymes",
+            "Prolactin and oxytocin"
+          ],
+          "answer": 1,
+          "explanation": "Commensal skin bacteria secrete antimicrobial peptides (bacteriocins) and free fatty acids that inhibit invading pathogens."
+        },
+        {
+          "id": "l36_q17",
+          "num": 17,
+          "q": "How does the normal microbiota support the human immune system?",
+          "options": [
+            "By completely suppressing all immune cell development",
+            "By training the immune system to distinguish harmless from harmful microbes, stimulating immune surveillance/readiness, and regulating inflammation",
+            "By replacing white blood cells in the bloodstream",
+            "By inducing continuous, uncontrolled autoimmune activation"
+          ],
+          "answer": 1,
+          "explanation": "Resident microbes train the host immune system to tolerate harmless commensals while maintaining immune surveillance and balanced inflammatory regulation."
+        },
+        {
+          "id": "l36_q18",
+          "num": 18,
+          "q": "Which vitamins are synthesized by gut microbiota as part of their metabolic and nutritional functions?",
+          "options": [
+            "Vitamin A and Vitamin C",
+            "Vitamin D and Vitamin E",
+            "Vitamin K and B vitamins (including B12, biotin, and folate)",
+            "Vitamin C and Vitamin D"
+          ],
+          "answer": 2,
+          "explanation": "Gut bacteria synthesize essential micronutrients for the host, notably Vitamin K and B-complex vitamins (including B12, biotin, and folate)."
+        },
+        {
+          "id": "l36_q19",
+          "num": 19,
+          "q": "Gut microbiota digest otherwise indigestible dietary fibers into which beneficial metabolic products?",
+          "options": [
+            "Essential amino acids",
+            "Short-chain fatty acids (SCFAs)",
+            "Lipopolysaccharides (LPS)",
+            "Simple bile acids"
+          ],
+          "answer": 1,
+          "explanation": "Colonic microbiota ferment indigestible dietary fibers into beneficial short-chain fatty acids (SCFAs) that nourish intestinal epithelial cells."
+        },
+        {
+          "id": "l36_q20",
+          "num": 20,
+          "q": "Beyond vitamin synthesis and fiber digestion, what other metabolic and homeostatic roles do gut microbiota perform?",
+          "options": [
+            "Enhancing nutrient absorption, detoxifying harmful compounds, reinforcing epithelial barriers, promoting mucus production, and modulating energy balance/fat storage",
+            "Secreting insulin directly from the intestinal wall",
+            "Generating red blood cell production in the colon",
+            "Blocking all mucus production in the gut"
+          ],
+          "answer": 0,
+          "explanation": "Gut flora also boosts nutrient absorption, detoxifies xenobiotics, strengthens tight junctions and mucus layers, and helps regulate host energy balance."
+        },
+        {
+          "id": "l36_q21",
+          "num": 21,
+          "q": "Through which communication pathway can normal microbiota influence hormonal and neural signaling?",
+          "options": [
+            "The hypothalamic-pituitary-thyroid axis",
+            "The gut-brain axis",
+            "The renin-angiotensin-aldosterone system",
+            "The mucociliary escalator"
+          ],
+          "answer": 1,
+          "explanation": "The gut-brain axis links intestinal microbes to host neural and hormonal signaling via neurotransmitters, immune mediators, and vagal pathways."
+        },
+        {
+          "id": "l36_q22",
+          "num": 22,
+          "q": "How does the normal microbiota prevent the overgrowth of opportunistic microbes such as Candida albicans?",
+          "options": [
+            "By converting Candida albicans into a harmless virus",
+            "By keeping opportunistic organisms in check through competition; overgrowth (e.g., vulvovaginal candidiasis) occurs when competing bacteria like Lactobacillus are disrupted, such as after antibiotics",
+            "By permanently eradicating all fungi from the human body at birth",
+            "By increasing mucosal pH to neutralize fungal enzymes"
+          ],
+          "answer": 1,
+          "explanation": "Commensals like Lactobacillus keep opportunistic Candida albicans suppressed through competition; antibiotic disruption removes that barrier, permitting candidiasis overgrowth."
+        },
+        {
+          "id": "l36_q23",
+          "num": 23,
+          "q": "How does human microbiota composition typically change across the lifespan (age)?",
+          "options": [
+            "Newborns have the highest diversity, and adults have sterile guts",
+            "Newborns acquire microbiota at birth, breastfeeding promotes Bifidobacterium in infancy, adulthood features stable/diverse microbiota, and the elderly experience reduced diversity and higher infection susceptibility",
+            "Microbiota remains completely identical from fetal life through old age",
+            "Elderly individuals develop the highest microbial diversity and lowest infection risk"
+          ],
+          "answer": 1,
+          "explanation": "Microbiota evolves across life: acquired at birth, shaped toward Bifidobacterium by breastfeeding, stable and diverse in adulthood, and less diverse in older age."
+        },
+        {
+          "id": "l36_q24",
+          "num": 24,
+          "q": "Which beneficial gut bacterial genus is specifically promoted by breastfeeding during infancy?",
+          "options": [
+            "Clostridium",
+            "Bifidobacterium",
+            "Gardnerella",
+            "Fusobacterium"
+          ],
+          "answer": 1,
+          "explanation": "Human milk oligosaccharides selectively nourish beneficial Bifidobacterium species in the breastfed infant gut."
+        },
+        {
+          "id": "l36_q25",
+          "num": 25,
+          "q": "How does diet influence the composition of the human gut microbiota?",
+          "options": [
+            "High-fiber diets increase beneficial SCFA-producing microbes, fermented foods increase Lactobacillus and Bifidobacterium, and high-fat/high-sugar diets reduce diversity and promote pro-inflammatory species",
+            "High-fat and high-sugar diets maximize microbial diversity and reduce inflammation",
+            "Fermented foods eliminate Lactobacillus and Bifidobacterium from the gut",
+            "High-fiber diets reduce SCFA production and destroy mucosal barriers"
+          ],
+          "answer": 0,
+          "explanation": "High-fiber diets foster SCFA-producing bacteria and fermented foods boost Lactobacillus/Bifidobacterium, whereas high-fat/high-sugar diets lower diversity and favor pro-inflammatory species."
+        },
+        {
+          "id": "l36_q26",
+          "num": 26,
+          "q": "How do environmental exposures affect normal microbiota diversity?",
+          "options": [
+            "Urban lifestyles and highly sanitized environments maximize microbial diversity",
+            "Exposure to soil, animals, and natural environments increases diversity, whereas urban lifestyles and highly sanitized environments decrease microbial exposure",
+            "Environmental factors have no measurable impact on the human microbiome",
+            "Exposure to animals causes complete sterilization of the skin microbiota"
+          ],
+          "answer": 1,
+          "explanation": "Contact with soil, animals, and natural settings enriches microbial diversity, while overly sanitized urban living reduces beneficial microbial exposure."
+        },
+        {
+          "id": "l36_q27",
+          "num": 27,
+          "q": "What is a major consequence of using broad-spectrum antibiotics on the normal microbiota?",
+          "options": [
+            "They selectively strengthen beneficial gut bacteria without altering diversity",
+            "They drastically reduce microbial diversity and disrupt balance (dysbiosis), allowing opportunistic pathogens such as Clostridioides (Clostridium) difficile to proliferate",
+            "They permanently convert pathogenic microbes into commensal flora",
+            "They only affect skin fungi and spare intestinal bacteria"
+          ],
+          "answer": 1,
+          "explanation": "Broad-spectrum antibiotics wipe out protective commensals, causing dysbiosis that lets opportunistic pathogens like Clostridioides (Clostridium) difficile overgrow."
+        },
+        {
+          "id": "l36_q28",
+          "num": 28,
+          "q": "How do host genetics influence the normal microbiota?",
+          "options": [
+            "Host genes have no effect on microbial colonization",
+            "Host genes influence immunity, mucosal secretions, and cellular receptors used by microbes, causing some microbial patterns to run in families",
+            "Host genes directly synthesize bacterial plasmids",
+            "Host genetics only affect the respiratory tract microbiota"
+          ],
+          "answer": 1,
+          "explanation": "Host genetic makeup shapes mucosal secretions, immune responses, and cell-surface receptors, creating familial patterns in microbiota composition."
+        },
+        {
+          "id": "l36_q29",
+          "num": 29,
+          "q": "Which hormonal example illustrates how physiological hormone shifts alter microbial communities?",
+          "options": [
+            "Insulin promoting skin colonization by Malassezia",
+            "Estrogen promoting vaginal Lactobacillus populations (with shifts during puberty, menstrual cycle, and pregnancy)",
+            "Melatonin eliminating oral Streptococcus species",
+            "Testosterone converting gut bacteria into archaea"
+          ],
+          "answer": 1,
+          "explanation": "Estrogen increases vaginal epithelial glycogen, promoting protective Lactobacillus growth across puberty, the menstrual cycle, and pregnancy."
+        },
+        {
+          "id": "l36_q30",
+          "num": 30,
+          "q": "How do lifestyle factors such as stress, smoking, and hygiene practices affect the human microbiota?",
+          "options": [
+            "Stress alters gut microbiota via the gut-brain axis, smoking alters oral and respiratory flora, and hygiene practices influence skin microbes",
+            "Smoking increases beneficial diversity in the respiratory tract",
+            "Stress only affects skin fungi and has no effect on the gut",
+            "Excess hygiene always improves skin and gut microbial diversity"
+          ],
+          "answer": 0,
+          "explanation": "Psychological stress shifts gut flora via the gut-brain axis, smoking disrupts oral/respiratory flora, and hygiene habits directly shape skin communities."
+        },
+        {
+          "id": "l36_q31",
+          "num": 31,
+          "q": "Besides antibiotics, which non-antibiotic medications are noted for altering normal microbiota composition?",
+          "options": [
+            "Proton pump inhibitors (PPIs, by altering stomach acidity), steroids, and immunosuppressants",
+            "Vitamin K supplements only",
+            "Oral saline solutions only",
+            "Antihistamines exclusively"
+          ],
+          "answer": 0,
+          "explanation": "Non-antibiotic drugs such as proton pump inhibitors (raising gastric pH), corticosteroids, and immunosuppressants significantly alter microbial balance."
+        },
+        {
+          "id": "l36_q32",
+          "num": 32,
+          "q": "How does the mode of birth influence an infant's initial microbial colonization?",
+          "options": [
+            "Both vaginally delivered and C-section infants acquire identical maternal gut microbes immediately",
+            "Vaginally delivered infants acquire maternal vaginal and gut microbes, whereas C-section infants are colonized mainly by skin microbes initially",
+            "C-section infants acquire maternal vaginal flora, while vaginally delivered infants acquire hospital air microbes",
+            "Infants remain completely sterile until age two regardless of birth mode"
+          ],
+          "answer": 1,
+          "explanation": "Vaginal delivery seeds newborns with maternal vaginal and gut flora, whereas C-section newborns are initially colonized mainly by skin microbes."
+        },
+        {
+          "id": "l36_q33",
+          "num": 33,
+          "q": "What is dysbiosis?",
+          "options": [
+            "The normal, stable symbiotic relationship between host and microbiota",
+            "An imbalance or disruption in the normal composition of the human microbiota (especially in the gut, though it can occur on the skin, oral cavity, or other sites)",
+            "The therapeutic transfer of healthy stool into a patient's colon",
+            "The process by which bacteria divide via binary fission"
+          ],
+          "answer": 1,
+          "explanation": "Dysbiosis is an abnormal disruption or imbalance in the composition and function of normal microbiota—most notably in the gut, but also on skin or mucosa."
+        },
+        {
+          "id": "l36_q34",
+          "num": 34,
+          "q": "At the gut mucosal level, how does dysbiosis differ from normal symbiosis?",
+          "options": [
+            "Symbiosis causes bacterial translocation and tissue damage, while dysbiosis preserves barrier homeostasis",
+            "Normal gut microbiota maintains gut barrier homeostasis, bacterial restriction, and normoxia, whereas dysbiosis leads to gut barrier disruption, bacterial translocation, tissue damage, and release of inflammatory cytokines",
+            "Dysbiosis completely stops cytokine release and prevents all inflammation",
+            "Both states maintain identical tight-junction integrity"
+          ],
+          "answer": 1,
+          "explanation": "Healthy symbiosis preserves epithelial barrier integrity and normoxia, whereas dysbiosis disrupts tight junctions, allowing bacterial translocation, tissue injury, and inflammatory cytokine release."
+        },
+        {
+          "id": "l36_q35",
+          "num": 35,
+          "q": "Which of the following is NOT listed as a common cause of dysbiosis?",
+          "options": [
+            "Broad-spectrum antibiotic use",
+            "Poor diet (low fiber, high sugar, processed foods) and stress/sleep disruptions",
+            "Environmental pollutants, infections, and excessive hygiene",
+            "High-fiber, diverse plant-based diets"
+          ],
+          "answer": 3,
+          "explanation": "High-fiber, diverse plant-based diets actively support healthy microbiota rather than causing dysbiosis."
+        },
+        {
+          "id": "l36_q36",
+          "num": 36,
+          "q": "Which gastrointestinal disorders are linked as health consequences of dysbiosis?",
+          "options": [
+            "Inflammatory bowel disease (IBD), irritable bowel syndrome (IBS), and C. difficile infection",
+            "Peptic ulcer disease exclusively caused by high fiber",
+            "Gallstones and acute appendicitis only",
+            "Celiac disease exclusively"
+          ],
+          "answer": 0,
+          "explanation": "Intestinal dysbiosis is closely linked to inflammatory bowel disease (IBD), irritable bowel syndrome (IBS), and Clostridioides difficile infection."
+        },
+        {
+          "id": "l36_q37",
+          "num": 37,
+          "q": "How does dysbiosis lead to immune dysregulation, and what conditions are associated with it?",
+          "options": [
+            "By over-strengthening mucosal barriers, preventing antibody production",
+            "By impairing immune \"training,\" leading to allergies, asthma, and autoimmune diseases such as type 1 diabetes and multiple sclerosis",
+            "By eliminating all T-lymphocytes from the thymus",
+            "By blocking red blood cell formation in bone marrow"
+          ],
+          "answer": 1,
+          "explanation": "Disrupted microbial immune training contributes to allergic diseases (asthma, allergies) and autoimmune disorders such as type 1 diabetes and multiple sclerosis."
+        },
+        {
+          "id": "l36_q38",
+          "num": 38,
+          "q": "Which metabolic health consequences can dysbiosis contribute to by altering nutrient absorption and metabolism?",
+          "options": [
+            "Rickets and scurvy",
+            "Obesity, insulin resistance, and type 2 diabetes",
+            "Pernicious anemia only",
+            "Hyperthyroidism and goiter"
+          ],
+          "answer": 1,
+          "explanation": "Dysbiosis alters energy harvest, inflammation, and nutrient metabolism, contributing to obesity, insulin resistance, and type 2 diabetes."
+        },
+        {
+          "id": "l36_q39",
+          "num": 39,
+          "q": "Through the gut-brain axis, what neurological and psychological impacts are linked to dysbiosis via effects on neurotransmitters and inflammation?",
+          "options": [
+            "Anxiety, depression, and cognitive changes",
+            "Color blindness and hearing loss",
+            "Muscular dystrophy and myasthenia gravis",
+            "Spinal cord compression"
+          ],
+          "answer": 0,
+          "explanation": "Via the gut-brain axis, dysbiosis-driven inflammation and altered neurotransmitter signaling are linked to anxiety, depression, and cognitive changes."
+        },
+        {
+          "id": "l36_q40",
+          "num": 40,
+          "q": "What are probiotics, and how do they support microbiota health?",
+          "options": [
+            "Broad-spectrum antibiotics that clear all gut flora",
+            "Live beneficial microorganisms (e.g., Lactobacillus and Bifidobacterium strains) administered in adequate amounts via supplements or fermented foods to modulate immune responses, inhibit pathogens, and strengthen the intestinal barrier",
+            "Indigestible chemical preservatives that prevent fermentation",
+            "Synthetic vaccines designed to eliminate commensal bacteria"
+          ],
+          "answer": 1,
+          "explanation": "Probiotics are live beneficial microbes (like Lactobacillus and Bifidobacterium) consumed in adequate amounts to strengthen gut barriers, block pathogens, and modulate immunity."
+        },
+        {
+          "id": "l36_q41",
+          "num": 41,
+          "q": "What is Fecal Microbiota Transplantation (FMT), and what is its primary clinical example mentioned in the lecture?",
+          "options": [
+            "Surgical removal of the colon for irritable bowel syndrome",
+            "A therapeutic approach to restore healthy gut flora, notably used for recurrent C. difficile infections",
+            "A diagnostic test used to stain skin fungi",
+            "A dietary supplement containing only vitamin K and biotin"
+          ],
+          "answer": 1,
+          "explanation": "Fecal Microbiota Transplantation (FMT) transfers healthy donor stool microbiota to restore balance, particularly as a highly effective therapy for recurrent C. difficile infection."
+        },
+        {
+          "id": "l36_q42",
+          "num": 42,
+          "q": "How does the host relationship of normal microbiota differ from that of pathogenic microorganisms?",
+          "options": [
+            "Normal microbiota are parasitic, whereas pathogens are mutualistic",
+            "Normal microbiota are commensal or mutualistic, whereas pathogenic microorganisms are parasitic and cause harm for their survival or replication",
+            "Both normal microbiota and pathogens have strictly mutualistic relationships",
+            "Neither normal microbiota nor pathogens interact with the host immune system"
+          ],
+          "answer": 1,
+          "explanation": "Normal microbiota lives in a commensal or mutualistic partnership with the host, whereas pathogens act parasitically and harm host tissues to survive or replicate."
+        },
+        {
+          "id": "l36_q43",
+          "num": 43,
+          "q": "How do normal microbiota and pathogenic microorganisms differ in terms of virulence factors and pathogenic potential?",
+          "options": [
+            "Normal microbiota possess strong exotoxins and capsules, whereas pathogens lack virulence factors",
+            "Normal microbiota have minimal or no virulence factors and are non-pathogenic in normal sites (though they can cause opportunistic infections if displaced or if immunity drops), whereas pathogens possess virulence mechanisms (toxins, capsules, adhesins, enzymes) and can cause disease even in healthy individuals",
+            "Normal microbiota can never cause infection under any circumstances",
+            "Pathogens can only cause disease in immunocompromised hosts"
+          ],
+          "answer": 1,
+          "explanation": "Commensals have minimal virulence factors (becoming opportunistic only if displaced or immunity drops), whereas true pathogens carry toxins, capsules, and adhesins that cause disease even in healthy hosts."
+        },
+        {
+          "id": "l36_q44",
+          "num": 44,
+          "q": "Which of the following correctly pairs examples of normal microbiota versus pathogenic microorganisms?",
+          "options": [
+            "Normal: Staphylococcus aureus and Salmonella; Pathogenic: Staphylococcus epidermidis and Lactobacillus",
+            "Normal: Staphylococcus epidermidis, Lactobacillus, Corynebacterium, and gut Bacteroides; Pathogenic: Staphylococcus aureus, Streptococcus pyogenes, Salmonella, and Mycobacterium tuberculosis",
+            "Normal: Mycobacterium tuberculosis and Streptococcus pyogenes; Pathogenic: Corynebacterium and Bacteroides",
+            "Normal: Viruses and parasites; Pathogenic: Bifidobacterium and Lactobacillus"
+          ],
+          "answer": 1,
+          "explanation": "S. epidermidis, Lactobacillus, Corynebacterium, and gut Bacteroides are normal commensals, whereas S. aureus, S. pyogenes, Salmonella, and M. tuberculosis are classic pathogens."
+        },
+        {
+          "id": "l36_q45",
+          "num": 45,
+          "q": "In clinical management, how does the medical approach to normal microbiota differ from the approach to pathogenic microorganisms?",
+          "options": [
+            "Normal microbiota are eradicated with broad-spectrum antibiotics, while pathogens are preserved with probiotics",
+            "Normal microbiota are preserved (using probiotics, FMT, and narrow-spectrum antibiotics), whereas pathogens are eliminated (using antimicrobials, vaccines, and infection control)",
+            "Both normal microbiota and pathogens are managed identically using broad-spectrum antimicrobials",
+            "Vaccines are exclusively used to eliminate normal gut microbiota"
+          ],
+          "answer": 1,
+          "explanation": "Clinical medicine aims to preserve normal microbiota (probiotics, FMT, narrow-spectrum drugs) while targeting pathogens for elimination via antimicrobials, vaccines, and infection control."
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "code": "L37",
       "week": "W13",
