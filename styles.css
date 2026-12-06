@@ -1472,3 +1472,22 @@ body {
   border: 1px solid var(--border) !important;
   border-left: 3px solid var(--royal) !important;
 }
+
+
+/* === V5 DEVICE NOTICE POLISH === */
+.device-notice {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-left: 3px solid var(--warn) !important;
+  border-radius: 12px !important;
+  padding: 14px 18px !important;
+  margin: 0 auto 24px !important;
+  max-width: 900px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+.device-notice p { margin: 0 !important; font-size: 0.86rem !important; line-height: 1.6 !important; color: var(--text-muted) !important; }
+.device-notice .dn-en { text-align: left !important; }
+.device-notice .dn-ar { text-align: right !important; padding-top: 8px !important; border-top: 1px solid var(--border) !important; }
+.device-notice strong { color: var(--text) !important; }
