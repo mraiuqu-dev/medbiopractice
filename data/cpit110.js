@@ -6,8 +6,8 @@ window.SUBJECT_CPIT110 = {
   "tagline": "Computer Programming (Python) · 2026–2027 Question Bank",
   "badge": "PY",
   "accent": "cpit",
-  "objectiveTitle": "Built on Official CPIT110 Slide Objectives — Highly Relevant",
-  "objectiveNote": "These test banks are built on the official CPIT110 slide objectives. Want summaries for each slide or PDF files? Open the CPIT110 Google Drive.",
+  "objectiveTitle": "Built on Official CPIT110 Slide Objectives — Same Testbanks from Google Drive",
+  "objectiveNote": "Every interactive quiz below is based on the exact CPIT110 Testbanks I made in Google Drive, aligned directly to the official lecture slide objectives and highly relevant for exams. You can also check out the slide summaries and PDF versions in the CPIT - Computer Programming Drive folder.",
   "lectures": [
     {
       "id": "cpit_ch1",

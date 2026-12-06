@@ -65,7 +65,7 @@
       const st = subjStats(s), n = (s.lectures || []).length, pct = st.total ? Math.round(st.answered/st.total*100) : 0;
       const drv = DRIVE_LINKS[s.id] || {};
       const drvBar = isUrl(drv.url)
-        ? `<div class="subject-drive-bar"><span>Google Drive (Summaries + same PDF testbanks):</span><a href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a></div>`
+        ? `<div class="subject-drive-bar"><span>Same PDF testbanks + slide summaries (Google Drive):</span><a href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a></div>`
         : `<div class="subject-drive-bar"><span>Google Drive (${esc(drv.linkText || s.name)} — Summaries + PDFs):</span><span>Add URL in data/drive-links.js</span></div>`;
       return `<div class="subject-wrap">${drvBar}<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n?"status-live":"status-soon"}">${n?`${n} Lectures · ${st.total} Qs`:"Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n?`<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered?Math.round(st.correct/st.answered*100)+"% acc":"Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>`:""}<div class="subject-card-footer"><span>${n?"Enter Interactive Quizzes →":"Open Interactive Quizzes →"}</span></div></article></div>`;
     }).join("");
@@ -74,7 +74,7 @@
     if (isUrl(mb.url)) btns.push(`<a class="btn btn-primary btn-sm" href="${esc(mb.url)}" target="_blank" rel="noopener noreferrer">${esc(mb.label || "Medical Biology Drive")}</a>`);
     if (isUrl(cp.url)) btns.push(`<a class="btn btn-outline btn-sm" href="${esc(cp.url)}" target="_blank" rel="noopener noreferrer">${esc(cp.label || "CPIT110 Drive")}</a>`);
     if (isUrl(isl.url)) btns.push(`<a class="btn btn-outline btn-sm" href="${esc(isl.url)}" target="_blank" rel="noopener noreferrer">${esc(isl.label || "ملخص الثقافة الإسلامية")}</a>`);
-    el("driveHubBox").innerHTML = `<div><strong>Google Drive — Slide Summaries & PDFs</strong><div class="stat-meta">Want summaries for each slide or printable PDF test banks? Open your subject folder:</div></div><div class="drive-hub-btns">${btns.length ? btns.join("") : '<span class="stat-meta">Paste your Drive links in data/drive-links.js</span>'}</div>`;
+    if (el("driveHubBox")) el("driveHubBox").classList.add("hidden");
   }
 
   function renderDashboard() {
@@ -87,8 +87,8 @@
     if (ab) {
       ab.classList.remove("hidden");
       ab.innerHTML = isUrl(drv.url)
-        ? `<div class="above-quiz-drive-text"><strong>Google Drive — Summaries + Same PDF Testbanks</strong><span>${esc(drv.note || "The same test banks in this website are from the PDFs here.")}</span></div><a class="drive-inline-link" href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a>`
-        : `<div class="above-quiz-drive-text"><strong>Google Drive — Summaries + Same PDF Testbanks (${esc(drv.linkText || s.name)})</strong><span>Paste your ${esc(s.code)} Drive link in data/drive-links.js to activate this link.</span></div>`;
+        ? `<div class="above-quiz-drive-text"><strong>Google Drive — Same PDF Testbanks & Slide Summaries</strong><span>${esc(drv.note || "The same test banks in this website are from the PDFs here.")}</span></div><a class="drive-inline-link" href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a>`
+        : `<div class="above-quiz-drive-text"><strong>Google Drive — Same PDF Testbanks & Slide Summaries (${esc(drv.linkText || s.name)})</strong><span>Paste your ${esc(s.code)} Drive link in data/drive-links.js to activate this link.</span></div>`;
     }
     const lecs = s.lectures || [], hasL = lecs.length > 0;
     el("statsGrid").classList.toggle("hidden", !hasL); el("toolbar").classList.toggle("hidden", !hasL); el("emptySubjectCard").classList.toggle("hidden", hasL);

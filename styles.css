@@ -1257,3 +1257,9 @@ body {
 .tg-report-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:9px;background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;white-space:nowrap}
 .tg-report-btn:hover{filter:brightness(1.08)}
 .footer-meta{font-size:.8rem;color:var(--text-muted)}
+
+
+/* === CARD ALIGNMENT POLISH === */
+.subject-wrap{height:100%}
+.subject-drive-bar{min-height:68px;align-content:center}
+.subject-card{flex:1}

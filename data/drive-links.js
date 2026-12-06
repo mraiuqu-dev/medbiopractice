@@ -2,19 +2,19 @@ window.DRIVE_LINKS = {
   "phy101": {
     "url": "https://drive.google.com/drive/folders/1uCjgdesUOuNQhfAEa78hHQlxi3u1HcP0",
     "linkText": "Medical Biology",
-    "label": "Medical Biology — Google Drive (Summaries & PDFs)",
-    "note": "Slide summaries + PDF versions (the same test banks in this website are from the PDFs here):"
+    "label": "Medical Biology (Google Drive — Testbanks & Summaries)",
+    "note": "The interactive quizzes here are based on the exact Testbanks I made in Google Drive — built on the official lecture slide objectives. You can also check out the slide summaries & PDFs inside:"
   },
   "cpit110": {
-    "url": "PASTE_CPIT_GOOGLE_DRIVE_LINK_HERE",
+    "url": "https://drive.google.com/drive/folders/1hWQ01o99RQeqaImkDKUMTc7wqYuxWjHM",
     "linkText": "CPIT - Computer Programming",
-    "label": "CPIT - Computer Programming — Google Drive (Summaries & PDFs)",
-    "note": "Slide summaries + PDF versions (the same test banks in this website are from the PDFs here):"
+    "label": "CPIT - Computer Programming (Google Drive — Testbanks & Summaries)",
+    "note": "The interactive quizzes here are based on the exact CPIT110 Testbanks I made in Google Drive — built on the official slide objectives. You can also check out the summaries & PDFs inside:"
   },
   "islamic101": {
-    "url": "PASTE_ISLAMIC_SUMMARY_DRIVE_LINK_HERE",
-    "linkText": "ملخص الثقافة الإسلامية (ملزمة شيخة) PDF",
-    "label": "رابط ملخص شيخة — الثقافة الإسلامية (PDF)",
-    "note": "رابط ملخص شيخة الشامل لجزئية الفاينل (Islamic_Culture_1_Final_neat_with_book) — أسئلة التدريب مقسمة حسب صفحات هذا الملخص:"
+    "url": "https://drive.google.com/drive/folders/1mdwIFdE5-jd_rVDpBNs_BOxlzvsstY7Z?usp=share_link",
+    "linkText": "ثقافه اسلاميه",
+    "label": "ثقافه اسلاميه (قوقل درايف — الملخصات وبنوك الأسئلة)",
+    "note": "الاختبارات التفاعلية هنا مبنية على نفس بنوك الأسئلة في قوقل درايف (من ملخص شيخة لجزئية الفاينل)، ويمكنك أيضاً تصفح الملخصات والملفات داخل المجلد:"
   }
 };

@@ -6,8 +6,8 @@ window.SUBJECT_PHY101 = {
   "tagline": "First Year Medicine · 2026–2027 Syllabus",
   "badge": "MB",
   "accent": "phy",
-  "objectiveTitle": "Built on Official Slide Objectives — Highly Relevant for Exams",
-  "objectiveNote": "These test banks are built on the same official lecture slide objectives and are highly relevant for exams. Want summaries for each slide or PDF test banks? Open the Medical Biology Google Drive.",
+  "objectiveTitle": "Built on Official Slide Objectives — Same Testbanks from Google Drive",
+  "objectiveNote": "Every interactive quiz below is based on the exact Testbanks I made in Google Drive, aligned directly to the official lecture slide objectives and highly relevant for exams. You can also check out the slide-by-slide summaries and PDF versions in the Medical Biology Drive folder.",
   "lectures": [
     {
       "id": "l01",
