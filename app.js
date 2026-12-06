@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const STORAGE_KEY = "medbio_quizbank_v1", THEME_KEY = "medbio_quizbank_theme", LETTERS = ["A","B","C","D"], AR_LETTERS = ["أ","ب","ج","د"];
+  const STORAGE_KEY = "medbio_quizbank_v1", THEME_KEY = "medbio_quizbank_theme_v2", LETTERS = ["A","B","C","D"], AR_LETTERS = ["أ","ب","ج","د"];
   const getLetters = () => (SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl) ? AR_LETTERS : LETTERS;
   const isRtlSubj = () => Boolean(SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl);
   const DRIVE_LINKS = window.DRIVE_LINKS || {};
@@ -140,7 +140,7 @@
     openQuiz();
   }
   function openQuiz() {
-    el("landingView").classList.add("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.remove("hidden");
+    el("landingView").classList.add("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.remove("hidden"); el("switchSubjectBtn").classList.remove("hidden");
     el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden");
     el("quizKicker").textContent = session.kicker; el("quizTitle").textContent = session.title;
     const isR = session.mode !== "lecture";
@@ -205,10 +205,11 @@
   }
 
   const applyTheme = t => { document.documentElement.setAttribute("data-theme", t); localStorage.setItem(THEME_KEY, t); };
-  applyTheme(localStorage.getItem(THEME_KEY) || "light");
+  applyTheme(localStorage.getItem(THEME_KEY) || "dark");
   el("themeToggle").addEventListener("click", () => applyTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark"));
   el("homeLogo").addEventListener("click", renderLanding);
   el("switchSubjectBtn").addEventListener("click", renderLanding);
+  ["dashHomeBtn","quizHomeBtn","summaryHomeBtn"].forEach(id => { if (el(id)) el(id).addEventListener("click", renderLanding); });
   el("backToDashBtn").addEventListener("click", renderDashboard);
   el("summaryBackBtn").addEventListener("click", renderDashboard);
   el("allMistakesCard").addEventListener("click", () => { const s = SUBJECT_MAP[currentSubjectId], g = subjStats(s); if (!g.allMistakeIds.length) return alert("No mistakes yet!"); session = { mode:"all-mistakes", lectureId:null, title:`${s.code} — All Mistakes`, kicker:`${g.allMistakeIds.length} Mistakes`, questionIds:g.allMistakeIds.slice(), sessionAnswers:{}, index:0, shuffle:false, hideOptional:false }; openQuiz(); });

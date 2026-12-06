@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,10 +15,10 @@
     <div class="container header-inner">
       <div class="brand" id="homeLogo" role="button" tabindex="0">
         <div class="brand-badge" id="brandBadge">SH</div>
-        <div><h1 id="headerTitle">First Year Study Hub</h1><p class="brand-sub" id="headerSub">Slide-Aligned Interactive Test Banks · Saved on Your Device</p></div>
+        <div><h1 id="headerTitle">First Year Study Hub</h1><p class="brand-sub" id="headerSub">Slide-Aligned Interactive Test Banks · Progress Saved on This Device Only</p></div>
       </div>
       <div class="header-actions">
-        <button class="icon-btn hidden" id="switchSubjectBtn">Subjects</button>
+        <button class="icon-btn hidden" id="switchSubjectBtn" title="Back to Home">⌂ Home</button>
         <a class="icon-btn tg-header-btn" href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer" title="Report a mistake via Telegram">Report Mistake</a>
         <button class="icon-btn" id="backupBtn">Backup</button>
         <button class="icon-btn" id="themeToggle">Theme</button>
@@ -32,10 +32,17 @@
         <h2>Choose Your Subject</h2>
         <p>These interactive quizzes are <strong>based directly on the exact Testbanks I made in Google Drive</strong>, built on the <strong>same official lecture slide objectives</strong> and <strong>highly relevant for exams</strong>. You can also check out the <strong>slide summaries and printable PDF test banks</strong> in the Google Drive links below.</p>
       </div>
+      <div class="device-notice" id="deviceNotice">
+        <strong>Device-Only Progress:</strong> Your progress is saved <strong>only on this device</strong>. If you change your device or clear browser data, your progress will be gone — use the <strong>Backup</strong> button anytime to save/transfer it.
+        <span class="device-notice-ar">ملاحظة: يتم حفظ تقدمك على هذا الجهاز فقط، وإذا غيّرت جهازك سيضيع التقدم (يمكنك استخدام زر Backup لنقل تقدمك).</span>
+      </div>
       <div class="subject-grid" id="subjectGrid"></div>
     </section>
 
     <section id="dashboardView" class="hidden">
+      <div class="dash-home-row">
+        <button class="btn btn-ghost btn-sm" id="dashHomeBtn">← Home (All Subjects)</button>
+      </div>
       <div class="drive-banner">
         <div><div class="drive-banner-kicker">Slide-Aligned Test Banks & Summaries</div><h2 id="bannerTitle"></h2><p id="bannerNote"></p></div>
         <a id="bannerDriveLink" class="btn btn-cyan btn-lg hidden" href="#" target="_blank" rel="noopener noreferrer">Open Google Drive</a>
@@ -55,7 +62,7 @@
 
     <section id="quizView" class="hidden">
       <div class="quiz-topbar">
-        <button class="btn btn-ghost" id="backToDashBtn">← All Lectures</button>
+        <div class="quiz-nav-btns"><button class="btn btn-ghost btn-sm" id="quizHomeBtn">⌂ Home</button><button class="btn btn-ghost btn-sm" id="backToDashBtn">← All Lectures</button></div>
         <div class="quiz-title-block"><div class="quiz-kicker" id="quizKicker"></div><h2 id="quizTitle"></h2></div>
         <div class="quiz-counters">
           <div class="counter-chip"><span class="chip-label">Q</span><strong id="counterProgress">1/1</strong></div>
@@ -86,7 +93,7 @@
           <div class="s-metric"><span class="s-metric-num" id="sumUnanswered">0</span><span class="s-metric-label">Unanswered</span></div>
           <div class="s-metric"><span class="s-metric-num" id="sumTotal">0</span><span class="s-metric-label">Total</span></div>
         </div>
-        <div class="summary-actions"><button class="btn btn-danger btn-lg" id="retakeMistakesBtn">Retake Mistakes Only</button><button class="btn btn-primary btn-lg hidden" id="continueUnansweredBtn">Finish Unanswered</button><button class="btn btn-outline" id="retakeFullBtn">Reset & Retake Full Lecture</button><button class="btn btn-ghost" id="summaryBackBtn">← Back to All Lectures</button></div>
+        <div class="summary-actions"><button class="btn btn-danger btn-lg" id="retakeMistakesBtn">Retake Mistakes Only</button><button class="btn btn-primary btn-lg hidden" id="continueUnansweredBtn">Finish Unanswered</button><button class="btn btn-outline" id="retakeFullBtn">Reset & Retake Full Lecture</button><button class="btn btn-ghost" id="summaryBackBtn">← Back to All Lectures</button><button class="btn btn-ghost" id="summaryHomeBtn">⌂ Home</button></div>
         <div id="mistakesReviewWrap" class="mistakes-review-wrap hidden"><h3>Review Your Mistakes</h3><div id="mistakesReviewList" class="mistakes-review-list"></div></div>
       </section>
     </section>
@@ -94,7 +101,7 @@
   <div class="modal-backdrop hidden" id="backupModal" role="dialog" aria-modal="true">
     <div class="modal-card">
       <div class="modal-header"><h3>Progress Backup</h3><button class="close-btn" id="closeModalBtn">✕</button></div>
-      <p class="modal-desc">Your scores, mistakes, and flags are saved locally on this device.</p>
+      <p class="modal-desc">Your progress is saved ONLY on this device — if you change your device, your progress is gone unless you download a backup below.</p>
       <div class="modal-actions"><button class="btn btn-primary" id="exportProgressBtn">Download Progress (.json)</button><label class="btn btn-outline">Restore Progress (.json)<input type="file" id="importProgressInput" accept=".json" hidden /></label><button class="btn btn-danger-outline" id="wipeAllProgressBtn">Clear All Device Progress</button></div>
       <div id="backupFeedback" class="backup-feedback hidden"></div>
     </div>
@@ -108,7 +115,7 @@
         </div>
         <a class="tg-report-btn" href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot ↗</a>
       </div>
-      <p class="footer-meta">First Year Study Hub (PHY101 · CPIT110 · الثقافة الإسلامية) · Built on Official Slide Objectives · Saved via <code>localStorage</code></p>
+      <p class="footer-meta">First Year Study Hub (PHY101 · CPIT110 · الثقافة الإسلامية) · Built on Official Slide Objectives · Saved on this device only (changing devices resets progress unless backed up)</p>
     </div>
   </footer>
   <script src="data/drive-links.js"></script><script src="data/phy101.js"></script><script src="data/cpit110.js"></script><script src="data/islamic101.js"></script>

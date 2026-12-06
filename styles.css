@@ -1263,3 +1263,212 @@ body {
 .subject-wrap{height:100%}
 .subject-drive-bar{min-height:68px;align-content:center}
 .subject-card{flex:1}
+
+
+/* === V4 MINIMAL CALM DARK PALETTE === */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f1f3f6;
+  --border: #dfe3ea;
+  --border-strong: #c5ccd8;
+  --text: #111827;
+  --text-muted: #5b6475;
+  --royal: #3b6fd8;
+  --purple: #5b6475;
+  --cyan: #3b6fd8;
+  --cyan-soft: rgba(59, 111, 216, 0.08);
+  --success: #16a34a;
+  --success-bg: rgba(22, 163, 74, 0.09);
+  --success-border: rgba(22, 163, 74, 0.35);
+  --danger: #dc2626;
+  --danger-bg: rgba(220, 38, 38, 0.09);
+  --danger-border: rgba(220, 38, 38, 0.35);
+  --warn: #b45309;
+  --warn-bg: rgba(217, 119, 6, 0.09);
+  --warn-border: rgba(217, 119, 6, 0.35);
+}
+
+[data-theme="dark"] {
+  --bg: #0c1017;
+  --surface: #131923;
+  --surface-2: #1a2230;
+  --border: #252f40;
+  --border-strong: #36445c;
+  --text: #e6ebf2;
+  --text-muted: #8e9bb0;
+  --royal: #5b8def;
+  --purple: #7c8aa5;
+  --cyan: #5b8def;
+  --cyan-soft: rgba(91, 141, 239, 0.12);
+  --success: #34d399;
+  --success-bg: rgba(52, 211, 153, 0.11);
+  --success-border: rgba(52, 211, 153, 0.35);
+  --danger: #f87171;
+  --danger-bg: rgba(248, 113, 113, 0.11);
+  --danger-border: rgba(248, 113, 113, 0.35);
+  --warn: #fbbf24;
+  --warn-bg: rgba(251, 191, 36, 0.10);
+  --warn-border: rgba(251, 191, 36, 0.32);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.38);
+}
+
+/* Calm, clean header without loud rainbow gradients */
+.site-header {
+  background: #101622 !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+.header-bg-wave { display: none !important; }
+.brand-badge {
+  background: #1d2738 !important;
+  border: 1.5px solid var(--border-strong) !important;
+  color: #e6ebf2 !important;
+  box-shadow: none !important;
+}
+.icon-btn {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #e6ebf2 !important;
+}
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.13) !important;
+  border-color: var(--royal) !important;
+}
+.tg-header-btn {
+  background: rgba(91, 141, 239, 0.14) !important;
+  border-color: rgba(91, 141, 239, 0.38) !important;
+}
+
+/* Subtle hero pill & calm device-only notice */
+.hero-pill {
+  background: var(--surface-2) !important;
+  color: var(--text-muted) !important;
+  border: 1px solid var(--border-strong) !important;
+}
+.device-notice {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--warn);
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 0 auto 22px;
+  max-width: 860px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+.device-notice strong { color: var(--text); }
+.device-notice-ar {
+  display: block;
+  direction: rtl;
+  text-align: right;
+  margin-top: 5px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Muted subject cards & top Drive strips */
+.subject-drive-bar {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-left: 3px solid var(--border-strong) !important;
+}
+.subject-drive-bar a { color: var(--royal) !important; }
+.subject-card,
+.subject-card.accent-cpit,
+.subject-card.accent-isls {
+  border: 1px solid var(--border) !important;
+  border-top: 3px solid var(--border-strong) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+.subject-card:hover {
+  border-color: var(--royal) !important;
+  border-top-color: var(--royal) !important;
+}
+.subject-code-pill,
+.subject-card.accent-cpit .subject-code-pill,
+.subject-card.accent-isls .subject-code-pill {
+  background: var(--surface-2) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border-strong) !important;
+}
+.status-live {
+  background: var(--surface-2) !important;
+  color: var(--text-muted) !important;
+  border: 1px solid var(--border) !important;
+}
+
+/* Muted dashboard banner, stats, buttons & progress bars */
+.dash-home-row { margin-bottom: 12px; display: flex; align-items: center; }
+.quiz-nav-btns { display: flex; align-items: center; gap: 8px; }
+
+.drive-banner {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+.drive-banner-kicker { color: var(--royal) !important; }
+.drive-banner p { color: var(--text-muted) !important; }
+
+.above-quiz-drive {
+  border: 1px solid var(--border) !important;
+  border-left: 3px solid var(--royal) !important;
+}
+[dir="rtl"] .above-quiz-drive {
+  border-left: 1px solid var(--border) !important;
+  border-right: 3px solid var(--royal) !important;
+}
+
+.stat-card, .stat-success, .stat-danger-accent, .stat-purple-accent {
+  border: 1px solid var(--border) !important;
+  border-top: 2px solid var(--border-strong) !important;
+}
+.stat-danger-accent { border-top-color: var(--danger-border) !important; }
+
+.progress-fill { background: var(--royal) !important; }
+
+.btn-primary, .btn-cyan, .drive-inline-link, .tg-report-btn {
+  background: var(--royal) !important;
+  border-color: var(--royal) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+.btn-primary:hover:not(:disabled), .btn-cyan:hover, .drive-inline-link:hover, .tg-report-btn:hover {
+  filter: brightness(1.1);
+}
+.dept-tab.active {
+  background: var(--royal) !important;
+  border-color: var(--royal) !important;
+}
+.lec-code {
+  background: var(--surface-2) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border-strong) !important;
+}
+.dept-micro, .dept-phys, .dept-gen, .dept-anat {
+  background: var(--surface-2) !important;
+  color: var(--text-muted) !important;
+  border-color: var(--border) !important;
+}
+.question-card, .summary-card {
+  border: 1px solid var(--border) !important;
+  border-top: 3px solid var(--border-strong) !important;
+}
+.q-number-badge {
+  background: var(--surface-2) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border-strong);
+}
+.summary-ring {
+  background: var(--surface-2) !important;
+  color: var(--text) !important;
+  border: 3px solid var(--royal);
+  box-shadow: none !important;
+}
+.tg-report-bar {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-left: 3px solid var(--royal) !important;
+}
