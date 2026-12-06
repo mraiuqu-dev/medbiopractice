@@ -11217,23 +11217,1266 @@ window.SUBJECT_PHY101 = {
           "explanation": "Clinical medicine aims to preserve normal microbiota (probiotics, FMT, narrow-spectrum drugs) while targeting pathogens for elimination via antimicrobials, vaccines, and infection control."
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
+      "id": "l37",
       "code": "L37",
       "week": "W13",
       "department": "Microbiology & Immunology",
       "title": "Host-Parasite Interaction",
-      "tag": ""
+      "subtitle": "Microbial groups, symbiosis, primary vs. opportunistic pathogens, virulence, immunity & host factors",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l37_q1",
+          "num": 1,
+          "q": "How is \"host-microbe interaction\" defined in medical microbiology?",
+          "options": [
+            "The exclusively harmful invasion of human tissues by viruses",
+            "The relationship between the host (the human body) and the microbes that live on or in it, which can be helpful, harmless, or harmful",
+            "The interaction between antibiotics and bacterial cell walls",
+            "The process of isolating bacteria on a culture medium"
+          ],
+          "answer": 1,
+          "explanation": "Host-microbe interaction covers the full spectrum of relationships between the human body and microbes—helpful, neutral, or harmful."
+        },
+        {
+          "id": "l37_q2",
+          "num": 2,
+          "q": "Why is understanding host-microbe interaction essential in clinical diagnosis?",
+          "options": [
+            "It determines which antibiotics are cheapest to manufacture",
+            "Knowing where a microbe lives tells clinicians which clinical sample to test (such as blood, urine, stool, or a swab)",
+            "It replaces the need for laboratory testing altogether",
+            "It proves that every microbe present in a sample causes disease"
+          ],
+          "answer": 1,
+          "explanation": "Knowing a microbe's anatomical site of residence directs clinicians to collect the exact right diagnostic specimen (blood, urine, stool, or swab)."
+        },
+        {
+          "id": "l37_q3",
+          "num": 3,
+          "q": "Besides explaining disease and helping diagnosis, what are the other two key clinical reasons why host-microbe interaction matters?",
+          "options": [
+            "Guiding treatment (selecting antimicrobials that attack the microbe and protect the host) and guiding prevention (vaccines, hand hygiene, clean water, safe food)",
+            "Measuring bacterial generation time and calculating cell mass",
+            "Producing hormones and regulating electrolyte balance",
+            "Synthesizing red blood cells and regulating body temperature"
+          ],
+          "answer": 0,
+          "explanation": "Beyond explaining disease and guiding diagnosis, host-microbe knowledge guides targeted antimicrobial treatment and evidence-based prevention (vaccines, hygiene, clean water)."
+        },
+        {
+          "id": "l37_q4",
+          "num": 4,
+          "q": "Which group of microbes consists of single cells with NO nucleus (for example, purple Gram-positive cocci such as Staphylococcus aureus)?",
+          "options": [
+            "Protozoa",
+            "Fungi",
+            "Bacteria",
+            "Helminths"
+          ],
+          "answer": 2,
+          "explanation": "Bacteria are single-celled prokaryotes lacking a membrane-bound nucleus (e.g., Gram-positive cocci like S. aureus)."
+        },
+        {
+          "id": "l37_q5",
+          "num": 5,
+          "q": "Which group of microbes can multiply ONLY inside host cells (for example, influenza virus)?",
+          "options": [
+            "Bacteria",
+            "Fungi",
+            "Viruses",
+            "Helminths"
+          ],
+          "answer": 2,
+          "explanation": "Viruses are obligate intracellular agents that can only replicate inside living host cells (e.g., influenza virus)."
+        },
+        {
+          "id": "l37_q6",
+          "num": 6,
+          "q": "How are protozoa (such as Plasmodium inside red blood cells) structurally distinguished from bacteria?",
+          "options": [
+            "Protozoa are multicellular organisms visible to the naked eye",
+            "Protozoa are single cells that possess a nucleus, whereas bacteria lack a nucleus",
+            "Protozoa multiply only outside living cells and lack a cell membrane",
+            "Protozoa consist solely of yeasts and moulds"
+          ],
+          "answer": 1,
+          "explanation": "Protozoa (like Plasmodium) are unicellular eukaryotes with a true nucleus, whereas bacteria are prokaryotes without a nucleus."
+        },
+        {
+          "id": "l37_q7",
+          "num": 7,
+          "q": "Which group of microbes includes both yeasts and moulds (for example, Candida forming yeasts and pseudohyphae)?",
+          "options": [
+            "Viruses",
+            "Fungi",
+            "Protozoa",
+            "Bacteria"
+          ],
+          "answer": 1,
+          "explanation": "Fungi include both unicellular yeasts and multicellular moulds, with dimorphic examples like Candida forming yeasts and pseudohyphae."
+        },
+        {
+          "id": "l37_q8",
+          "num": 8,
+          "q": "How are helminths (such as adult Ascaris worms) characterized among the microbes we live with?",
+          "options": [
+            "Single-celled organisms lacking a nucleus",
+            "Acellular particles requiring host cells to replicate",
+            "Multicellular organisms (many cells) that are often visible to the naked eye",
+            "Single-celled eukaryotic organisms confined to red blood cells"
+          ],
+          "answer": 2,
+          "explanation": "Helminths (parasitic worms such as Ascaris) are large multicellular eukaryotes often visible to the naked eye."
+        },
+        {
+          "id": "l37_q9",
+          "num": 9,
+          "q": "In host-microbe interaction, what is the definition of a \"host\"?",
+          "options": [
+            "Any microbe capable of producing exotoxins",
+            "The human or animal that gives the microbe food and a home",
+            "A non-living surface contaminated with bacteria",
+            "The white blood cell that engulfs invading pathogens"
+          ],
+          "answer": 1,
+          "explanation": "In host-microbe interaction, the host is the human or animal providing shelter, habitat, and nutrients to the microbe."
+        },
+        {
+          "id": "l37_q10",
+          "num": 10,
+          "q": "What is the precise difference between \"infection\" and \"disease\"?",
+          "options": [
+            "Infection and disease are identical terms that always occur together",
+            "Infection is when a microbe enters the body, settles, and multiplies; disease is an infection that damages the body and causes signs and symptoms",
+            "Disease occurs before a microbe enters the body, whereas infection occurs after recovery",
+            "Infection only applies to viruses, whereas disease only applies to bacteria"
+          ],
+          "answer": 1,
+          "explanation": "Infection means a microbe has entered, settled, and multiplied; disease occurs only when that infection damages tissues and produces signs/symptoms."
+        },
+        {
+          "id": "l37_q11",
+          "num": 11,
+          "q": "How is a \"pathogen\" defined?",
+          "options": [
+            "A microbe that always benefits the host by making vitamin K",
+            "A microbe that can cause disease (e.g., Mycobacterium tuberculosis)",
+            "Any organism that lives on healthy skin without causing harm",
+            "A chemical substance produced by host immune cells"
+          ],
+          "answer": 1,
+          "explanation": "A pathogen is any microorganism capable of causing disease in a host (such as Mycobacterium tuberculosis)."
+        },
+        {
+          "id": "l37_q12",
+          "num": 12,
+          "q": "How is the term \"parasite\" defined in the context of host-parasite interaction?",
+          "options": [
+            "An organism that benefits the host while receiving nutrients in return",
+            "An organism that lives on or in a host and harms it (e.g., Plasmodium; broadly, any harmful microbe)",
+            "A microbe that resides harmlessly on intact skin",
+            "A host immune protein that neutralizes bacterial toxins"
+          ],
+          "answer": 1,
+          "explanation": "A parasite lives on or inside a host organism and derives benefits at the host's expense, causing harm (e.g., Plasmodium)."
+        },
+        {
+          "id": "l37_q13",
+          "num": 13,
+          "q": "What is an \"opportunistic infection\"?",
+          "options": [
+            "An infection caused by a microbe that routinely causes severe disease in healthy people",
+            "An infection by a microbe that causes disease mainly when the host's defences are weak (e.g., Candida)",
+            "Any viral infection transmitted through contaminated water",
+            "A harmless colonization of the colon by non-pathogenic E. coli"
+          ],
+          "answer": 1,
+          "explanation": "Opportunistic infections are caused by microbes that typically produce disease only when host immune defenses are weakened (e.g., Candida)."
+        },
+        {
+          "id": "l37_q14",
+          "num": 14,
+          "q": "What are \"virulence factors\"?",
+          "options": [
+            "Protective barriers produced by the human skin and stomach",
+            "The tools a microbe uses to enter, survive, and cause damage in a host (e.g., capsules and toxins)",
+            "Antimicrobial drugs prescribed to clear bacterial infections",
+            "Antibodies produced by B cells during adaptive immunity"
+          ],
+          "answer": 1,
+          "explanation": "Virulence factors (like capsules, adhesins, and toxins) are specialized microbial tools for entering, surviving within, and damaging the host."
+        },
+        {
+          "id": "l37_q15",
+          "num": 15,
+          "q": "What does the general term \"symbiosis\" mean?",
+          "options": [
+            "Two different organisms living closely together",
+            "A relationship in which both organisms are always harmed",
+            "The destruction of normal flora by broad-spectrum antibiotics",
+            "The process by which bacteria divide into two identical cells"
+          ],
+          "answer": 0,
+          "explanation": "Symbiosis broadly describes any close, long-term biological relationship between two different organisms living together."
+        },
+        {
+          "id": "l37_q16",
+          "num": 16,
+          "q": "In which type of symbiosis do BOTH the host and the microbe benefit (for example, gut bacteria getting food from us while producing vitamin K and aiding digestion)?",
+          "options": [
+            "Commensalism",
+            "Parasitism",
+            "Mutualism",
+            "Predation"
+          ],
+          "answer": 2,
+          "explanation": "Mutualism is a win-win symbiosis where both host and microbe benefit—such as gut flora synthesizing vitamin K while gaining food."
+        },
+        {
+          "id": "l37_q17",
+          "num": 17,
+          "q": "Staphylococcus epidermidis lives on healthy skin, gains a habitat, and causes NO harm to the host. This relationship is an example of:",
+          "options": [
+            "Parasitism",
+            "Commensalism",
+            "Mutualism",
+            "Predation"
+          ],
+          "answer": 1,
+          "explanation": "In commensalism, the microbe (like S. epidermidis on intact skin) gains a habitat while neither helping nor harming the host."
+        },
+        {
+          "id": "l37_q18",
+          "num": 18,
+          "q": "Mycobacterium tuberculosis living in the lung or Plasmodium infecting red blood cells benefits at the expense of harming the host. This relationship is called:",
+          "options": [
+            "Mutualism",
+            "Commensalism",
+            "Parasitism",
+            "Symbiotic neutrality"
+          ],
+          "answer": 2,
+          "explanation": "Parasitism benefits the microbe (e.g., M. tuberculosis or Plasmodium) while actively injuring or depleting the host."
+        },
+        {
+          "id": "l37_q19",
+          "num": 19,
+          "q": "How does a true \"pathogenic\" microbe behave in a healthy person compared to a person with weak defences?",
+          "options": [
+            "Causes no disease in a healthy person, and rarely causes disease when defences are weak",
+            "Can cause disease in a healthy person, and often causes more severe disease when defences are weak",
+            "Causes mild disease only in immunocompromised hosts",
+            "Never causes disease regardless of immune status"
+          ],
+          "answer": 1,
+          "explanation": "Primary (true) pathogens can cause disease even in immunocompetent healthy hosts, and typically cause more severe illness if immunity is weak."
+        },
+        {
+          "id": "l37_q20",
+          "num": 20,
+          "q": "Which list contains ONLY examples of primary pathogenic microbes?",
+          "options": [
+            "Lactobacillus, Bifidobacterium, and Entamoeba coli",
+            "Candida albicans, Pneumocystis jirovecii, and Pseudomonas aeruginosa",
+            "Mycobacterium tuberculosis, Salmonella Typhi, influenza virus, and Plasmodium",
+            "Staphylococcus epidermidis, Corynebacterium, and Cutibacterium"
+          ],
+          "answer": 2,
+          "explanation": "M. tuberculosis, Salmonella Typhi, influenza virus, and Plasmodium are all classic primary pathogens capable of infecting healthy people."
+        },
+        {
+          "id": "l37_q21",
+          "num": 21,
+          "q": "Pneumocystis jirovecii pneumonia in a patient with HIV is a classic example of which category?",
+          "options": [
+            "Non-pathogenic microbe",
+            "Commensalism",
+            "Opportunistic infection",
+            "Mutualism"
+          ],
+          "answer": 2,
+          "explanation": "Pneumocystis jirovecii rarely harms healthy lungs but causes severe pneumonia in severely immunocompromised HIV patients—a textbook opportunistic infection."
+        },
+        {
+          "id": "l37_q22",
+          "num": 22,
+          "q": "Which group of microbes consists of opportunistic organisms that cause no or mild disease in healthy individuals but serious disease when host defences are weak?",
+          "options": [
+            "Candida albicans, Pneumocystis jirovecii, Pseudomonas aeruginosa, and Toxoplasma",
+            "Mycobacterium tuberculosis, Salmonella Typhi, and influenza virus",
+            "Lactobacillus, Bifidobacterium, and Entamoeba coli",
+            "Plasmodium and Ascaris"
+          ],
+          "answer": 0,
+          "explanation": "Candida albicans, Pneumocystis jirovecii, Pseudomonas aeruginosa, and Toxoplasma act primarily as opportunistic pathogens when host defenses fail."
+        },
+        {
+          "id": "l37_q23",
+          "num": 23,
+          "q": "Which of the following are classified as non-pathogenic microbes that cause no disease in healthy people and rarely cause disease even when defences are weak?",
+          "options": [
+            "Salmonella Typhi and influenza virus",
+            "Lactobacillus (vagina), Bifidobacterium (gut), and Entamoeba coli",
+            "Pseudomonas aeruginosa and Toxoplasma",
+            "Candida albicans and Pneumocystis jirovecii"
+          ],
+          "answer": 1,
+          "explanation": "Lactobacillus, Bifidobacterium, and Entamoeba coli are non-pathogenic commensals/mutualists that rarely cause disease even in weak hosts."
+        },
+        {
+          "id": "l37_q24",
+          "num": 24,
+          "q": "Which of the following correctly pairs a body site with its typical normal flora?",
+          "options": [
+            "Vagina — Lactobacillus (keeps pH low and prevents infection)",
+            "Skin — Bacteroides and Bifidobacterium",
+            "Mouth — Plasmodium and Entamoeba coli",
+            "Gut — Cutibacterium and Malassezia"
+          ],
+          "answer": 0,
+          "explanation": "Lactobacillus normally colonizes the healthy vagina, fermenting glycogen into lactic acid to keep pH low and block infections."
+        },
+        {
+          "id": "l37_q25",
+          "num": 25,
+          "q": "Under which three circumstances can normal flora turn from a \"friend\" into an \"enemy\" and harm the host?",
+          "options": [
+            "When it produces vitamin K, trains the immune system, or occupies space",
+            "When it moves to a new site (e.g., E. coli from gut to urinary tract), when immunity is weak (e.g., oral Candida in HIV), or when antibiotics kill good flora (e.g., C. difficile diarrhoea)",
+            "When a person receives a vaccine, washes their hands, or drinks clean water",
+            "When stomach acid is normal, skin is intact, and dietary fiber is high"
+          ],
+          "answer": 1,
+          "explanation": "Normal flora turns harmful when displaced to a sterile/new site (E. coli -> UTI), when immunity drops (oral Candida), or after antibiotics deplete protective flora (C. difficile)."
+        },
+        {
+          "id": "l37_q26",
+          "num": 26,
+          "q": "A patient develops a urinary tract infection caused by Escherichia coli originating from their own large intestine. Which mechanism of normal-flora harm does this illustrate?",
+          "options": [
+            "Normal flora moving to a new anatomical site",
+            "Antibiotic destruction of skin flora",
+            "Genetic resistance to malaria",
+            "Immune cross-reaction against heart valves"
+          ],
+          "answer": 0,
+          "explanation": "Uropathogenic E. coli ascending from the colon into the normally sterile urinary tract illustrates normal flora causing disease by moving to a new site."
+        },
+        {
+          "id": "l37_q27",
+          "num": 27,
+          "q": "What are the six sequential steps of infection in the correct order?",
+          "options": [
+            "Attachment → Entry → Damage → Invasion → Exit → Avoid defences",
+            "Entry → Attachment → Invasion and spread → Avoid defences → Damage → Exit",
+            "Entry → Invasion → Attachment → Damage → Avoid defences → Exit",
+            "Exit → Entry → Attachment → Avoid defences → Invasion → Damage"
+          ],
+          "answer": 1,
+          "explanation": "The six sequential steps of infection are: Entry → Attachment → Invasion and spread → Avoid defences → Damage → Exit."
+        },
+        {
+          "id": "l37_q28",
+          "num": 28,
+          "q": "During the steps of infection, what happens if a microbe fails at ANY single step or is stopped by the host?",
+          "options": [
+            "Disease still occurs automatically",
+            "The microbe converts into a non-pathogenic mutualist",
+            "Disease may not happen",
+            "The host permanently loses adaptive immunity"
+          ],
+          "answer": 2,
+          "explanation": "Because infection requires completing this entire chain, host defenses blocking the microbe at any single step can prevent disease."
+        },
+        {
+          "id": "l37_q29",
+          "num": 29,
+          "q": "Which virulence factor helps microbes stick to host cells, as seen with E. coli in the urinary tract and the sucking disc of Giardia?",
+          "options": [
+            "Capsule",
+            "Pili and adhesins",
+            "Endotoxin",
+            "Hyaluronidase"
+          ],
+          "answer": 1,
+          "explanation": "Pili and adhesins (or specialized structures like Giardia's sucking disc) anchor pathogens firmly to host cell surfaces."
+        },
+        {
+          "id": "l37_q30",
+          "num": 30,
+          "q": "Which virulence factor protects microbes such as Streptococcus pneumoniae and the fungus Cryptococcus from being eaten (phagocytosed) by white blood cells?",
+          "options": [
+            "Capsule",
+            "Ribosome",
+            "Cell membrane",
+            "Plasmid"
+          ],
+          "answer": 0,
+          "explanation": "Polysaccharide capsules (in S. pneumoniae and Cryptococcus) physically hinder phagocytes from gripping and engulfing the microbe."
+        },
+        {
+          "id": "l37_q31",
+          "num": 31,
+          "q": "How do spreading enzymes—such as hyaluronidase of Streptococcus pyogenes and enzymes of Entamoeba histolytica—act as virulence factors?",
+          "options": [
+            "They change surface antigens to evade antibodies",
+            "They break down host tissue so the microbe can spread",
+            "They form a clear halo around bacteria on staining",
+            "They cause fever and septic shock directly from the Gram-negative outer wall"
+          ],
+          "answer": 1,
+          "explanation": "Spreading enzymes like hyaluronidase break down host extracellular matrix cement, allowing pathogens to penetrate deeper through tissues."
+        },
+        {
+          "id": "l37_q32",
+          "num": 32,
+          "q": "How do exotoxins differ from endotoxins as bacterial virulence factors?",
+          "options": [
+            "Exotoxins are LPS in the Gram-negative wall, whereas endotoxins are proteins released by Gram-positive bacteria",
+            "Exotoxins are very strong proteins released by bacteria (e.g., tetanus toxin, cholera toxin), whereas endotoxin is LPS in the wall of Gram-negative bacteria (e.g., E. coli, Neisseria meningitidis) that causes fever and shock",
+            "Exotoxins only cause mild fever, whereas endotoxins never cause shock",
+            "Both exotoxins and endotoxins are exclusively produced by viruses"
+          ],
+          "answer": 1,
+          "explanation": "Exotoxins are potent secreted proteins (tetanus, cholera), whereas endotoxin is structural LPS in Gram-negative walls triggering fever and septic shock."
+        },
+        {
+          "id": "l37_q33",
+          "num": 33,
+          "q": "Which virulence strategy is used by influenza virus and Trypanosoma to prevent antibodies from finding them?",
+          "options": [
+            "Secreting hyaluronidase",
+            "Forming a thick polysaccharide capsule",
+            "Changing the coat (altering surface antigens)",
+            "Releasing cholera-like exotoxins"
+          ],
+          "answer": 2,
+          "explanation": "Antigenic variation ('changing the coat' in influenza virus and Trypanosoma) alters surface targets so existing host antibodies no longer bind."
+        },
+        {
+          "id": "l37_q34",
+          "num": 34,
+          "q": "How do Mycobacterium tuberculosis, all viruses, and Leishmania hide away from host antibodies?",
+          "options": [
+            "By releasing endotoxins into the bloodstream",
+            "By living inside host cells",
+            "By blocking the intestinal lumen physically",
+            "By attaching with pili to the skin surface"
+          ],
+          "answer": 1,
+          "explanation": "Intracellular pathogens (M. tuberculosis, viruses, Leishmania) hide inside host cells where circulating antibodies cannot reach them."
+        },
+        {
+          "id": "l37_q35",
+          "num": 35,
+          "q": "According to the pathogenesis equation, what determines the total damage seen in infectious disease?",
+          "options": [
+            "Damage caused solely by bacterial toxins",
+            "Disease = damage by the microbe + damage by the host immune response",
+            "Damage caused solely by antibiotic side effects",
+            "Damage caused solely by viral entry without host reaction"
+          ],
+          "answer": 1,
+          "explanation": "Clinical infectious disease reflects the sum of both direct microbial injury and collateral damage from the host's own immune response."
+        },
+        {
+          "id": "l37_q36",
+          "num": 36,
+          "q": "Which of the following is an example of DIRECT tissue or organ damage caused by the microbe itself?",
+          "options": [
+            "Lung cavities and caseating granulomas in tuberculosis",
+            "Liver fibrosis (scarring around eggs) in schistosomiasis",
+            "Rheumatic heart disease caused by immune cross-reaction after Streptococcus infection",
+            "Watery diarrhoea from cholera toxin, bursting of host cells by viruses, breaking of red cells by Plasmodium, or intestinal blockage by a ball of Ascaris worms"
+          ],
+          "answer": 3,
+          "explanation": "Cholera toxin secretion, viral cytolysis, malarial RBC rupture, and physical bowel obstruction by Ascaris are all direct microbial damage."
+        },
+        {
+          "id": "l37_q37",
+          "num": 37,
+          "q": "Which three clinical examples specifically illustrate tissue damage caused by OUR OWN immune response rather than direct microbial destruction?",
+          "options": [
+            "Cholera toxin watery diarrhoea, viral cell lysis, and Ascaris intestinal blockage",
+            "Lung cavities in tuberculosis (inflammation), liver fibrosis in schistosomiasis (scarring around eggs), and rheumatic heart disease after Streptococcus (cross-reaction with our own tissue)",
+            "Red blood cell rupture in malaria, tetanus muscle spasms, and Gram-negative septic shock",
+            "Oral thrush, urinary tract attachment by pili, and capsule evasion"
+          ],
+          "answer": 1,
+          "explanation": "TB lung cavities, schistosomal liver fibrosis around eggs, and post-streptococcal rheumatic heart disease are all driven by the host's own immune response."
+        },
+        {
+          "id": "l37_q38",
+          "num": 38,
+          "q": "Which features characterize innate immunity (\"born with it\")?",
+          "options": [
+            "Slower, highly specific for each microbe, and generates immunologic memory",
+            "Fast and non-specific; includes physical/chemical barriers (skin, mucus, cilia, stomach acid, tears), phagocytes (neutrophils and macrophages), complement, fever, and inflammation",
+            "Mediated solely by B-cell antibodies and T-cell memory",
+            "Acquired only after vaccination or previous infection"
+          ],
+          "answer": 1,
+          "explanation": "Innate immunity provides fast, non-specific frontline defense via barriers (skin, mucus, acid), phagocytes, complement, fever, and inflammation."
+        },
+        {
+          "id": "l37_q39",
+          "num": 39,
+          "q": "Which features characterize adaptive immunity (\"learned\")?",
+          "options": [
+            "Fast, non-specific, and relies exclusively on skin and stomach acid",
+            "Slower but specific for each microbe; involves B cells making antibodies, T cells killing infected cells and helping other cells, and immunologic memory (the basis of vaccines)",
+            "Present at full strength only in newborns and lost in adulthood",
+            "Operates without any involvement of lymphocytes"
+          ],
+          "answer": 1,
+          "explanation": "Adaptive immunity responds more slowly with microbe-specific B-cell antibodies, cytotoxic/helper T cells, and lasting immunologic memory."
+        },
+        {
+          "id": "l37_q40",
+          "num": 40,
+          "q": "Which host immune mechanisms are the main defenders against (1) viruses and TB, (2) most bacteria, and (3) worms (helminths), respectively?",
+          "options": [
+            "(1) IgE and eosinophils; (2) T cells; (3) antibodies and phagocytes",
+            "(1) Mainly T cells; (2) antibodies and phagocytes; (3) IgE and eosinophils",
+            "(1) Antibodies only; (2) IgE and eosinophils; (3) stomach acid only",
+            "(1) Neutrophils only; (2) eosinophils only; (3) B cells only"
+          ],
+          "answer": 1,
+          "explanation": "Cell-mediated T cells mainly clear intracellular viruses and TB; antibodies and phagocytes clear most bacteria; IgE and eosinophils defend against helminth worms."
+        },
+        {
+          "id": "l37_q41",
+          "num": 41,
+          "q": "How does age act as a host factor affecting susceptibility to infection?",
+          "options": [
+            "Newborns and elderly people have weaker immune defences, increasing their susceptibility",
+            "Newborns have the strongest adaptive memory of any age group",
+            "Elderly individuals are completely resistant to opportunistic infections",
+            "Age has no effect on host susceptibility to microbes"
+          ],
+          "answer": 0,
+          "explanation": "Immature immune systems in newborns and immunosenescence in the elderly both heighten vulnerability to infection."
+        },
+        {
+          "id": "l37_q42",
+          "num": 42,
+          "q": "Which of the following conditions compromise a host's \"immune status\" and raise infection risk?",
+          "options": [
+            "Intact skin and up-to-date vaccinations",
+            "HIV, steroids, cancer drugs, transplant drugs, absence of a spleen (asplenia), and pregnancy",
+            "Carrying the sickle cell trait",
+            "Normal gut Lactobacillus levels"
+          ],
+          "answer": 1,
+          "explanation": "HIV, corticosteroids, chemotherapy, transplant immunosuppressants, asplenia, and pregnancy all weaken immune defenses and increase infection risk."
+        },
+        {
+          "id": "l37_q43",
+          "num": 43,
+          "q": "Burns, wounds, surgery, urinary catheters, and IV lines increase the risk of infection by affecting which host factor?",
+          "options": [
+            "Genetics",
+            "Vaccination status",
+            "Broken physical barriers",
+            "Chronic liver disease"
+          ],
+          "answer": 2,
+          "explanation": "Burns, surgical incisions, wounds, urinary catheters, and IV lines bypass intact skin/mucosal barriers, giving microbes direct entry."
+        },
+        {
+          "id": "l37_q44",
+          "num": 44,
+          "q": "How do host genetics influence susceptibility or resistance to specific infections?",
+          "options": [
+            "Genetic factors cannot alter susceptibility to infectious diseases",
+            "Sickle cell trait protects against severe malaria, and certain host genes provide protection against HIV",
+            "Sickle cell trait causes severe influenza infection",
+            "Genetics only affects susceptibility to helminth blockage"
+          ],
+          "answer": 1,
+          "explanation": "Genetic traits like sickle cell trait protect against severe Plasmodium falciparum malaria, and specific host receptor variants confer resistance to HIV."
+        },
+        {
+          "id": "l37_q45",
+          "num": 45,
+          "q": "The final outcome of a host-microbe encounter depends on the balance between microbial factors (dose, strain virulence, route of entry) and host factors (immunity, previous infection/vaccination). What are the three possible outcomes?",
+          "options": [
+            "Mutualism, commensalism, or symbiosis",
+            "Cleared (no disease), carrier or latent infection (e.g., TB, herpes), or disease (mild, severe, chronic, or death)",
+            "Entry, attachment, or exit",
+            "Lag phase, log phase, or death phase"
+          ],
+          "answer": 1,
+          "explanation": "Depending on microbial vs. host balance, an encounter ends in clearance (no disease), carrier/latent status (TB, herpes), or active disease (mild to fatal)."
+        }
+      ]
     },
     {
+      "id": "l38",
       "code": "L38",
       "week": "W13",
       "department": "Microbiology & Immunology",
       "title": "Principles of Microbial Pathogenesis",
-      "tag": ""
-    },
+      "subtitle": "Infection types, bacteremia vs. sepsis, ID50/LD50, reservoirs, transmission, enzymes & exotoxins vs. endotoxins",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l38_q1",
+          "num": 1,
+          "q": "What does the term \"pathogenesis\" literally translate to in medical biology?",
+          "options": [
+            "The destruction of host antibodies",
+            "The origin of disease",
+            "The study of normal human flora",
+            "The process of bacterial binary fission"
+          ],
+          "answer": 1,
+          "explanation": "Pathogenesis combines Greek 'pathos' (disease) and 'genesis' (origin), literally translating to 'the origin of disease.'"
+        },
+        {
+          "id": "l38_q2",
+          "num": 2,
+          "q": "How is \"infection\" distinguished from \"infectious disease\"?",
+          "options": [
+            "Infection is the noticeable impairment of body function, whereas infectious disease is harmless colonization",
+            "Infection is the entry, establishment, and multiplication of a microbe inside or on host tissues, whereas infectious disease occurs when tissue damage or an intense immune response causes clinical signs and symptoms",
+            "Every infection automatically results in a fatal infectious disease",
+            "Infectious disease can occur without any prior microbial infection"
+          ],
+          "answer": 1,
+          "explanation": "Infection is microbial entry and multiplication in/on host tissues; infectious disease occurs when tissue damage or immune reaction creates signs and symptoms."
+        },
+        {
+          "id": "l38_q3",
+          "num": 3,
+          "q": "Which of the following correctly pairs clinical \"signs\" versus clinical \"symptoms\" of an infectious disease?",
+          "options": [
+            "Signs: pain and fatigue; Symptoms: fever and rash",
+            "Signs: fever and rash; Symptoms: pain and fatigue",
+            "Signs: antibody production only; Symptoms: bacterial multiplication only",
+            "Signs and symptoms are both exclusively subjective feelings reported by the patient"
+          ],
+          "answer": 1,
+          "explanation": "Signs are objective, measurable findings observed by a clinician (fever, rash), whereas symptoms are subjective experiences reported by the patient (pain, fatigue)."
+        },
+        {
+          "id": "l38_q4",
+          "num": 4,
+          "q": "How is a \"primary infection\" defined?",
+          "options": [
+            "A new infection by an opportunistic pathogen after antibiotic therapy",
+            "The initial acute infection caused by a pathogen in a previously healthy host with intact immune defenses",
+            "A dormant infection that reactivates decades later",
+            "Any infection restricted strictly to the bloodstream"
+          ],
+          "answer": 1,
+          "explanation": "A primary infection is the initial acute infection caused by a pathogen in a previously healthy person with intact defenses."
+        },
+        {
+          "id": "l38_q5",
+          "num": 5,
+          "q": "A healthy patient catches Influenza virus, which strips away the airway's protective ciliated cells and mucus layer, allowing Streptococcus pneumoniae to invade the lungs and cause bacterial pneumonia. This bacterial pneumonia is an example of:",
+          "options": [
+            "A primary infection",
+            "A secondary infection",
+            "A latent infection",
+            "A subclinical infection"
+          ],
+          "answer": 1,
+          "explanation": "Bacterial pneumonia invading airways previously stripped of cilia by influenza is a classic secondary infection."
+        },
+        {
+          "id": "l38_q6",
+          "num": 6,
+          "q": "Which of the following best defines an asymptomatic (subclinical or inapparent) infection?",
+          "options": [
+            "The microbe fails to enter the host and no immune response occurs",
+            "The pathogen actively multiplies inside the host and triggers an immune response (measurable via blood antibodies), yet the patient feels zero noticeable symptoms",
+            "The patient experiences rapid, severe symptoms over hours followed by quick recovery",
+            "The pathogen sleeps inside nerve ganglia without multiplying or triggering antibodies"
+          ],
+          "answer": 1,
+          "explanation": "In asymptomatic (subclinical) infection, the pathogen multiplies and triggers detectable antibodies without producing noticeable symptoms."
+        },
+        {
+          "id": "l38_q7",
+          "num": 7,
+          "q": "Why do asymptomatic (subclinical) infections pose a major public health danger?",
+          "options": [
+            "They cannot be detected by any laboratory antibody tests",
+            "Because affected individuals look and feel completely healthy, they do not isolate or seek treatment, acting as silent carriers who transmit diseases like Hepatitis B, Poliovirus, and Salmonella Typhi",
+            "They always progress to fatal septic shock within 24 hours",
+            "They are completely resistant to all forms of hand hygiene and vaccination"
+          ],
+          "answer": 1,
+          "explanation": "Asymptomatic carriers feel well and continue normal contact without isolating, silently spreading pathogens like Hepatitis B, Poliovirus, and Salmonella Typhi."
+        },
+        {
+          "id": "l38_q8",
+          "num": 8,
+          "q": "Which type of infection is characterized by a rapid onset of severe symptoms over hours or days, followed by quick resolution as the immune system clears the microbe (e.g., Rhinovirus, Influenza, Cholera)?",
+          "options": [
+            "Acute infection",
+            "Chronic infection",
+            "Latent infection",
+            "Secondary infection"
+          ],
+          "answer": 0,
+          "explanation": "Acute infections appear rapidly with intense symptoms over hours or days and resolve quickly as immunity clears the microbe (e.g., influenza, cholera)."
+        },
+        {
+          "id": "l38_q9",
+          "num": 9,
+          "q": "Which type of infection develops slowly and persists for months, years, or a lifetime because the immune system cannot completely eliminate the continuously replicating microbe (e.g., Tuberculosis, Chronic Hepatitis B or C)?",
+          "options": [
+            "Acute infection",
+            "Chronic infection",
+            "Latent infection",
+            "Localized infection"
+          ],
+          "answer": 1,
+          "explanation": "Chronic infections develop slowly and persist for months, years, or a lifetime because immunity fails to clear continuous replication (e.g., TB, chronic Hep B/C)."
+        },
+        {
+          "id": "l38_q10",
+          "num": 10,
+          "q": "After an initial childhood infection with Chickenpox (Varicella-Zoster Virus), the virus hides in a dormant state inside nerve ganglia without multiplying or causing symptoms, and decades later reactivates as Shingles during stress or immunosuppression. This illustrates which type of infection?",
+          "options": [
+            "Acute infection",
+            "Chronic infection",
+            "Latent infection",
+            "Secondary infection"
+          ],
+          "answer": 2,
+          "explanation": "In latent infections like Varicella-Zoster (chickenpox -> shingles), the virus lies dormant inside nerve ganglia without active replication until reactivating later."
+        },
+        {
+          "id": "l38_q11",
+          "num": 11,
+          "q": "Which of the following are examples of localized infections (microbes restricted to a single organ, skin site, or tissue region)?",
+          "options": [
+            "Measles, Typhoid fever, and Miliary Tuberculosis",
+            "A skin boil (furuncle), a dental abscess, or a simple urinary tract infection (cystitis)",
+            "Septicemia and widespread disseminated intravascular coagulation",
+            "Latent Varicella-Zoster infection of the entire central nervous system"
+          ],
+          "answer": 1,
+          "explanation": "Furuncles (boils), dental abscesses, and uncomplicated cystitis stay confined to a single anatomical site as localized infections."
+        },
+        {
+          "id": "l38_q12",
+          "num": 12,
+          "q": "How does a systemic (generalized) infection occur, and which clinical examples belong to this category?",
+          "options": [
+            "Microbes remain confined to a hair follicle; examples include furuncles and dental abscesses",
+            "Microbes breach local tissue barriers and spread throughout the body via the bloodstream or lymphatic vessels affecting multiple organs; examples include Measles, Typhoid fever, and Miliary Tuberculosis",
+            "Microbes stay strictly on the mucosal surface without invading; examples include simple cystitis",
+            "Microbes replicate only inside inanimate fomites outside the body"
+          ],
+          "answer": 1,
+          "explanation": "Systemic (generalized) infections breach local barriers and disseminate via blood or lymph to multiple organs (e.g., measles, typhoid, miliary TB)."
+        },
+        {
+          "id": "l38_q13",
+          "num": 13,
+          "q": "What is the key clinical difference between \"bacteremia\" and \"septicemia (sepsis)\"?",
+          "options": [
+            "Bacteremia means bacteria are present in the blood, whereas septicemia means bacteria are actively multiplying in the blood and triggering a life-threatening systemic inflammatory response",
+            "Bacteremia is caused by viruses, whereas septicemia is caused by fungi",
+            "Bacteremia is always fatal, whereas septicemia is always asymptomatic",
+            "Septicemia refers only to localized skin abscesses, whereas bacteremia refers to lung infections"
+          ],
+          "answer": 0,
+          "explanation": "Bacteremia is simply the presence of bacteria in blood, whereas septicemia (sepsis) involves active multiplication in blood driving life-threatening systemic inflammation."
+        },
+        {
+          "id": "l38_q14",
+          "num": 14,
+          "q": "How does \"pathogenicity\" differ from \"virulence\"?",
+          "options": [
+            "Pathogenicity is a quantitative measurement of lethality, whereas virulence is a Yes/No species classification",
+            "Pathogenicity is the inherent genetic ability of a microbial species to cause disease (a Yes/No classification, e.g., Vibrio cholerae vs. Lactobacillus), whereas virulence is the degree or intensity of pathogenicity of a specific strain within a pathogenic species",
+            "Pathogenicity applies only to viruses, whereas virulence applies only to bacteria",
+            "Pathogenicity and virulence are identical terms with no clinical distinction"
+          ],
+          "answer": 1,
+          "explanation": "Pathogenicity is a qualitative Yes/No species trait (can it cause disease?), whereas virulence quantifies how severely a specific strain causes disease."
+        },
+        {
+          "id": "l38_q15",
+          "num": 15,
+          "q": "Within the pathogenic species Streptococcus pneumoniae, strains with a thick protective capsule cause fatal pneumonia, whereas mutant strains lacking a capsule are harmless (avirulent). This comparison illustrates a difference in:",
+          "options": [
+            "Pathogenicity between two unrelated kingdoms",
+            "Virulence between specific strains of the same species",
+            "Direct versus indirect contact transmission",
+            "Exotoxin versus endotoxin heat stability"
+          ],
+          "answer": 1,
+          "explanation": "Encapsulated vs. non-encapsulated S. pneumoniae belong to the same pathogenic species but differ dramatically in strain virulence."
+        },
+        {
+          "id": "l38_q16",
+          "num": 16,
+          "q": "What is \"attenuation\" in medical microbiology?",
+          "options": [
+            "Enhancing a bacterium's capsule to make it more lethal",
+            "Weakening a pathogen's virulence in the laboratory so it can no longer cause disease, used to create live-attenuated vaccines such as MMR",
+            "Measuring the exact dose of a toxin required to kill 50% of test animals",
+            "Destroying endotoxins on surgical instruments by depyrogenation"
+          ],
+          "answer": 1,
+          "explanation": "Attenuation intentionally weakens a pathogen's virulence in the lab so it stimulates immunity without causing disease (e.g., live-attenuated MMR vaccine)."
+        },
+        {
+          "id": "l38_q17",
+          "num": 17,
+          "q": "How is ID50 (Infectious Dose 50) defined, and what is its \"Golden Rule\"?",
+          "options": [
+            "The dose required to kill 50% of test animals; the higher the ID50, the higher the virulence",
+            "The exact number of microbes required to establish an active infection in 50% of an exposed experimental population; the LOWER the ID50, the HIGHER the virulence",
+            "The time required for 50% of bacteria to divide; the longer the ID50, the higher the virulence",
+            "The concentration of antibody needed to neutralize 50% of an exotoxin"
+          ],
+          "answer": 1,
+          "explanation": "ID50 is the dose infecting 50% of exposed hosts—the golden rule is inverse: a LOWER ID50 means HIGHER virulence (fewer microbes needed)."
+        },
+        {
+          "id": "l38_q18",
+          "num": 18,
+          "q": "Shigella has an ID50 of just 10–100 organisms, whereas Vibrio cholerae requires approximately 1,000,000 organisms (largely because stomach acid kills most of them). Based on these values, which statement is correct?",
+          "options": [
+            "Vibrio cholerae has higher virulence than Shigella because its ID50 is higher",
+            "Shigella has much higher virulence than Vibrio cholerae because far fewer organisms are required to establish infection",
+            "Both organisms have identical virulence",
+            "Shigella is non-pathogenic because its ID50 is below 1,000"
+          ],
+          "answer": 1,
+          "explanation": "Because Shigella requires only 10–100 organisms vs. ~1,000,000 for V. cholerae, Shigella has a much lower ID50 and higher virulence."
+        },
+        {
+          "id": "l38_q19",
+          "num": 19,
+          "q": "What does LD50 (Lethal Dose 50) measure, and which biological toxin is cited as the deadliest known due to its nanogram-level LD50?",
+          "options": [
+            "The number of microbes needed to colonize 50% of hosts; Cholera toxin",
+            "The dose of a pathogen or toxin required to kill 50% of test animals within a set timeframe; Botulinum toxin",
+            "The heat required to destroy 50% of a bacterial population; Endotoxin (Lipid A)",
+            "The antibiotic concentration that kills 50% of bacteria; Diphtheria toxin"
+          ],
+          "answer": 1,
+          "explanation": "LD50 measures the dose lethal to 50% of test animals; botulinum toxin has the lowest known LD50 (nanogram scale), making it the deadliest biological toxin."
+        },
+        {
+          "id": "l38_q20",
+          "num": 20,
+          "q": "What is the difference between a \"reservoir\" and a \"source\" of infection?",
+          "options": [
+            "A reservoir is the immediate delivery vehicle, whereas a source is the permanent habitat",
+            "A reservoir is the natural living or non-living habitat where an infectious agent continuously lives, multiplies, and depends on for long-term survival, whereas a source is the specific person, object, food, or substance from which the pathogen is directly transferred to the patient",
+            "Reservoirs are always non-living objects, whereas sources are always living humans",
+            "There is no difference between a reservoir and a source in epidemiology"
+          ],
+          "answer": 1,
+          "explanation": "A reservoir is the natural habitat sustaining long-term survival and replication, while a source is the immediate person, object, or substance transferring the germ."
+        },
+        {
+          "id": "l38_q21",
+          "num": 21,
+          "q": "Soil is the natural habitat where Clostridium tetani continuously survives, and a rusty nail contaminated with that soil punctures a patient's foot to deliver the bacteria. In this scenario:",
+          "options": [
+            "The rusty nail is the reservoir, and the soil is the source",
+            "The soil is the reservoir, and the rusty nail is the immediate source",
+            "Both the soil and the rusty nail are biological vectors",
+            "The patient's foot is the environmental reservoir"
+          ],
+          "answer": 1,
+          "explanation": "Soil is the long-term natural reservoir of Clostridium tetani, while the contaminated rusty nail is the immediate source inoculating the wound."
+        },
+        {
+          "id": "l38_q22",
+          "num": 22,
+          "q": "Which of the following pathogens rely on human reservoirs (including symptomatic patients and convalescent, chronic, or healthy asymptomatic carriers)?",
+          "options": [
+            "Rabies, Plague, and Brucellosis",
+            "HIV, Measles, and Gonorrhea",
+            "Clostridium tetani and fungal soil spores",
+            "Legionella and Vibrio cholerae exclusively"
+          ],
+          "answer": 1,
+          "explanation": "HIV, Measles, and Gonorrhea depend strictly on human reservoirs (symptomatic cases and asymptomatic carriers)."
+        },
+        {
+          "id": "l38_q23",
+          "num": 23,
+          "q": "Diseases naturally maintained in wild or domestic animal reservoirs that can jump to humans are called zoonoses. Which set correctly matches zoonotic diseases with their animal reservoirs?",
+          "options": [
+            "Rabies (dogs, bats), Plague (rodents), and Brucellosis (cattle / unpasteurized milk)",
+            "Measles (dogs), Gonorrhea (rodents), and HIV (cattle)",
+            "Cholera (bats), Typhoid (rodents), and Polio (dogs)",
+            "Tetanus (cats), Shingles (birds), and Influenza (fleas)"
+          ],
+          "answer": 0,
+          "explanation": "Classic zoonoses link Rabies to dogs/bats, Plague to rodents, and Brucellosis to cattle and unpasteurized milk."
+        },
+        {
+          "id": "l38_q24",
+          "num": 24,
+          "q": "Which pathogens are maintained in environmental (non-living) reservoirs such as soil and contaminated water?",
+          "options": [
+            "HIV and Herpes Simplex Virus (HSV)",
+            "Soil: fungal spores and Clostridium species; Contaminated water: Vibrio cholerae and Legionella",
+            "Soil: Measles and Pertussis; Water: Rabies and Brucellosis",
+            "Soil: Neisseria gonorrhoeae; Water: Streptococcus pneumoniae"
+          ],
+          "answer": 1,
+          "explanation": "Non-living environmental reservoirs include soil (fungal spores, Clostridium species) and contaminated water (Vibrio cholerae, Legionella)."
+        },
+        {
+          "id": "l38_q25",
+          "num": 25,
+          "q": "Which of the following is an example of DIRECT contact transmission?",
+          "options": [
+            "Spreading bacteria via a contaminated stethoscope or surgical instrument",
+            "Person-to-person physical touch, kissing, sexual intercourse (e.g., HIV, HSV), or vertical transmission from mother to fetus across the placenta",
+            "Inhaling airborne droplet nuclei traveling more than 1 meter",
+            "Eating food contaminated by a housefly's feet"
+          ],
+          "answer": 1,
+          "explanation": "Direct contact transmission passes pathogens immediately person-to-person via touch, kissing, sex (HIV, HSV), or vertically across the placenta."
+        },
+        {
+          "id": "l38_q26",
+          "num": 26,
+          "q": "What are \"fomites\" in indirect contact transmission?",
+          "options": [
+            "Living arthropods such as mosquitoes and ticks",
+            "Contaminated inanimate objects (such as shared needles, stethoscopes, door handles, and surgical instruments) that transfer pathogens",
+            "Large mucus droplets expelled during sneezing",
+            "Asymptomatic human carriers of Salmonella Typhi"
+          ],
+          "answer": 1,
+          "explanation": "Fomites are contaminated inanimate objects (needles, stethoscopes, door handles, instruments) mediating indirect contact transmission."
+        },
+        {
+          "id": "l38_q27",
+          "num": 27,
+          "q": "How does \"droplet transmission\" differ from \"airborne\" vehicle transmission?",
+          "options": [
+            "Droplet transmission involves large mucus droplets traveling LESS than 1 meter (e.g., Pertussis, Influenza), whereas airborne vehicle transmission involves droplet nuclei suspended in dust/air traveling MORE than 1 meter (e.g., Tuberculosis, Measles)",
+            "Droplet transmission travels more than 10 meters, whereas airborne transmission requires direct skin touch",
+            "Droplet transmission occurs only via water, whereas airborne transmission occurs only via food",
+            "Both terms exclusively describe vertical transmission across the placenta"
+          ],
+          "answer": 0,
+          "explanation": "Large mucus droplets settle within LESS than 1 meter (influenza, pertussis), while airborne droplet nuclei stay suspended and travel MORE than 1 meter (TB, measles)."
+        },
+        {
+          "id": "l38_q28",
+          "num": 28,
+          "q": "Spread of Cholera through contaminated water and Salmonellosis through contaminated food are examples of which mode of transmission?",
+          "options": [
+            "Direct contact transmission",
+            "Indirect fomite transmission",
+            "Vehicle transmission",
+            "Biological vector transmission"
+          ],
+          "answer": 2,
+          "explanation": "Vehicle transmission spreads pathogens via shared contaminated media such as water (cholera), food (salmonellosis), or air."
+        },
+        {
+          "id": "l38_q29",
+          "num": 29,
+          "q": "In vector-borne transmission, how does a \"mechanical vector\" differ from a \"biological vector\"?",
+          "options": [
+            "A mechanical vector is an inanimate doorknob, whereas a biological vector is contaminated water",
+            "In a mechanical vector, the pathogen rides passively on insect feet (e.g., houseflies landing on feces then food), whereas in a biological vector, the pathogen multiplies inside the insect before being injected via a bite (e.g., Anopheles mosquito transmitting Malaria)",
+            "A mechanical vector injects the pathogen through a bite, whereas a biological vector carries it passively on its wings",
+            "Mechanical vectors transmit only viruses, whereas biological vectors transmit only fungi"
+          ],
+          "answer": 1,
+          "explanation": "Mechanical vectors carry germs passively on body parts (housefly feet), whereas biological vectors host internal pathogen replication before biting (Anopheles mosquito)."
+        },
+        {
+          "id": "l38_q30",
+          "num": 30,
+          "q": "The Anopheles mosquito, inside which the Malaria parasite multiplies before being injected into a human host via a bite, is classified as a:",
+          "options": [
+            "Fomite",
+            "Mechanical vector",
+            "Biological vector",
+            "Vehicle"
+          ],
+          "answer": 2,
+          "explanation": "Plasmodium reproduces inside the female Anopheles mosquito before injection into humans, making the mosquito a true biological vector."
+        },
+        {
+          "id": "l38_q31",
+          "num": 31,
+          "q": "What is the correct sequential order of the four main steps involving bacterial virulence factors in pathogenesis?",
+          "options": [
+            "Immune Evasion → Colonization → Tissue Damage → Tissue Invasion",
+            "Colonization & Adherence (Pili/Fimbriae) → Immune Evasion (Capsule) → Tissue Invasion (Extracellular Enzymes) → Tissue Damage (Bacterial Toxins)",
+            "Tissue Damage → Immune Evasion → Colonization → Tissue Invasion",
+            "Tissue Invasion → Colonization → Toxigenesis → Immune Evasion"
+          ],
+          "answer": 1,
+          "explanation": "Bacterial virulence factors act sequentially: Adherence (pili) → Immune evasion (capsule) → Tissue invasion (enzymes) → Tissue damage (toxins)."
+        },
+        {
+          "id": "l38_q32",
+          "num": 32,
+          "q": "How do adherence factors (pili/fimbriae) enable bacteria to colonize human mucosal surfaces?",
+          "options": [
+            "They dissolve fibrin clots to enter the bloodstream",
+            "They are short, hair-like protein appendages tipped with adhesins that bind in a lock-and-key fashion to specific carbohydrate or glycoprotein receptors on human epithelial cells, preventing bacteria from being flushed away by urine flow, coughing, sneezing, or peristalsis",
+            "They coat the bacterium in complement protein C3b to enhance attachment",
+            "They digest hyaluronic acid between connective tissue cells"
+          ],
+          "answer": 1,
+          "explanation": "Pili/fimbriae tipped with adhesins bind host epithelial receptors in a lock-and-key manner so urine, mucus, or peristalsis cannot wash bacteria away."
+        },
+        {
+          "id": "l38_q33",
+          "num": 33,
+          "q": "Which clinical pairing accurately illustrates bacterial adherence factors in action?",
+          "options": [
+            "Neisseria gonorrhoeae uses pili to attach to urethral epithelium; uropathogenic E. coli uses P-fimbriae to ascend the urinary tract and cause kidney infections (pyelonephritis)",
+            "Clostridium perfringens uses P-fimbriae to cause gas gangrene",
+            "Streptococcus pyogenes uses pili to dissolve blood clots",
+            "Vibrio cholerae uses a capsule to attach to urethral cells"
+          ],
+          "answer": 0,
+          "explanation": "N. gonorrhoeae anchors to urethral mucosa via pili, while uropathogenic E. coli uses P-fimbriae to ascend to the kidneys (pyelonephritis)."
+        },
+        {
+          "id": "l38_q34",
+          "num": 34,
+          "q": "What is the typical chemical composition of a bacterial capsule, and what are the three mechanisms by which it enables immune evasion?",
+          "options": [
+            "Composed of Lipid A; triggers fever, hypotension, and DIC",
+            "Usually composed of polysaccharides; protects via (1) physical slipperiness preventing phagocyte grip, (2) antigen masking hiding cell wall structures from antibodies, and (3) blocking opsonization by preventing complement protein C3b coating",
+            "Composed of collagen; digests host connective tissue, dissolves clots, and lyses red blood cells",
+            "Composed of polypeptide exotoxins; causes flaccid paralysis, watery diarrhea, and cell death"
+          ],
+          "answer": 1,
+          "explanation": "Polysaccharide capsules evade phagocytosis by being physically slippery, masking cell-wall antigens, and blocking complement C3b opsonization."
+        },
+        {
+          "id": "l38_q35",
+          "num": 35,
+          "q": "Specifically, which complement protein is prevented from coating a bacterium by its capsule, thereby blocking opsonization (immune tagging)?",
+          "options": [
+            "IL-1",
+            "TNF-alpha",
+            "C3b",
+            "Plasminogen"
+          ],
+          "answer": 2,
+          "explanation": "Capsules prevent complement component C3b from coating the bacterial surface, blocking immune opsonization tags."
+        },
+        {
+          "id": "l38_q36",
+          "num": 36,
+          "q": "What is the mechanism of action and clinical result of hyaluronidase (\"Spreading Factor\")?",
+          "options": [
+            "Forms a fibrin clot shield around Staphylococcus aureus",
+            "Digests hyaluronic acid (the gel-like cement holding human connective tissue cells together), allowing bacteria such as Streptococcus pyogenes to rapidly spread laterally through skin and soft tissue (cellulitis)",
+            "Breaks down collagen fibers in muscle to cause gas gangrene",
+            "Activates plasminogen to dissolve blood clots"
+          ],
+          "answer": 1,
+          "explanation": "Hyaluronidase ('spreading factor') dissolves connective-tissue hyaluronic acid cement so bacteria like S. pyogenes spread rapidly through soft tissue (cellulitis)."
+        },
+        {
+          "id": "l38_q37",
+          "num": 37,
+          "q": "Which extracellular enzyme breaks down collagen fibers—the primary structural protein of muscle, tendons, and connective tissue—enabling deep tissue destruction such as gas gangrene by Clostridium perfringens?",
+          "options": [
+            "Hyaluronidase",
+            "Collagenase",
+            "Streptokinase",
+            "Coagulase"
+          ],
+          "answer": 1,
+          "explanation": "Collagenase destroys structural collagen fibers in muscle and connective tissue, enabling deep necrosis like C. perfringens gas gangrene."
+        },
+        {
+          "id": "l38_q38",
+          "num": 38,
+          "q": "How do streptokinase and staphylokinase (fibrinolysins) facilitate tissue invasion?",
+          "options": [
+            "They form a protective fibrin clot around the bacteria to hide them from phagocytes",
+            "They activate host plasminogen to dissolve fibrin blood clots, breaking down the protective fibrin wall the host builds to trap the infection so bacteria can escape into the bloodstream",
+            "They digest hyaluronic acid in the epidermis",
+            "They neutralize stomach acid to lower the bacterial ID50"
+          ],
+          "answer": 1,
+          "explanation": "Streptokinase and staphylokinase activate host plasminogen into plasmin to dissolve trapping fibrin clots, freeing bacteria into the bloodstream."
+        },
+        {
+          "id": "l38_q39",
+          "num": 39,
+          "q": "How does the action of coagulase produced by Staphylococcus aureus compare to that of fibrinolysins (streptokinase/staphylokinase)?",
+          "options": [
+            "Coagulase performs the exact same clot-dissolving action as fibrinolysins",
+            "Coagulase does the exact opposite of fibrinolysins: it forms a fibrin clot shield around Staphylococcus aureus to hide it from immune cells",
+            "Coagulase digests collagen fibers in deep muscle tissue",
+            "Coagulase blocks complement C3b binding on Gram-negative outer membranes"
+          ],
+          "answer": 1,
+          "explanation": "Unlike clot-dissolving fibrinolysins, S. aureus coagulase forms a protective fibrin clot shield around bacteria to hide them from phagocytes."
+        },
+        {
+          "id": "l38_q40",
+          "num": 40,
+          "q": "How do exotoxins and endotoxins differ in how they are released from bacterial cells?",
+          "options": [
+            "Exotoxins are soluble proteins actively synthesized and secreted by living Gram-positive and Gram-negative bacteria, whereas endotoxins are integral structural components (Lipid A of LPS) of the Gram-negative outer membrane released primarily when the cell dies or lyses",
+            "Endotoxins are actively secreted by living Gram-positive bacteria, whereas exotoxins are released only upon cell death",
+            "Both exotoxins and endotoxins are exclusively secreted by living Gram-negative bacteria",
+            "Exotoxins are found only in Gram-negative cell walls, whereas endotoxins are found only in Gram-positive capsules"
+          ],
+          "answer": 0,
+          "explanation": "Exotoxins are actively secreted proteins (Gram+ and Gram-), whereas endotoxins are structural Lipid A of Gram-negative LPS released upon cell lysis."
+        },
+        {
+          "id": "l38_q41",
+          "num": 41,
+          "q": "Where are the genes encoding bacterial exotoxins typically located compared to the genes encoding endotoxins?",
+          "options": [
+            "Exotoxin genes are always on the bacterial chromosome, whereas endotoxin genes are always on plasmids",
+            "Exotoxin genes are often carried on plasmids or bacteriophages (in both Gram-positive and Gram-negative bacteria), whereas endotoxins are encoded on the bacterial chromosome (exclusively in Gram-negative bacteria)",
+            "Both exotoxins and endotoxins are encoded exclusively by bacteriophages",
+            "Neither exotoxins nor endotoxins are encoded by DNA"
+          ],
+          "answer": 1,
+          "explanation": "Exotoxin genes typically reside on mobile plasmids or bacteriophages, whereas endotoxin (LPS) is encoded on the Gram-negative bacterial chromosome."
+        },
+        {
+          "id": "l38_q42",
+          "num": 42,
+          "q": "Structurally, many polypeptide exotoxins are organized into an A-B subunit structure. What are the roles of the B and A subunits, and what part of LPS causes endotoxin toxicity?",
+          "options": [
+            "In exotoxins, subunit A binds the host cell and subunit B performs the toxic enzymatic action; in endotoxins, O-antigen causes toxicity",
+            "In exotoxins, subunit B binds the host cell and subunit A performs the toxic enzymatic action; in endotoxins, the Lipid A fatty acid portion of LPS is responsible for all toxic effects",
+            "In exotoxins, both A and B are lipids; in endotoxins, Lipid A is a large protein",
+            "In exotoxins, subunit B dissolves fibrin; in endotoxins, the core polysaccharide causes fever"
+          ],
+          "answer": 1,
+          "explanation": "In A-B exotoxins, the B (binding) subunit docks onto host cells and the A (active) subunit executes enzymatic damage; in LPS, Lipid A causes toxicity."
+        },
+        {
+          "id": "l38_q43",
+          "num": 43,
+          "q": "How do exotoxins and endotoxins compare regarding thermal stability (effect of heat)?",
+          "options": [
+            "Exotoxins are heat-stable and survive autoclaving at 121 degrees Celsius, whereas endotoxins are destroyed above 60 degrees Celsius",
+            "Exotoxins are heat-labile (easily destroyed above 60 degrees Celsius), whereas endotoxins are heat-stable (surviving boiling at 100 degrees Celsius and standard autoclaving at 121 degrees Celsius)",
+            "Both exotoxins and endotoxins are completely destroyed at 60 degrees Celsius",
+            "Both exotoxins and endotoxins survive standard autoclaving unchanged"
+          ],
+          "answer": 1,
+          "explanation": "Protein exotoxins are generally heat-labile (denatured >60°C), whereas Lipid A endotoxin is heat-stable and survives boiling (100°C) and standard autoclaving (121°C)."
+        },
+        {
+          "id": "l38_q44",
+          "num": 44,
+          "q": "Which notable exotoxin is the exception to the rule that exotoxins are heat-labile, and why must surgical instruments be specially depyrogenated against endotoxins?",
+          "options": [
+            "Botulinum toxin is heat-stable; endotoxins dissolve metal instruments during boiling",
+            "Staphylococcus aureus enterotoxin is heat-stable; surgical instruments require special depyrogenation because endotoxins survive standard autoclaving at 121 degrees Celsius",
+            "Diphtheria toxin is heat-stable; endotoxins are destroyed only by cold storage",
+            "Tetanus toxin is heat-stable; endotoxins convert into spores during autoclaving"
+          ],
+          "answer": 1,
+          "explanation": "S. aureus enterotoxin is a famous heat-stable exotoxin exception; surgical tools need special depyrogenation because endotoxins survive standard 121°C autoclaving."
+        },
+        {
+          "id": "l38_q45",
+          "num": 45,
+          "q": "How does the antigenicity (immune system recognition) of exotoxins compare to that of endotoxins?",
+          "options": [
+            "Exotoxins have very high antigenicity (large, complex foreign proteins that stimulate potent neutralizing antibodies called antitoxins), whereas endotoxins have low/weak antigenicity (small Lipid A fails to stimulate protective neutralizing antibodies)",
+            "Endotoxins have very high antigenicity and induce potent antitoxins, whereas exotoxins are poorly immunogenic",
+            "Both exotoxins and endotoxins stimulate identical high-titer antitoxin antibodies",
+            "Neither exotoxins nor endotoxins interact with the human immune system"
+          ],
+          "answer": 0,
+          "explanation": "Large protein exotoxins are highly antigenic and induce protective neutralizing antitoxins, whereas small Lipid A endotoxins have weak antigenicity."
+        },
+        {
+          "id": "l38_q46",
+          "num": 46,
+          "q": "How do exotoxins and endotoxins compare in terms of toxicity (potency)?",
+          "options": [
+            "Endotoxins have extremely high potency at nanogram levels, whereas exotoxins require milligrams of bacteria",
+            "Exotoxins have extremely high potency and are lethal even in tiny microgram or nanogram amounts (e.g., 1 mg of Botulinum toxin can kill over a million guinea pigs), whereas endotoxins have low to moderate potency requiring much larger milligram doses of circulating bacteria",
+            "Both exotoxins and endotoxins have identical nanogram-level potency",
+            "Exotoxins are non-lethal, whereas endotoxins are always lethal at a single molecule"
+          ],
+          "answer": 1,
+          "explanation": "Exotoxins are extraordinarily potent at microgram/nanogram doses (1 mg botulinum kills >1 million guinea pigs), whereas endotoxins require much larger bacterial loads."
+        },
+        {
+          "id": "l38_q47",
+          "num": 47,
+          "q": "Exotoxins have highly specific mechanisms of action that produce signature clinical syndromes. Which of the following pairings is completely accurate?",
+          "options": [
+            "Neurotoxins: Tetanus causes flaccid paralysis and Botulinum causes rigid paralysis; Enterotoxins: Diphtheria causes watery diarrhea",
+            "Neurotoxins: Tetanus causes rigid paralysis and Botulinum causes flaccid paralysis; Enterotoxins: Cholera toxin causes severe watery diarrhea; Cytotoxins: Diphtheria toxin kills host cells directly",
+            "Cytotoxins: Tetanus toxin causes watery diarrhea; Neurotoxins: Cholera toxin causes rigid paralysis",
+            "Enterotoxins: Botulinum toxin causes septic shock; Cytotoxins: Lipid A blocks nerve signaling"
+          ],
+          "answer": 1,
+          "explanation": "Tetanus neurotoxin causes rigid spastic paralysis; Botulinum causes flaccid paralysis; Cholera enterotoxin causes watery diarrhea; Diphtheria cytotoxin kills cells."
+        },
+        {
+          "id": "l38_q48",
+          "num": 48,
+          "q": "How do endotoxins (Lipid A) cause a non-specific systemic response regardless of which Gram-negative bacterium they come from?",
+          "options": [
+            "They bind exclusively to motor neuron receptors to cause flaccid paralysis",
+            "Lipid A overstimulates macrophages to release massive cytokines (IL-1 and TNF-alpha), producing high fever, vasodilation, hypotension, disseminated intravascular coagulation (DIC), and septic shock",
+            "They selectively destroy only ciliated respiratory epithelial cells",
+            "They directly convert plasminogen into plasmin to dissolve local clots"
+          ],
+          "answer": 1,
+          "explanation": "Lipid A overactivates macrophages to release IL-1 and TNF-alpha, driving non-specific fever, vasodilation, hypotension, DIC, and septic shock."
+        },
+        {
+          "id": "l38_q49",
+          "num": 49,
+          "q": "How are \"toxoids\" created from exotoxins for routine vaccines such as DTaP (Diphtheria and Tetanus), and why are there NO toxoid vaccines against endotoxins?",
+          "options": [
+            "Treating an exotoxin with formaldehyde or mild heat destroys its toxicity while preserving its shape to make a safe toxoid; Lipid A (endotoxin) cannot be converted into a toxoid",
+            "Boiling an endotoxin at 100 degrees Celsius creates a toxoid; exotoxins cannot be detoxified because they are too stable",
+            "Toxoids are made by freezing live Gram-negative bacteria; exotoxins cannot stimulate antibody production",
+            "Formaldehyde converts Lipid A into antitoxins, whereas exotoxins are destroyed by formaldehyde"
+          ],
+          "answer": 0,
+          "explanation": "Formaldehyde or mild heat detoxifies protein exotoxins into immunogenic toxoids (DTaP vaccine), whereas Lipid A endotoxin cannot be made into a toxoid."
+        },
+        {
+          "id": "l38_q50",
+          "num": 50,
+          "q": "Using the memory trick \"EX-o is EX-tra\" to summarize exotoxins versus endotoxins, which statement is TRUE?",
+          "options": [
+            "Exotoxins stay IN the cell wall, are heat-stable, and cause non-specific fever",
+            "Exotoxins are EXited (secreted), EXtra strong (potent), have an EXact target (specific), are EXpired by heat (heat-labile), and are EXcellent for vaccines (toxoids), whereas ENdotoxins stay IN the cell wall and cause INflammation/fever",
+            "Endotoxins are EXited from Gram-positive cells and converted into toxoids",
+            "Exotoxins are weak lipids that survive autoclaving at 121 degrees Celsius"
+          ],
+          "answer": 1,
+          "explanation": "The 'EX-o is EX-tra' mnemonic summarizes exotoxins: EXited (secreted), EXtra strong, EXact target, EXpired by heat, EXcellent for toxoid vaccines; ENdotoxins stay IN the wall and cause INflammation."
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "code": "L39",
       "week": "W14",
