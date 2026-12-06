@@ -12474,23 +12474,876 @@ window.SUBJECT_PHY101 = {
           "explanation": "The 'EX-o is EX-tra' mnemonic summarizes exotoxins: EXited (secreted), EXtra strong, EXact target, EXpired by heat, EXcellent for toxoid vaccines; ENdotoxins stay IN the wall and cause INflammation."
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
+      "id": "l39",
       "code": "L39",
       "week": "W14",
       "department": "Microbiology & Immunology",
       "title": "Introduction to Antimicrobial Agents",
-      "tag": "Online"
+      "subtitle": "Antibiotic classes, targets (wall, 30S/50S, folate), resistance mechanisms, Kirby-Bauer, MIC, antivirals & antifungals",
+      "tag": "Online",
+      "questions": [
+        {
+          "id": "l39_q1",
+          "num": 1,
+          "q": "How are \"antimicrobial agents\" broadly defined?",
+          "options": [
+            "Drugs that exclusively treat viral upper respiratory infections",
+            "Agents that kill microorganisms or inhibit their growth",
+            "Substances that stimulate bacterial cell wall synthesis",
+            "Vaccines used solely for disease prevention"
+          ],
+          "answer": 1,
+          "explanation": "Antimicrobial agents broadly encompass any chemical agent that kills microorganisms or inhibits their growth."
+        },
+        {
+          "id": "l39_q2",
+          "num": 2,
+          "q": "What is the specific distinction between \"antimicrobials\" and \"antibiotics\"?",
+          "options": [
+            "Antimicrobials are only for fungi, whereas antibiotics treat all microbes",
+            "Antimicrobials encompass agents active against various microorganisms (bacteria, viruses, fungi), whereas antibiotics specifically refer to antibacterial agents",
+            "Antibiotics are always bactericidal, whereas antimicrobials are always bacteriostatic",
+            "There is no difference; antibiotics automatically treat viruses and fungi as well"
+          ],
+          "answer": 1,
+          "explanation": "Antimicrobials cover drugs acting on bacteria, viruses, fungi, and parasites, while antibiotics specifically target bacteria."
+        },
+        {
+          "id": "l39_q3",
+          "num": 3,
+          "q": "[Flipped Classroom Discussion] A patient has a viral common cold and requests antibiotics. Would antibiotics help, and why or why not?",
+          "options": [
+            "Yes, because broad-spectrum antibiotics kill both cold viruses and bacteria",
+            "Yes, because antibiotics shorten viral replication by blocking 30S viral ribosomes",
+            "No, because antibiotics are antibacterial agents that have no effect on viruses, and prescribing them unnecessarily promotes resistance and side effects",
+            "No, because common cold viruses are only treated with polyene antifungals"
+          ],
+          "answer": 2,
+          "explanation": "Antibiotics have zero activity against cold viruses; unnecessary prescribing exposes patients to side effects and accelerates antimicrobial resistance."
+        },
+        {
+          "id": "l39_q4",
+          "num": 4,
+          "q": "[Flipped Classroom Discussion] Why can an antibiotic NOT automatically treat a viral infection?",
+          "options": [
+            "Viruses have a thick peptidoglycan cell wall that blocks antibiotic entry",
+            "Viruses lack the bacterial targets acted upon by antibiotics (such as bacterial cell walls and bacterial ribosomes) and replicate inside host cells using different targets",
+            "Antibiotics only work in the gastrointestinal tract and cannot enter the bloodstream",
+            "Viruses neutralize all antibiotics using beta-lactamase enzymes"
+          ],
+          "answer": 1,
+          "explanation": "Antibiotics target bacterial structures like peptidoglycan walls and 70S ribosomes, which viruses lack while replicating inside human host cells."
+        },
+        {
+          "id": "l39_q5",
+          "num": 5,
+          "q": "Which of the following lists all four major ways antibiotics are classified?",
+          "options": [
+            "Color, taste, molecular weight, and cost",
+            "Chemical class, mechanism of action, spectrum, and effect (bactericidal vs. bacteriostatic)",
+            "Gram stain color, temperature preference, pH requirement, and oxygen need",
+            "Route of transmission, reservoir, source, and incubation period"
+          ],
+          "answer": 1,
+          "explanation": "Antibiotics are classified across four dimensions: chemical class, mechanism of action, spectrum of activity, and bactericidal vs. bacteriostatic effect."
+        },
+        {
+          "id": "l39_q6",
+          "num": 6,
+          "q": "Which of the following are examples of antibiotic classification by CHEMICAL CLASS?",
+          "options": [
+            "Broad-spectrum and narrow-spectrum",
+            "Bactericidal and bacteriostatic",
+            "Penicillins, cephalosporins, tetracyclines, and macrolides",
+            "Cell wall inhibitors and nucleic acid inhibitors"
+          ],
+          "answer": 2,
+          "explanation": "Penicillins, cephalosporins, tetracyclines, and macrolides group drugs by their shared chemical ring/molecular structure (chemical class)."
+        },
+        {
+          "id": "l39_q7",
+          "num": 7,
+          "q": "[Flipped Classroom Discussion] Which antibiotic classification system is most useful for explaining HOW a drug actually works against a bacterium?",
+          "options": [
+            "Classification by spectrum (broad vs. narrow)",
+            "Classification by mechanism of action (e.g., cell wall synthesis, membrane disruption, protein synthesis, nucleic acids, metabolism)",
+            "Classification by chemical class alone",
+            "Classification by route of administration"
+          ],
+          "answer": 1,
+          "explanation": "Mechanism of action directly explains the exact cellular site and biochemical step disrupted by an antibiotic."
+        },
+        {
+          "id": "l39_q8",
+          "num": 8,
+          "q": "What is the difference between a bactericidal antibiotic and a bacteriostatic antibiotic?",
+          "options": [
+            "Bactericidal drugs kill bacteria directly, whereas bacteriostatic drugs inhibit bacterial growth/multiplication",
+            "Bactericidal drugs act only on viruses, whereas bacteriostatic drugs act only on fungi",
+            "Bactericidal drugs are always narrow-spectrum, whereas bacteriostatic drugs are always broad-spectrum",
+            "Bacteriostatic drugs destroy bacterial cell membranes, whereas bactericidal drugs only bind plasmids"
+          ],
+          "answer": 0,
+          "explanation": "Bactericidal agents actively kill bacterial cells, whereas bacteriostatic agents halt multiplication so the host immune system can clear them."
+        },
+        {
+          "id": "l39_q9",
+          "num": 9,
+          "q": "Which group of antibiotics acts by inhibiting bacterial CELL WALL synthesis?",
+          "options": [
+            "Tetracyclines and aminoglycosides",
+            "Macrolides and clindamycin",
+            "Penicillins, cephalosporins, and vancomycin",
+            "Rifampin, sulfonamides, and trimethoprim"
+          ],
+          "answer": 2,
+          "explanation": "Penicillins, cephalosporins, and vancomycin block bacterial peptidoglycan cell wall synthesis."
+        },
+        {
+          "id": "l39_q10",
+          "num": 10,
+          "q": "Which class of antibacterial agents acts by causing CELL MEMBRANE disruption?",
+          "options": [
+            "Polymyxins",
+            "Cephalosporins",
+            "Macrolides",
+            "Sulfonamides"
+          ],
+          "answer": 0,
+          "explanation": "Polymyxins act like detergents that disrupt the integrity of the bacterial cell membrane."
+        },
+        {
+          "id": "l39_q11",
+          "num": 11,
+          "q": "Which antibiotics inhibit bacterial protein synthesis specifically by targeting the 30S ribosomal subunit?",
+          "options": [
+            "Macrolides and clindamycin",
+            "Penicillins and vancomycin",
+            "Tetracyclines and aminoglycosides",
+            "Rifampin and trimethoprim"
+          ],
+          "answer": 2,
+          "explanation": "Tetracyclines and aminoglycosides bind the prokaryotic 30S ribosomal subunit to halt protein synthesis."
+        },
+        {
+          "id": "l39_q12",
+          "num": 12,
+          "q": "Which antibiotics inhibit bacterial protein synthesis specifically by targeting the 50S ribosomal subunit?",
+          "options": [
+            "Tetracyclines and aminoglycosides",
+            "Macrolides and clindamycin",
+            "Polymyxins and cephalosporins",
+            "Sulfonamides and rifampin"
+          ],
+          "answer": 1,
+          "explanation": "Macrolides and clindamycin bind the prokaryotic 50S ribosomal subunit to block protein elongation."
+        },
+        {
+          "id": "l39_q13",
+          "num": 13,
+          "q": "Which antibiotics act by inhibiting bacterial nucleic acid synthesis or essential metabolic pathways (such as the folate pathway)?",
+          "options": [
+            "Penicillins, cephalosporins, and vancomycin",
+            "Tetracyclines and macrolides",
+            "Rifampin, sulfonamides, and trimethoprim",
+            "Polymyxins and clindamycin"
+          ],
+          "answer": 2,
+          "explanation": "Rifampin inhibits nucleic acid (RNA) synthesis, while sulfonamides and trimethoprim block the bacterial folate metabolic pathway."
+        },
+        {
+          "id": "l39_q14",
+          "num": 14,
+          "q": "[Flipped Classroom Discussion] Why are bacterial ribosomes useful targets for antibiotics?",
+          "options": [
+            "Human cells do not have ribosomes at all",
+            "Bacterial ribosomes (70S, made of 30S and 50S subunits) are structurally different from human eukaryotic ribosomes (80S), allowing selective inhibition of bacterial protein synthesis with minimal harm to human cells",
+            "Bacterial ribosomes are located outside the cell wall, making them easy to reach",
+            "Inhibiting bacterial ribosomes immediately triggers antibody production"
+          ],
+          "answer": 1,
+          "explanation": "Because bacterial 70S (30S+50S) ribosomes differ structurally from human 80S ribosomes, antibiotics achieve selective toxicity with minimal human toxicity."
+        },
+        {
+          "id": "l39_q15",
+          "num": 15,
+          "q": "[Flipped Classroom Quick Check] Match each antibiotic to its correct target: (1) Penicillin, (2) Tetracycline, (3) Polymyxin, (4) Trimethoprim with (A) membrane, (B) cell wall, (C) folate pathway, (D) 30S ribosome.",
+          "options": [
+            "1-A, 2-B, 3-C, 4-D",
+            "1-B, 2-D, 3-A, 4-C",
+            "1-B, 2-C, 3-D, 4-A",
+            "1-D, 2-B, 3-A, 4-C"
+          ],
+          "answer": 1,
+          "explanation": "Penicillin targets cell wall (1-B), Tetracycline targets 30S ribosome (2-D), Polymyxin disrupts membrane (3-A), and Trimethoprim blocks folate pathway (4-C)."
+        },
+        {
+          "id": "l39_q16",
+          "num": 16,
+          "q": "How do broad-spectrum and narrow-spectrum antibiotics differ?",
+          "options": [
+            "Broad-spectrum agents act against a wider range of bacteria, whereas narrow-spectrum agents act against a more limited range of bacteria",
+            "Narrow-spectrum agents kill both bacteria and viruses, whereas broad-spectrum agents kill only Gram-positive bacteria",
+            "Broad-spectrum agents are always safer and never cause adverse effects",
+            "Narrow-spectrum agents cannot be used once the causative organism is identified"
+          ],
+          "answer": 0,
+          "explanation": "Broad-spectrum antibiotics cover many bacterial groups (Gram+ and Gram-), while narrow-spectrum agents target a restricted group of bacteria."
+        },
+        {
+          "id": "l39_q17",
+          "num": 17,
+          "q": "Selection between a broad-spectrum and a narrow-spectrum antibiotic depends primarily on which three clinical factors?",
+          "options": [
+            "Patient height, hair color, and blood type",
+            "Likely causative organism, infection site, and antimicrobial susceptibility",
+            "Room temperature, agar color, and Gram stain dye brand",
+            "Plasmid size, flagellar count, and endospore shape"
+          ],
+          "answer": 1,
+          "explanation": "Choosing broad vs. narrow spectrum depends clinically on the likely pathogen, anatomical infection site, and susceptibility testing results."
+        },
+        {
+          "id": "l39_q18",
+          "num": 18,
+          "q": "[Flipped Classroom Discussion] When the causative bacterium is known and susceptible, why is a narrow-spectrum antibiotic preferred over a broad-spectrum drug?",
+          "options": [
+            "Narrow-spectrum drugs always produce larger Kirby-Bauer zones",
+            "Narrow-spectrum drugs minimize disruption of normal host microbiota (reducing dysbiosis/opportunistic infections) and lower selective pressure for developing antimicrobial resistance",
+            "Broad-spectrum drugs cannot kill susceptible bacteria",
+            "Narrow-spectrum drugs also cover any hidden viral co-infections"
+          ],
+          "answer": 1,
+          "explanation": "Once susceptibility is known, narrow-spectrum antibiotics spare normal microbiota (reducing dysbiosis/C. diff) and curb selective pressure for resistance."
+        },
+        {
+          "id": "l39_q19",
+          "num": 19,
+          "q": "Which of the following lists the four main biochemical mechanisms of bacterial antibiotic resistance?",
+          "options": [
+            "Drug inactivation, reduced drug entry, altered target, and metabolic bypass",
+            "Binary fission, conjugation, sporulation, and chemotaxis",
+            "Phagocytosis, opsonization, inflammation, and fever",
+            "Diffusion, osmosis, endocytosis, and exocytosis"
+          ],
+          "answer": 0,
+          "explanation": "Bacteria resist antibiotics through four core biochemical strategies: enzymatic drug inactivation, reduced drug entry, target alteration, and metabolic bypass."
+        },
+        {
+          "id": "l39_q20",
+          "num": 20,
+          "q": "How can antibiotic resistance genes spread rapidly between different bacteria?",
+          "options": [
+            "Through eukaryotic mitochondria",
+            "Via plasmids (extrachromosomal DNA transferred between bacteria)",
+            "Through viral capsids of influenza virus",
+            "By evaporation during autoclaving"
+          ],
+          "answer": 1,
+          "explanation": "Mobile plasmids rapidly transfer antibiotic resistance genes horizontally between bacterial cells and even across species."
+        },
+        {
+          "id": "l39_q21",
+          "num": 21,
+          "q": "[Flipped Classroom Discussion] A bacterium produces beta-lactamase enzymes. What happens when it is exposed to a susceptible penicillin?",
+          "options": [
+            "The penicillin binds more tightly to the 30S ribosome",
+            "The beta-lactamase enzyme destroys/inactivates the penicillin (drug inactivation), making the antibiotic ineffective",
+            "The penicillin permanently blocks the bacterium's outer-membrane porins",
+            "The bacterium switches to an alternative folate metabolic pathway"
+          ],
+          "answer": 1,
+          "explanation": "Beta-lactamase enzymes hydrolyze and destroy the beta-lactam ring of susceptible penicillins, neutralizing the drug (drug inactivation)."
+        },
+        {
+          "id": "l39_q22",
+          "num": 22,
+          "q": "[Flipped Classroom Mini Case] A bacterial isolate becomes resistant to an antibiotic after mutations cause changes in its outer-membrane porins. Which resistance mechanism explains this?",
+          "options": [
+            "Drug destruction (enzymatic inactivation)",
+            "Target alteration",
+            "Reduced drug entry (altered permeability preventing the antibiotic from entering the cell)",
+            "Metabolic bypass"
+          ],
+          "answer": 2,
+          "explanation": "Mutated outer-membrane porin channels block antibiotic molecules from diffusing into the bacterial cell (reduced drug entry)."
+        },
+        {
+          "id": "l39_q23",
+          "num": 23,
+          "q": "A bacterium modifies the binding site on its ribosome or cell wall protein so that an antibiotic can no longer bind effectively. Which resistance mechanism is this?",
+          "options": [
+            "Drug inactivation",
+            "Reduced drug entry",
+            "Altered target",
+            "Metabolic bypass"
+          ],
+          "answer": 2,
+          "explanation": "Modifying a ribosomal protein or penicillin-binding protein prevents the drug from docking at its active site (altered target)."
+        },
+        {
+          "id": "l39_q24",
+          "num": 24,
+          "q": "When a bacterium develops an alternative biochemical route to avoid a metabolic pathway blocked by an antibiotic (such as folate synthesis), which resistance mechanism is demonstrated?",
+          "options": [
+            "Metabolic bypass",
+            "Drug inactivation by beta-lactamase",
+            "Reduced drug entry via porins",
+            "Cell membrane disruption"
+          ],
+          "answer": 0,
+          "explanation": "Developing an alternative enzymatic route to synthesize folate despite drug blockade exemplifies metabolic bypass."
+        },
+        {
+          "id": "l39_q25",
+          "num": 25,
+          "q": "Which of the following is a core principle of rational antimicrobial use?",
+          "options": [
+            "Prescribe broad-spectrum antibiotics for all viral colds just in case",
+            "Use antibiotics only when bacterial infection is clinically suspected or confirmed, use cultures and susceptibility testing when indicated, and choose the appropriate drug, dose, interval, and duration",
+            "Always use the lowest possible dose for a single day to save medication",
+            "Ignore patient allergies and organ function when selecting an antibiotic"
+          ],
+          "answer": 1,
+          "explanation": "Rational antimicrobial stewardship uses antibiotics only for suspected/confirmed bacterial infections, guided by cultures/susceptibility with proper drug, dose, interval, and duration."
+        },
+        {
+          "id": "l39_q26",
+          "num": 26,
+          "q": "Which patient-specific factors must clinicians consider when selecting rational antibiotic therapy?",
+          "options": [
+            "Infection site, age, pregnancy, allergies, and organ function",
+            "Only the patient's preference for a specific drug brand",
+            "Only the cost of the agar plate used in the lab",
+            "Only whether the patient has had a common cold in the past"
+          ],
+          "answer": 0,
+          "explanation": "Safe prescribing accounts for patient-specific variables: infection site, age, pregnancy status, drug allergies, and kidney/liver organ function."
+        },
+        {
+          "id": "l39_q27",
+          "num": 27,
+          "q": "[Flipped Classroom Discussion] Why does inappropriate antibiotic use (such as unnecessary prescriptions or incomplete/unneeded broad-spectrum coverage) contribute to antimicrobial resistance?",
+          "options": [
+            "It causes human cells to mutate into resistant bacteria",
+            "It kills susceptible bacteria while giving resistant strains a survival advantage (selective pressure), allowing resistant bacteria to multiply and spread",
+            "It permanently destroys all beta-lactamase enzymes",
+            "It converts viruses into antibiotic-resistant fungi"
+          ],
+          "answer": 1,
+          "explanation": "Inappropriate antibiotic exposure wipes out susceptible microbes while selecting for resistant mutants to dominate and spread."
+        },
+        {
+          "id": "l39_q28",
+          "num": 28,
+          "q": "What does the Kirby-Bauer disk diffusion test measure on an agar plate?",
+          "options": [
+            "The exact molecular weight of an antibiotic",
+            "The diameter of the zone of inhibition around an antibiotic-impregnated disk on agar",
+            "The number of viruses inside a host cell",
+            "The concentration of beta-lactamase in human blood"
+          ],
+          "answer": 1,
+          "explanation": "Kirby-Bauer disk diffusion measures the millimeter diameter of the clear zone of growth inhibition surrounding each antibiotic disk on agar."
+        },
+        {
+          "id": "l39_q29",
+          "num": 29,
+          "q": "How must the inhibition zone size from a Kirby-Bauer disk diffusion test be interpreted?",
+          "options": [
+            "By simply picking whichever drug has the physically widest millimeter circle",
+            "By comparing the measured zone size against standardized breakpoints for that specific drug and organism",
+            "By dividing the zone size by the patient's age",
+            "By multiplying the zone size by 10,000"
+          ],
+          "answer": 1,
+          "explanation": "Because drugs diffuse at different rates, raw millimeter zone sizes must be compared against standardized organism- and drug-specific breakpoints."
+        },
+        {
+          "id": "l39_q30",
+          "num": 30,
+          "q": "How is MIC (Minimum Inhibitory Concentration) defined in antimicrobial susceptibility testing?",
+          "options": [
+            "The maximum dose of an antibiotic a patient can take before toxicity occurs",
+            "The lowest concentration of an antimicrobial agent that prevents visible bacterial growth",
+            "The concentration required to kill 50% of experimental animals",
+            "The highest concentration of bacteria found in a urine sample"
+          ],
+          "answer": 1,
+          "explanation": "MIC (Minimum Inhibitory Concentration) is the lowest concentration of an antimicrobial agent that prevents visible bacterial growth in vitro."
+        },
+        {
+          "id": "l39_q31",
+          "num": 31,
+          "q": "[Flipped Classroom Discussion] Does a larger inhibition zone on a Kirby-Bauer agar plate ALWAYS mean that one antibiotic is clinically better than another? Why or why not?",
+          "options": [
+            "Yes, a larger millimeter zone always guarantees clinical superiority regardless of the drug",
+            "No, because zone size is affected by how fast different drugs diffuse through agar and must be interpreted using standardized breakpoints (along with clinical factors like infection site, toxicity, and patient allergies)",
+            "No, because a larger zone always means the bacterium is completely resistant",
+            "Yes, because all antibiotics diffuse at the exact same speed through agar"
+          ],
+          "answer": 1,
+          "explanation": "A wider Kirby-Bauer zone does not automatically mean clinical superiority because diffusion speed varies by drug—standardized breakpoints and clinical context decide."
+        },
+        {
+          "id": "l39_q32",
+          "num": 32,
+          "q": "Which two major categories of adverse effects are associated with antimicrobial therapy?",
+          "options": [
+            "Allergy (including life-threatening anaphylaxis) and drug toxicity",
+            "Enhanced immunity and faster wound healing",
+            "Increased vitamin K synthesis and lower blood pressure",
+            "Improved organ function and higher microbial diversity"
+          ],
+          "answer": 0,
+          "explanation": "Major clinical adverse effects of antimicrobial therapy fall into allergic hypersensitivity reactions (including anaphylaxis) and direct organ/drug toxicity."
+        },
+        {
+          "id": "l39_q33",
+          "num": 33,
+          "q": "How do antiviral agents primarily work?",
+          "options": [
+            "By inhibiting peptidoglycan cell wall synthesis",
+            "By targeting specific steps in viral replication",
+            "By binding ergosterol in viral cell walls",
+            "By disrupting bacterial 30S ribosomal subunits"
+          ],
+          "answer": 1,
+          "explanation": "Antiviral drugs work by selectively blocking specific steps in the viral replication cycle inside host cells."
+        },
+        {
+          "id": "l39_q34",
+          "num": 34,
+          "q": "Which three major classes of antifungal agents are listed in the lecture?",
+          "options": [
+            "Penicillins, cephalosporins, and vancomycin",
+            "Tetracyclines, aminoglycosides, and macrolides",
+            "Polyenes, azoles, and allylamines",
+            "Sulfonamides, trimethoprim, and rifampin"
+          ],
+          "answer": 2,
+          "explanation": "The three major antifungal drug classes covered in lecture are polyenes, azoles, and allylamines."
+        },
+        {
+          "id": "l39_q35",
+          "num": 35,
+          "q": "[Flipped Classroom Discussion] Why is amphotericin B classified as an antifungal agent rather than an antibacterial agent?",
+          "options": [
+            "Amphotericin B is a polyene antifungal that targets fungal-specific membrane components (ergosterol), which bacteria lack—illustrating that different microorganisms require different therapeutic targets",
+            "Amphotericin B inhibits bacterial peptidoglycan synthesis only in viruses",
+            "Amphotericin B is a narrow-spectrum beta-lactam antibiotic",
+            "Amphotericin B works exclusively by blocking viral DNA replication"
+          ],
+          "answer": 0,
+          "explanation": "Amphotericin B is a polyene antifungal that binds ergosterol in fungal membranes—a target absent from bacteria—showing why drug classes are organism-specific."
+        },
+        {
+          "id": "l39_q36",
+          "num": 36,
+          "q": "[Flipped Classroom Apply Your Knowledge] Why are beta-lactam antibiotics (such as penicillins and cephalosporins) ineffective against Mycoplasma species?",
+          "options": [
+            "Mycoplasma species produce massive amounts of beta-lactamase enzymes",
+            "Beta-lactam antibiotics inhibit bacterial cell wall synthesis, and Mycoplasma species naturally lack a cell wall",
+            "Mycoplasma species are viruses rather than bacteria",
+            "Mycoplasma species have outer-membrane porins that pump out beta-lactams"
+          ],
+          "answer": 1,
+          "explanation": "Beta-lactams inhibit peptidoglycan cell wall synthesis, so Mycoplasma species (which naturally lack a cell wall) are intrinsically resistant."
+        },
+        {
+          "id": "l39_q37",
+          "num": 37,
+          "q": "[Flipped Classroom Exit Ticket Review] Which of the following correctly pairs TWO distinct antibacterial targets with an accurate example drug for each?",
+          "options": [
+            "Cell wall synthesis (Vancomycin) and 50S ribosomal subunit (Macrolides / Clindamycin)",
+            "Cell wall synthesis (Tetracycline) and 30S ribosomal subunit (Penicillin)",
+            "Cell membrane disruption (Rifampin) and Folate pathway (Polymyxin)",
+            "Viral replication (Cephalosporin) and 50S ribosomal subunit (Trimethoprim)"
+          ],
+          "answer": 0,
+          "explanation": "Vancomycin inhibits bacterial cell wall synthesis and macrolides/clindamycin inhibit the 50S ribosomal subunit."
+        },
+        {
+          "id": "l39_q38",
+          "num": 38,
+          "q": "[Flipped Classroom Exit Ticket Review] Which statement accurately summarizes ONE fundamental difference between antibacterial and antiviral drugs?",
+          "options": [
+            "Antibacterial drugs target bacterial structures/processes (e.g., cell wall, 70S ribosomes, bacterial metabolism), whereas antiviral drugs target specific steps in viral replication inside host cells",
+            "Antibacterial drugs are used only for fungi, whereas antiviral drugs treat both bacteria and viruses",
+            "Antiviral drugs are classified as polyenes and azoles, whereas antibacterial drugs target viral reverse transcriptase",
+            "Antibacterial drugs are never associated with adverse effects, whereas antiviral drugs always cause anaphylaxis"
+          ],
+          "answer": 0,
+          "explanation": "Antibacterials disrupt unique bacterial structures/pathways (cell wall, 70S ribosomes, folate), whereas antivirals interrupt viral replication steps inside host cells."
+        }
+      ]
     },
     {
+      "id": "l40",
       "code": "L40",
       "week": "W14",
       "department": "Microbiology & Immunology",
       "title": "Emerging Infectious Diseases and One Health",
-      "tag": "Online"
-    },
+      "subtitle": "Emerging vs. re-emerging diseases, spillover, MERS Saudi case study & One Health sectors",
+      "tag": "Online",
+      "questions": [
+        {
+          "id": "l40_q1",
+          "num": 1,
+          "q": "How is a \"pathogen\" defined in the lecture's key terms?",
+          "options": [
+            "Only a virus that replicates inside human red blood cells",
+            "In general, a germ (virus, bacterium, fungus, or parasite) that can cause disease",
+            "Any arthropod such as a mosquito or tick that carries a microbe",
+            "A harmless microorganism that lives only in soil"
+          ],
+          "answer": 1,
+          "explanation": "A pathogen is broadly any disease-causing germ—including a virus, bacterium, fungus, or parasite."
+        },
+        {
+          "id": "l40_q2",
+          "num": 2,
+          "q": "What is a \"reservoir\" in infectious disease terminology?",
+          "options": [
+            "A living insect that injects a germ through a bite",
+            "The place where a germ normally lives and grows (such as an animal, human, soil, or water)",
+            "A sudden spike of disease cases across multiple continents",
+            "A vaccine given to prevent viral transmission"
+          ],
+          "answer": 1,
+          "explanation": "A reservoir is the natural living or non-living place (animal, human, soil, water) where a germ normally lives and multiplies."
+        },
+        {
+          "id": "l40_q3",
+          "num": 3,
+          "q": "How is a \"vector\" defined?",
+          "options": [
+            "The animal species from which a zoonotic disease originates",
+            "A living thing (an arthropod), often an insect, that carries a germ from one host to another",
+            "A non-living object such as raw milk or water",
+            "A bacterium that causes a chronic infection"
+          ],
+          "answer": 1,
+          "explanation": "A vector is a living organism—typically an arthropod like a mosquito or tick—that carries a pathogen between hosts."
+        },
+        {
+          "id": "l40_q4",
+          "num": 4,
+          "q": "What is a \"zoonosis\"?",
+          "options": [
+            "An infection that is transmitted exclusively from person to person in hospitals",
+            "An infection or disease that passes or spreads from animals to humans",
+            "A non-infectious metabolic disorder caused by environmental pollution",
+            "An old disease that returns solely due to low childhood vaccination"
+          ],
+          "answer": 1,
+          "explanation": "A zoonosis is an infectious disease that naturally transmits from animals to humans."
+        },
+        {
+          "id": "l40_q5",
+          "num": 5,
+          "q": "How do an \"outbreak / epidemic\" and a \"pandemic\" differ?",
+          "options": [
+            "A pandemic is limited to one city, whereas an outbreak spreads across continents",
+            "An outbreak / epidemic means more cases than expected in one place at one time (or a sudden increase in a particular area), whereas a pandemic is an epidemic that spreads to many countries and continents",
+            "An outbreak only involves bacteria, whereas a pandemic only involves fungi",
+            "There is no difference between an epidemic and a pandemic"
+          ],
+          "answer": 1,
+          "explanation": "An outbreak/epidemic is a sudden excess of cases in one area, while a pandemic is an epidemic that spreads across multiple countries and continents."
+        },
+        {
+          "id": "l40_q6",
+          "num": 6,
+          "q": "In the slide example of COVID-19's early spread, why was the initial situation in Wuhan described as an outbreak rather than a pandemic?",
+          "options": [
+            "Because SARS-CoV-2 is a bacterium rather than a virus",
+            "Because infections had just started and were initially limited to one place (Wuhan) before spreading globally",
+            "Because no human-to-human transmission occurred in Wuhan",
+            "Because a vaccine was already widely available in 2019"
+          ],
+          "answer": 1,
+          "explanation": "Early COVID-19 in Wuhan was initially classified as an outbreak because cases were newly emerging and localized to one city before global spread."
+        },
+        {
+          "id": "l40_q7",
+          "num": 7,
+          "q": "Using the lecture's simple rule, how are \"emerging\" infectious diseases distinguished from \"re-emerging\" infectious diseases?",
+          "options": [
+            "Emerging = coming back after being controlled; Re-emerging = appearing for the first time ever",
+            "Emerging = new or spreading (a NEW disease appearing for the first time in humans, a known disease spreading to NEW places, or cases going UP quickly); Re-emerging = coming back (an OLD disease that was under control and cases went down, but is now returning)",
+            "Emerging = caused only by parasites; Re-emerging = caused only by mosquitoes",
+            "Emerging = always non-zoonotic; Re-emerging = always caused by RNA viruses"
+          ],
+          "answer": 1,
+          "explanation": "Emerging diseases are new, spreading to new regions, or rapidly increasing; re-emerging diseases are older controlled diseases returning after declining."
+        },
+        {
+          "id": "l40_q8",
+          "num": 8,
+          "q": "Which of the following commonly drives \"re-emerging\" infectious diseases after cases had previously gone down?",
+          "options": [
+            "Mutation of a brand-new coronavirus in a single city",
+            "Drug resistance, low vaccination, or weak health services",
+            "Complete eradication of all arthropod vectors",
+            "Universal pasteurization of milk and clean water access"
+          ],
+          "answer": 1,
+          "explanation": "Re-emerging infections typically bounce back due to antimicrobial drug resistance, falling vaccination rates, or weakened public health services."
+        },
+        {
+          "id": "l40_q9",
+          "num": 9,
+          "q": "Which of the following is a basic characteristic of emerging infectious diseases?",
+          "options": [
+            "They rarely involve animals and almost always start in sterile water",
+            "They often come from animals (starting as zoonoses) and are often RNA viruses that mutate fast so new strains appear quickly",
+            "They always have a ready vaccine, drug, and lab test available on day one",
+            "They spread very slowly and never cross borders"
+          ],
+          "answer": 1,
+          "explanation": "Emerging infections frequently originate as animal zoonoses and are often fast-mutating RNA viruses capable of quickly generating new strains."
+        },
+        {
+          "id": "l40_q10",
+          "num": 10,
+          "q": "Why do emerging infectious diseases often lack ready medical tools at the start, and what is their broader impact?",
+          "options": [
+            "Because bacteria do not change; they have no impact on hospitals or daily life",
+            "At the start there is often no vaccine, no drug, and no lab test, and they can fill hospitals while harming health, the economy, and daily life",
+            "Because they only affect animals and never disrupt human society",
+            "Because they are always mild and resolve without treatment"
+          ],
+          "answer": 1,
+          "explanation": "At onset, novel emerging pathogens often lack vaccines, drugs, or lab tests, allowing rapid surges that overwhelm hospitals and disrupt economies and daily life."
+        },
+        {
+          "id": "l40_q11",
+          "num": 11,
+          "q": "Which of the following is a \"Check your understanding\" question from the lecture? Which disease is an example of a RE-emerging infection?",
+          "options": [
+            "COVID-19",
+            "MERS",
+            "Measles",
+            "Zika"
+          ],
+          "answer": 2,
+          "explanation": "Measles is a classic re-emerging infection that resurges whenever childhood vaccination coverage drops."
+        },
+        {
+          "id": "l40_q12",
+          "num": 12,
+          "q": "Which of the following is a \"Check your understanding\" question from the lecture? What is the main animal reservoir of MERS-CoV?",
+          "options": [
+            "Dogs",
+            "Dromedary camels",
+            "Chickens",
+            "Mosquitoes"
+          ],
+          "answer": 1,
+          "explanation": "Dromedary camels are the primary animal reservoir of MERS-CoV."
+        },
+        {
+          "id": "l40_q13",
+          "num": 13,
+          "q": "Which of the following is a \"Check your understanding\" question from the lecture? One Health connects the health of:",
+          "options": [
+            "Doctors and nurses only",
+            "Humans, animals, and the environment",
+            "Hospitals and clinics",
+            "Children and adults"
+          ],
+          "answer": 1,
+          "explanation": "One Health explicitly recognizes the interconnected health of humans, animals, and the environment."
+        },
+        {
+          "id": "l40_q14",
+          "num": 14,
+          "q": "Which set accurately matches COVID-19, MERS, and Zika with their classification, germ, and key point?",
+          "options": [
+            "COVID-19: Emerging, SARS-CoV-2 (virus), first seen in 2019 and became a pandemic; MERS: Emerging, MERS-CoV (virus), first found in Saudi Arabia in 2012 and carried by camels; Zika: Emerging, Zika virus, spread by Aedes mosquitoes and can harm the unborn baby",
+            "COVID-19: Re-emerging, Mycobacterium tuberculosis; MERS: Emerging in new areas, Dengue virus; Zika: Re-emerging, Measles virus",
+            "COVID-19: Emerging, Dengue virus; MERS: Re-emerging, Zika virus; Zika: Emerging, SARS-CoV-2",
+            "All three are bacterial diseases transmitted exclusively by ticks"
+          ],
+          "answer": 0,
+          "explanation": "COVID-19 (SARS-CoV-2, 2019 pandemic), MERS (MERS-CoV, Saudi Arabia 2012, camels), and Zika (Aedes mosquito, congenital harm) are all emerging viral infections."
+        },
+        {
+          "id": "l40_q15",
+          "num": 15,
+          "q": "How are Tuberculosis, Measles, and Dengue characterized in the lecture's examples?",
+          "options": [
+            "Tuberculosis: Re-emerging (Mycobacterium tuberculosis), back because of HIV and drug-resistant (MDR) strains; Measles: Re-emerging (Measles virus), back when fewer children are vaccinated; Dengue: Emerging in new areas (Dengue virus), Aedes mosquito, with cases in Jeddah and Makkah",
+            "All three are non-infectious genetic disorders",
+            "Tuberculosis and Measles are spread by Aedes mosquitoes; Dengue is spread only by raw camel milk",
+            "All three first appeared in 2019 as respiratory coronaviruses"
+          ],
+          "answer": 0,
+          "explanation": "TB (re-emerging via HIV/MDR strains), Measles (re-emerging via low vaccination), and Dengue (emerging in new areas like Jeddah/Makkah via Aedes mosquitoes) match the lecture examples."
+        },
+        {
+          "id": "l40_q16",
+          "num": 16,
+          "q": "Which of the following is NOT listed as a reason why new diseases appear?",
+          "options": [
+            "Germs change (mutations make new strains; germs become resistant to antibiotics) and travel/crowds (including mass gatherings such as Hajj and Umrah)",
+            "Climate change (warmer weather lets mosquitoes and ticks live in new places) and changes in land use (cutting forests and building cities bring people close to wild animals)",
+            "Close contact with animals (farming, markets, eating wild animals) and weak health systems (poor vaccination, war, poverty, poor hygiene)",
+            "High vaccination coverage, clean water, and proper waste management"
+          ],
+          "answer": 3,
+          "explanation": "High vaccination, clean water, and proper waste management prevent outbreaks rather than driving new disease emergence."
+        },
+        {
+          "id": "l40_q17",
+          "num": 17,
+          "q": "How do mass gatherings such as Hajj and Umrah relate to why new or spreading diseases appear?",
+          "options": [
+            "They fall under travel and crowds, where people moving and gathering in large numbers can help diseases spread",
+            "They eliminate all RNA virus mutations",
+            "They permanently remove Aedes mosquitoes from coastal cities",
+            "They convert zoonotic diseases into non-contagious conditions"
+          ],
+          "answer": 0,
+          "explanation": "Mass gatherings such as Hajj and Umrah involve global travel and dense crowds that can accelerate person-to-person disease spread."
+        },
+        {
+          "id": "l40_q18",
+          "num": 18,
+          "q": "How does climate change contribute to the appearance or spread of infectious diseases?",
+          "options": [
+            "Warmer weather allows vectors such as mosquitoes and ticks to live in new places",
+            "Colder weather forces all bacteria to stop mutating",
+            "Climate change only affects soil fertility and has no link to vectors",
+            "Warmer weather destroys all viruses in the environment"
+          ],
+          "answer": 0,
+          "explanation": "Climate warming expands habitable geographic ranges for arthropod vectors like mosquitoes and ticks into previously unaffected regions."
+        },
+        {
+          "id": "l40_q19",
+          "num": 19,
+          "q": "According to the lecture's figures on animal origins of human diseases, what is the ratio for known human infectious diseases and for new/emerging infectious diseases?",
+          "options": [
+            "1 in 10 known diseases and 1 in 4 emerging diseases come from animals",
+            "6 in 10 known human infectious diseases can spread from animals, and 3 in 4 new or emerging infectious diseases come from animals",
+            "9 in 10 known diseases and 2 in 4 emerging diseases come from animals",
+            "None of the known or emerging human infectious diseases come from animals"
+          ],
+          "answer": 1,
+          "explanation": "Roughly 6 in 10 known human infectious diseases and 3 in 4 new/emerging infectious diseases originate from animals."
+        },
+        {
+          "id": "l40_q20",
+          "num": 20,
+          "q": "What is \"spillover\" in the context of how a germ jumps from animals to people?",
+          "options": [
+            "The jump of a germ from an animal reservoir to humans",
+            "The evaporation of standing water during summer",
+            "The recovery of a patient after taking antibiotics",
+            "The process of pasteurizing milk in a factory"
+          ],
+          "answer": 0,
+          "explanation": "Spillover is the critical cross-species transmission event where a pathogen jumps from an animal reservoir into humans."
+        },
+        {
+          "id": "l40_q21",
+          "num": 21,
+          "q": "Which of the following correctly describes the steps of spillover and human-to-human spread?",
+          "options": [
+            "A germ lives in an animal reservoir (often without making the animal sick, e.g., bats, camels, birds) → contact (touching animals, raw milk or meat, animal waste, or a vector bite) → human infection → some germs spread between people and can cause an outbreak, while not every zoonosis spreads between people (rabies and brucellosis usually stop at the first human)",
+            "Every zoonotic germ automatically causes a global pandemic in every human it infects",
+            "Animal reservoirs always die immediately from the germ before humans are exposed",
+            "Rabies and brucellosis spread rapidly from person to person in crowded markets"
+          ],
+          "answer": 0,
+          "explanation": "Spillover moves from animal reservoir → human contact (animals, raw milk/meat, waste, vector bite) → human infection; some then spread person-to-person, while rabies and brucellosis usually stop at the first human."
+        },
+        {
+          "id": "l40_q22",
+          "num": 22,
+          "q": "In the MERS case study in Saudi Arabia, when and where was MERS first identified, what does it cause, and what is its main reservoir?",
+          "options": [
+            "First identified in 2019 in Wuhan; causes rash and joint pain; main reservoir is mosquitoes",
+            "First identified in Saudi Arabia in 2012; a coronavirus that causes fever, cough, and pneumonia; main reservoir is dromedary camels",
+            "First identified in 1980; caused by a bacterium; main reservoir is dogs",
+            "First identified in 2012; causes only mild asymptomatic carriage; main reservoir is rodents"
+          ],
+          "answer": 1,
+          "explanation": "MERS was first identified in Saudi Arabia in 2012; it is a coronavirus carried by dromedary camels causing fever, cough, and pneumonia."
+        },
+        {
+          "id": "l40_q23",
+          "num": 23,
+          "q": "In the MERS case study, how do people catch MERS-CoV from animals, how does it spread between people, what was the approximate reported fatality fraction, and how is it prevented?",
+          "options": [
+            "Caught via close contact with camels or raw camel milk; spreads between people mainly in hospitals and families through close contact; about 1 in 3 reported patients died; prevented by washing hands after touching camels, avoiding raw milk, and good infection control in hospitals",
+            "Caught only from mosquito bites; spreads only in schools; 1 in 100 patients died; prevented by taking antifungals",
+            "Caught by eating undercooked pork; spreads only via contaminated drinking water; no hospital spread occurs",
+            "Caught only by inhaling soil dust; never spreads in families or hospitals"
+          ],
+          "answer": 0,
+          "explanation": "MERS-CoV spreads from camels/raw camel milk, transmits human-to-human mainly in hospitals and families (~1 in 3 fatality rate), and is prevented by handwashing, avoiding raw milk, and hospital infection control."
+        },
+        {
+          "id": "l40_q24",
+          "num": 24,
+          "q": "What is the core concept of \"One Health,\" and which global organizations lead it together?",
+          "options": [
+            "One Health means the health of people, animals, and the environment are connected, a problem in one area can become a problem in the others, and doctors, vets, and environmental experts share information; led worldwide by WHO, FAO, WOAH, and UNEP working together",
+            "One Health means only human hospitals matter for disease control, led solely by local clinics",
+            "One Health means animals and the environment are separate from human health",
+            "One Health is led only by pharmaceutical companies without public health agencies"
+          ],
+          "answer": 0,
+          "explanation": "One Health unites human, animal, and environmental health through coordinated data-sharing led globally by WHO, FAO, WOAH, and UNEP."
+        },
+        {
+          "id": "l40_q25",
+          "num": 25,
+          "q": "Why must the three One Health sectors (human health, animal health, and environment) work together, and what is each sector's role?",
+          "options": [
+            "No single sector can stop an emerging disease alone: Human health (doctors, hospitals, public health) finds/treats cases, reports them, vaccinates people, and controls infection; Animal health (vets, farmers) tests/vaccinates animals and stops disease on farms and in markets (e.g., testing camels for MERS); Environment (environment and city services) keeps water clean, manages waste, and controls mosquitoes (e.g., for dengue)",
+            "Animal health handles human hospital surgeries, while human health handles mosquito spraying",
+            "Environment handles all human vaccinations, while doctors manage farm supply chains",
+            "Only one sector needs to act because the other two do not affect transmission"
+          ],
+          "answer": 0,
+          "explanation": "Controlling emerging infections requires all three sectors: human health (clinical care, reporting, vaccines), animal health (farm/camel testing & vaccination), and environment (clean water, waste, mosquito control)."
+        },
+        {
+          "id": "l40_q26",
+          "num": 26,
+          "q": "Which set of actions illustrates \"One Health in action\" from the lecture?",
+          "options": [
+            "Surveillance (watching for unusual disease in people and animals and sharing data early), animal vaccination (vaccinating dogs against rabies protects people too), antibiotic resistance control (using antibiotics wisely in hospitals and on farms), food safety (safe meat and milk, e.g., boiling or pasteurising milk to stop brucellosis), vector control (removing standing water to reduce Aedes mosquitoes and dengue), and protecting the environment (clean water and less forest loss reduce spillover chances)",
+            "Cutting down forests and leaving standing water around neighborhoods to test vaccines",
+            "Using antibiotics freely on farms without monitoring resistance or food safety",
+            "Keeping animal and human disease data separate until an outbreak becomes a pandemic"
+          ],
+          "answer": 0,
+          "explanation": "One Health in action spans early cross-sector surveillance, vaccinating animals (rabies), curbing AMR on farms/hospitals, safe pasteurized food, vector removal (standing water), and curbing deforestation."
+        },
+        {
+          "id": "l40_q27",
+          "num": 27,
+          "q": "What can you do as a future doctor to apply these principles in clinical practice?",
+          "options": [
+            "Take a good history (ask about travel, animal contact, food such as raw milk or meat, and insect bites), report notifiable diseases to public health authorities quickly, use antibiotics wisely (only when needed, at the right dose and length), and work as a team (hand hygiene, masks, and teamwork with other experts)",
+            "Avoid asking patients about animal contact, travel, or food history",
+            "Delay reporting notifiable diseases until a pandemic is declared",
+            "Prescribe antibiotics for every illness regardless of cause or duration"
+          ],
+          "answer": 0,
+          "explanation": "Future doctors apply One Health daily by taking travel/animal/food/bite histories, promptly reporting notifiable diseases, practicing antimicrobial stewardship, and maintaining infection-control teamwork."
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "code": "L41",
       "week": "W14",
