@@ -19,6 +19,7 @@
       </div>
       <div class="header-actions">
         <button class="icon-btn hidden" id="switchSubjectBtn">Subjects</button>
+        <a class="icon-btn tg-header-btn" href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer" title="Report a mistake via Telegram">Report Mistake</a>
         <button class="icon-btn" id="backupBtn">Backup</button>
         <button class="icon-btn" id="themeToggle">Theme</button>
       </div>
@@ -29,7 +30,7 @@
       <div class="landing-hero">
         <span class="hero-pill">2026–2027 Interactive Exam Prep</span>
         <h2>Choose Your Subject</h2>
-        <p>These test banks are <strong>built on the same official lecture slide objectives</strong> and are <strong>highly relevant</strong> for exams. Want summaries for each slide or PDF files? Use the Google Drive links below.</p>
+        <p>These interactive quizzes are <strong>based directly on the exact Testbanks I made in Google Drive</strong>, built on the <strong>same official lecture slide objectives</strong> and <strong>highly relevant for exams</strong>. You can also check out the <strong>slide summaries and printable PDF test banks</strong> in the Google Drive links below.</p>
       </div>
       <div class="subject-grid" id="subjectGrid"></div>
       <div class="drive-hub-box" id="driveHubBox"></div>
@@ -75,7 +76,7 @@
         <div class="study-note-banner hidden" id="studyNoteBanner"></div>
         <h3 class="q-stem" id="qStem"></h3>
         <div class="options-list" id="optionsList"></div>
-        <div class="explanation-box hidden" id="explanationBox"><div class="exp-header"><span class="exp-verdict" id="expVerdict"></span><span class="exp-key" id="expKey"></span></div><p class="exp-body" id="expBody"></p></div>
+        <div class="explanation-box hidden" id="explanationBox"><div class="exp-header"><span class="exp-verdict" id="expVerdict"></span><span class="exp-key" id="expKey"></span></div><p class="exp-body" id="expBody"></p><div class="exp-report">If there are mistakes, please send it to me through <a href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot</a> ↗</div></div>
         <div class="q-footer"><button class="btn btn-outline" id="prevBtn">← Previous</button><div class="q-shortcuts-hint">Keys: A–D · ←/→ · F flag</div><button class="btn btn-primary" id="nextBtn">Next Question →</button></div>
       </article>
       <section class="summary-card hidden" id="summaryCard">
@@ -99,7 +100,18 @@
       <div id="backupFeedback" class="backup-feedback hidden"></div>
     </div>
   </div>
-  <footer class="site-footer"><div class="container"><p>First Year Study Hub (PHY101 · CPIT110) · Built on Official Slide Objectives · Saved via <code>localStorage</code></p></div></footer>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="tg-report-bar">
+        <div class="tg-report-text">
+          <strong>Found a mistake? / هل لاحظت خطأ في سؤال أو إجابة؟</strong>
+          <span>If there are mistakes, please send it to me through Telegram · يرجى إرسال أي خطأ أو ملاحظة عبر بوت التليجرام</span>
+        </div>
+        <a class="tg-report-btn" href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot ↗</a>
+      </div>
+      <p class="footer-meta">First Year Study Hub (PHY101 · CPIT110 · الثقافة الإسلامية) · Built on Official Slide Objectives · Saved via <code>localStorage</code></p>
+    </div>
+  </footer>
   <script src="data/drive-links.js"></script><script src="data/phy101.js"></script><script src="data/cpit110.js"></script><script src="data/islamic101.js"></script>
   <script src="app.js"></script>
 </body>
