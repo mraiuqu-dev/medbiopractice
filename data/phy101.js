@@ -13341,23 +13341,590 @@ window.SUBJECT_PHY101 = {
           "explanation": "Future doctors apply One Health daily by taking travel/animal/food/bite histories, promptly reporting notifiable diseases, practicing antimicrobial stewardship, and maintaining infection-control teamwork."
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
+      "id": "l41",
       "code": "L41",
       "week": "W14",
       "department": "Microbiology & Immunology",
       "title": "Introduction to the Immune System",
-      "tag": "SDL"
+      "subtitle": "Self vs. danger, innate vs. adaptive arms, myeloid/lymphoid cells, primary vs. secondary lymphoid organs & clinical disorders",
+      "tag": "SDL",
+      "questions": [
+        {
+          "id": "l41_q1",
+          "num": 1,
+          "q": "What is the core task of the immune system as an integrated network of physical barriers, cells, molecules, organs, and tissues?",
+          "options": [
+            "To eliminate every foreign molecule that enters the body regardless of whether it is harmful",
+            "To distinguish what belongs to the body (self) from what may threaten the body (danger), protecting against infection while maintaining tissue health",
+            "To produce red blood cells and platelets exclusively in the spleen",
+            "To prevent all bacteria from colonizing the gastrointestinal tract"
+          ],
+          "answer": 1,
+          "explanation": "The immune system's core job is distinguishing healthy self from genuine danger—defending against pathogens while preserving tissue health and tolerating harmless substances."
+        },
+        {
+          "id": "l41_q2",
+          "num": 2,
+          "q": "Which of the following correctly lists the five main structural components that make up the immune system network?",
+          "options": [
+            "Physical barriers (skin, mucus, cilia, stomach acid, tears), cells (white blood cells), molecules (antibodies, cytokines, complement), organs (bone marrow, thymus, lymph nodes, spleen), and tissues (lymphoid tissue in gut, airways, tonsils)",
+            "Heart, lungs, kidneys, liver, and pancreas",
+            "Dendrites, axons, synapses, myelin, and ganglia",
+            "Red blood cells, platelets, plasma proteins, fibrin, and hemoglobin"
+          ],
+          "answer": 0,
+          "explanation": "The immune network integrates five layers: physical barriers, immune cells (leukocytes), effector/signaling molecules, lymphoid organs, and mucosal lymphoid tissues."
+        },
+        {
+          "id": "l41_q3",
+          "num": 3,
+          "q": "According to the \"Self, Non-Self, and Danger\" principle, how does the immune system respond to different entities?",
+          "options": [
+            "It attacks anything foreign, including lunch proteins, gut bacteria, and a developing fetus",
+            "It reacts to DANGER rather than simply to \"foreignness\" while staying tolerant of self: own healthy cells (self) are tolerated (attacking them = autoimmune disease); lunch proteins, helpful gut bacteria, and a half-foreign developing baby are tolerated; pollen is normally ignored (over-reaction = allergy); and pathogenic bacteria (foreign + danger) are attacked for protection",
+            "It tolerates pathogenic bacteria but attacks self cells during normal homeostasis",
+            "It ignores all foreign microbes until they enter the bone marrow"
+          ],
+          "answer": 1,
+          "explanation": "Immunity responds to danger signals rather than mere foreignness—tolerating self, food, microbiota, and a fetus while attacking dangerous pathogens."
+        },
+        {
+          "id": "l41_q4",
+          "num": 4,
+          "q": "What happens when the immune system mistakenly attacks the body's own healthy self cells versus when it over-reacts to harmless foreign antigens like pollen?",
+          "options": [
+            "Attacking self = allergy; over-reacting to pollen = immunodeficiency",
+            "Attacking self = autoimmune disease (e.g., type 1 diabetes, rheumatoid arthritis); over-reacting to harmless antigens like pollen = allergy (e.g., hay fever, asthma, anaphylaxis)",
+            "Both conditions represent normal innate tolerance",
+            "Attacking self = vaccination; over-reacting to pollen = cancer surveillance"
+          ],
+          "answer": 1,
+          "explanation": "Loss of self-tolerance causes autoimmune disease (such as type 1 diabetes or rheumatoid arthritis), whereas exaggerated reactions to harmless environmental antigens cause allergy."
+        },
+        {
+          "id": "l41_q5",
+          "num": 5,
+          "q": "How do the two major arms of immunity—innate (\"born with it\") and adaptive (\"learned\")—differ in speed, specificity, recognition receptors, and memory?",
+          "options": [
+            "Innate is slow (days), precise for one antigen, uses unique clonal receptors, and forms memory; Adaptive is fast (minutes), broad, uses fixed receptors, and has no memory",
+            "Innate acts within minutes to hours, recognizes broad shared microbial patterns using fixed inherited receptors, and has no classical memory (responds the same way each time); Adaptive takes days on first exposure, recognizes one precise antigen using unique receptors on each clone, and produces memory B and T cells for a faster, stronger, longer-lasting response on re-exposure",
+            "Both innate and adaptive immunity rely exclusively on antibodies and take 2 weeks on first exposure",
+            "Innate immunity is mediated only by B and T lymphocytes, whereas adaptive immunity is mediated only by neutrophils"
+          ],
+          "answer": 1,
+          "explanation": "Innate immunity provides rapid, broad, fixed-receptor defense with no classical memory; adaptive immunity starts slower on first exposure but offers clonal antigen specificity and lasting memory."
+        },
+        {
+          "id": "l41_q6",
+          "num": 6,
+          "q": "Which cell serves as the key bridge passing information from the innate arm to the adaptive arm of immunity?",
+          "options": [
+            "Red blood cell",
+            "Dendritic cell",
+            "Eosinophil",
+            "Platelet"
+          ],
+          "answer": 1,
+          "explanation": "Dendritic cells bridge innate and adaptive immunity by capturing antigens at barrier sites, migrating to lymph nodes, and presenting them with danger signals to naive T cells."
+        },
+        {
+          "id": "l41_q7",
+          "num": 7,
+          "q": "Why does the human body need BOTH innate and adaptive immunity working together?",
+          "options": [
+            "Because innate immunity only works against viruses and adaptive immunity only works against fungi",
+            "Innate buys time by holding infection in check for days, innate (dendritic cells) instructs adaptive by showing antigen and signaling \"danger,\" adaptive is precise to clear microbes resisting innate defenses, adaptive remembers to prevent/weaken reinfection, and they boost each other (e.g., antibodies tag microbes for phagocytes and complement)",
+            "Because innate immunity disappears completely after childhood",
+            "Because adaptive immunity acts within seconds while innate immunity takes weeks"
+          ],
+          "answer": 1,
+          "explanation": "Innate and adaptive immunity are interdependent: innate buys time and activates adaptive via dendritic cells, while adaptive delivers precision, memory, and opsonizing antibodies that enhance innate killing."
+        },
+        {
+          "id": "l41_q8",
+          "num": 8,
+          "q": "All immune cells originate from haematopoietic stem cells in the bone marrow and divide into two main progenitor lineages. Which cells arise from the Myeloid progenitor versus the Lymphoid progenitor?",
+          "options": [
+            "Myeloid progenitor: B cell, T cell, NK cell; Lymphoid progenitor: Neutrophil, Macrophage, Dendritic cell",
+            "Myeloid progenitor: Neutrophil, Macrophage (from monocytes), Dendritic cell (plus eosinophils, basophils, mast cells); Lymphoid progenitor: B cell, T cell, and Natural Killer (NK) cell",
+            "Myeloid progenitor: T cell and NK cell only; Lymphoid progenitor: Macrophage and Neutrophil only",
+            "Both B cells and Neutrophils arise from the lymphoid progenitor"
+          ],
+          "answer": 1,
+          "explanation": "Myeloid progenitors give rise to neutrophils, monocytes/macrophages, dendritic cells, eosinophils, basophils, and mast cells; lymphoid progenitors give rise to B, T, and NK cells."
+        },
+        {
+          "id": "l41_q9",
+          "num": 9,
+          "q": "Which innate immune cell is the most common white blood cell in circulating blood, has a nucleus with 3–5 lobes and cytoplasmic granules, arrives first at infected tissue within hours, and forms the main component of pus?",
+          "options": [
+            "Macrophage",
+            "Dendritic cell",
+            "Neutrophil",
+            "B lymphocyte"
+          ],
+          "answer": 2,
+          "explanation": "Neutrophils are the most abundant circulating leukocytes, recognized by their multi-lobed (3–5 lobes) nucleus; they flood acute infection sites within hours and make up pus."
+        },
+        {
+          "id": "l41_q10",
+          "num": 10,
+          "q": "What is the main function and clinical significance of macrophages?",
+          "options": [
+            "They circulate exclusively in blood, never enter tissues, and produce antibodies",
+            "They are large, long-lived tissue residents (developing from blood monocytes) with a kidney-shaped nucleus and many vacuoles that perform phagocytosis, remove dead cells, talk to T cells, and act as sentinels releasing cytokines that start inflammation and fever and call in neutrophils",
+            "They mature in the thymus and kill tumor cells using unique clonal receptors",
+            "They are found only in the bone marrow and store red blood cells"
+          ],
+          "answer": 1,
+          "explanation": "Tissue-resident macrophages (from blood monocytes) phagocytose microbes and debris, present antigen to T cells, and secrete alarm cytokines that trigger inflammation, fever, and neutrophil recruitment."
+        },
+        {
+          "id": "l41_q11",
+          "num": 11,
+          "q": "How do dendritic cells capture and present antigens to initiate adaptive immunity?",
+          "options": [
+            "They remain permanently inside the spleen and filter old red blood cells",
+            "Located at borders (skin, airway, and gut lining), they use long branching projections (dendrites) to capture antigen, travel in lymph to a lymph node, and present it to naive T cells",
+            "They secrete antibodies directly into the bloodstream at the site of a skin cut",
+            "They mature in the thymus and release histamine during allergic reactions"
+          ],
+          "answer": 1,
+          "explanation": "Stationed at barrier surfaces, dendritic cells sample microbes with their dendrites, migrate through lymphatic vessels to lymph nodes, and activate naive T cells."
+        },
+        {
+          "id": "l41_q12",
+          "num": 12,
+          "q": "How do B cells, T cells, and NK cells differ in lineage, arm of immunity, and primary function?",
+          "options": [
+            "All three are adaptive lymphocytes that mature in the thymus",
+            "B cells (adaptive, mature in bone marrow) become plasma cells that make antibodies; T cells (adaptive, mature in thymus) act as helper T cells coordinating responses or cytotoxic T cells killing infected cells; NK cells (\"natural killer,\" lymphoid lineage but part of the INNATE arm) kill virus-infected and some tumor cells with no prior exposure needed",
+            "NK cells are adaptive cells that require weeks of prior exposure to make antibodies",
+            "B cells mature in the thymus and kill virus-infected cells directly without antibodies"
+          ],
+          "answer": 1,
+          "explanation": "All three come from lymphoid progenitors, but B cells (bone marrow -> antibodies) and T cells (thymus -> helper/cytotoxic) are adaptive, whereas NK cells belong to innate immunity and kill virus-infected/tumor cells immediately."
+        },
+        {
+          "id": "l41_q13",
+          "num": 13,
+          "q": "Which table comparison between B cells and T cells is completely accurate?",
+          "options": [
+            "B cell: matures in thymus, recognizes antigen fragments, mediates cell-mediated immunity; T cell: matures in bone marrow, recognizes intact antigen, mediates humoral immunity",
+            "B cell: matures in bone marrow, recognizes intact antigen (free or on microbes), produces antibodies via plasma cells, best against microbes/toxins outside cells, mediates humoral immunity; T cell: matures in thymus, recognizes antigen fragments shown by other cells, acts via helper (cytokines) and cytotoxic (kills infected cells) functions, best against microbes hiding inside cells (e.g., viruses), mediates cell-mediated immunity",
+            "Neither B cells nor T cells form memory cells",
+            "B cells do not cooperate with helper T cells during antibody responses"
+          ],
+          "answer": 1,
+          "explanation": "B cells mature in bone marrow and mediate humoral (antibody) immunity against extracellular microbes/toxins; T cells mature in the thymus and mediate cell-mediated immunity against intracellular pathogens."
+        },
+        {
+          "id": "l41_q14",
+          "num": 14,
+          "q": "[In-Class Quick Check] Match each clue to the correct immune cell: (1) First cell to flood a fresh wound; main component of pus, (2) Carries a piece of the pathogen to a lymph node to activate T cells, (3) Turns into a plasma cell that secretes antibodies, (4) Kills a virus-infected cell with no prior exposure, (5) Clears dead cells and releases cytokines that trigger fever.",
+          "options": [
+            "1-Neutrophil, 2-Dendritic cell, 3-B cell, 4-NK cell, 5-Macrophage",
+            "1-Macrophage, 2-B cell, 3-Dendritic cell, 4-Neutrophil, 5-NK cell",
+            "1-Dendritic cell, 2-Neutrophil, 3-NK cell, 4-Macrophage, 5-B cell",
+            "1-NK cell, 2-Macrophage, 3-Neutrophil, 4-B cell, 5-Dendritic cell"
+          ],
+          "answer": 0,
+          "explanation": "Neutrophils arrive first/form pus (1); dendritic cells migrate to lymph nodes for T cells (2); B cells become plasma cells (3); NK cells kill virus-infected cells innately (4); macrophages clear debris and trigger fever (5)."
+        },
+        {
+          "id": "l41_q15",
+          "num": 15,
+          "q": "How are primary lymphoid organs distinguished from secondary lymphoid organs, and which organs belong to each group?",
+          "options": [
+            "Primary lymphoid organs (lymph nodes, spleen, MALT) are where lymphocytes are made; Secondary lymphoid organs (bone marrow, thymus) are where lymphocytes meet antigen",
+            "Primary lymphoid organs (bone marrow and thymus) are where lymphocytes are made and mature; Secondary lymphoid organs (lymph nodes, spleen, and MALT—mucosa-associated lymphoid tissue in gut, airways, tonsils) are where lymphocytes meet antigen and are activated",
+            "Both bone marrow and spleen are primary lymphoid organs",
+            "Thymus and lymph nodes are both secondary lymphoid organs"
+          ],
+          "answer": 1,
+          "explanation": "Primary lymphoid organs (bone marrow, thymus) produce and mature lymphocytes; secondary lymphoid organs (lymph nodes, spleen, MALT) are the activation hubs where lymphocytes encounter antigens."
+        },
+        {
+          "id": "l41_q16",
+          "num": 16,
+          "q": "Which pairing correctly matches each of the four major immune organs with its main function and memory analogy?",
+          "options": [
+            "Bone marrow (\"The factory\"): makes all blood cells, origin of most immune cells, site of B-cell development; Thymus (\"T for Thymus: the school\"): T-cell maturation (\"education\"), most active in childhood and shrinks with age; Lymph node (\"Checkpoints along the lymph highway\"): filters lymph where immune cells meet antigen; Spleen (\"The blood's filter\"): filters blood, responds to blood-borne pathogens, removes old red cells",
+            "Bone marrow: filters blood; Thymus: filters lymph; Lymph node: makes all blood cells; Spleen: site of T-cell maturation",
+            "Thymus: site of B-cell maturation; Spleen: site of T-cell maturation",
+            "Lymph node: removes old red blood cells; Bone marrow: shrinks completely at puberty"
+          ],
+          "answer": 0,
+          "explanation": "Bone marrow is the cell factory (plus B-cell maturation), thymus is the T-cell school, lymph nodes are lymph checkpoints, and the spleen filters blood-borne microbes and aging RBCs."
+        },
+        {
+          "id": "l41_q17",
+          "num": 17,
+          "q": "[In-Class Assessment Q2 & Clinical Link] A 25-year-old had his spleen removed (splenectomy) after a road accident. He is now at greatest risk of overwhelming blood-borne bacterial infection by encapsulated bacteria and must be vaccinated primarily against which three organisms?",
+          "options": [
+            "Influenza virus, Measles virus, and Varicella-Zoster virus",
+            "Streptococcus pneumoniae (pneumococcus), Neisseria meningitidis (meningococcus), and Haemophilus influenzae type b (Hib)",
+            "Candida albicans, Plasmodium, and Ascaris",
+            "Lactobacillus, Bifidobacterium, and Staphylococcus epidermidis"
+          ],
+          "answer": 1,
+          "explanation": "The spleen is crucial for clearing encapsulated blood-borne bacteria, so asplenic patients require vaccination against S. pneumoniae, N. meningitidis, and H. influenzae type b (Hib)."
+        },
+        {
+          "id": "l41_q18",
+          "num": 18,
+          "q": "[In-Class Organ Identification] A patient has impaired T-cell maturation (such as in DiGeorge syndrome, where the organ fails to develop, leading to very few T cells and severe viral and fungal infections). Which organ is most relevant?",
+          "options": [
+            "Bone marrow",
+            "Thymus",
+            "Spleen",
+            "Lymph node"
+          ],
+          "answer": 1,
+          "explanation": "The thymus is the dedicated primary lymphoid organ for T-cell maturation; its absence in DiGeorge syndrome causes severe T-cell deficiency and susceptibility to viral and fungal infections."
+        },
+        {
+          "id": "l41_q19",
+          "num": 19,
+          "q": "[Opening & Closing Case: Sara's Splinter] Sara gets a wooden splinter in her finger. The next day it is red, warm, swollen, and tender with a small yellow spot of pus, and it heals in a week without antibiotics. Which sequence accurately explains (1) who noticed the invader and how quickly, (2) what the yellow pus is made of, and (3) what happens if the same bacteria enter next year?",
+          "options": [
+            "(1) B cells within 2 weeks; (2) dead red blood cells; (3) exact same slow response",
+            "(1) Tissue macrophages within hours (releasing cytokines that cause redness, warmth, and swelling); (2) mainly dead neutrophils that poured in to eat the bacteria; (3) a faster and stronger response due to adaptive immunological memory",
+            "(1) NK cells after 5 days; (2) pure bacterial capsules; (3) no immune response at all",
+            "(1) Thymus cells; (2) dendritic cell dendrites; (3) weaker innate response"
+          ],
+          "answer": 1,
+          "explanation": "Resident macrophages detect the splinter bacteria within hours and trigger inflammation, dead neutrophils form the yellow pus, and adaptive memory B/T cells speed up clearance on future re-exposure."
+        },
+        {
+          "id": "l41_q20",
+          "num": 20,
+          "q": "[In-Class Assessment Q1] Which feature is found in adaptive immunity but NOT in innate immunity?",
+          "options": [
+            "Phagocytosis",
+            "A response within minutes",
+            "Immunological memory",
+            "Physical barriers"
+          ],
+          "answer": 2,
+          "explanation": "Classical immunological memory (faster, stronger secondary responses via memory B and T cells) is a hallmark exclusive to adaptive immunity."
+        },
+        {
+          "id": "l41_q21",
+          "num": 21,
+          "q": "[In-Class Assessment Q4] A patient on chemotherapy has a very low neutrophil count and develops fever. Which immune defence is most impaired?",
+          "options": [
+            "Antibody production",
+            "Rapid phagocytosis of bacteria",
+            "T-cell maturation",
+            "Immunological memory"
+          ],
+          "answer": 1,
+          "explanation": "Neutrophils are the primary rapid-response phagocytes against bacteria, so neutropenia directly impairs fast bacterial phagocytosis."
+        },
+        {
+          "id": "l41_q22",
+          "num": 22,
+          "q": "[In-Class Assessment Q5] Maya received the measles vaccine at age 1. At age 20, she is exposed to measles and stays well. What is the best explanation?",
+          "options": [
+            "Her neutrophils remember the virus",
+            "Memory B and T cells give a faster, stronger response",
+            "Her innate immunity has grown stronger over 19 years",
+            "Her skin blocked the respiratory virus completely"
+          ],
+          "answer": 1,
+          "explanation": "Vaccination generates long-lived memory B and T lymphocytes that mount a rapid, potent secondary response upon re-exposure decades later."
+        },
+        {
+          "id": "l41_q23",
+          "num": 23,
+          "q": "Which pairing accurately links clinical immune disorders to the underlying immune dysfunction described in the lecture?",
+          "options": [
+            "Autoimmune disease (misdirected attack on self: type 1 diabetes, rheumatoid arthritis); Allergy (too strong reaction to harmless antigens: hay fever, asthma, anaphylaxis); Immunodeficiency (too weak/missing parts: inherited or acquired via HIV/chemotherapy); Cancer surveillance (T and NK cells remove abnormal cells—basis of immunotherapy)",
+            "Autoimmune disease (too weak response to viruses); Allergy (failure of T-cell maturation in thymus); Immunodeficiency (over-reaction to pollen)",
+            "Cancer surveillance (mediated solely by neutrophils and skin acid); Vaccination (causes severe disease to build innate barriers)",
+            "Allergy (lack of spleen); Autoimmune disease (lack of stomach acid)"
+          ],
+          "answer": 0,
+          "explanation": "Clinical immunology spans misdirected self-attack (autoimmunity), over-reaction to harmless triggers (allergy), weak/missing defenses (immunodeficiency), and T/NK-cell elimination of abnormal cells (cancer surveillance)."
+        }
+      ]
     },
     {
+      "id": "l42",
       "code": "L42",
       "week": "W14",
       "department": "Microbiology & Immunology",
-      "title": "Innate and Adaptive Immunity",
-      "tag": ""
-    },
+      "title": "Innate Immunity – Our First Line of Defence",
+      "subtitle": "Three lines of defence, mechanical/chemical/microbiota barriers, innate leukocytes, phagocytosis, killing mechanisms & PAMPs–PRRs",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l42_q1",
+          "num": 1,
+          "q": "[In-Class Revision Question] Most people get chickenpox only once. Which feature of the immune system best explains this?",
+          "options": [
+            "Speed of the innate response",
+            "Intact skin barrier",
+            "Immunological memory",
+            "Normal microbiota"
+          ],
+          "answer": 2,
+          "explanation": "Adaptive immunological memory retains antigen-specific memory B and T cells after the initial chickenpox infection, preventing repeat disease."
+        },
+        {
+          "id": "l42_q2",
+          "num": 2,
+          "q": "Why is the secondary adaptive immune response upon a second encounter with the same microbe faster, stronger, and longer-lasting than the primary response?",
+          "options": [
+            "Because naive lymphocytes must be found and activated from scratch during the second encounter",
+            "Because during the primary response, naive lymphocytes had to be found and activated first (taking days), whereas on the second exposure, memory B and T cells are already ready",
+            "Because innate physical barriers thicken permanently after the first exposure",
+            "Because neutrophils develop antigen-specific antibodies after the first infection"
+          ],
+          "answer": 1,
+          "explanation": "First exposure takes days to locate and expand naive clones, whereas re-exposure activates pre-formed memory B and T cells immediately."
+        },
+        {
+          "id": "l42_q3",
+          "num": 3,
+          "q": "How are the three lines of host defence organized chronologically and functionally?",
+          "options": [
+            "1st line outside: constitutional barriers (mechanical, chemical, and normal microbiota) keep microbes out; 2nd line inside: innate cells recognize microbes (PAMPs–PRRs), engulf them (phagocytosis), and trigger inflammation within minutes; 3rd line days later: adaptive immunity (T and B lymphocytes, antibodies, and memory) provides specific backup",
+            "1st line: B and T lymphocytes; 2nd line: intact skin and stomach acid; 3rd line: neutrophils",
+            "1st line: phagocytosis; 2nd line: immunological memory; 3rd line: mucociliary escalator",
+            "All three lines act exclusively on the outside of the skin before microbial entry"
+          ],
+          "answer": 0,
+          "explanation": "Host defence operates in three layered stages: external barriers first (1st line), rapid internal innate cells/phagocytosis/inflammation second (2nd line), and specific adaptive immunity days later (3rd line)."
+        },
+        {
+          "id": "l42_q4",
+          "num": 4,
+          "q": "Which structures and actions belong to the MECHANICAL barriers (1st line outside) of innate immunity?",
+          "options": [
+            "Lysozyme, stomach hydrochloric acid, sebum, and defensins",
+            "Intact skin (tightly packed, keratinised layers with constant shedding), mucous membranes, sticky mucus, cilia (the mucociliary escalator beating mucus up to the throat), and flushing actions (coughing, sneezing, tears, saliva, urine flow)",
+            "Gut bacteria, skin flora, and vaginal lactobacilli",
+            "Toll-like receptors (TLRs), complement proteins, and cytokines"
+          ],
+          "answer": 1,
+          "explanation": "Mechanical barriers physically block, trap, or flush out microbes via intact keratinised skin, mucus, airway cilia, coughing/sneezing, tears, saliva, and urine flow."
+        },
+        {
+          "id": "l42_q5",
+          "num": 5,
+          "q": "How does the \"mucociliary escalator\" protect the respiratory tract, and what happens when long-term smoking damages airway cilia?",
+          "options": [
+            "Cilia beat mucus downward into the alveoli; smoking speeds up mucus clearance",
+            "Sticky mucus traps dust and microbes while cilia on epithelial cells beat in one direction to sweep mucus up toward the throat to be swallowed or coughed out; smoking damages this mechanical barrier so mucus and microbes collect in the airways, causing \"smoker's cough\" and frequent chest infections",
+            "Cilia secrete hydrochloric acid to dissolve bacteria; smoking increases stomach pH",
+            "The mucociliary escalator is a chemical barrier made of lactobacilli; smoking causes C. difficile diarrhea"
+          ],
+          "answer": 1,
+          "explanation": "Airway cilia sweep microbe-trapping mucus upward to the throat; smoking paralyzes/destroys these cilia, leading to mucus accumulation, smoker's cough, and recurrent respiratory infections."
+        },
+        {
+          "id": "l42_q6",
+          "num": 6,
+          "q": "Which of the following accurately describes the CHEMICAL barriers of innate immunity?",
+          "options": [
+            "Tears and saliva contain lysozyme (breaks down bacterial peptidoglycan cell walls); skin has an acidic surface (pH ~5.5) with fatty acids in sebum and salt/lactic acid in sweat; stomach contains hydrochloric acid (very low pH ~2); and body secretions contain antimicrobial peptides such as defensins that damage microbial membranes",
+            "Tears contain hydrochloric acid (pH ~2); stomach contains lysozyme (pH ~7.4); skin has an alkaline surface (pH ~9)",
+            "Chemical barriers rely solely on B-cell antibodies and T-cell cytokines",
+            "Defensins are large carbohydrates that nourish swallowed bacteria"
+          ],
+          "answer": 0,
+          "explanation": "Chemical defenses neutralize microbes via lysozyme in tears/saliva, acidic sebum/sweat on skin (pH ~5.5), harsh gastric HCl (pH ~2), and membrane-disrupting defensins."
+        },
+        {
+          "id": "l42_q7",
+          "num": 7,
+          "q": "[Everyday Link] Why might people taking strong acid-reducing medications catch gastrointestinal (gut) infections more easily?",
+          "options": [
+            "Acid-reducing drugs destroy the ciliated cells of the small intestine",
+            "Raising stomach pH weakens the stomach's hydrochloric acid chemical barrier (normally pH ~2), allowing more swallowed microbes to survive passage into the gut",
+            "Acid-reducing drugs eliminate B lymphocytes from the bone marrow",
+            "Lower stomach acidity causes skin keratinocytes to stop shedding"
+          ],
+          "answer": 1,
+          "explanation": "Strong acid-suppressing drugs raise gastric pH above its normal ~2, weakening the acid barrier so more ingested pathogens survive into the intestines."
+        },
+        {
+          "id": "l42_q8",
+          "num": 8,
+          "q": "How do normal microbiota act as the third external barrier of innate immunity, and what happens when broad-spectrum antibiotics disturb this balance?",
+          "options": [
+            "They kill all host epithelial cells; antibiotics strengthen normal flora",
+            "They compete for nutrients, occupy attachment sites, and produce inhibitory substances (e.g., vaginal lactobacilli produce lactic acid creating an acidic pH ~4); broad-spectrum antibiotics kill normal flora, freeing space and nutrients for opportunistic overgrowth such as Clostridioides difficile diarrhea or Candida (thrush)",
+            "They produce antibodies in the bloodstream; antibiotics stimulate lactobacilli overgrowth",
+            "They act only inside the thymus; antibiotics cause DiGeorge syndrome"
+          ],
+          "answer": 1,
+          "explanation": "Normal flora blocks pathogens by competitive exclusion and acid/antimicrobial production; wiping them out with broad-spectrum antibiotics invites opportunistic C. difficile or Candida overgrowth."
+        },
+        {
+          "id": "l42_q9",
+          "num": 9,
+          "q": "Which innate immune cell is responsible for defense against parasites, releases histamines that cause inflammation, and is involved in allergic reactions?",
+          "options": [
+            "Neutrophil",
+            "Basophil",
+            "Dendritic cell",
+            "Natural killer cell"
+          ],
+          "answer": 1,
+          "explanation": "Basophils defend against parasites and release histamine-containing granules that drive inflammation and allergic responses."
+        },
+        {
+          "id": "l42_q10",
+          "num": 10,
+          "q": "Which innate leukocyte circulates in blood, migrates into tissues, and releases toxins that kill bacteria and parasites (while also capable of causing host tissue damage)?",
+          "options": [
+            "Eosinophil",
+            "Monocyte",
+            "B lymphocyte",
+            "Plasma cell"
+          ],
+          "answer": 0,
+          "explanation": "Eosinophils migrate from blood into tissues and release potent granule toxins to kill parasites and bacteria, though excessive activation can also damage host tissue."
+        },
+        {
+          "id": "l42_q11",
+          "num": 11,
+          "q": "How do monocytes contribute to innate immunity when inflammation occurs?",
+          "options": [
+            "They mature into antibody-secreting plasma cells in the lymph nodes",
+            "They circulate in blood, migrate into tissues, and differentiate into macrophages and dendritic cells in response to inflammation",
+            "They beat cilia in the respiratory tract to clear mucus",
+            "They secrete hydrochloric acid in the stomach"
+          ],
+          "answer": 1,
+          "explanation": "Circulating blood monocytes enter inflamed tissues and differentiate into phagocytic macrophages and antigen-presenting dendritic cells."
+        },
+        {
+          "id": "l42_q12",
+          "num": 12,
+          "q": "[Predict and Reason] When bacteria enter through a cut in the skin, which cells respond rapidly, and what happens if a patient's neutrophils cannot function properly?",
+          "options": [
+            "B cells arrive within minutes; neutrophil dysfunction causes failure of T-cell maturation",
+            "Tissue macrophages already present raise the alarm and start engulfing while neutrophils are recruited from the blood within hours; if neutrophils cannot work properly, rapid phagocytic killing of bacteria (and fungi) is impaired, leading to frequent, severe, or slow-healing bacterial infections",
+            "Eosinophils arrive first to make antibodies; neutrophil dysfunction prevents skin shedding",
+            "NK cells engulf the bacteria; neutrophil dysfunction causes allergic asthma"
+          ],
+          "answer": 1,
+          "explanation": "Resident macrophages sound the alarm and recruit neutrophils within hours; impaired neutrophil function compromises acute bacterial/fungal clearance, causing frequent or severe infections."
+        },
+        {
+          "id": "l42_q13",
+          "num": 13,
+          "q": "What are the six steps of phagocytosis in the correct sequential order?",
+          "options": [
+            "Attachment -> Chemotaxis -> Phagolysosome formation -> Engulfment -> Removal -> Killing",
+            "Chemotaxis -> Recognition and attachment -> Engulfment -> Phagolysosome formation -> Killing and digestion -> Removal of residue",
+            "Engulfment -> Chemotaxis -> Attachment -> Killing -> Phagolysosome formation -> Removal",
+            "Recognition -> Phagolysosome formation -> Chemotaxis -> Engulfment -> Removal -> Killing"
+          ],
+          "answer": 1,
+          "explanation": "Phagocytosis follows six ordered steps: chemotaxis (migration), recognition & attachment, engulfment (phagosome), phagolysosome fusion, killing & digestion, and residue removal."
+        },
+        {
+          "id": "l42_q14",
+          "num": 14,
+          "q": "How do a phagosome, a lysosome, and a phagolysosome differ during phagocytosis?",
+          "options": [
+            "A phagosome is a sac of digestive enzymes; a lysosome is a bubble of cell membrane; a phagolysosome is formed before engulfment",
+            "A phagosome is a bubble of cell membrane enclosing the swallowed microbe; a lysosome is a small sac full of digestive enzymes; a phagolysosome is formed when the phagosome and lysosome fuse, which is where the microbe is killed and digested",
+            "A phagolysosome is released outside the cell before the microbe is attached",
+            "Lysosomes are found only in bacteria, whereas phagosomes are found only in viruses"
+          ],
+          "answer": 1,
+          "explanation": "Engulfment traps the microbe inside a membrane phagosome, which fuses with an enzyme-rich lysosome to create the killing chamber called a phagolysosome."
+        },
+        {
+          "id": "l42_q15",
+          "num": 15,
+          "q": "Inside the phagolysosome, phagocytes kill microbes using two complementary mechanisms: oxygen-dependent and oxygen-independent killing. What characterizes each mechanism?",
+          "options": [
+            "Oxygen-dependent uses the respiratory burst (sudden increased oxygen consumption) to generate toxic oxygen products that damage the microbe; Oxygen-independent uses lysozyme, digestive enzymes, antimicrobial proteins (defensins), and lactoferrin (which starves bacteria of iron)",
+            "Oxygen-dependent uses lactoferrin and lysozyme; Oxygen-independent uses the respiratory burst",
+            "Oxygen-dependent uses antibodies; Oxygen-independent uses stomach acid",
+            "Both mechanisms rely exclusively on lowering temperature inside the cell"
+          ],
+          "answer": 0,
+          "explanation": "Oxygen-dependent killing generates reactive oxygen species via the respiratory burst, while oxygen-independent killing deploys lysozyme, hydrolases, defensins, and iron-sequestering lactoferrin."
+        },
+        {
+          "id": "l42_q16",
+          "num": 16,
+          "q": "[Real-World Link] What happens if a phagocyte can engulf bacteria but CANNOT destroy them, and which pathogen deliberately uses this strategy?",
+          "options": [
+            "The bacteria immediately die anyway; Streptococcus pyogenes uses this strategy",
+            "Bacteria survive and may even multiply inside the very cell meant to kill them, causing repeated, persistent, hard-to-clear infections; Mycobacterium tuberculosis deliberately survives inside macrophages",
+            "The phagocyte turns into a B cell; Influenza virus uses this strategy",
+            "The bacteria are immediately expelled harmlessly by cilia; Vibrio cholerae uses this strategy"
+          ],
+          "answer": 1,
+          "explanation": "When intracellular killing fails, engulfed bacteria persist and replicate inside phagocytes—a classic survival strategy exploited by Mycobacterium tuberculosis inside macrophages."
+        },
+        {
+          "id": "l42_q17",
+          "num": 17,
+          "q": "How are PAMPs and PRRs defined, and how do they work together in innate immune recognition?",
+          "options": [
+            "PAMPs are receptors on human T cells; PRRs are toxins secreted by bacteria",
+            "PAMPs (Pathogen-Associated Molecular Patterns) are common molecular structures shared by groups of microbes (e.g., LPS) and NOT found on our own cells; PRRs (Pattern Recognition Receptors, e.g., Toll-like receptors/TLRs) are receptors on innate immune cells that recognize PAMPs and switch the cell on to trigger phagocytosis, inflammation, and alarm signals",
+            "PAMPs are antibodies made by B cells; PRRs are proteins in stomach acid",
+            "PAMPs are found only on healthy human self cells, whereas PRRs are found only on bacteria"
+          ],
+          "answer": 1,
+          "explanation": "Innate immune cells carry germ-line PRRs (like TLRs) that detect conserved microbial PAMPs (like LPS) absent from human cells, immediately activating phagocytosis and inflammation."
+        },
+        {
+          "id": "l42_q18",
+          "num": 18,
+          "q": "How does \"direct recognition\" via PRRs differ from \"indirect recognition (opsonisation)\" during phagocytosis?",
+          "options": [
+            "In direct recognition, the PRR (such as a Toll-like receptor) binds the microbial PAMP itself; in indirect recognition (opsonisation), blood proteins (complement and antibodies) coat the microbe so the phagocyte can grab the coat for faster engulfment",
+            "Direct recognition uses antibodies, whereas indirect recognition uses Toll-like receptors",
+            "Direct recognition occurs only in lymph nodes, whereas indirect recognition occurs only on intact skin",
+            "Opsonisation slows down phagocytosis by hiding the microbe from macrophages"
+          ],
+          "answer": 0,
+          "explanation": "Direct recognition binds microbial PAMPs directly via PRRs, whereas opsonisation coats the microbe with complement or antibodies so phagocytes grip and engulf it much faster."
+        },
+        {
+          "id": "l42_q19",
+          "num": 19,
+          "q": "Putting the \"cut finger\" sequence together: (1) Barrier breached -> (2) Recognition (PRRs detect PAMPs) -> (3) Recruitment (neutrophils arrive first) -> (4) Phagocytosis -> (5) Inflammation and repair (redness, heat, swelling, pain) -> (6) Bridge to adaptive (dendritic cells alert T cells). Why can this innate immune response sometimes damage our own tissue?",
+          "options": [
+            "Because antibodies dissolve healthy bone tissue",
+            "Because the same weapons used to kill microbes—digestive enzymes, toxic oxygen products, and inflammation—can injure our own tissue if the response is too strong or lasts too long",
+            "Because dendritic cells destroy T lymphocytes in the lymph nodes",
+            "Because intact skin cells undergo rapid lysis when exposed to oxygen"
+          ],
+          "answer": 1,
+          "explanation": "Non-specific innate weapons—lysosomal enzymes, reactive oxygen species, and intense inflammation—can cause collateral damage to healthy host tissue if excessive or prolonged."
+        },
+        {
+          "id": "l42_q20",
+          "num": 20,
+          "q": "[In-Class Check Your Understanding Q2] Match each immune cell to its main role: (1) Neutrophil, (2) Macrophage, (3) Dendritic cell, (4) NK cell with (A) Kills virus-infected cells, (B) Presents antigen to T cells, (C) First phagocyte in acute infection, (D) Long-lived tissue \"cleaner\".",
+          "options": [
+            "1-A, 2-B, 3-C, 4-D",
+            "1-C, 2-D, 3-B, 4-A",
+            "1-D, 2-C, 3-A, 4-B",
+            "1-C, 2-B, 3-D, 4-A"
+          ],
+          "answer": 1,
+          "explanation": "Neutrophil = first phagocyte in acute infection (1-C); Macrophage = long-lived tissue cleaner (2-D); Dendritic cell = presents antigen to T cells (3-B); NK cell = kills virus-infected cells (4-A)."
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "code": "L43",
       "week": "W15",
