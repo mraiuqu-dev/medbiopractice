@@ -29,7 +29,12 @@ window.SUBJECT_CPIT110 = {
             "Data storage"
           ],
           "answer": 1,
-          "explanation": "Computer science is fundamentally about finding algorithmic, computational solutions to problems. Hardware assembly, networking, and data storage are specialized technical subfields or supporting tools, whereas problem solving is the discipline's defining objective."
+          "explanation": "Computer Science is fundamentally about designing algorithmic, computational solutions to problems rather than just building machines or moving bits.",
+          "wrongReasons": {
+            "0": "Hardware assembly is physical computer engineering/technician work, not the defining core focus of Computer Science.",
+            "2": "Network routing is one specialized subfield of networking, not the overarching focus of the entire discipline.",
+            "3": "Data storage is a supporting infrastructure task rather than the central goal of Computer Science."
+          }
         },
         {
           "id": "cpit_ch1_q2",
@@ -42,7 +47,12 @@ window.SUBJECT_CPIT110 = {
             "To write comments in the code"
           ],
           "answer": 1,
-          "explanation": "The central goal in computational problem solving is designing an algorithm—a methodical, step-by-step procedure that can be implemented on a computer to reliably resolve the issue."
+          "explanation": "When handed a real-world problem in CS, the ultimate goal is formulating a clear, step-by-step algorithm that reliably solves it.",
+          "wrongReasons": {
+            "0": "Existing computers can run any algorithm; solving a problem rarely requires physically building new hardware.",
+            "2": "Programming languages are only tools for expressing algorithms, not the end goal of problem solving.",
+            "3": "Comments document code for humans but do not solve the underlying problem on their own."
+          }
         },
         {
           "id": "cpit_ch1_q3",
@@ -55,7 +65,12 @@ window.SUBJECT_CPIT110 = {
             "A specific programming language like Python"
           ],
           "answer": 2,
-          "explanation": "An algorithm is defined precisely as an ordered, unambiguous, step-by-step set of instructions designed to perform a task or solve a specific problem."
+          "explanation": "An algorithm is an ordered, unambiguous, step-by-step sequence of instructions designed to solve a specific problem or complete a task.",
+          "wrongReasons": {
+            "0": "Algorithms are strict, ordered logical procedures—never random guidelines for hardware.",
+            "1": "Graphical representations describe charts or flowcharts, not the definition of an algorithm itself.",
+            "3": "Python is a programming language used to implement algorithms, not an algorithm itself."
+          }
         },
         {
           "id": "cpit_ch1_q4",
@@ -68,7 +83,12 @@ window.SUBJECT_CPIT110 = {
             "Obvious"
           ],
           "answer": 3,
-          "explanation": "In algorithm formulation, the \"obvious\" (or unambiguous/definite) property mandates that each instruction must be clear, transparent, and have only one possible interpretation, leaving no room for subjective guessing."
+          "explanation": "The 'Obvious' (unambiguous/definite) characteristic requires every algorithmic instruction to be crystal clear with only one exact interpretation.",
+          "wrongReasons": {
+            "0": "Sequential refers to performing steps in the proper chronological order, not the clarity/unambiguity of each step.",
+            "1": "Logical refers to sound reasoning that leads from valid inputs to the right output, not phrasing clarity.",
+            "2": "Interpreted describes how a programming language is executed line-by-line, not an algorithm characteristic."
+          }
         },
         {
           "id": "cpit_ch1_q5",
@@ -81,7 +101,12 @@ window.SUBJECT_CPIT110 = {
             "Compiled"
           ],
           "answer": 0,
-          "explanation": "An algorithm is logical when its reasoning flows correctly from valid premises to accurate results. Operating on undefined variables or generating flawed outputs indicates a failure in internal logical coherence."
+          "explanation": "A 'Logical' algorithm reasons validly from defined inputs to an accurate result; using undefined variables and producing wrong answers breaks logical soundness.",
+          "wrongReasons": {
+            "1": "Sequential strictly concerns step ordering (e.g., step 1 before step 2), whereas flawed reasoning/incorrect output indicates a logical failure.",
+            "2": "Obvious means instructions are clearly stated and unambiguous, not whether the underlying math/variables are valid.",
+            "3": "Compiled refers to translating source code into machine code, not a property of an algorithm."
+          }
         },
         {
           "id": "cpit_ch1_q6",
@@ -94,7 +119,12 @@ window.SUBJECT_CPIT110 = {
             "Executable"
           ],
           "answer": 2,
-          "explanation": "\"Sequential\" specifies that operations must follow an exact chronological order—computations cannot be performed on data before the inputs or variables are initialized."
+          "explanation": "'Sequential' mandates that instructions execute in a strict chronological order—for example, initializing or reading a variable before computing with it.",
+          "wrongReasons": {
+            "0": "Obvious means each step is precise and unambiguous, not about step ordering.",
+            "1": "Logical concerns valid reasoning and accurate outputs rather than chronological sequencing.",
+            "3": "Executable is not one of the three core algorithm characteristics taught in Chapter 1 (Obvious, Logical, Sequential)."
+          }
         },
         {
           "id": "cpit_ch1_q7",
@@ -107,7 +137,12 @@ window.SUBJECT_CPIT110 = {
             "The operating system"
           ],
           "answer": 1,
-          "explanation": "Computers only carry out instructions mechanically without innate understanding. The programmer supplies the intellect, formulates the strategy, and designs the algorithm."
+          "explanation": "Computers execute instructions blindly without intelligence; the human programmer acts as the 'brain' who analyzes the problem and invents the algorithm.",
+          "wrongReasons": {
+            "0": "A compiler only translates human-written source code into machine code; it cannot invent a solution.",
+            "2": "An interpreter executes source statements line-by-line mechanically without independent thought.",
+            "3": "An operating system manages hardware resources and processes; it does not design problem-solving algorithms."
+          }
         },
         {
           "id": "cpit_ch1_q8",
@@ -120,7 +155,12 @@ window.SUBJECT_CPIT110 = {
             "Execution Phase"
           ],
           "answer": 0,
-          "explanation": "The Problem-Solving Phase precedes coding and encompasses problem analysis, requirements definition, algorithmic design, and desk-checking (manual verification)."
+          "explanation": "The Problem-Solving Phase happens before touching the keyboard: analyzing the problem, specifying inputs/outputs/data types, designing the algorithm, and manually verifying it.",
+          "wrongReasons": {
+            "1": "The Implementation Phase translates the already-verified algorithm into a programming language and runs it on a computer.",
+            "2": "The Maintenance Phase occurs after deployment to fix newly discovered bugs or update features.",
+            "3": "Execution refers to running finished code on the CPU, not designing or desk-checking an algorithm."
+          }
         },
         {
           "id": "cpit_ch1_q9",
@@ -133,7 +173,12 @@ window.SUBJECT_CPIT110 = {
             "To update the software for new user requirements"
           ],
           "answer": 2,
-          "explanation": "Verification involves tracing through the algorithm by hand (dry-running) with sample data to ensure the logic achieves the expected outcome before writing actual code."
+          "explanation": "Verifying (desk-checking) means hand-tracing the algorithm with sample inputs before coding to confirm the logic produces the right answer.",
+          "wrongReasons": {
+            "0": "Translating the algorithm into Python happens later during the Implementation Phase.",
+            "1": "Running code on the computer to catch syntax errors is part of Implementation/testing, not pre-coding verification.",
+            "3": "Updating software for changing requirements belongs to the Maintenance Phase."
+          }
         },
         {
           "id": "cpit_ch1_q10",
@@ -146,7 +191,12 @@ window.SUBJECT_CPIT110 = {
             "Developing the initial general solution"
           ],
           "answer": 1,
-          "explanation": "The Implementation Phase consists of coding the verified algorithm in a formal programming language (like Python), compiling/interpreting it, and testing it on a machine."
+          "explanation": "The Implementation Phase converts the verified algorithm into concrete source code in a programming language (like Python) and tests it on the machine.",
+          "wrongReasons": {
+            "0": "Decomposing the problem into smaller sub-steps is part of the Problem-Solving Phase.",
+            "2": "Defining inputs and outputs is the very first step of the Problem-Solving Phase.",
+            "3": "Developing the initial general solution happens during Problem-Solving before implementation begins."
+          }
         },
         {
           "id": "cpit_ch1_q11",
@@ -159,7 +209,12 @@ window.SUBJECT_CPIT110 = {
             "To draw the flowchart symbols correctly"
           ],
           "answer": 1,
-          "explanation": "Maintenance is an ongoing post-deployment phase dedicated to upgrading features, resolving latent errors, and adapting the system to evolving user needs."
+          "explanation": "Maintenance is the ongoing post-release phase where programmers fix latent bugs and update the software as user needs evolve over time.",
+          "wrongReasons": {
+            "0": "Manually verifying pseudocode happens up front in the Problem-Solving Phase.",
+            "2": "Defining inputs, processing, and outputs (IPO) is Step 1 of Program Development, not Maintenance.",
+            "3": "Drawing flowcharts is an early design activity in the Problem-Solving Phase."
+          }
         },
         {
           "id": "cpit_ch1_q12",
@@ -172,7 +227,12 @@ window.SUBJECT_CPIT110 = {
             "Test the algorithm manually"
           ],
           "answer": 2,
-          "explanation": "Problem-solving cannot commence without understanding the scope. The first essential step is clearly defining the problem by specifying its inputs, required processing, and expected outputs."
+          "explanation": "Step 1 of the 7 Steps in Program Development is defining the problem clearly in terms of its inputs, processing steps, and required outputs (IPO).",
+          "wrongReasons": {
+            "0": "Coding the algorithm comes much later (Step 5) after outlining, refining, and desk-checking.",
+            "1": "Outlining the solution (Step 2) can only happen after the problem itself has been defined.",
+            "3": "Manually testing the algorithm (Step 4) comes after developing the outline into an algorithm."
+          }
         },
         {
           "id": "cpit_ch1_q13",
@@ -185,7 +245,12 @@ window.SUBJECT_CPIT110 = {
             "To ensure the Python indentation is correct"
           ],
           "answer": 2,
-          "explanation": "Syntax and indentation errors only exist in concrete code. Manual desk-checking is designed to detect and eliminate conceptual logic errors before time is spent implementing them in Python."
+          "explanation": "Desk-checking an algorithm by hand catches conceptual logic errors early—before investing time translating flawed logic into Python code.",
+          "wrongReasons": {
+            "0": "Syntax errors only appear in formal programming-language code, not in high-level algorithms.",
+            "1": "Runtime errors occur when compiled/interpreted code crashes during execution on a computer.",
+            "3": "Indentation is a Python syntax rule checked during coding, not while manually tracing an algorithm."
+          }
         },
         {
           "id": "cpit_ch1_q14",
@@ -198,7 +263,12 @@ window.SUBJECT_CPIT110 = {
             "Source Code"
           ],
           "answer": 1,
-          "explanation": "Pseudocode uses structured natural language to outline algorithmic steps without adhering to the strict syntax rules of a specific compiler or interpreter."
+          "explanation": "Pseudocode is structured, English-like text that bridges human reasoning and formal code—it outlines logic cleanly without being directly runnable.",
+          "wrongReasons": {
+            "0": "Machine language consists of raw binary (0s and 1s) executed directly by the CPU, not English-like text.",
+            "2": "A flowchart is a visual diagram made of geometric shapes and arrows, not an English-like text format.",
+            "3": "Source code is formal, runnable code written in an actual programming language like Python."
+          }
         },
         {
           "id": "cpit_ch1_q15",
@@ -211,7 +281,12 @@ window.SUBJECT_CPIT110 = {
             "It detects runtime errors instantly"
           ],
           "answer": 1,
-          "explanation": "Pseudocode removes syntax distractions (such as missing colons, indentation levels, or variable declarations), enabling the designer to focus purely on conceptual logic."
+          "explanation": "Pseudocode strips away strict language syntax (brackets, colons, semicolons, exact types) so programmers can concentrate purely on sound algorithm logic.",
+          "wrongReasons": {
+            "0": "CPUs only execute machine code; pseudocode is never directly runnable.",
+            "2": "Writing pseudocode does not automatically generate a flowchart—they are two separate planning tools.",
+            "3": "Because pseudocode is not executed by a computer, it cannot detect runtime errors automatically."
+          }
         },
         {
           "id": "cpit_ch1_q16",
@@ -224,7 +299,12 @@ window.SUBJECT_CPIT110 = {
             "Compiler"
           ],
           "answer": 2,
-          "explanation": "A flowchart is a standardized diagram that visualizes program sequence, processing steps, inputs/outputs, and decision branches using geometric shapes connected by arrows."
+          "explanation": "A flowchart visually maps program control flow using standardized geometric shapes (ovals, rectangles, parallelograms, diamonds) linked by directional arrows.",
+          "wrongReasons": {
+            "0": "Source code is text-based instructions in a programming language, not a graphical diagram.",
+            "1": "Pseudocode is text-based English-like steps rather than a visual chart.",
+            "3": "A compiler is a translator program that turns source code into machine code."
+          }
         },
         {
           "id": "cpit_ch1_q17",
@@ -237,7 +317,12 @@ window.SUBJECT_CPIT110 = {
             "Oval"
           ],
           "answer": 3,
-          "explanation": "An oval (or rounded rectangle, called a terminal symbol) designates where the flowchart begins and ends."
+          "explanation": "In standard flowcharting, an Oval (terminal symbol) marks both the Start and End points of a program.",
+          "wrongReasons": {
+            "0": "A Diamond represents a conditional decision branch (True/False), not Start/End.",
+            "1": "A Rectangle represents a processing step or calculation, not program terminals.",
+            "2": "A Parallelogram represents Input/Output operations (reading input or printing output)."
+          }
         },
         {
           "id": "cpit_ch1_q18",
@@ -250,7 +335,12 @@ window.SUBJECT_CPIT110 = {
             "Diamond"
           ],
           "answer": 1,
-          "explanation": "In flowchart conventions, a parallelogram denotes input/output operations, such as reading data from the keyboard or displaying messages to the user."
+          "explanation": "A Parallelogram is the standard flowchart symbol for Input (e.g., reading a number from the user) and Output (e.g., displaying a result).",
+          "wrongReasons": {
+            "0": "An Oval marks only the Start or End of the flowchart.",
+            "2": "A Rectangle represents internal processing/calculations rather than user I/O.",
+            "3": "A Diamond denotes a Boolean decision point, not input or output."
+          }
         },
         {
           "id": "cpit_ch1_q19",
@@ -263,7 +353,12 @@ window.SUBJECT_CPIT110 = {
             "Oval"
           ],
           "answer": 0,
-          "explanation": "A rectangle denotes a processing step, such as an arithmetic calculation, variable assignment, or internal data manipulation."
+          "explanation": "A Rectangle represents a processing action—such as arithmetic formulas, computing area, or assigning a value to a variable.",
+          "wrongReasons": {
+            "1": "A Parallelogram is used for Input/Output operations, not internal math calculations.",
+            "2": "A Diamond is reserved for Yes/No or True/False decision branches.",
+            "3": "An Oval denotes the Start or End terminal of a flowchart."
+          }
         },
         {
           "id": "cpit_ch1_q20",
@@ -276,7 +371,12 @@ window.SUBJECT_CPIT110 = {
             "Diamond"
           ],
           "answer": 3,
-          "explanation": "A diamond represents a decision point containing a conditional statement, producing alternate branching paths (typically labeled True and False)."
+          "explanation": "A Diamond denotes a decision node containing a condition that branches control flow along alternate paths (such as True vs. False).",
+          "wrongReasons": {
+            "0": "An Arrow (flow line) simply connects shapes to show direction; it does not evaluate a condition.",
+            "1": "A Rectangle indicates a single sequential processing step, not a two-way branch.",
+            "2": "A Parallelogram represents Input or Output operations."
+          }
         },
         {
           "id": "cpit_ch1_q21",
@@ -289,7 +389,12 @@ window.SUBJECT_CPIT110 = {
             "Convert pseudocode into Python code"
           ],
           "answer": 1,
-          "explanation": "Decision structures facilitate selective execution, empowering a program to execute designated statements when a condition evaluates to True and alternate statements when False."
+          "explanation": "Decision structures (like if-then-else) enable selective execution—running one block of statements when a condition is True and another when it is False.",
+          "wrongReasons": {
+            "0": "Repeating a block of code is done by loops (while/for), not decision structures.",
+            "2": "Decision structures cannot detect or ignore logic errors; flawed conditions actually cause logic errors.",
+            "3": "Converting pseudocode into Python is done manually by the programmer during implementation."
+          }
         },
         {
           "id": "cpit_ch1_q22",
@@ -302,7 +407,12 @@ window.SUBJECT_CPIT110 = {
             "Flow line"
           ],
           "answer": 1,
-          "explanation": "A logical (or Boolean) expression evaluates strictly to a truth value—either True or False—enabling conditional control flow."
+          "explanation": "A condition such as A > B is a logical (Boolean) expression because it evaluates strictly to either True or False.",
+          "wrongReasons": {
+            "0": "A syntax error is a grammar mistake that prevents Python from running—not a valid condition.",
+            "2": "Source code refers to the entire program file, not specifically a conditional test.",
+            "3": "A flow line is the arrow connecting symbols in a flowchart, not the condition inside a diamond."
+          }
         },
         {
           "id": "cpit_ch1_q23",
@@ -315,7 +425,12 @@ window.SUBJECT_CPIT110 = {
             ">="
           ],
           "answer": 1,
-          "explanation": "In Python, a single equals sign = is the assignment operator. The double equals sign == is the equality comparison operator."
+          "explanation": "Python uses double equals (==) as the relational equality operator to test whether two values are identical.",
+          "wrongReasons": {
+            "0": "A single equals sign (=) is the assignment operator that stores a value in a variable, not a comparison test.",
+            "2": "!= checks whether two values are NOT equal to each other.",
+            "3": ">= checks whether the left value is greater than or equal to the right value."
+          }
         },
         {
           "id": "cpit_ch1_q24",
@@ -328,7 +443,12 @@ window.SUBJECT_CPIT110 = {
             "Greater than"
           ],
           "answer": 0,
-          "explanation": "The exclamation mark represents logical negation; thus, != checks for inequality between two operands, returning True if they differ."
+          "explanation": "In !=, the exclamation mark signifies logical negation, so != tests whether two operands are not equal (returning True when they differ).",
+          "wrongReasons": {
+            "1": "Less than or equal to is written <=, not !=.",
+            "2": "Equal to is written ==, the exact opposite of !=.",
+            "3": "Greater than is written >, not !=."
+          }
         },
         {
           "id": "cpit_ch1_q25",
@@ -341,7 +461,12 @@ window.SUBJECT_CPIT110 = {
             "Monitors"
           ],
           "answer": 2,
-          "explanation": "Hardware comprises the tangible, physical machinery, while software represents the programs and invisible instruction sets that direct hardware operations."
+          "explanation": "A computer comprises physical Hardware and invisible Software—the programs and instructions that tell hardware what tasks to perform.",
+          "wrongReasons": {
+            "0": "Hardware refers to the tangible physical components you can touch, not the invisible instructions.",
+            "1": "CPUs are physical hardware processors that execute instructions, not the instructions themselves.",
+            "3": "Monitors are physical output hardware devices."
+          }
         },
         {
           "id": "cpit_ch1_q26",
@@ -354,7 +479,12 @@ window.SUBJECT_CPIT110 = {
             "Python"
           ],
           "answer": 3,
-          "explanation": "Python is a high-level programming language designed to be readable, English-like, and platform-independent, unlike low-level machine or assembly languages."
+          "explanation": "Python is a high-level language: readable, English-like, abstracted from CPU details, and portable across platforms.",
+          "wrongReasons": {
+            "0": "Binary code (raw 0s and 1s) is the lowest-level representation directly read by hardware.",
+            "1": "Machine language is CPU-specific binary instructions—a low-level language.",
+            "2": "Assembly language uses short hardware mnemonics (like MOV/ADD) tied closely to CPU architecture—a low-level language."
+          }
         },
         {
           "id": "cpit_ch1_q27",
@@ -367,7 +497,12 @@ window.SUBJECT_CPIT110 = {
             "Object code"
           ],
           "answer": 2,
-          "explanation": "Human-written program statements stored in a text file (such as a .py file) are formally referred to as source code."
+          "explanation": "Human-written high-level instructions stored in a file (like script.py) are called source code.",
+          "wrongReasons": {
+            "0": "Machine code is the translated binary output executed by the CPU, not the programmer's high-level file.",
+            "1": "Hardware refers to physical machinery, not saved program files.",
+            "3": "Object code is intermediate/compiled machine-level output produced by a compiler, not the original high-level text."
+          }
         },
         {
           "id": "cpit_ch1_q28",
@@ -380,7 +515,12 @@ window.SUBJECT_CPIT110 = {
             "Python uses a Compiler, whereas C++ uses an Interpreter."
           ],
           "answer": 1,
-          "explanation": "An interpreter directly translates and runs source code instruction by instruction, whereas a compiler scans the entire program and translates it into an independent executable machine-code file."
+          "explanation": "An interpreter reads, translates, and executes source code line-by-line immediately, whereas a compiler translates the entire source program upfront into a separate machine-code executable file.",
+          "wrongReasons": {
+            "0": "This reverses the two definitions—compilers translate the whole file at once, while interpreters process one statement at a time.",
+            "2": "Both interpreters and compilers detect syntax errors; interpreters simply report them as they reach each line.",
+            "3": "This is backwards—Python is an interpreted language, whereas C++ is a compiled language."
+          }
         },
         {
           "id": "cpit_ch1_q29",
@@ -393,7 +533,12 @@ window.SUBJECT_CPIT110 = {
             "Operating System"
           ],
           "answer": 1,
-          "explanation": "Because interpreters process code dynamically statement by statement, execution halts immediately when an erroneous line is reached."
+          "explanation": "Interpreters translate and execute one statement at a time, so execution halts immediately upon hitting a broken line.",
+          "wrongReasons": {
+            "0": "An assembler specifically translates low-level Assembly language into machine code.",
+            "2": "A compiler scans and translates the entire program file before executing any of it.",
+            "3": "An operating system manages system hardware and processes; it is not a language translator."
+          }
         },
         {
           "id": "cpit_ch1_q30",
@@ -406,7 +551,12 @@ window.SUBJECT_CPIT110 = {
             "It relies entirely on hardware to solve logic errors."
           ],
           "answer": 1,
-          "explanation": "Object-oriented programming (OOP) organizes software around data objects instantiated from classes, encapsulating state and behavior for modularity and reusability."
+          "explanation": "Object-oriented programming (OOP) models data and behavior as objects instantiated from classes, making software modular and reusable.",
+          "wrongReasons": {
+            "0": "Executing line-by-line describes an interpreted language, not object-oriented design.",
+            "2": "Python is a general-purpose language used in data science, AI, scripting, and desktop apps—not only web development.",
+            "3": "Hardware cannot solve logic errors; OOP is a software design paradigm."
+          }
         },
         {
           "id": "cpit_ch1_q31",
@@ -419,7 +569,12 @@ window.SUBJECT_CPIT110 = {
             "Maintenance Mode"
           ],
           "answer": 2,
-          "explanation": "Interactive Mode provides a Read-Eval-Print Loop (REPL) shell where single statements typed after the >>> prompt run immediately."
+          "explanation": "Interactive Mode opens the Python REPL shell (prompted by >>>), letting you enter single statements and see results immediately.",
+          "wrongReasons": {
+            "0": "Script Mode saves a full multi-line program in a .py file and runs it all at once rather than typing at >>>.",
+            "1": "Object Mode is not a Python execution mode.",
+            "3": "Maintenance Mode is not a Python shell mode (Maintenance is a software lifecycle phase)."
+          }
         },
         {
           "id": "cpit_ch1_q32",
@@ -432,7 +587,12 @@ window.SUBJECT_CPIT110 = {
             "Debugging Mode"
           ],
           "answer": 1,
-          "explanation": "In Script Mode, an entire program is composed, saved in a .py file, and executed sequentially from start to finish by the Python interpreter."
+          "explanation": "In Script Mode, you write and save complete code inside a .py file using an editor or IDE (like PyCharm) and execute the entire script from top to bottom.",
+          "wrongReasons": {
+            "0": "Interactive Mode executes one command at a time directly in the >>> shell without saving a .py file.",
+            "2": "Python does not have a 'Compiler Mode' as one of its two operating modes.",
+            "3": "Debugging is the process of finding bugs, not the general name for running saved .py scripts."
+          }
         },
         {
           "id": "cpit_ch1_q33",
@@ -445,7 +605,12 @@ window.SUBJECT_CPIT110 = {
             "Capital letters"
           ],
           "answer": 1,
-          "explanation": "Unlike C++ or Java that utilize curly braces {}, Python enforces whitespace indentation to delineate nested blocks of code and scope."
+          "explanation": "Instead of curly braces {}, Python uses consistent whitespace indentation to group statements into code blocks (such as inside if, loops, and functions).",
+          "wrongReasons": {
+            "0": "Paragraph comments are ignored notes for humans and do not define executable code blocks.",
+            "2": "Python does not require semicolons to terminate lines or form blocks (unlike C++ or Java).",
+            "3": "Capitalization affects variable/keyword names due to case sensitivity, not block structure."
+          }
         },
         {
           "id": "cpit_ch1_q34",
@@ -458,7 +623,12 @@ window.SUBJECT_CPIT110 = {
             "Case sensitivity only applies to comments."
           ],
           "answer": 1,
-          "explanation": "Python distinguishes between upper and lower case letters; identifiers with differing letter casing refer to separate memory locations."
+          "explanation": "Case sensitivity means uppercase and lowercase letters are completely distinct in Python, so 'Area' and 'area' refer to two separate variables.",
+          "wrongReasons": {
+            "0": "Because Python is case-sensitive, print() is the valid built-in function while Print() raises a NameError.",
+            "2": "Almost all Python keywords are lowercase (like if, while, def); only True, False, and None start with a capital letter.",
+            "3": "Comments are ignored by Python—case sensitivity applies strictly to active identifiers and keywords."
+          }
         },
         {
           "id": "cpit_ch1_q35",
@@ -471,7 +641,12 @@ window.SUBJECT_CPIT110 = {
             "<!--"
           ],
           "answer": 2,
-          "explanation": "The hash/pound symbol # tells the Python interpreter to ignore all subsequent characters on that specific line."
+          "explanation": "The pound/hash symbol (#) starts a single-line comment in Python; everything after # on that line is ignored by the interpreter.",
+          "wrongReasons": {
+            "0": "// is Python's integer floor-division operator (single-line comments use // in C++/Java, not Python).",
+            "1": "/* ... */ is used for block comments in C/C++/Java/CSS, not in Python.",
+            "3": "<!-- ... --> is HTML comment syntax, which causes a SyntaxError in Python."
+          }
         },
         {
           "id": "cpit_ch1_q36",
@@ -484,7 +659,12 @@ window.SUBJECT_CPIT110 = {
             "Double slashes (//)"
           ],
           "answer": 0,
-          "explanation": "Multi-line comments or docstrings in Python are delimited by triple quotes (either ''' or \"\"\")."
+          "explanation": "Python encloses multi-line paragraph comments (and docstrings) inside triple quotes—either three single quotes (''') or three double quotes (\"\"\").",
+          "wrongReasons": {
+            "1": "### is simply a single-line comment starting with # followed by two literal # characters; it does not span multiple lines.",
+            "2": "Parentheses () group expressions, tuples, and function arguments—not comments.",
+            "3": "Double slashes (//) perform integer floor division in Python, not comments."
+          }
         },
         {
           "id": "cpit_ch1_q37",
@@ -497,7 +677,12 @@ window.SUBJECT_CPIT110 = {
             "System Error"
           ],
           "answer": 2,
-          "explanation": "Forgetting a closing quotation mark violates the grammar of Python, preventing code parsing and triggering a SyntaxError."
+          "explanation": "An unclosed string quotation mark breaks Python's grammar rules, so the interpreter stops parsing immediately and raises a SyntaxError.",
+          "wrongReasons": {
+            "0": "A logic error occurs when valid code runs without crashing but outputs the wrong answer.",
+            "1": "A runtime error happens only after valid syntax starts executing (such as dividing by zero).",
+            "3": "System Error is not one of the three standard programming error categories (Syntax, Runtime, Logic)."
+          }
         },
         {
           "id": "cpit_ch1_q38",
@@ -510,7 +695,12 @@ window.SUBJECT_CPIT110 = {
             "Runtime Error"
           ],
           "answer": 3,
-          "explanation": "When a program with valid syntax encounters an illegal operation while running (such as attempting to cast an alphabetic string into an integer), it generates an unhandled exception and crashes with a Runtime Error."
+          "explanation": "Because the syntax is valid, the program starts running and then crashes mid-execution when trying to convert alphabetic text into a number—a classic Runtime Error.",
+          "wrongReasons": {
+            "0": "A logic error does not crash the program; it completes normally with an incorrect result.",
+            "1": "A syntax error would prevent the program from running at all, before asking for any user input.",
+            "2": "Python is interpreted and the problem occurs dynamically during execution, not during compilation."
+          }
         },
         {
           "id": "cpit_ch1_q39",
@@ -523,7 +713,12 @@ window.SUBJECT_CPIT110 = {
             "Logic Error"
           ],
           "answer": 3,
-          "explanation": "A logic error occurs when the code runs without termination or compiler complaints, but produces incorrect outputs due to mistakes in formula design or algorithmic reasoning."
+          "explanation": "A Logic Error happens when code has valid syntax and finishes without crashing, yet computes an incorrect result because of a mistake in the algorithm or formula.",
+          "wrongReasons": {
+            "0": "Syntax errors prevent the interpreter from running the code at all.",
+            "1": "Runtime errors terminate the program abruptly with an exception while running.",
+            "2": "Execution Error is just another name for a runtime crash, whereas a wrong formula that finishes cleanly is a Logic Error."
+          }
         },
         {
           "id": "cpit_ch1_q40",
@@ -536,7 +731,12 @@ window.SUBJECT_CPIT110 = {
             "Because the Python shell deletes the error message immediately."
           ],
           "answer": 2,
-          "explanation": "Unlike syntax or runtime errors where Python pinpoints line numbers and stack traces, logic errors trigger no diagnostic warnings, forcing manual deduction of where reasoning went astray."
+          "explanation": "Logic errors are hardest to catch because Python reports zero error messages or line numbers—the program finishes smoothly while silently returning wrong results.",
+          "wrongReasons": {
+            "0": "Logic errors in Python scripts do not crash physical computer hardware.",
+            "1": "Refusing to parse/build source code happens with Syntax Errors, which pinpoint the broken line right away.",
+            "3": "Python does not delete error messages; logic errors simply never trigger an error message in the first place."
+          }
         },
         {
           "id": "cpit_ch1_q41",
@@ -549,7 +749,12 @@ window.SUBJECT_CPIT110 = {
             "Verifying"
           ],
           "answer": 2,
-          "explanation": "Debugging is the methodical procedure of finding, isolating, and resolving defects or unexpected behavior within computer code."
+          "explanation": "Debugging is the systematic process of tracking down, isolating, and fixing errors (bugs) in code.",
+          "wrongReasons": {
+            "0": "Compiling translates high-level source code into machine code, rather than locating and fixing bugs.",
+            "1": "Interpreting executes source code line-by-line rather than fixing defects.",
+            "3": "Verifying is manually desk-checking an algorithm before coding, whereas debugging fixes errors in code."
+          }
         },
         {
           "id": "cpit_ch1_q42",
@@ -562,7 +767,12 @@ window.SUBJECT_CPIT110 = {
             "Change all line comments to paragraph comments"
           ],
           "answer": 1,
-          "explanation": "Strategically inserting diagnostic print() statements allows programmers to inspect variable values and trace program state in real time."
+          "explanation": "Adding temporary print() statements right after a variable is assigned lets you inspect its actual runtime value and pinpoint where calculations go wrong.",
+          "wrongReasons": {
+            "0": "Reinstalling Python never fixes a bug in your own code logic.",
+            "2": "Converting to Assembly language makes code far harder to read and does not inspect variable states.",
+            "3": "Comments are ignored by Python, so changing comment styles has zero effect on finding a variable's value."
+          }
         }
       ]
     },
@@ -586,7 +796,12 @@ window.SUBJECT_CPIT110 = {
             "input()"
           ],
           "answer": 3,
-          "explanation": "The built-in input() function pauses execution, reads a line entered by the user from standard input, and returns it as a string."
+          "explanation": "Python's built-in input() function displays an optional prompt, pauses for the user to type a response, and returns that entry as a string.",
+          "wrongReasons": {
+            "0": "eval() evaluates a string as a Python expression (e.g., turning '5' into 5); it does not read input from the keyboard on its own.",
+            "1": "print() outputs data to the console—the opposite of receiving user input.",
+            "2": "get() is not a standalone built-in Python function for reading console input."
+          }
         },
         {
           "id": "cpit_ch2_q2",
@@ -599,7 +814,12 @@ window.SUBJECT_CPIT110 = {
             "To import built-in modules into the script."
           ],
           "answer": 2,
-          "explanation": "A variable acts as a symbolic name referencing an object or value stored in computer memory, allowing retrieval and modification during execution."
+          "explanation": "A variable is a named reference to a value stored in memory whose value can be accessed and updated throughout the program.",
+          "wrongReasons": {
+            "0": "Float division is performed by the / operator, not by variables.",
+            "1": "Variables are mutable bindings meant to change during execution (unchanging values are named constants by convention).",
+            "3": "Importing modules is done with the import keyword, not by variables."
+          }
         },
         {
           "id": "cpit_ch2_q3",
@@ -612,7 +832,12 @@ window.SUBJECT_CPIT110 = {
             "Variables are permanently bound to a single data type upon creation."
           ],
           "answer": 1,
-          "explanation": "Python is dynamically typed. Programmers do not declare types beforehand; the interpreter automatically infers the variable's data type from the assigned value at runtime."
+          "explanation": "Python is dynamically typed—you never declare types manually; the interpreter infers a variable's data type automatically from whatever value is assigned to it.",
+          "wrongReasons": {
+            "0": "Explicit type declarations (like int x = 5;) belong to statically typed languages like C++ or Java, not Python.",
+            "2": "Python variables can store integers, floats, strings, booleans, objects, and more.",
+            "3": "A Python variable can be reassigned to a value of a completely different type later in the same program."
+          }
         },
         {
           "id": "cpit_ch2_q4",
@@ -625,7 +850,12 @@ window.SUBJECT_CPIT110 = {
             "The program ignores the variable and continues executing."
           ],
           "answer": 1,
-          "explanation": "In Python, evaluating an identifier that has not yet been bound to an object in memory raises a NameError: name '...' is not defined."
+          "explanation": "Referencing an identifier before any value has been assigned to it triggers a NameError (name '...' is not defined).",
+          "wrongReasons": {
+            "0": "Python never auto-initializes undefined variables to 0.",
+            "2": "TypeError occurs when combining incompatible types (like '20' + 30), not when a variable name doesn't exist yet.",
+            "3": "Python stops execution immediately on an undefined name rather than silently ignoring it."
+          }
         },
         {
           "id": "cpit_ch2_q5",
@@ -638,7 +868,12 @@ window.SUBJECT_CPIT110 = {
             "A boolean"
           ],
           "answer": 2,
-          "explanation": "Regardless of whether the user types text or numeric digits, input() always returns the captured keystrokes as a string (str)."
+          "explanation": "No matter whether the user types letters, integers, or decimals, input() ALWAYS returns the entered keystrokes as a string (str).",
+          "wrongReasons": {
+            "0": "input() never returns an int automatically; you must convert it with int() or eval().",
+            "1": "input() never returns a float automatically; you must convert it with float() or eval().",
+            "3": "input() returns text like 'True' as a string, not a Boolean value."
+          }
         },
         {
           "id": "cpit_ch2_q6",
@@ -651,7 +886,12 @@ window.SUBJECT_CPIT110 = {
             "num()"
           ],
           "answer": 0,
-          "explanation": "The eval() function parses a string as a Python expression, automatically returning an int if an integer is entered or a float if decimals are present."
+          "explanation": "In this course, eval() parses a numeric string and automatically converts it to an int (e.g., '5' -> 5) or a float (e.g., '5.2' -> 5.2).",
+          "wrongReasons": {
+            "1": "convert() is not a built-in Python function.",
+            "2": "str() converts a number INTO a string—the reverse of converting a string into a number.",
+            "3": "num() does not exist in Python's built-in functions."
+          }
         },
         {
           "id": "cpit_ch2_q7",
@@ -664,7 +904,12 @@ window.SUBJECT_CPIT110 = {
             "It produces a TypeError because you cannot concatenate a string and an integer."
           ],
           "answer": 3,
-          "explanation": "Python is strongly typed and will not implicitly convert disparate data types; attempting to add a string ('20') directly to an integer (30) raises a TypeError."
+          "explanation": "Python is strongly typed and refuses to mix a string ('20') and an integer (30) with +, raising a TypeError instead of guessing.",
+          "wrongReasons": {
+            "0": "String concatenation ('2030') would only happen if both operands were strings: '20' + '30'.",
+            "1": "Numeric addition (50) would only happen if both operands were numbers: 20 + 30 or int('20') + 30.",
+            "2": "Python neither adds mismatched types nor converts the result into '50'."
+          }
         },
         {
           "id": "cpit_ch2_q8",
@@ -677,7 +922,12 @@ window.SUBJECT_CPIT110 = {
             "%"
           ],
           "answer": 1,
-          "explanation": "The backslash \\ is Python's line-continuation character, instructing the interpreter to treat the succeeding physical line as part of the current logical line."
+          "explanation": "Placing a backslash (\\) at the very end of a line tells Python's parser that the logical statement continues on the next physical line.",
+          "wrongReasons": {
+            "0": "Forward slash (/) is the float division operator, not a line-continuation symbol.",
+            "2": "+ is the addition/concatenation operator and cannot continue an unparenthesized statement by itself.",
+            "3": "% is the modulo (remainder) operator, not a line continuation character."
+          }
         },
         {
           "id": "cpit_ch2_q9",
@@ -690,7 +940,12 @@ window.SUBJECT_CPIT110 = {
             "Identifier, Process, Output"
           ],
           "answer": 1,
-          "explanation": "The IPO model is the classical programming pattern: receive Input, execute computational Processing, and display the resulting Output."
+          "explanation": "IPO stands for Input, Process, Output—the classic three-stage flow of taking data in, computing results, and displaying them.",
+          "wrongReasons": {
+            "0": "'Integer' is a single data type, whereas the 'I' in IPO stands for general Input.",
+            "2": "'Program' and 'Operator' are not the stages of the IPO software model.",
+            "3": "'Identifier' refers to variable/function names, not the Input stage of IPO."
+          }
         },
         {
           "id": "cpit_ch2_q10",
@@ -703,7 +958,12 @@ window.SUBJECT_CPIT110 = {
             "It can include special characters like @ and #."
           ],
           "answer": 2,
-          "explanation": "In Python, identifiers must begin with an alphabetic letter (a-z, A-Z) or an underscore (_), may contain digits thereafter, cannot use symbols like @, and cannot match reserved keywords."
+          "explanation": "Valid Python identifiers must start with a letter (A–Z, a–z) or an underscore (_), may contain letters/digits/underscores thereafter, and cannot be reserved keywords.",
+          "wrongReasons": {
+            "0": "Identifiers are strictly forbidden from starting with a digit (e.g., 2A is illegal).",
+            "1": "Uppercase letters are completely legal in Python identifiers (e.g., ComputeArea or MAX_VALUE).",
+            "3": "Special characters like @ and # are invalid inside identifiers (# even starts a comment)."
+          }
         },
         {
           "id": "cpit_ch2_q11",
@@ -716,7 +976,12 @@ window.SUBJECT_CPIT110 = {
             "ComputeArea"
           ],
           "answer": 3,
-          "explanation": "2A starts with a digit (illegal), test# contains an invalid symbol (#), and elif is a reserved keyword. ComputeArea satisfies all identifier naming rules."
+          "explanation": "ComputeArea begins with a letter, contains only letters, and is not a reserved Python keyword—making it completely valid.",
+          "wrongReasons": {
+            "0": "2A is illegal because an identifier cannot begin with a numeric digit.",
+            "1": "test# is illegal because # is a special character (and starts a comment in Python).",
+            "2": "elif is a reserved Python keyword used in selection statements and cannot be used as an identifier."
+          }
         },
         {
           "id": "cpit_ch2_q12",
@@ -729,7 +994,12 @@ window.SUBJECT_CPIT110 = {
             "They do not begin with an underscore."
           ],
           "answer": 2,
-          "explanation": "Keywords are reserved vocabulary utilized by the language parser to structure syntax and control flow, and cannot be repurposed as variable names."
+          "explanation": "Words like import, True, if, and elif are reserved Python keywords with fixed grammatical meanings, so Python forbids using them as variable names.",
+          "wrongReasons": {
+            "0": "None of these words contain special characters—they are purely alphabetic.",
+            "1": "Identifier length has no minimum beyond 1 character (single-letter names like x or i are completely valid).",
+            "3": "Starting with an underscore is optional, not required for variable names."
+          }
         },
         {
           "id": "cpit_ch2_q13",
@@ -742,7 +1012,12 @@ window.SUBJECT_CPIT110 = {
             "They all receive the value simultaneously without a specific order."
           ],
           "answer": 2,
-          "explanation": "In Python, chained assignment evaluates strictly from right to left: the literal 1 is assigned to k first, then j, and finally i."
+          "explanation": "Chained assignments are right-associative (evaluated right-to-left): 1 is assigned to k first, then k's value to j, and finally j's value to i.",
+          "wrongReasons": {
+            "0": "i is on the far left and therefore receives the value last, not first.",
+            "1": "j is assigned second—after k has already received 1.",
+            "3": "Assignment has a defined right-to-left evaluation order; it is not unordered."
+          }
         },
         {
           "id": "cpit_ch2_q14",
@@ -755,7 +1030,12 @@ window.SUBJECT_CPIT110 = {
             "It permanently locks the value of x."
           ],
           "answer": 2,
-          "explanation": "An assignment statement is not an algebraic equation. Python fully evaluates the expression on the right-hand side using x's current value, then reassigns the resulting value to x on the left."
+          "explanation": "In Python, = is assignment, not algebraic equality: Python first evaluates the right-hand side (x + 1) using x's current value, then stores that new value back into x.",
+          "wrongReasons": {
+            "0": "Testing equality requires double equals (==), not a single equals sign (=).",
+            "1": "x = x + 1 is completely valid and one of the most common counter-increment statements in programming.",
+            "3": "Assignment updates x's value cleanly; it does not lock x from changing again."
+          }
         },
         {
           "id": "cpit_ch2_q15",
@@ -768,7 +1048,12 @@ window.SUBJECT_CPIT110 = {
             "x, y = x, y"
           ],
           "answer": 1,
-          "explanation": "Simultaneous assignment evaluates all expressions on the right-hand side (y, x) first into a temporary tuple, and then unpacks and assigns them to the left-hand variables (x, y) simultaneously."
+          "explanation": "x, y = y, x evaluates the entire right-hand side (y, x) first before unpacking and assigning both values simultaneously—swapping them cleanly without a temp variable.",
+          "wrongReasons": {
+            "0": "x = y = x simply copies x into y and back into x, losing y's original value.",
+            "2": "swap() is not a built-in Python function.",
+            "3": "x, y = x, y reassigns each variable back to itself, changing nothing."
+          }
         },
         {
           "id": "cpit_ch2_q16",
@@ -781,7 +1066,12 @@ window.SUBJECT_CPIT110 = {
             "Precede the name with a pound sign (e.g., #MaxValue)."
           ],
           "answer": 1,
-          "explanation": "Python style guidelines (PEP 8) stipulate that constants should be named using all capital letters with underscores connecting words (e.g., MAX_VALUE)."
+          "explanation": "By Python convention (PEP 8 and the textbook), named constants use ALL_CAPS with underscores separating words (e.g., MAX_VALUE, PI).",
+          "wrongReasons": {
+            "0": "camelCase (maxValue) is used for regular variables and functions in the textbook, not constants.",
+            "2": "All lowercase is used for regular variable names, making constants indistinguishable from mutable variables.",
+            "3": "Putting # in front turns the rest of the line into an ignored comment, not a valid constant name."
+          }
         },
         {
           "id": "cpit_ch2_q17",
@@ -794,7 +1084,12 @@ window.SUBJECT_CPIT110 = {
             "Interest_rate"
           ],
           "answer": 2,
-          "explanation": "Per the course textbook convention, variable names follow lowercase or camelCase (starting with a lowercase letter, e.g., interestRate). All-caps denotes constants, and starting with a capital letter (PascalCase) is reserved for class definitions."
+          "explanation": "Following the textbook's naming convention, multi-word variables start with a lowercase letter and capitalize subsequent words in camelCase (interestRate).",
+          "wrongReasons": {
+            "0": "ALL_CAPS (INTEREST_RATE) is reserved for named constants, not regular variables.",
+            "1": "Starting with an uppercase letter (PascalCase, InterestRate) is reserved for class names.",
+            "3": "Interest_rate starts with a capital letter, violating the lowercase-start convention for variables."
+          }
         },
         {
           "id": "cpit_ch2_q18",
@@ -807,7 +1102,12 @@ window.SUBJECT_CPIT110 = {
             "Function"
           ],
           "answer": 1,
-          "explanation": "A literal is a constant value expressed directly in source code without requiring computation or storage reference (e.g., numeric literals or string literals)."
+          "explanation": "A literal is a fixed value written directly into source code—such as numeric literals (1.0, 42) or string literals (\"Ahmad\").",
+          "wrongReasons": {
+            "0": "A variable is a symbolic name pointing to memory, not the raw value itself.",
+            "2": "A keyword is a reserved language command (like if or while), not a data value like \"Ahmad\".",
+            "3": "A function is a reusable block of executable code (like print() or round())."
+          }
         },
         {
           "id": "cpit_ch2_q19",
@@ -820,7 +1120,12 @@ window.SUBJECT_CPIT110 = {
             "**"
           ],
           "answer": 2,
-          "explanation": "The single slash operator / performs standard float division, always yielding a floating-point result (e.g., 4 / 2 outputs 2.0)."
+          "explanation": "The single slash (/) performs true float division and always returns a float—even when dividing evenly (e.g., 4 / 2 returns 2.0).",
+          "wrongReasons": {
+            "0": "// performs integer floor division, truncating the fractional part (e.g., 5 // 2 returns 2).",
+            "1": "% computes the modulo (remainder after division), not a quotient.",
+            "3": "** computes exponentiation (raising to a power)."
+          }
         },
         {
           "id": "cpit_ch2_q20",
@@ -833,7 +1138,12 @@ window.SUBJECT_CPIT110 = {
             "1"
           ],
           "answer": 1,
-          "explanation": "The floor division operator // truncates the fractional portion of the quotient, rounding down to the nearest integer: 5 divided by 2 equals 2."
+          "explanation": "The floor-division operator (//) divides 5 by 2 (2.5) and discards the fractional part, returning the integer quotient 2.",
+          "wrongReasons": {
+            "0": "2.5 is the result of float division (5 / 2), not integer division (5 // 2).",
+            "2": "// floors (rounds down) toward negative infinity; it never rounds 2.5 up to 3.",
+            "3": "1 is the remainder from modulo (5 % 2), not the integer quotient."
+          }
         },
         {
           "id": "cpit_ch2_q21",
@@ -846,7 +1156,12 @@ window.SUBJECT_CPIT110 = {
             "13"
           ],
           "answer": 2,
-          "explanation": "The modulo operator % computes the integer remainder after division: 13 goes into 20 once with a remainder of 7 (20 - 13*1 = 7)."
+          "explanation": "The modulo operator (%) returns the remainder of integer division: 13 fits into 20 once (13 × 1 = 13), leaving a remainder of 20 − 13 = 7.",
+          "wrongReasons": {
+            "0": "1 is the integer quotient (20 // 13), not the remainder.",
+            "1": "1.53... is the float quotient (20 / 13), not the modulo remainder.",
+            "3": "13 is the divisor; a remainder from % 13 must always be strictly less than 13 (0 to 12)."
+          }
         },
         {
           "id": "cpit_ch2_q22",
@@ -859,7 +1174,12 @@ window.SUBJECT_CPIT110 = {
             "**"
           ],
           "answer": 3,
-          "explanation": "In Python, double asterisks ** denote the power or exponentiation operator (e.g., 4 ** 0.5 yields 2.0). The caret ^ is the bitwise XOR operator."
+          "explanation": "Double asterisks (**) compute exponentiation in Python (e.g., 2 ** 3 = 8 and 9 ** 0.5 = 3.0).",
+          "wrongReasons": {
+            "0": "In Python, ^ is the bitwise XOR operator, NOT exponentiation (a very common math-to-Python trap!).",
+            "1": "A single asterisk (*) performs multiplication, not exponentiation.",
+            "2": "// performs integer floor division."
+          }
         },
         {
           "id": "cpit_ch2_q23",
@@ -872,7 +1192,12 @@ window.SUBJECT_CPIT110 = {
             "123456e-3"
           ],
           "answer": 1,
-          "explanation": "Scientific notation in Python utilizes e or E to denote powers of ten: 1.23456e2 represents 1.23456 × 10² = 123.456."
+          "explanation": "Scientific notation literals in Python use e or E for ×10^power: 1.23456e2 equals 1.23456 × 10² = 123.456.",
+          "wrongReasons": {
+            "0": "^ is bitwise XOR in Python and causes a TypeError with floats; it does not represent scientific notation.",
+            "2": "1.23456*10^2 is an invalid arithmetic expression (not a floating-point literal, and ^ is not exponentiation).",
+            "3": "123456e-3 equals 123456 × 10⁻³ = 123.456 mathematically, but standard normalized scientific notation places one non-zero digit before the decimal (1.23456e2)."
+          }
         },
         {
           "id": "cpit_ch2_q24",
@@ -885,7 +1210,12 @@ window.SUBJECT_CPIT110 = {
             "Type conversion"
           ],
           "answer": 1,
-          "explanation": "Underflow occurs when a number is smaller in magnitude than the minimum representable positive floating-point fraction, causing hardware precision to round it to zero. Overflow occurs when a number exceeds maximum capacity."
+          "explanation": "Underflow happens when a floating-point value is closer to zero than the smallest representable positive float, so Python rounds it down to 0.0.",
+          "wrongReasons": {
+            "0": "Overflow is the opposite—when a number is too LARGE to fit in memory.",
+            "2": "Truncation discards fractional digits (like int(5.9) -> 5), not tiny near-zero floating-point limits.",
+            "3": "Type conversion explicitly or implicitly changes data types (e.g., int to float), not rounding tiny numbers to zero."
+          }
         },
         {
           "id": "cpit_ch2_q25",
@@ -898,7 +1228,12 @@ window.SUBJECT_CPIT110 = {
             "It converts the floats to integers and displays 0."
           ],
           "answer": 2,
-          "explanation": "Computers store floating-point numbers using binary fractions (IEEE 754), in which decimal fractions like 0.1 cannot be represented with exact finite precision, resulting in small rounding artifacts."
+          "explanation": "Binary IEEE 754 floating-point storage cannot represent decimals like 0.9 or 0.1 with exact finite bits, so 1.0 - 0.9 yields 0.09999999999999998.",
+          "wrongReasons": {
+            "0": "Exact 0.1 is what decimal math gives, but binary floating-point introduces a tiny rounding artifact.",
+            "1": "Subtracting 0.9 from 1.0 is nowhere near the maximum float limit, so no OverflowError occurs.",
+            "3": "Python keeps floats as floats during subtraction and never auto-truncates them to integer 0."
+          }
         },
         {
           "id": "cpit_ch2_q26",
@@ -911,7 +1246,12 @@ window.SUBJECT_CPIT110 = {
             "Addition (+)"
           ],
           "answer": 2,
-          "explanation": "Exponentiation (**) possesses higher operator precedence than multiplication, division, or addition, and is evaluated first in the absence of grouping parentheses."
+          "explanation": "In Python's arithmetic precedence hierarchy (PEMDAS), Exponentiation (**) has higher precedence than multiplication, division, addition, or subtraction.",
+          "wrongReasons": {
+            "0": "Multiplication (*) sits below exponentiation (**) in operator precedence.",
+            "1": "Float division (/) shares the same level as *, below exponentiation (**).",
+            "3": "Addition (+) has the lowest precedence among these four arithmetic operators."
+          }
         },
         {
           "id": "cpit_ch2_q27",
@@ -924,7 +1264,12 @@ window.SUBJECT_CPIT110 = {
             "Python calculates the result and truncates the decimal."
           ],
           "answer": 2,
-          "explanation": "In mixed-type arithmetic, Python implicitly widens the narrower type (coercing the integer to a float) to prevent loss of decimal precision."
+          "explanation": "In mixed-type numeric expressions (int + float), Python performs implicit widening type conversion—promoting the integer to a float so no decimal precision is lost.",
+          "wrongReasons": {
+            "0": "Python supports mixed int/float arithmetic seamlessly without raising a TypeError (unlike mixing str and int).",
+            "1": "Converting the float to an integer would destroy its fractional digits; Python widens int to float instead.",
+            "3": "Python preserves the full floating-point decimal result rather than truncating it."
+          }
         },
         {
           "id": "cpit_ch2_q28",
@@ -937,7 +1282,12 @@ window.SUBJECT_CPIT110 = {
             "i += 8"
           ],
           "answer": 3,
-          "explanation": "The syntax variable operator= expression creates an augmented assignment; hence i += 8 concisely represents i = i + 8."
+          "explanation": "Augmented assignment combines the arithmetic operator immediately before the equals sign (variable += expr), so i += 8 is shorthand for i = i + 8.",
+          "wrongReasons": {
+            "0": "The left side of an assignment must be a single variable target, never an expression like i + 8.",
+            "1": "Python does not have a ++ operator; i ++ 8 treats ++ as two unary plus signs or causes a SyntaxError.",
+            "2": "i =+ 8 assigns positive (+8) to i, overwriting i with 8 instead of adding 8 to its old value."
+          }
         },
         {
           "id": "cpit_ch2_q29",
@@ -950,7 +1300,12 @@ window.SUBJECT_CPIT110 = {
             "It is performed immediately after exponentiation."
           ],
           "answer": 2,
-          "explanation": "Assignment operators have the lowest precedence. Python completely resolves the entire right-hand expression before performing the division and assignment back into x."
+          "explanation": "Augmented assignment operators have the lowest precedence: Python evaluates the ENTIRE right-hand expression (4 + 5.5 * 1.5 = 12.25) first, then computes x = x / 12.25.",
+          "wrongReasons": {
+            "0": "If /= ran first, it would compute (x / 4) + 5.5 * 1.5—which is wrong because assignment always happens last.",
+            "1": "Augmented assignment does not share precedence with multiplication; it waits until all arithmetic on the right completes.",
+            "3": "Exponentiation is near the top of precedence, whereas assignment is at the very bottom."
+          }
         },
         {
           "id": "cpit_ch2_q30",
@@ -963,7 +1318,12 @@ window.SUBJECT_CPIT110 = {
             "It changes the data type of the original variable in memory permanently."
           ],
           "answer": 1,
-          "explanation": "The int() function performs truncation (not rounding), discarding everything after the decimal point to return 5."
+          "explanation": "int(5.6) truncates (chops off) everything after the decimal point without rounding, returning the integer 5.",
+          "wrongReasons": {
+            "0": "Rounding 5.6 up to 6 is what round(5.6) does—int() always truncates toward zero.",
+            "2": "Converting a valid float to an int is a core feature of int() and never raises a TypeError.",
+            "3": "int(x) returns a brand-new integer value; it leaves the original variable untouched unless reassigned."
+          }
         },
         {
           "id": "cpit_ch2_q31",
@@ -976,7 +1336,12 @@ window.SUBJECT_CPIT110 = {
             "7 and 5"
           ],
           "answer": 2,
-          "explanation": "Python 3 implements banker's rounding (\"round half to even\"): halfway cases round to the nearest even integer. 6.5 rounds to 6, and 5.5 also rounds to 6."
+          "explanation": "Python 3 uses banker's rounding (round half to even): exact .5 ties always round to the nearest EVEN integer, so both 6.5 and 5.5 round to 6.",
+          "wrongReasons": {
+            "0": "Truncating 6.5 -> 6 and 5.5 -> 5 is what int() does, not round().",
+            "1": "Rounding both .5 ties upward (7 and 6) is traditional schoolbook rounding, not Python 3's round-half-to-even rule.",
+            "3": "7 and 5 are both odd integers—the exact opposite of Python 3's round-half-to-even rule."
+          }
         },
         {
           "id": "cpit_ch2_q32",
@@ -989,7 +1354,12 @@ window.SUBJECT_CPIT110 = {
             "No, except when using augmented assignment operators inside the function."
           ],
           "answer": 1,
-          "explanation": "In Python, primitive numbers are immutable. Functions like int() and round() return brand new values without altering the original memory object unless reassigned."
+          "explanation": "Numbers in Python are immutable, so int(x) and round(x) return new converted values without modifying x unless you explicitly write x = int(x) or x = round(x).",
+          "wrongReasons": {
+            "0": "Calling int(x) alone leaves x's stored value and data type completely unchanged.",
+            "2": "Whether a number is odd or even never makes int() or round() mutate the original variable.",
+            "3": "Augmented assignment cannot even be placed inside a function argument, and the functions never mutate variables in place."
+          }
         },
         {
           "id": "cpit_ch2_q33",
@@ -1002,7 +1372,12 @@ window.SUBJECT_CPIT110 = {
             "round()"
           ],
           "answer": 0,
-          "explanation": "eval(\"003\") throws a SyntaxError because Python disallows leading zeros in integer literals (reserved for legacy octal syntax). In contrast, int(\"003\") parses and strips leading zeros cleanly, producing 3."
+          "explanation": "int(\"003\") safely parses base-10 numeric strings with leading zeros and returns 3, whereas eval(\"003\") fails.",
+          "wrongReasons": {
+            "1": "eval(\"003\") raises a SyntaxError in Python 3 because leading zeros are forbidden in Python integer literals.",
+            "2": "str(\"003\") simply keeps it as the string \"003\" without converting it to a number.",
+            "3": "round(\"003\") raises a TypeError because round() only works on numeric types, not strings."
+          }
         },
         {
           "id": "cpit_ch2_q34",
@@ -1015,7 +1390,12 @@ window.SUBJECT_CPIT110 = {
             "**"
           ],
           "answer": 2,
-          "explanation": "The modulo operator % yields the remainder after division. Testing n % 2 == 0 reliably identifies even numbers (remainder 0), while n % 2 != 0 flags odd numbers (remainder 1)."
+          "explanation": "The modulo operator (%) gives the remainder after dividing by 2: n % 2 == 0 means n is even, while n % 2 == 1 means n is odd.",
+          "wrongReasons": {
+            "0": "Float division (/) yields halves like 3.5 or 4.0, not a simple 0 or 1 remainder.",
+            "1": "Integer floor division (//) returns the quotient (how many times 2 fits), not whether a remainder is left over.",
+            "3": "Exponentiation (**) raises a number to a power and does not test divisibility."
+          }
         },
         {
           "id": "cpit_ch2_q35",
@@ -1028,7 +1408,12 @@ window.SUBJECT_CPIT110 = {
             "By using the % operator to find the remainder"
           ],
           "answer": 2,
-          "explanation": "In mathematics, taking the square root is equivalent to raising an expression to the power of 1/2 or 0.5 (i.e., x^0.5). In Python, this is executed using the exponentiation operator: expression ** 0.5."
+          "explanation": "Mathematically, √x = x^(1/2) = x^0.5, so in Python you compute a square root using the exponentiation operator: (expression) ** 0.5.",
+          "wrongReasons": {
+            "0": "Multiplying by 0.5 divides the value in half rather than taking its square root.",
+            "1": "//= performs floor division and assignment, not a square root.",
+            "3": "% computes the integer remainder of division, unrelated to square roots."
+          }
         }
       ]
     },
@@ -1052,7 +1437,12 @@ window.SUBJECT_CPIT110 = {
             "ceil()"
           ],
           "answer": 2,
-          "explanation": "max() is a standard built-in function. exp(), sin(), and ceil() are part of the standard math module and require importing."
+          "explanation": "max() is one of Python's core built-in functions (alongside min(), abs(), pow(), round()), so it is always available without importing any module.",
+          "wrongReasons": {
+            "0": "exp() lives inside the math module (math.exp()) and raises a NameError unless you import math first.",
+            "1": "sin() is part of the math module (math.sin()), not a standalone built-in function.",
+            "3": "ceil() requires importing the math module (math.ceil())."
+          }
         },
         {
           "id": "cpit_ch3_q2",
@@ -1065,7 +1455,12 @@ window.SUBJECT_CPIT110 = {
             "9"
           ],
           "answer": 2,
-          "explanation": "The pow(base, exp) function computes the base raised to the power of the exponent. 2 raised to the power of 3 equals 8."
+          "explanation": "pow(2, 3) raises the base (2) to the exponent (3): 2 × 2 × 2 = 8 (equivalent to 2 ** 3).",
+          "wrongReasons": {
+            "0": "5 is the sum (2 + 3), not exponentiation.",
+            "1": "6 is the product (2 * 3), not 2 raised to the 3rd power.",
+            "3": "9 is 3 ** 2 (pow(3, 2))—argument order matters in pow(base, exp)."
+          }
         },
         {
           "id": "cpit_ch3_q3",
@@ -1078,7 +1473,12 @@ window.SUBJECT_CPIT110 = {
             "It truncates the decimal and returns the integer."
           ],
           "answer": 2,
-          "explanation": "Python 3 utilizes \"Banker's Rounding\", which rounds halfway ties to the nearest even integer to minimize statistical bias (e.g., 4.5 rounds to 4)."
+          "explanation": "Python 3 uses Banker's Rounding ('round half to even'): whenever a value sits exactly halfway between two integers (.5), round() returns the nearest even integer (4.5 -> 4, 5.5 -> 6).",
+          "wrongReasons": {
+            "0": "Always rounding .5 upward is traditional school arithmetic, not Python 3's round-half-to-even rule (e.g., round(4.5) is 4, not 5).",
+            "1": "Always rounding down describes math.floor() (and int() for positive numbers), not round() (e.g., round(5.5) is 6, not 5).",
+            "3": "Truncating the decimal part is what int(x) does, whereas round(x) rounds to the nearest integer."
+          }
         },
         {
           "id": "cpit_ch3_q4",
@@ -1091,7 +1491,12 @@ window.SUBJECT_CPIT110 = {
             "5.5"
           ],
           "answer": 2,
-          "explanation": "Rounding 5.466 to 2 decimal places inspects the third decimal digit (6), which rounds the preceding digit up, yielding 5.47."
+          "explanation": "round(5.466, 2) keeps 2 decimal places; since the 3rd decimal digit is 6 (>= 5), the hundredths digit rounds up from 6 to 7, yielding 5.47.",
+          "wrongReasons": {
+            "0": "5.4 truncates to 1 decimal place instead of rounding to 2.",
+            "1": "5.46 truncates the trailing 6 rather than rounding up.",
+            "3": "5.5 rounds to 1 decimal place (round(5.466, 1)), not 2 decimal places."
+          }
         },
         {
           "id": "cpit_ch3_q5",
@@ -1104,7 +1509,12 @@ window.SUBJECT_CPIT110 = {
             "using math"
           ],
           "answer": 1,
-          "explanation": "The import keyword is required in Python to load external modules like math into the program's active namespace."
+          "explanation": "Python uses the 'import' keyword (import math) to load the standard math module and access functions like math.sin() and math.sqrt().",
+          "wrongReasons": {
+            "0": "'include' (#include) is C/C++ preprocessor syntax, not valid Python.",
+            "2": "'load' is not a Python keyword for importing modules.",
+            "3": "'using' is C++/C# namespace syntax and raises a SyntaxError in Python."
+          }
         },
         {
           "id": "cpit_ch3_q6",
@@ -1117,7 +1527,12 @@ window.SUBJECT_CPIT110 = {
             "Returns the square root of x."
           ],
           "answer": 1,
-          "explanation": "The ceiling function maps a real number to the smallest integer that is greater than or equal to x (i.e., strictly rounding up)."
+          "explanation": "math.ceil(x) (ceiling) rounds x UP toward positive infinity to the smallest integer >= x (e.g., math.ceil(2.1) -> 3, math.ceil(-2.1) -> -2).",
+          "wrongReasons": {
+            "0": "Rounding down to the nearest integer <= x is performed by math.floor(x), the opposite of ceil().",
+            "2": "Returning the absolute value is done by abs(x) or math.fabs(x).",
+            "3": "Computing the square root is done by math.sqrt(x) or x ** 0.5."
+          }
         },
         {
           "id": "cpit_ch3_q7",
@@ -1130,7 +1545,12 @@ window.SUBJECT_CPIT110 = {
             "3"
           ],
           "answer": 1,
-          "explanation": "The floor function returns the largest integer less than or equal to x. For negative numbers, moving \"down\" means becoming more negative (-3)."
+          "explanation": "math.floor(x) returns the largest integer <= x (moving left on the number line). Because -3 < -2.1 < -2, flooring -2.1 yields -3.",
+          "wrongReasons": {
+            "0": "-2 is GREATER than -2.1—that is what int(-2.1) or math.ceil(-2.1) returns, not math.floor(-2.1).",
+            "2": "math.floor() always returns an integer, never an unchanged decimal like -2.1.",
+            "3": "math.floor() never flips a negative number to positive."
+          }
         },
         {
           "id": "cpit_ch3_q8",
@@ -1143,7 +1563,12 @@ window.SUBJECT_CPIT110 = {
             "Pi"
           ],
           "answer": 1,
-          "explanation": "All trigonometric functions in Python's math library (like sin, cos, tan) compute angles strictly in radians, not degrees."
+          "explanation": "All trigonometric functions in Python's math module (sin, cos, tan) expect angles in radians—use math.radians(deg) to convert from degrees first.",
+          "wrongReasons": {
+            "0": "Passing degrees directly (e.g., math.sin(90)) treats 90 as 90 radians, giving the wrong answer unless converted with math.radians(90).",
+            "2": "Gradients (gradians) are not used by Python's math library.",
+            "3": "Pi is a mathematical constant (math.pi ≈ 3.14159), not a unit of angle measurement."
+          }
         },
         {
           "id": "cpit_ch3_q9",
@@ -1156,7 +1581,12 @@ window.SUBJECT_CPIT110 = {
             "As an escape sequence."
           ],
           "answer": 1,
-          "explanation": "Python does not possess a distinct char primitive data type; single characters are simply handled as standard strings with a length of exactly 1."
+          "explanation": "Unlike C++ or Java, Python has no separate char data type—a single character like 'A' is simply a str object of length 1.",
+          "wrongReasons": {
+            "0": "Python does not have a built-in char primitive type.",
+            "2": "Characters have ASCII/Unicode integer codes accessible via ord(), but they are stored as 1-character strings, not raw integers.",
+            "3": "Escape sequences (like \\n or \\t) are only special notations for non-printable/special characters inside strings."
+          }
         },
         {
           "id": "cpit_ch3_q10",
@@ -1169,7 +1599,12 @@ window.SUBJECT_CPIT110 = {
             "A boolean indicating if the character is an English letter."
           ],
           "answer": 2,
-          "explanation": "The ord() (ordinal) function converts a single-character string into its corresponding integer ASCII or Unicode numeric code."
+          "explanation": "ord(ch) ('ordinal') takes a single-character string and returns its integer ASCII/Unicode code point (e.g., ord('a') returns 97, ord('A') returns 65).",
+          "wrongReasons": {
+            "0": "String length is returned by len(), and a single character always has length 1 anyway.",
+            "1": "Converting a numeric code back into a character is the reverse function: chr(code).",
+            "3": "Checking if a character is alphabetic is done by ch.isalpha(), not ord()."
+          }
         },
         {
           "id": "cpit_ch3_q11",
@@ -1182,7 +1617,12 @@ window.SUBJECT_CPIT110 = {
             "98"
           ],
           "answer": 2,
-          "explanation": "The chr() function converts an integer back to its character equivalent. Since 'a' is 97, the next sequential letter 'b' corresponds to 98."
+          "explanation": "Lowercase letters are stored consecutively in ASCII: 'a' is 97, so 98 is the very next letter 'b', and chr(98) converts that code back to the character 'b'.",
+          "wrongReasons": {
+            "0": "'a' corresponds to ASCII code 97, not 98.",
+            "1": "Uppercase 'A' starts at ASCII 65 (uppercase 'B' is 66), well below lowercase codes.",
+            "3": "chr() converts an integer into a 1-character string, never returning the integer 98 unchanged."
+          }
         },
         {
           "id": "cpit_ch3_q12",
@@ -1195,7 +1635,12 @@ window.SUBJECT_CPIT110 = {
             "\\b"
           ],
           "answer": 2,
-          "explanation": "The \\n escape sequence inserts a newline linefeed, forcing the terminal cursor to move to the beginning of the next physical line."
+          "explanation": "\\n stands for newline (linefeed), moving output to the start of the next line.",
+          "wrongReasons": {
+            "0": "\\t inserts a horizontal tab space, not a newline.",
+            "1": "\\r is carriage return (moves cursor back to the start of the current line without advancing to a new line).",
+            "3": "\\b is backspace (moves the cursor back one character)."
+          }
         },
         {
           "id": "cpit_ch3_q13",
@@ -1208,7 +1653,12 @@ window.SUBJECT_CPIT110 = {
             "Double quotes cannot be printed inside double quotes."
           ],
           "answer": 0,
-          "explanation": "A backslash escapes the internal double quote (\\\"), preventing it from prematurely terminating the string boundaries."
+          "explanation": "Inside a double-quoted string, \\\" escapes the inner double quote so Python prints it as a literal character instead of ending the string early.",
+          "wrongReasons": {
+            "1": "\\\\ prints a single literal backslash character (\\), not a double quote.",
+            "2": "\\q is not a recognized Python escape sequence.",
+            "3": "Double quotes can easily be printed inside double-quoted strings by escaping them with \\\"."
+          }
         },
         {
           "id": "cpit_ch3_q14",
@@ -1221,7 +1671,12 @@ window.SUBJECT_CPIT110 = {
             "ABDEF"
           ],
           "answer": 1,
-          "explanation": "The \\t escape sequence evaluates as a horizontal tab space. Thus, \"ABC\" and \"DEF\" will be separated by a tab."
+          "explanation": "The \\t escape sequence renders as a horizontal tab character, separating ABC and DEF with a tab gap.",
+          "wrongReasons": {
+            "0": "A newline would require \\n, not \\t.",
+            "2": "A literal backslash would require \\\\, not \\t.",
+            "3": "ABDEF would happen with a backspace (\"ABC\\bDEF\") deleting the 'C', not with \\t."
+          }
         },
         {
           "id": "cpit_ch3_q15",
@@ -1234,7 +1689,12 @@ window.SUBJECT_CPIT110 = {
             "stop=\"\""
           ],
           "answer": 2,
-          "explanation": "By default, Python's print() function concludes with a newline. Passing the end=\"\" keyword argument terminates the output with an empty string instead."
+          "explanation": "print() defaults to end=\"\\n\" (advancing to a new line); passing end=\"\" overrides that terminator so the next print stays on the same line.",
+          "wrongReasons": {
+            "0": "break is a loop-exit keyword and is not a valid print() parameter (using it raises a SyntaxError).",
+            "1": "newline is not a keyword argument accepted by print() and raises a TypeError.",
+            "3": "stop is not a valid parameter of Python's print() function."
+          }
         },
         {
           "id": "cpit_ch3_q16",
@@ -1247,7 +1707,12 @@ window.SUBJECT_CPIT110 = {
             "It formats a string into right-justified text."
           ],
           "answer": 2,
-          "explanation": "The str() function casts numeric or boolean values into their string representations, enabling text-based operations like concatenation."
+          "explanation": "str(value) converts numbers (or other objects) into strings so they can be concatenated with text or formatted as strings.",
+          "wrongReasons": {
+            "0": "Reading text from the console is done by input(), not str().",
+            "1": "Evaluating a string as a math expression is done by eval(), not str().",
+            "3": "Right-justifying text within a field width is done by format(text, \">20s\"), not str()."
+          }
         },
         {
           "id": "cpit_ch3_q17",
@@ -1260,7 +1725,12 @@ window.SUBJECT_CPIT110 = {
             "It removes all spaces between the strings."
           ],
           "answer": 2,
-          "explanation": "When operating on string operands, the + operator serves as a concatenation tool to seamlessly merge the texts together."
+          "explanation": "When both operands are strings, + acts as the string concatenation operator, joining them end-to-end into \"Welcome to Python\".",
+          "wrongReasons": {
+            "0": "A TypeError only occurs when mixing a string with a non-string (e.g., \"Age: \" + 20), not when adding two strings.",
+            "1": "+ joins the text contents; adding lengths would require len(s1) + len(s2).",
+            "3": "Concatenation preserves every character—including spaces—verbatim."
+          }
         },
         {
           "id": "cpit_ch3_q18",
@@ -1273,7 +1743,12 @@ window.SUBJECT_CPIT110 = {
             "ord()"
           ],
           "answer": 1,
-          "explanation": "The input() function pauses execution and safely captures keyboard input directly as raw string data."
+          "explanation": "input() reads the user's keyboard entry and always returns it verbatim as a raw string without any numeric conversion.",
+          "wrongReasons": {
+            "0": "eval() parses and evaluates a string as a Python expression/number—it does not read from the keyboard and would try to convert digits into numbers.",
+            "2": "str() converts an already-existing value into a string; it cannot read input from the user.",
+            "3": "ord() returns the integer ASCII code of a single character."
+          }
         },
         {
           "id": "cpit_ch3_q19",
@@ -1286,7 +1761,12 @@ window.SUBJECT_CPIT110 = {
             "&"
           ],
           "answer": 0,
-          "explanation": "The backslash \\ explicitly acts as a line continuation character, instructing the parser to treat the following physical line as part of the current logic."
+          "explanation": "A trailing backslash (\\) at the end of a line explicitly tells the Python interpreter that the statement continues on the next physical line.",
+          "wrongReasons": {
+            "1": "Forward slash (/) is the float division operator, not a line-continuation symbol.",
+            "2": "+ is an arithmetic/concatenation operator; at the end of an unparenthesized line it causes a SyntaxError.",
+            "3": "& is the bitwise AND operator, not a line-continuation character."
+          }
         },
         {
           "id": "cpit_ch3_q20",
@@ -1299,7 +1779,12 @@ window.SUBJECT_CPIT110 = {
             "Floating-point conversion code"
           ],
           "answer": 3,
-          "explanation": "The letter f signifies a floating-point presentation type, forcing the numeric output to display explicitly as a decimal fraction."
+          "explanation": "In \"10.2f\", 10 is the total field width, .2 is the precision (digits after the decimal), and f is the floating-point conversion code.",
+          "wrongReasons": {
+            "0": "The field width is specified by the leading number 10, not the letter f.",
+            "1": "f indicates fixed-point floating-point display, not the word 'Function'.",
+            "2": "f stands specifically for floating-point format (contrast d for decimal integer, s for string, % for percentage)."
+          }
         },
         {
           "id": "cpit_ch3_q21",
@@ -1312,7 +1797,12 @@ window.SUBJECT_CPIT110 = {
             "The number of blank spaces to add before the number."
           ],
           "answer": 1,
-          "explanation": "The initial integer (10) defines the total allocated field width for the final string, padding with spaces if the number is shorter."
+          "explanation": "In \"10.2f\", 10 sets the minimum total character width of the output string (counting digits, sign, decimal point, and leading padding spaces).",
+          "wrongReasons": {
+            "0": "The number of digits after the decimal point is controlled by the .2 precision part, not the 10.",
+            "2": "Format specifiers only change how a number is displayed; they never multiply the underlying value by 10.",
+            "3": "10 is the TOTAL width (value + padding), not the exact number of spaces prepended."
+          }
         },
         {
           "id": "cpit_ch3_q22",
@@ -1325,7 +1815,12 @@ window.SUBJECT_CPIT110 = {
             "It causes the format function to truncate the decimal point."
           ],
           "answer": 1,
-          "explanation": "The percentage specifier % inherently multiplies the numeric value by 100 and automatically appends the '%' character to the string output."
+          "explanation": "The % format conversion code automatically multiplies the number by 100, rounds to the requested decimal places, and appends a '%' sign (0.53457 -> '    53.46%').",
+          "wrongReasons": {
+            "0": "Dividing by 100 would go the wrong way—decimals like 0.53 must be multiplied by 100 to display as 53%.",
+            "2": "Modulo remainder is the % arithmetic operator, not the % presentation code inside format().",
+            "3": "The .2 in \"10.2%\" keeps 2 decimal places (with rounding); it does not truncate the decimal point."
+          }
         },
         {
           "id": "cpit_ch3_q23",
@@ -1338,7 +1833,12 @@ window.SUBJECT_CPIT110 = {
             "Unjustified"
           ],
           "answer": 2,
-          "explanation": "In Python string formatting, all numeric types (integers and floats) align to the right edge of their allocated format boundaries by default."
+          "explanation": "By default in Python's format(), numeric values (int and float) are right-justified inside their allocated field width so decimal points and columns line up neatly.",
+          "wrongReasons": {
+            "0": "Left-justification is the default for strings (s), not for numbers (d, f, e, %).",
+            "1": "Centering requires explicitly adding the ^ alignment modifier (e.g., \"^10.2f\").",
+            "3": "format() always applies an explicit default alignment (right for numbers, left for strings) whenever a width is given."
+          }
         },
         {
           "id": "cpit_ch3_q24",
@@ -1351,7 +1851,12 @@ window.SUBJECT_CPIT110 = {
             "="
           ],
           "answer": 2,
-          "explanation": "The less-than bracket < functions as an alignment modifier instructing Python to explicitly left-justify the value."
+          "explanation": "Think of the arrow direction: < points left to force left-justification within the field width (e.g., format(57.4, \"<10.2f\")).",
+          "wrongReasons": {
+            "0": "> points right and forces right-justification.",
+            "1": "^ centers the item within its field width.",
+            "3": "= places padding after the sign (+/-) before digits, rather than left-justifying the item."
+          }
         },
         {
           "id": "cpit_ch3_q25",
@@ -1364,7 +1869,12 @@ window.SUBJECT_CPIT110 = {
             "f"
           ],
           "answer": 2,
-          "explanation": "The d specifier stands for a standard base-10 decimal integer output. Attempting to use d on a float will raise an error."
+          "explanation": "The conversion code d ('decimal integer') formats base-10 integers inside format() (e.g., format(42, \"5d\")).",
+          "wrongReasons": {
+            "0": "i is not a valid Python format() conversion code (using it raises a ValueError).",
+            "1": "s is the conversion code for strings, not integers.",
+            "3": "f formats numbers as floating-point decimals with fractional digits, not plain decimal integers."
+          }
         },
         {
           "id": "cpit_ch3_q26",
@@ -1377,7 +1887,12 @@ window.SUBJECT_CPIT110 = {
             "Justified to fit the word length exactly"
           ],
           "answer": 1,
-          "explanation": "Unlike numeric types, text strings are implicitly left-justified within a fixed field width by default."
+          "explanation": "Unlike numbers (which default to right-aligned), strings formatted with the s specifier are left-justified within their field width by default.",
+          "wrongReasons": {
+            "0": "Right-justification is the default for numbers; strings require '>' to right-justify.",
+            "2": "Centering is never the default—it requires explicitly adding '^'.",
+            "3": "When a wider width is specified (like \"20s\"), Python pads with trailing spaces to reach 20 characters rather than shrinking to word length."
+          }
         },
         {
           "id": "cpit_ch3_q27",
@@ -1390,7 +1905,12 @@ window.SUBJECT_CPIT110 = {
             "A syntax error because strings cannot use the > symbol."
           ],
           "answer": 1,
-          "explanation": "The > alignment modifier overrides the default string behavior, forcing the text to right-justify inside the 20-character allocation."
+          "explanation": "The '>' alignment modifier overrides strings' default left alignment, placing \"Python\" at the right edge of a 20-character field (14 leading spaces + 6 letters).",
+          "wrongReasons": {
+            "0": "Left-justification would be the default (\"20s\") or \"<20s\", not \">20s\".",
+            "2": "Centering uses '^' (\"^20s\"), not '>'.",
+            "3": "Strings fully support alignment modifiers (<, >, ^) inside format() without any syntax error."
+          }
         },
         {
           "id": "cpit_ch3_q28",
@@ -1403,7 +1923,12 @@ window.SUBJECT_CPIT110 = {
             "round() completely ignores the precision parameter."
           ],
           "answer": 2,
-          "explanation": "Due to binary fractional approximations, 2.675 is stored slightly lower than its exact literal value; thus, banker's rounding rounds it down to 2.67."
+          "explanation": "Because computers store floats in binary (IEEE 754), 2.675 is actually stored as ~2.6749999999999998 (slightly under halfway), so round(2.675, 2) rounds down to 2.67.",
+          "wrongReasons": {
+            "0": "This is expected IEEE 754 binary floating-point behavior across all modern programming languages, not a Python syntax bug.",
+            "1": "round() performs rounding (not truncation)—for example, round(5.466, 2) correctly rounds up to 5.47.",
+            "3": "round(2.675, 2) definitely uses the precision parameter 2 to produce 2 decimal places."
+          }
         },
         {
           "id": "cpit_ch3_q29",
@@ -1416,7 +1941,12 @@ window.SUBJECT_CPIT110 = {
             "ord()"
           ],
           "answer": 1,
-          "explanation": "The core built-in abs() function returns the absolute value while preserving the original integer type, unlike math.fabs() which always returns a float."
+          "explanation": "The built-in abs(-5) preserves the input's integer type and returns int 5, whereas math.fabs(-5) always converts the result to float 5.0.",
+          "wrongReasons": {
+            "0": "math.fabs() stands for 'float absolute value' and ALWAYS returns a float (e.g., 5.0 even for integer -5).",
+            "2": "math.floor() rounds downward (e.g., math.floor(-5) returns -5, not +5).",
+            "3": "ord() returns the ASCII code of a character, not an absolute value."
+          }
         },
         {
           "id": "cpit_ch3_q30",
@@ -1429,7 +1959,12 @@ window.SUBJECT_CPIT110 = {
             "Binary code"
           ],
           "answer": 2,
-          "explanation": "The \\b sequence represents a backspace, moving the output cursor back by one position to overwrite preceding text in the console."
+          "explanation": "\\b is the backspace escape sequence, shifting the cursor back one character position.",
+          "wrongReasons": {
+            "0": "A literal backslash is represented by \\\\, not \\b.",
+            "1": "Blank spaces are typed directly or inserted as tabs with \\t, not \\b.",
+            "3": "\\b has nothing to do with binary code representation."
+          }
         }
       ]
     },
@@ -1453,7 +1988,12 @@ window.SUBJECT_CPIT110 = {
             "Import statements"
           ],
           "answer": 2,
-          "explanation": "Selection statements (if, elif, else) dictate branching control flow, executing particular code paths conditionally based on boolean logic."
+          "explanation": "Selection statements (if, if-else, if-elif-else) let a program evaluate conditions and choose which branch of statements to execute.",
+          "wrongReasons": {
+            "0": "Assignment statements (=) simply store values in variables without branching.",
+            "1": "Iteration statements (while, for loops) repeat a block of code rather than choosing among alternative branches.",
+            "3": "Import statements load external modules (like math or random) into your script."
+          }
         },
         {
           "id": "cpit_ch4_q2",
@@ -1466,7 +2006,12 @@ window.SUBJECT_CPIT110 = {
             "An expression that truncates floating-point numbers."
           ],
           "answer": 1,
-          "explanation": "Boolean expressions rely on logical or relational operators to distill computations into a strict binary True or False resolution."
+          "explanation": "A Boolean expression uses relational or logical operators (like x > 5 or a == b) and always evaluates strictly to either True or False.",
+          "wrongReasons": {
+            "0": "Generating random numbers is handled by the random module, not Boolean expressions.",
+            "2": "Assigning strings uses an assignment statement (=), not a Boolean expression.",
+            "3": "Truncating floating-point numbers is performed by int(), not Boolean expressions."
+          }
         },
         {
           "id": "cpit_ch4_q3",
@@ -1479,7 +2024,12 @@ window.SUBJECT_CPIT110 = {
             "<="
           ],
           "answer": 1,
-          "explanation": "The double equals sign == evaluates equality between two objects, distinguishing it from the single equals sign = used for variable assignment."
+          "explanation": "Double equals (==) is Python's relational comparison operator for testing whether two values are equal.",
+          "wrongReasons": {
+            "0": "Single equals (=) is the assignment operator—using it where a comparison is expected causes a SyntaxError.",
+            "2": "!= tests 'not equal to', the opposite of equality.",
+            "3": "<= tests 'less than or equal to', not strict equality."
+          }
         },
         {
           "id": "cpit_ch4_q4",
@@ -1492,7 +2042,12 @@ window.SUBJECT_CPIT110 = {
             "Failing to import the boolean module."
           ],
           "answer": 1,
-          "explanation": "Beginners frequently insert a single = inside an if conditional check by accident, causing an immediate SyntaxError."
+          "explanation": "Writing if x = 5: instead of if x == 5: is a classic beginner pitfall because = assigns a value rather than comparing, causing an immediate SyntaxError.",
+          "wrongReasons": {
+            "0": "Choosing >= vs. > is an inequality boundary mistake, not an equality-comparison pitfall.",
+            "2": "Comparing a string to a boolean with == is legal in Python (it simply returns False) and is not the main equality pitfall.",
+            "3": "Boolean types (True/False) are built right into Python—there is no 'boolean module' to import."
+          }
         },
         {
           "id": "cpit_ch4_q5",
@@ -1505,7 +2060,12 @@ window.SUBJECT_CPIT110 = {
             "True is 0, False is 1."
           ],
           "answer": 1,
-          "explanation": "The Boolean class is a subclass of the integer class where True carries the underlying numeric value of 1, and False carries the value of 0."
+          "explanation": "In Python, bool is a subclass of int where int(True) == 1 and int(False) == 0.",
+          "wrongReasons": {
+            "0": "True is represented as +1 (never -1); only False is 0.",
+            "2": "False is 0 (not -1); in fact, bool(-1) evaluates to True!",
+            "3": "This swaps the two values—True is 1 and False is 0."
+          }
         },
         {
           "id": "cpit_ch4_q6",
@@ -1518,7 +2078,12 @@ window.SUBJECT_CPIT110 = {
             "15"
           ],
           "answer": 2,
-          "explanation": "Any non-zero numeric value (positive or negative) computes as truthy; only exactly 0 evaluates to False."
+          "explanation": "In Python's truthiness rules for numbers, ONLY zero (0 or 0.0) converts to False; every non-zero number (positive or negative) converts to True.",
+          "wrongReasons": {
+            "0": "-1 is non-zero, so bool(-1) returns True (negative numbers are NOT False!).",
+            "1": "1 is non-zero (and equals True internally), so bool(1) returns True.",
+            "3": "15 is non-zero, so bool(15) returns True."
+          }
         },
         {
           "id": "cpit_ch4_q7",
@@ -1531,7 +2096,12 @@ window.SUBJECT_CPIT110 = {
             "random.int(a, b)"
           ],
           "answer": 0,
-          "explanation": "The randint(a, b) function returns a random integer safely including both endpoint boundaries as potential mathematical outcomes."
+          "explanation": "random.randint(a, b) returns a random integer N satisfying a <= N <= b, meaning BOTH endpoints a and b are inclusive.",
+          "wrongReasons": {
+            "1": "random.randrange(a, b) EXCLUDES the upper endpoint b (returns a <= N < b).",
+            "2": "random.random() takes ZERO arguments and returns a float in [0.0, 1.0)—passing (a, b) raises a TypeError.",
+            "3": "random.int() does not exist in Python's random module."
+          }
         },
         {
           "id": "cpit_ch4_q8",
@@ -1544,7 +2114,12 @@ window.SUBJECT_CPIT110 = {
             "There is no difference; both perfectly mirror each other's output range."
           ],
           "answer": 1,
-          "explanation": "randrange(a, b) behaves identically to the range() function by strictly excluding the upper limit boundary from the potential results."
+          "explanation": "random.randint(0, 10) can return 0 through 10 inclusive (11 possible values), whereas random.randrange(0, 10) mirrors range(0, 10) and stops at 9 (excluding 10).",
+          "wrongReasons": {
+            "0": "Both randint() and randrange() generate integers—neither generates floats.",
+            "2": "This reverses the endpoint behavior: randint includes 10, while randrange excludes 10.",
+            "3": "They differ by the upper boundary (10 is possible with randint, impossible with randrange)."
+          }
         },
         {
           "id": "cpit_ch4_q9",
@@ -1557,7 +2132,12 @@ window.SUBJECT_CPIT110 = {
             "-1.0 < r < 1.0"
           ],
           "answer": 2,
-          "explanation": "random() yields a floating-point number in the half-open interval [0.0, 1.0), meaning 0.0 is possible but 1.0 is strictly omitted."
+          "explanation": "random.random() returns a random floating-point number in the half-open interval [0.0, 1.0): 0.0 is possible, while 1.0 is strictly excluded.",
+          "wrongReasons": {
+            "0": "random.random() never produces values >= 1.0.",
+            "1": "1.0 is strictly excluded (< 1.0), not <= 1.0.",
+            "3": "random.random() never returns negative numbers; its minimum is 0.0."
+          }
         },
         {
           "id": "cpit_ch4_q10",
@@ -1570,7 +2150,12 @@ window.SUBJECT_CPIT110 = {
             "number = random.random(a, b)"
           ],
           "answer": 1,
-          "explanation": "Multiplying by (b - a) expands the magnitude of the range, and adding a elevates the starting point up to the desired floor."
+          "explanation": "Multiplying random.random() by the width (b - a) produces a float in [0, b - a), and adding the starting floor a shifts it cleanly into [a, b).",
+          "wrongReasons": {
+            "0": "a * random.random() * b scales from 0 up to a*b instead of starting at a and ending at b.",
+            "2": "(a + b) * random.random() spans [0, a + b) rather than [a, b).",
+            "3": "random.random() accepts no arguments; passing (a, b) causes a TypeError (use random.uniform(a, b) or the scaling formula)."
+          }
         },
         {
           "id": "cpit_ch4_q11",
@@ -1583,7 +2168,12 @@ window.SUBJECT_CPIT110 = {
             "Parallelogram"
           ],
           "answer": 2,
-          "explanation": "Diamonds represent binary decision branches in standard flowchart architecture, allowing the logic to split."
+          "explanation": "In standard flowcharting, a Diamond represents a Boolean condition/decision where control branches along True or False paths.",
+          "wrongReasons": {
+            "0": "An Oval is the terminal symbol for Start and End.",
+            "1": "A Rectangle represents a sequential processing step or calculation.",
+            "3": "A Parallelogram represents Input or Output operations."
+          }
         },
         {
           "id": "cpit_ch4_q12",
@@ -1596,7 +2186,12 @@ window.SUBJECT_CPIT110 = {
             "Whenever the program successfully compiles."
           ],
           "answer": 2,
-          "explanation": "Conditional control ensures execution happens exclusively if the attached boolean statement evaluates positively to True."
+          "explanation": "A one-way if statement runs its indented body if and only if the Boolean condition evaluates to True.",
+          "wrongReasons": {
+            "0": "When the condition is False, the if block is skipped completely.",
+            "1": "If it ran regardless of the condition, the if statement would have no selective effect.",
+            "3": "Valid syntax/parsing allows the program to run, but execution of the if block still depends strictly on the condition evaluating to True at runtime."
+          }
         },
         {
           "id": "cpit_ch4_q13",
@@ -1609,7 +2204,12 @@ window.SUBJECT_CPIT110 = {
             "By wrapping the statements in parentheses."
           ],
           "answer": 1,
-          "explanation": "Python completely bypasses bracket syntax, mandating whitespace indentation to clearly group code execution blocks."
+          "explanation": "Python defines the body of an if statement by indenting all statements inside the block by the same consistent number of spaces (typically 4 spaces).",
+          "wrongReasons": {
+            "0": "Curly braces {} delimit blocks in C++/Java/JavaScript, NOT in Python (where {} creates a dictionary or set).",
+            "2": "Python uses a colon (:) after the if condition—not a semicolon—and still relies on indentation for block membership.",
+            "3": "Parentheses wrap expressions or tuples, not multi-statement if blocks."
+          }
         },
         {
           "id": "cpit_ch4_q14",
@@ -1622,7 +2222,12 @@ window.SUBJECT_CPIT110 = {
             "An else block is automatically generated."
           ],
           "answer": 2,
-          "explanation": "Lacking an else alternative, a False evaluation causes the interpreter to silently bypass the block and continue downward."
+          "explanation": "With no else branch, a False condition in a one-way if statement simply skips the indented block and continues with the next statement after it.",
+          "wrongReasons": {
+            "0": "A False condition is completely normal runtime behavior and never causes a SyntaxError.",
+            "1": "Executing the body on False would defeat the entire purpose of an if statement.",
+            "3": "Python never auto-generates an else block—nothing happens when the if branch is skipped."
+          }
         },
         {
           "id": "cpit_ch4_q15",
@@ -1635,7 +2240,12 @@ window.SUBJECT_CPIT110 = {
             "Conditional expression"
           ],
           "answer": 2,
-          "explanation": "An if-else statement is specifically tailored for mutual exclusivity, guaranteeing precisely one code path executes."
+          "explanation": "A two-way if-else statement guarantees mutually exclusive execution: the if block runs when True, and the else block runs when False.",
+          "wrongReasons": {
+            "0": "A one-way if statement has no alternative branch when the condition is False.",
+            "1": "Nested if statements put one if inside another for multi-level conditions, rather than a simple True/False fork.",
+            "3": "A conditional expression picks between two single values inline, whereas a two-way if-else statement executes blocks of actions."
+          }
         },
         {
           "id": "cpit_ch4_q16",
@@ -1648,7 +2258,12 @@ window.SUBJECT_CPIT110 = {
             "Sequential if statements"
           ],
           "answer": 2,
-          "explanation": "elif handles sequential condition checking linearly, avoiding the confusing deep right-shifting common in nested statements."
+          "explanation": "A multi-way if-elif-else chain checks multiple mutually exclusive conditions sequentially at a single clean indentation level.",
+          "wrongReasons": {
+            "0": "A single if-else only handles two outcomes (True vs. False).",
+            "1": "Nested if statements can handle multiple cases, but they force progressively deeper rightward indentation that hurts readability.",
+            "3": "Sequential independent if statements test every condition separately (multiple could fire) and do not behave as mutually exclusive alternatives."
+          }
         },
         {
           "id": "cpit_ch4_q17",
@@ -1661,7 +2276,12 @@ window.SUBJECT_CPIT110 = {
             "It is tested only after the else block executes."
           ],
           "answer": 1,
-          "explanation": "Evaluation flows linearly top-to-bottom; an elif branch is tested if and only if all preceding conditions failed."
+          "explanation": "Python evaluates if-elif-else strictly top-to-bottom and stops at the first True branch—so an elif condition is tested ONLY if every preceding if/elif condition was False.",
+          "wrongReasons": {
+            "0": "Conditions are never evaluated in parallel; order matters because earlier True branches short-circuit the rest.",
+            "2": "Testing every condition regardless of prior matches is what separate sequential if statements do, not elif.",
+            "3": "The else block is the final fallback and runs last only if all if and elif conditions failed."
+          }
         },
         {
           "id": "cpit_ch4_q18",
@@ -1674,7 +2294,12 @@ window.SUBJECT_CPIT110 = {
             "Using capital letters in variable names."
           ],
           "answer": 2,
-          "explanation": "Because structure is strictly dictated by spacing, unintended indentation shifts accidentally exclude or include code in conditional blocks."
+          "explanation": "Because Python uses whitespace alone to mark block boundaries, accidental indentation mismatches either raise an IndentationError or silently execute lines outside the intended if/else block.",
+          "wrongReasons": {
+            "0": "Python allows as many elif clauses as your logic needs without error.",
+            "1": "Selection statements do not require importing the math module.",
+            "3": "Capital letters in variable names are completely legal (as long as you are consistent with case sensitivity)."
+          }
         },
         {
           "id": "cpit_ch4_q19",
@@ -1687,7 +2312,12 @@ window.SUBJECT_CPIT110 = {
             "Comparing floats causes a memory overflow error."
           ],
           "answer": 2,
-          "explanation": "Binary fractional imprecision guarantees that slight rounding artifacts will often cause direct equivalence (==) tests to fail unexpectedly."
+          "explanation": "Floating-point numbers are binary approximations (e.g., 1.0 - 0.9 == 0.09999999999999998 != 0.1), so direct == comparisons can unexpectedly return False—check abs(a - b) < EPSILON instead.",
+          "wrongReasons": {
+            "0": "Python does support == on floats syntactically; the problem is mathematical inaccuracy, not lack of support.",
+            "1": "== performs an exact bit-level value comparison and never auto-rounds numbers.",
+            "3": "Comparing floats never causes a memory overflow; it simply evaluates to False when tiny rounding errors differ."
+          }
         },
         {
           "id": "cpit_ch4_q20",
@@ -1700,7 +2330,12 @@ window.SUBJECT_CPIT110 = {
             "Use a while loop instead."
           ],
           "answer": 1,
-          "explanation": "Adhering to DRY (Don't Repeat Yourself) principles, universal logic unaffected by a conditional check belongs completely outside of the branching logic."
+          "explanation": "Any statement that runs identically in both the if and else branches doesn't depend on the condition—factor it out right after the if-else block to keep code DRY and maintainable.",
+          "wrongReasons": {
+            "0": "Deleting the else block would remove the unique alternative logic that actually belongs in else.",
+            "2": "Duplicating code even more times creates maintenance bugs whenever that logic needs to change.",
+            "3": "A while loop repeats code; it does not eliminate duplicated statements inside a selection branch."
+          }
         },
         {
           "id": "cpit_ch4_q21",
@@ -1713,7 +2348,12 @@ window.SUBJECT_CPIT110 = {
             "An eval() function"
           ],
           "answer": 1,
-          "explanation": "A continuous scale is efficiently mapped into discrete, mutually exclusive categorical buckets using an if-elif-else chain."
+          "explanation": "A chained if-elif-else maps a continuous numeric score (like BMI) cleanly into mutually exclusive ranges (Underweight, Normal, Overweight, Obese) in order.",
+          "wrongReasons": {
+            "0": "Deeply nested if statements work in theory but create cluttered, hard-to-read staircase indentation.",
+            "2": "A single one-way if can only test one threshold, not four distinct BMI categories.",
+            "3": "eval() converts strings to numbers; it is not a selection structure."
+          }
         },
         {
           "id": "cpit_ch4_q22",
@@ -1726,7 +2366,12 @@ window.SUBJECT_CPIT110 = {
             "=="
           ],
           "answer": 2,
-          "explanation": "The and operator enforces strict conjunction logic, rendering the entire expression False if even a single operand fails."
+          "explanation": "The logical conjunction 'and' returns True if and only if BOTH the left and right operands evaluate to True.",
+          "wrongReasons": {
+            "0": "'or' returns True as soon as at least one operand is True.",
+            "1": "'not' is a unary operator that negates a single Boolean operand.",
+            "3": "== tests whether two operands are equal—for example, False == False returns True even though neither operand is True."
+          }
         },
         {
           "id": "cpit_ch4_q23",
@@ -1739,7 +2384,12 @@ window.SUBJECT_CPIT110 = {
             "!="
           ],
           "answer": 1,
-          "explanation": "The or operator applies disjunction logic, satisfying the condition completely so long as any singular operand evaluates positively."
+          "explanation": "The logical disjunction 'or' returns True whenever AT LEAST ONE operand is True (and False only when both operands are False).",
+          "wrongReasons": {
+            "0": "'and' requires BOTH operands to be True.",
+            "2": "'not' only takes a single operand and flips its truth value.",
+            "3": "!= checks inequality—True != True is False even though both operands are True."
+          }
         },
         {
           "id": "cpit_ch4_q24",
@@ -1752,7 +2402,12 @@ window.SUBJECT_CPIT110 = {
             "It converts all booleans to integers to speed up calculation."
           ],
           "answer": 2,
-          "explanation": "Recognizing that an and conjunction cannot succeed if the first variable fails, Python immediately bypasses executing the right side entirely."
+          "explanation": "For A and B, if A is False the entire conjunction can never be True, so Python short-circuits immediately to False without even evaluating B.",
+          "wrongReasons": {
+            "0": "Python always evaluates the left operand first (left-to-right).",
+            "1": "If the left operand of 'and' is True, Python MUST still evaluate the right operand to know whether the whole expression is True or False.",
+            "3": "Short-circuiting works by skipping unnecessary evaluation, not by converting booleans to integers."
+          }
         },
         {
           "id": "cpit_ch4_q25",
@@ -1765,7 +2420,12 @@ window.SUBJECT_CPIT110 = {
             "It delays evaluation until the end of the program."
           ],
           "answer": 1,
-          "explanation": "Once the left condition of an or statement establishes a True baseline, overall success is guaranteed, negating the need to evaluate further."
+          "explanation": "For A or B, as soon as A evaluates to True the overall disjunction is guaranteed True, so Python short-circuits and skips evaluating B.",
+          "wrongReasons": {
+            "0": "If the left operand of 'or' is False, Python MUST evaluate the right operand to see if it is True.",
+            "2": "'or' never negates its operands; negation is performed by 'not'.",
+            "3": "Boolean expressions are evaluated immediately when reached during execution, never delayed to program end."
+          }
         },
         {
           "id": "cpit_ch4_q26",
@@ -1778,7 +2438,12 @@ window.SUBJECT_CPIT110 = {
             "condition1 or condition2"
           ],
           "answer": 2,
-          "explanation": "Negating an AND statement distributes the negation and mathematically flips the inner operator into an OR statement."
+          "explanation": "De Morgan's Law states that pushing 'not' inside parentheses negates each operand AND flips 'and' into 'or': not (A and B) ≡ (not A) or (not B).",
+          "wrongReasons": {
+            "0": "Forgetting to flip 'and' to 'or' breaks equivalence—for example, if A=True and B=False, not(A and B) is True, but (not A and not B) is False.",
+            "1": "Both operands must be negated when distributing 'not'; leaving condition2 unnegated changes the truth table.",
+            "3": "Dropping 'not' completely reverses the meaning when both conditions are True."
+          }
         },
         {
           "id": "cpit_ch4_q27",
@@ -1791,7 +2456,12 @@ window.SUBJECT_CPIT110 = {
             "condition1 or not condition2"
           ],
           "answer": 0,
-          "explanation": "Conversely, negating an OR statement distributes the negation and flips the inner operator into an AND statement."
+          "explanation": "By De Morgan's Law, distributing 'not' over an 'or' negates both operands AND flips 'or' into 'and': not (A or B) ≡ (not A) and (not B).",
+          "wrongReasons": {
+            "1": "Forgetting to flip 'or' into 'and' breaks equivalence whenever one operand is True and the other is False.",
+            "2": "Dropping the negation gives the opposite meaning when both conditions are True.",
+            "3": "Only negating condition2 leaves condition1 unnegated and fails to flip 'or' to 'and'."
+          }
         },
         {
           "id": "cpit_ch4_q28",
@@ -1804,7 +2474,12 @@ window.SUBJECT_CPIT110 = {
             "isLeapYear = (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0)"
           ],
           "answer": 3,
-          "explanation": "Leap years must be divisible by 4, completely skipping century years unless those century years are simultaneously divisible by 400."
+          "explanation": "A year is a leap year if it is divisible by 4 AND NOT a century year (year % 4 == 0 and year % 100 != 0), OR if it is divisible by 400 (year % 400 == 0).",
+          "wrongReasons": {
+            "0": "year % 100 == 0 and year % 400 != 0 are both inverted—this would mark 1900 (not leap) as leap and exclude regular years like 2024.",
+            "1": "Using 'and (year % 400 == 0)' requires EVERY leap year to be divisible by 400, rejecting normal leap years like 2024.",
+            "2": "Using float division (/) instead of modulo (%) tests whether year / 4 equals 0 (only true when year == 0), not divisibility."
+          }
         },
         {
           "id": "cpit_ch4_q29",
@@ -1817,7 +2492,12 @@ window.SUBJECT_CPIT110 = {
             "expression1 else expression2 if boolean-expression"
           ],
           "answer": 1,
-          "explanation": "Python incorporates ternary logic via concise inline syntax: value_if_true if condition else value_if_false."
+          "explanation": "Python's ternary conditional expression places the True value first, followed by 'if condition else' and the False value: expression1 if boolean-expression else expression2.",
+          "wrongReasons": {
+            "0": "Colons (:) belong to full if/else statement blocks, not inline conditional expressions.",
+            "2": "condition ? expr1 : expr2 is C/C++/Java/JavaScript ternary syntax—it raises a SyntaxError in Python.",
+            "3": "Putting 'else' before 'if' violates Python's conditional expression grammar."
+          }
         },
         {
           "id": "cpit_ch4_q30",
@@ -1830,7 +2510,12 @@ window.SUBJECT_CPIT110 = {
             "-5"
           ],
           "answer": 2,
-          "explanation": "The condition tests if -5 > 0. Since it evaluates to False, the expression falls back to the alternative else value, returning -1."
+          "explanation": "When x = -5, the condition x > 0 (-5 > 0) evaluates to False, so the conditional expression selects the 'else' branch and assigns -1 to y.",
+          "wrongReasons": {
+            "0": "1 is only selected when x > 0 is True.",
+            "1": "0 does not appear as either output option in this conditional expression.",
+            "3": "-5 is the value of x, not the else result (-1) assigned to y."
+          }
         },
         {
           "id": "cpit_ch4_q31",
@@ -1843,7 +2528,12 @@ window.SUBJECT_CPIT110 = {
             "Addition (+)"
           ],
           "answer": 2,
-          "explanation": "Exponentiation (**) commands supremacy over standard mathematical and logical operators in the hierarchy of execution precedence."
+          "explanation": "Exponentiation (**) sits above *, /, +, -, relational operators, and all logical operators (not, and, or) in Python's precedence table.",
+          "wrongReasons": {
+            "0": "Multiplication (*) is evaluated after exponentiation (**).",
+            "1": "Logical negation (not) has much lower precedence than all arithmetic and relational operators.",
+            "3": "Addition (+) is evaluated after both exponentiation (**) and multiplication (*)."
+          }
         },
         {
           "id": "cpit_ch4_q32",
@@ -1856,7 +2546,12 @@ window.SUBJECT_CPIT110 = {
             "not, or, and"
           ],
           "answer": 1,
-          "explanation": "Python processes boolean logic by resolving negations (not), moving to conjunctions (and), and finishing with disjunctions (or)."
+          "explanation": "Among Python's three logical operators, 'not' binds tightest (highest), followed by 'and', and 'or' is evaluated last (lowest).",
+          "wrongReasons": {
+            "0": "'not' has higher precedence than both 'and' and 'or', never lowest.",
+            "2": "This reverses the entire hierarchy—'or' is lowest and 'not' is highest.",
+            "3": "'and' has higher precedence than 'or' (just like multiplication comes before addition)."
+          }
         },
         {
           "id": "cpit_ch4_q33",
@@ -1869,7 +2564,12 @@ window.SUBJECT_CPIT110 = {
             "Short-circuit rules"
           ],
           "answer": 2,
-          "explanation": "When dealing with equivalent precedence limits, operator associativity rules dictate the directional sequence of operations."
+          "explanation": "When two adjacent operators share identical precedence (like - and +, or * and /), operator associativity defines whether Python groups them left-to-right or right-to-left.",
+          "wrongReasons": {
+            "0": "Python never orders operator evaluation alphabetically.",
+            "1": "Expression evaluation in Python is 100% deterministic—never randomized.",
+            "3": "Short-circuit rules only decide whether to skip the right operand of 'and'/'or', not how equal-precedence arithmetic operators group."
+          }
         },
         {
           "id": "cpit_ch4_q34",
@@ -1882,7 +2582,12 @@ window.SUBJECT_CPIT110 = {
             "Integer division (//) and modulo (%)"
           ],
           "answer": 1,
-          "explanation": "Exponentiation and standard value assignment naturally resolve starting from the right side of the expression."
+          "explanation": "Nearly all binary operators in Python evaluate left-to-right, EXCEPT assignment operators (a = b = 1) and exponentiation (2 ** 3 ** 2 = 2 ** 9 = 512), which are right-associative.",
+          "wrongReasons": {
+            "0": "Relational operators are evaluated left-to-right (or chained like a < b < c).",
+            "2": "Logical operators 'and' and 'or' are strictly left-associative (essential for short-circuit evaluation).",
+            "3": "Integer division (//) and modulo (%) are left-associative along with * and /."
+          }
         },
         {
           "id": "cpit_ch4_q35",
@@ -1895,7 +2600,12 @@ window.SUBJECT_CPIT110 = {
             "Exceptions"
           ],
           "answer": 2,
-          "explanation": "A bug refers to a flawed logical configuration that circumvents error-handling bounds but delivers unintentionally wrong behaviors."
+          "explanation": "Logic flaws that allow code to run without crashing while producing incorrect or unintended outputs are classically termed 'bugs'.",
+          "wrongReasons": {
+            "0": "Syntax errors are grammar mistakes caught before the program runs.",
+            "1": "Runtime errors are execution-time crashes (like ZeroDivisionError), not silent logic errors.",
+            "3": "Exceptions are runtime error objects raised when an illegal operation happens during execution."
+          }
         },
         {
           "id": "cpit_ch4_q36",
@@ -1908,7 +2618,12 @@ window.SUBJECT_CPIT110 = {
             "Removing all comments from the code."
           ],
           "answer": 0,
-          "explanation": "IDE debuggers provide stepping commands, breakpoint tracking, and memory insights critical for isolating deep systemic faults in massive codebases."
+          "explanation": "For large, complex codebases, an IDE's integrated debugger (like PyCharm's) is far more efficient than scattering print() calls because it lets you set breakpoints, step line-by-line, and inspect every variable live.",
+          "wrongReasons": {
+            "1": "Reinstalling the interpreter never fixes logic bugs in your own program.",
+            "2": "Adding unnecessary nested if statements makes code more complex and harder to debug.",
+            "3": "Comments are ignored at runtime, so deleting them has zero effect on finding bugs."
+          }
         },
         {
           "id": "cpit_ch4_q37",
@@ -1921,7 +2636,12 @@ window.SUBJECT_CPIT110 = {
             "Display and actively watch variable values change."
           ],
           "answer": 1,
-          "explanation": "Debuggers are passive diagnostic instruments; they trace memory paths but lack the capability to autonomously generate logic to fix human errors."
+          "explanation": "A debugger is a diagnostic inspection tool—it lets you step, pause at breakpoints, and watch variables, but it CANNOT automatically invent new algorithms to fix your logic.",
+          "wrongReasons": {
+            "0": "Stepping through a single statement at a time (Step Over / Step Into) is a core debugger feature.",
+            "2": "Setting breakpoints to pause execution at specific lines is one of the primary uses of a debugger.",
+            "3": "Displaying and watching live variable values in memory is a central capability of IDE debuggers."
+          }
         }
       ]
     },
@@ -2580,7 +3300,12 @@ window.SUBJECT_CPIT110 = {
             "A memory location that permanently locks a constant value."
           ],
           "answer": 1,
-          "explanation": "A function is a named, reusable group of statements bundled together to accomplish a specific task."
+          "explanation": "A function is a named, reusable collection of indented statements grouped together to perform a specific operation whenever invoked.",
+          "wrongReasons": {
+            "0": "Terminating a loop immediately is done by the 'break' keyword, not a function.",
+            "2": "Decimal numbers are stored by the 'float' data type, not functions.",
+            "3": "A memory location holding a constant value describes a named constant, not a function."
+          }
         },
         {
           "id": "cpit_ch6_q2",
@@ -2593,7 +3318,12 @@ window.SUBJECT_CPIT110 = {
             "Converting floats to integers, generating random numbers, and sorting strings."
           ],
           "answer": 2,
-          "explanation": "Functions promote code reuse, break complex problems into manageable pieces, and make programs far easier to maintain."
+          "explanation": "Check Point #1 highlights three core benefits of functions: reusing code (write once, call many times), reducing program complexity through modularization, and making code much easier to maintain and debug.",
+          "wrongReasons": {
+            "0": "Functions do not change CPU clock speed, auto-fix syntax errors, or create unlimited RAM.",
+            "1": "Functions still use variables, rely strictly on indentation, and run through the Python interpreter.",
+            "3": "Type conversion, random numbers, and string sorting are specific tasks, not the general architectural benefits of functions."
+          }
         },
         {
           "id": "cpit_ch6_q3",
@@ -2606,7 +3336,12 @@ window.SUBJECT_CPIT110 = {
             "monthlyPayment(loan, numberOfYears, annualInterestRate)"
           ],
           "answer": 0,
-          "explanation": "random.randint(a, b) is built into Python's standard random library, whereas the other options are custom user-defined functions."
+          "explanation": "random.randint(a, b) is a predefined function supplied by Python's standard random library, ready to call once you import random.",
+          "wrongReasons": {
+            "1": "printGrade(score) is a custom user-defined example function written in Chapter 6 (Program 3).",
+            "2": "getCommission(...) is a custom user-defined function from the Chapter 6 Check Point exercises.",
+            "3": "monthlyPayment(...) is a custom user-defined function, not part of Python's standard library."
+          }
         },
         {
           "id": "cpit_ch6_q4",
@@ -2619,7 +3354,12 @@ window.SUBJECT_CPIT110 = {
             "Function name, parameters, and function body."
           ],
           "answer": 3,
-          "explanation": "Every Python function definition consists of three parts: the function name, its parameter list (possibly empty), and the indented function body."
+          "explanation": "Every Python function definition consists of three essential components: the function name, the parameter list inside parentheses, and the indented function body.",
+          "wrongReasons": {
+            "0": "Imports, loops, and sentinels are optional program elements, not the three structural parts of a function definition.",
+            "1": "Caller, activation record, and call stack describe runtime function execution in memory, not the static definition components.",
+            "2": "Relational operators and print statements are optional statements, not required definition components."
+          }
         },
         {
           "id": "cpit_ch6_q5",
@@ -2632,7 +3372,12 @@ window.SUBJECT_CPIT110 = {
             "Only if the function contains at least two parameters."
           ],
           "answer": 1,
-          "explanation": "Reading a def block only defines the function in memory; its body executes only when the function is explicitly called (invoked)."
+          "explanation": "When Python encounters a def block, it only registers the function object in memory; the statements inside its body execute ONLY when the function is actually called (invoked).",
+          "wrongReasons": {
+            "0": "Reading the def header defines the function without running its body.",
+            "2": "Functions never execute automatically before main() unless explicitly called.",
+            "3": "A function runs when called regardless of whether it has 0, 1, or many parameters."
+          }
         },
         {
           "id": "cpit_ch6_q6",
@@ -2645,7 +3390,12 @@ window.SUBJECT_CPIT110 = {
             "It begins with main, requires at least one parameter, and uses curly braces { }."
           ],
           "answer": 1,
-          "explanation": "A Python function header begins with def, followed by the function name, parentheses enclosing parameters, and a trailing colon (:)."
+          "explanation": "A Python function header starts with the keyword def, followed by the function name, parentheses containing optional formal parameters, and ends with a colon (:).",
+          "wrongReasons": {
+            "0": "JavaScript uses 'function' and semicolons—Python uses 'def', formal parameters, and a trailing colon (:).",
+            "2": "'return' goes inside the function body, never at the start of the header, and headers end with ':' not '.'.",
+            "3": "Python does not use curly braces {} for function bodies and does not require a parameter or the name 'main'."
+          }
         },
         {
           "id": "cpit_ch6_q7",
@@ -2658,7 +3408,12 @@ window.SUBJECT_CPIT110 = {
             "Formal parameters are used only in void functions, whereas actual parameters are used only in value-returning functions."
           ],
           "answer": 0,
-          "explanation": "Formal parameters are the placeholder variables declared in the def header; actual parameters (arguments) are the real values passed during a call."
+          "explanation": "Formal parameters are the placeholder variable names defined in the function header (def max(num1, num2):), whereas actual parameters (arguments) are the concrete values passed in at the call site (max(5, 2)).",
+          "wrongReasons": {
+            "1": "Both formal and actual parameters can represent any Python data type (int, float, str, bool, etc.).",
+            "2": "Formal parameters are defined in the function header (not inside main()), and arguments do not have to be global constants.",
+            "3": "Both void and value-returning functions can accept formal parameters and receive actual arguments."
+          }
         },
         {
           "id": "cpit_ch6_q8",
@@ -2671,7 +3426,12 @@ window.SUBJECT_CPIT110 = {
             "Parameters are optional; a function may have no parameters at all (such as random.random())."
           ],
           "answer": 3,
-          "explanation": "Parameters are optional in Python—functions like random.random() or main() take zero parameters with empty parentheses ()."
+          "explanation": "Parameters are completely optional in Python—a function with no inputs simply uses empty parentheses (), such as def main(): or random.random().",
+          "wrongReasons": {
+            "0": "Many functions take zero parameters (e.g., main(), random.random()).",
+            "1": "Python functions can define any number of formal parameters (0, 1, 2, 3, or more).",
+            "2": "ALL_CAPS is the convention for constants, not formal parameters (which use lowercase/camelCase)."
+          }
         },
         {
           "id": "cpit_ch6_q9",
@@ -2684,7 +3444,12 @@ window.SUBJECT_CPIT110 = {
             "The activation records of all previously called functions."
           ],
           "answer": 1,
-          "explanation": "The function body contains the indented block of executable statements that carry out the function's work."
+          "explanation": "The function body is the indented block of statements directly beneath the def header that specifies what operations the function performs.",
+          "wrongReasons": {
+            "0": "Import statements are normally placed at the top of the file, not exclusively inside function bodies.",
+            "2": "The def keyword and formal parameter list form the function HEADER, not the body.",
+            "3": "Activation records are runtime memory frames managed on the call stack, not lines of code inside a function body."
+          }
         },
         {
           "id": "cpit_ch6_q10",
@@ -2697,7 +3462,12 @@ window.SUBJECT_CPIT110 = {
             "All variables in the caller function are erased from memory."
           ],
           "answer": 2,
-          "explanation": "Executing return immediately terminates the function and sends control (and optionally a value) back to the caller."
+          "explanation": "Executing return immediately ends execution of the current function (skipping any lines below it in that function) and passes control—and any return value—back to the caller.",
+          "wrongReasons": {
+            "0": "Skipping one loop iteration is what 'continue' does; 'return' exits the entire function immediately.",
+            "1": "return is normal function termination and never aborts the program with a runtime error.",
+            "3": "The caller's activation record and local variables remain completely intact on the call stack when a called function returns."
+          }
         },
         {
           "id": "cpit_ch6_q11",
@@ -2710,7 +3480,12 @@ window.SUBJECT_CPIT110 = {
             "Enclosing the function name in double quotation marks."
           ],
           "answer": 0,
-          "explanation": "Standard Python conventions format multi-word function names in camelCase (textbook style, e.g., computeArea) or snake_case (PEP 8, e.g., compute_area)."
+          "explanation": "Multi-word Python function names start lowercase and follow either camelCase (textbook convention, e.g., computeArea) or snake_case with underscores (PEP 8, e.g., compute_area).",
+          "wrongReasons": {
+            "1": "Spaces are illegal in Python identifiers (SyntaxError), and ALL_CAPS is reserved for constants.",
+            "2": "Identifiers cannot begin with a digit (1ComputeArea is a SyntaxError).",
+            "3": "Double quotes create a string literal, not a valid function identifier."
+          }
         },
         {
           "id": "cpit_ch6_q12",
@@ -2723,7 +3498,12 @@ window.SUBJECT_CPIT110 = {
             "A syntax error caused by missing parentheses."
           ],
           "answer": 1,
-          "explanation": "The caller is the script or parent function that invokes (calls) another function."
+          "explanation": "The 'caller' is the program or parent function that invokes (calls) another function and receives control back when that function finishes.",
+          "wrongReasons": {
+            "0": "'return' is the keyword used by the called function (callee) to send control back.",
+            "2": "A parameter without a default value is simply a required parameter, not a caller.",
+            "3": "Missing parentheses cause a SyntaxError or return a function reference, unrelated to the term 'caller'."
+          }
         },
         {
           "id": "cpit_ch6_q13",
@@ -2736,7 +3516,12 @@ window.SUBJECT_CPIT110 = {
             "A void function requires the eval() keyword when called, whereas a value-returning function does not."
           ],
           "answer": 2,
-          "explanation": "Value-returning functions are typically used inside expressions (assigned or printed), whereas void functions are called as standalone statements."
+          "explanation": "A value-returning function produces a result meant to be used inside an expression (e.g., k = max(i, j) or print(max(i, j))), whereas a void function returns None and is invoked as a standalone statement (e.g., printGrade(85)).",
+          "wrongReasons": {
+            "0": "This is backwards—value-returning functions ARE commonly passed to print(), whereas printing a void function awkwardly prints 'None'.",
+            "1": "Assigning a void function to a variable only stores None, whereas value-returning functions are specifically meant to be assigned or used in expressions.",
+            "3": "Void functions never use eval() when called."
+          }
         },
         {
           "id": "cpit_ch6_q14",
@@ -2749,7 +3534,12 @@ window.SUBJECT_CPIT110 = {
             "It is permissible; the function executes normally and the returned value is simply ignored."
           ],
           "answer": 3,
-          "explanation": "Python permits calling a value-returning function as a standalone statement—it runs normally and its return value is simply discarded."
+          "explanation": "Python allows calling a value-returning function as a standalone statement (like getHello(\"Ali\")); the function runs normally and Python simply discards the returned value without printing or raising an error.",
+          "wrongReasons": {
+            "0": "Ignoring a return value is completely valid syntax and never raises a SyntaxError.",
+            "1": "No TypeError is raised—Python silently discards unused return values.",
+            "2": "In Script Mode, an unassigned return value is NOT printed to the console unless wrapped in print()."
+          }
         },
         {
           "id": "cpit_ch6_q15",
@@ -2762,7 +3552,12 @@ window.SUBJECT_CPIT110 = {
             "Control skips the called function unless a while loop is present."
           ],
           "answer": 0,
-          "explanation": "Invoking a function transfers control into its body and returns control to the caller once return executes or the body ends."
+          "explanation": "When a function is invoked, program control jumps to the first line of the called function and returns right back to the caller's exact call point once a return statement runs or the function body finishes.",
+          "wrongReasons": {
+            "1": "Standard function calls are synchronous—the caller pauses and waits until the called function returns.",
+            "2": "Control always returns to the caller once the called function finishes (unless the program terminates).",
+            "3": "Function calls execute normally regardless of whether a loop is present."
+          }
         },
         {
           "id": "cpit_ch6_q16",
@@ -2775,7 +3570,12 @@ window.SUBJECT_CPIT110 = {
             "Functions must be defined in strict alphabetical order."
           ],
           "answer": 1,
-          "explanation": "Python allows functions to be defined in any order in a file, provided each function is already defined in memory by the time it is actually invoked."
+          "explanation": "Python lets you define functions in any order within a .py file (e.g., main() before or after helper functions) as long as every function is already defined in memory by the moment it is actually called.",
+          "wrongReasons": {
+            "0": "main() does not have to be on line 1—in fact, TestMax.py defines max() first and main() second.",
+            "2": "There is no ordering rule between void and value-returning functions.",
+            "3": "Python never requires alphabetical ordering of function definitions."
+          }
         },
         {
           "id": "cpit_ch6_q17",
@@ -2788,7 +3588,12 @@ window.SUBJECT_CPIT110 = {
             "A module header"
           ],
           "answer": 2,
-          "explanation": "Each function call allocates an activation record (stack frame) storing that invocation's parameters and local variables."
+          "explanation": "Every time a function is invoked, Python creates an activation record (stack frame) in memory to store that specific call's parameters and local variables.",
+          "wrongReasons": {
+            "0": "A sentinel value is a special input that terminates a loop, not a function memory frame.",
+            "1": "A syntax tree is built when parsing source code, not created dynamically per function call to hold local variables.",
+            "3": "A module header is not a runtime storage structure for local variables."
+          }
         },
         {
           "id": "cpit_ch6_q18",
@@ -2801,7 +3606,12 @@ window.SUBJECT_CPIT110 = {
             "In permanent hard-drive storage, kept forever until the computer restarts."
           ],
           "answer": 0,
-          "explanation": "Activation records are managed on the call stack in Last-In, First-Out (LIFO) order so the most recently called function finishes first."
+          "explanation": "Activation records live in the call stack (execution stack) and are pushed and popped in Last-In, First-Out (LIFO) order so the most recently invoked function finishes first.",
+          "wrongReasons": {
+            "1": "The call stack is in RAM (not a text file) and uses LIFO, not FIFO.",
+            "2": "Activation records are runtime memory frames, not stored alphabetically inside the math module.",
+            "3": "Activation records exist temporarily in RAM and are popped/freed as soon as each function returns."
+          }
         },
         {
           "id": "cpit_ch6_q19",
@@ -2814,7 +3624,12 @@ window.SUBJECT_CPIT110 = {
             "main()'s activation record remains intact while max's activation record is placed on top of the stack; when max finishes, its activation record is removed from the stack."
           ],
           "answer": 3,
-          "explanation": "While max(i, j) runs, its activation record sits on top of main()'s frame; once max returns, its frame is popped while main() resumes intact."
+          "explanation": "While max(i, j) executes, main()'s activation record stays intact underneath on the call stack while max's record is pushed on top; once max returns, its record is popped off so main() resumes with all its local variables preserved.",
+          "wrongReasons": {
+            "0": "main()'s activation record is never deleted during a child call—it must stay alive so main() can resume.",
+            "1": "Both frames stay on the stack while max is running (main below, max on top).",
+            "2": "Each function call gets its own separate, isolated activation record so local variables don't collide."
+          }
         },
         {
           "id": "cpit_ch6_q20",
@@ -2827,7 +3642,12 @@ window.SUBJECT_CPIT110 = {
             "A sentinel function"
           ],
           "answer": 1,
-          "explanation": "A function that executes actions (like printing) without returning a meaningful value is called a void function."
+          "explanation": "A function that carries out an action (like printing output) without returning a computed value to the caller is termed a void function (in Python, it implicitly returns None).",
+          "wrongReasons": {
+            "0": "A recursive function is one that calls itself—it can either return a value or be void.",
+            "2": "A value-returning function explicitly returns a data value via return expr, the opposite of a void function.",
+            "3": "'Sentinel function' is not a standard programming category for non-returning functions."
+          }
         },
         {
           "id": "cpit_ch6_q21",
@@ -2840,7 +3660,12 @@ window.SUBJECT_CPIT110 = {
             "\"\" (an empty string)"
           ],
           "answer": 2,
-          "explanation": "Any Python function that finishes without hitting an explicit return value automatically returns the special object None."
+          "explanation": "Every Python function technically returns a value; if execution reaches the end of the body with no explicit return value, Python automatically returns the special singleton object None.",
+          "wrongReasons": {
+            "0": "Python never defaults missing returns to integer 0.",
+            "1": "Missing returns produce None, not Boolean False.",
+            "3": "Missing returns do not produce an empty string \"\"."
+          }
         },
         {
           "id": "cpit_ch6_q22",
@@ -2853,7 +3678,12 @@ window.SUBJECT_CPIT110 = {
             "It evaluates to None, indicating an infinite loop."
           ],
           "answer": 0,
-          "explanation": "None represents the absence of a value/object, so after x = None, x == None evaluates to True."
+          "explanation": "None is Python's special keyword representing 'no value / no object referenced'; after x = None, checking x == None (or x is None) evaluates to True.",
+          "wrongReasons": {
+            "1": "None is distinct from integer 0, and x == None is True, not False.",
+            "2": "None is a built-in Python keyword (capital N), so it never raises a NameError.",
+            "3": "Equality comparisons return a Boolean (True/False), never None, and have nothing to do with infinite loops."
+          }
         },
         {
           "id": "cpit_ch6_q23",
@@ -2866,7 +3696,12 @@ window.SUBJECT_CPIT110 = {
             "None"
           ],
           "answer": 3,
-          "explanation": "Because sum() computes total but has no return statement, it implicitly returns None, which print() displays."
+          "explanation": "sum(1, 2) calculates total = 3 inside its local scope but lacks a return statement, so it implicitly returns None—and print(sum(1, 2)) outputs None.",
+          "wrongReasons": {
+            "0": "3 would only print if the function ended with 'return total'.",
+            "1": "'total' is a local variable name inside sum(), not printed text.",
+            "2": "Python returns None (not 0) when a function omits a return statement."
+          }
         },
         {
           "id": "cpit_ch6_q24",
@@ -2879,7 +3714,12 @@ window.SUBJECT_CPIT110 = {
             "No, return can only be used inside a for loop."
           ],
           "answer": 1,
-          "explanation": "Inside a void function, writing return or return None is completely legal and immediately exits the function back to the caller."
+          "explanation": "Writing bare 'return' or 'return None' inside a void function is completely valid Python—it is often used for early exit (e.g., exiting immediately if score < 0 or score > 100).",
+          "wrongReasons": {
+            "0": "Bare 'return' without an expression is 100% valid syntax in Python and never raises a SyntaxError.",
+            "2": "Bare 'return' returns None, never integer 0.",
+            "3": "return can be placed anywhere inside a function body (not just inside loops)."
+          }
         },
         {
           "id": "cpit_ch6_q25",
@@ -2892,7 +3732,12 @@ window.SUBJECT_CPIT110 = {
             "getGrade(score) eliminates the need for a main() function."
           ],
           "answer": 2,
-          "explanation": "Returning the grade string instead of hard-coding print() makes getGrade(score) reusable in assignments, formatting, or further logic."
+          "explanation": "Returning the grade letter from getGrade(score) decouples computation from display—the caller can print it, store it, write it to a file, or use it in further logic, whereas printGrade(score) can only print to the console.",
+          "wrongReasons": {
+            "0": "Both printGrade() and getGrade() use the exact same if-elif-else grading ladder, not a while loop.",
+            "1": "getGrade(score) still requires the score parameter.",
+            "3": "Using getGrade() still pairs cleanly with a main() driver function."
+          }
         },
         {
           "id": "cpit_ch6_q26",
@@ -2905,7 +3750,12 @@ window.SUBJECT_CPIT110 = {
             "return max(num1, num2)"
           ],
           "answer": 0,
-          "explanation": "Python's inline conditional expression simplifies max cleanly to one line: return num1 if num1 > num2 else num2."
+          "explanation": "Python's inline conditional expression syntax is 'value_if_true if condition else value_if_false', so max(num1, num2) simplifies to: return num1 if num1 > num2 else num2.",
+          "wrongReasons": {
+            "1": "Putting 'if ... :' directly after return is invalid Python syntax.",
+            "2": "? : is C++/Java ternary syntax and raises a SyntaxError in Python.",
+            "3": "Calling return max(num1, num2) inside def max(num1, num2): causes infinite recursion (RecursionError)!"
+          }
         },
         {
           "id": "cpit_ch6_q27",
@@ -2918,7 +3768,12 @@ window.SUBJECT_CPIT110 = {
             "Printing the calendar for a month given the month and year."
           ],
           "answer": 3,
-          "explanation": "Printing a formatted month calendar performs direct output without producing a computed value for the caller, making it a void function."
+          "explanation": "Printing a formatted monthly calendar directly performs console output without producing a single computed value for the caller, so it naturally fits a void function.",
+          "wrongReasons": {
+            "0": "Computing a sales commission produces a numeric amount that should be returned to the caller.",
+            "1": "Computing a square root produces a numeric result that should be returned.",
+            "2": "Testing whether a number is even produces a True/False Boolean that should be returned."
+          }
         },
         {
           "id": "cpit_ch6_q28",
@@ -2931,7 +3786,12 @@ window.SUBJECT_CPIT110 = {
             "def isEven(value, even): which does not use a return statement."
           ],
           "answer": 1,
-          "explanation": "A predicate test like isEven(value) should take the number as a parameter and return a Boolean (True or False)."
+          "explanation": "A predicate function testing a yes/no property like evenness should accept the number as a parameter (def isEven(value):) and return a Boolean (True or False) so callers can use it in if statements.",
+          "wrongReasons": {
+            "0": "Printing 'Even' and returning None prevents the caller from using isEven(x) inside an if condition.",
+            "2": "Taking no parameters leaves the function with no number to test, and returning 0 is not a Boolean.",
+            "3": "Passing a second parameter 'even' and omitting return fails to return a True/False result."
+          }
         },
         {
           "id": "cpit_ch6_q29",
@@ -2944,7 +3804,12 @@ window.SUBJECT_CPIT110 = {
             "Python does not allow passing float arguments like 3.4 to functions."
           ],
           "answer": 2,
-          "explanation": "Misaligned indentation on def function2(n): causes a SyntaxError, and passing hardcoded 3.4 ignores function1's own parameter n."
+          "explanation": "In Check Point #6, indenting def function2(n): unevenly causes a SyntaxError, and calling function2(3.4) inside function1(n, m) ignores the caller's parameter n (and discards the return value).",
+          "wrongReasons": {
+            "0": "elif statements are completely allowed inside any Python function.",
+            "1": "Python functions can freely return negative numbers like -1.",
+            "3": "Passing float arguments like 3.4 to Python functions is completely legal."
+          }
         },
         {
           "id": "cpit_ch6_q30",
@@ -2957,7 +3822,12 @@ window.SUBJECT_CPIT110 = {
             "NameError: name 'smallest' is not defined"
           ],
           "answer": 0,
-          "explanation": "min(n1, n2) computes smallest but omits a return statement, so it returns None and print(min(5, 6)) displays None."
+          "explanation": "min(n1, n2) correctly finds smallest = 5, but it FORGETS the 'return smallest' statement! Therefore min(5, 6) implicitly returns None, and print(min(5, 6)) displays None.",
+          "wrongReasons": {
+            "1": "5 would only be printed if min() included 'return smallest' at the end.",
+            "2": "6 is the larger value and nothing is returned anyway.",
+            "3": "smallest IS defined inside min(); there is no NameError—just a missing return statement."
+          }
         },
         {
           "id": "cpit_ch6_q31",
@@ -2970,7 +3840,12 @@ window.SUBJECT_CPIT110 = {
             "None"
           ],
           "answer": 2,
-          "explanation": "min(5, 6) returns 5, min(51, 3) returns 3, and min(5, 3) returns 3."
+          "explanation": "Here min() properly includes 'return smallest'. Python evaluates the inner calls first: min(5, 6) -> 5 and min(51, 3) -> 3, then the outer call min(5, 3) -> 3, printing 3.",
+          "wrongReasons": {
+            "0": "5 is only the result of the first inner call min(5, 6), before comparing with 3.",
+            "1": "51 is the largest number and is discarded by min(51, 3).",
+            "3": "Unlike Check Point #7, Check Point #8 DOES have 'return smallest', so it returns 3, not None."
+          }
         },
         {
           "id": "cpit_ch6_q32",
@@ -2983,7 +3858,12 @@ window.SUBJECT_CPIT110 = {
             "Hi Omar\nHello Ahmad\n# Hello Jamal #"
           ],
           "answer": 1,
-          "explanation": "printHi() neither prints nor returns; getHello('Ali') returns a string that is never printed; printHello('Ahmad') prints 'Hello Ahmad'; and print('#', getHello('Jamal'), '#') prints '# Hello Jamal #'."
+          "explanation": "Trace each call: printHi('Omar') neither prints nor returns; getHello('Ali') returns 'Hello Ali' but it is never printed; printHello('Ahmad') prints 'Hello Ahmad'; print('#', getHello('Jamal'), '#') prints '# Hello Jamal #'.",
+          "wrongReasons": {
+            "0": "printHi('Omar') has no print() call, and getHello('Ali')'s return value is ignored (not printed).",
+            "2": "Calling printHi('Omar') as a standalone statement does NOT print its None return value.",
+            "3": "printHi('Omar') only assigns message locally and never calls print()."
+          }
         },
         {
           "id": "cpit_ch6_q33",
@@ -2996,7 +3876,12 @@ window.SUBJECT_CPIT110 = {
             "B\n4"
           ],
           "answer": 3,
-          "explanation": "A() returns 1 immediately (skipping print('A') and return 2); B() prints 'B', enters else (since not True is False), and returns 3; r = 1 + 3 = 4, printing B then 4."
+          "explanation": "A() hits 'return 1' on line 1 (immediately exiting, so print('A') and return 2 are unreachable). B() prints 'B', skips 'if not True:' (False), enters else and returns 3. Then r = 1 + 3 = 4, printing B then 4.",
+          "wrongReasons": {
+            "0": "print('A') is dead code after 'return 1' so 'A' never prints, and B() returns 3 (not 6).",
+            "1": "'not True' is False, so B() enters the else branch (returning 3), NOT the if branch (10).",
+            "2": "'A' is never printed because 'return 1' terminates A() before print('A') is reached."
+          }
         },
         {
           "id": "cpit_ch6_q34",
@@ -3009,7 +3894,12 @@ window.SUBJECT_CPIT110 = {
             "513"
           ],
           "answer": 0,
-          "explanation": "range(1, 11) includes 1 through 10 inclusive; 1+2+3+4+5+6+7+8+9+10 = 55."
+          "explanation": "range(1, 10 + 1) = range(1, 11) produces integers 1 through 10 inclusive, whose sum is 1+2+3+4+5+6+7+8+9+10 = 55.",
+          "wrongReasons": {
+            "1": "45 is the sum of 1..9 (if the loop had forgotten the + 1 and used range(i1, i2)).",
+            "2": "10 is only the upper bound i2, not the accumulated sum.",
+            "3": "513 is the sum of a different range in Program 1 (e.g., sum(20, 37)), not sum(1, 10)."
+          }
         },
         {
           "id": "cpit_ch6_q35",
@@ -3022,7 +3912,12 @@ window.SUBJECT_CPIT110 = {
             "num1 = 0, num2 = 0, result = 5"
           ],
           "answer": 2,
-          "explanation": "Calling max(5, 2) binds num1 = 5 and num2 = 2; since 5 > 2, result is set to 5 right before returning."
+          "explanation": "Positional arguments bind in order: i (5) -> num1 = 5, j (2) -> num2 = 2. Because 5 > 2 is True, result is assigned num1 (5) right before return result runs.",
+          "wrongReasons": {
+            "0": "This swaps num1 and num2 (positional arguments match left-to-right: num1=5, num2=2) and picks the minimum instead of maximum.",
+            "1": "result stores the larger value (5), not the smaller value (2).",
+            "3": "num1 and num2 receive the passed values 5 and 2, not 0 and 0."
+          }
         },
         {
           "id": "cpit_ch6_q36",
@@ -3035,7 +3930,12 @@ window.SUBJECT_CPIT110 = {
             "Only after the function finishes and its activation record is popped from the stack."
           ],
           "answer": 1,
-          "explanation": "Local variables exist strictly within the scope and lifetime of the function where they are created."
+          "explanation": "A local variable's scope is restricted strictly to the function where it is created, and it exists only while that function's activation record is active on the call stack.",
+          "wrongReasons": {
+            "0": "Local variables are invisible outside their function—referencing them elsewhere raises a NameError.",
+            "2": "Other functions cannot directly access another function's local variables unless values are passed via arguments or returned.",
+            "3": "Once a function finishes and its activation record is popped, its local variables are destroyed."
+          }
         },
         {
           "id": "cpit_ch6_q37",
@@ -3048,7 +3948,12 @@ window.SUBJECT_CPIT110 = {
             "By matching arguments from right to left starting with the last parameter."
           ],
           "answer": 0,
-          "explanation": "Positional arguments are assigned one-to-one in exact left-to-right order matching the formal parameters in the header."
+          "explanation": "Positional arguments match actual values to formal parameters strictly in left-to-right sequential order (1st argument -> 1st parameter, 2nd -> 2nd, etc.).",
+          "wrongReasons": {
+            "1": "Python never matches positional arguments alphabetically by name (keyword arguments match explicitly by name, not alphabetically).",
+            "2": "Argument binding is 100% deterministic by position, never random.",
+            "3": "Positional binding goes left-to-right starting at the FIRST parameter, not right-to-left."
+          }
         },
         {
           "id": "cpit_ch6_q38",
@@ -3061,7 +3966,12 @@ window.SUBJECT_CPIT110 = {
             "The parameters automatically assume their specified default values."
           ],
           "answer": 3,
-          "explanation": "When a caller omits an argument that has a default value in the def header, Python automatically fills in that default value."
+          "explanation": "Default parameter values (e.g., def printArea(width = 1, height = 2):) serve as automatic fallbacks whenever the caller omits those arguments.",
+          "wrongReasons": {
+            "0": "TypeError for missing arguments only happens when a parameter has NO default value.",
+            "1": "Omitted default parameters take their explicitly defined default values, not None (unless None was set as the default).",
+            "2": "The function runs its full body normally using the default values."
+          }
         },
         {
           "id": "cpit_ch6_q39",
@@ -3074,7 +3984,12 @@ window.SUBJECT_CPIT110 = {
             "By using the print() keyword instead of return."
           ],
           "answer": 2,
-          "explanation": "Writing return val1, val2 returns a tuple of values that the caller can unpack directly (e.g., a, b = func())."
+          "explanation": "Python lets a single return statement return comma-separated values (return val1, val2), packing them into a tuple that the caller can unpack directly (a, b = func()).",
+          "wrongReasons": {
+            "0": "Only the VERY FIRST return statement executes—any subsequent return statement immediately below it is unreachable dead code.",
+            "1": "Unlike C++/Java, Python natively supports returning multiple values via tuple packing/unpacking.",
+            "3": "print() only displays text to the screen and returns None; it cannot send values back to the caller."
+          }
         },
         {
           "id": "cpit_ch6_q40",
@@ -3087,7 +4002,12 @@ window.SUBJECT_CPIT110 = {
             "It allows Python programs to run without an interpreter."
           ],
           "answer": 1,
-          "explanation": "Modularizing programs into focused functions improves reusability, readability, debugging, and long-term maintenance."
+          "explanation": "Modularizing a program into focused functions eliminates duplicate code, keeps each unit small and readable, simplifies debugging, and makes future updates clean.",
+          "wrongReasons": {
+            "0": "Testing for logic errors is still essential—functions make testing easier, not unnecessary.",
+            "2": "Functions actually promote LOCAL variables (encapsulation) rather than turning everything into global constants.",
+            "3": "Python programs with functions still execute through the Python interpreter."
+          }
         }
       ]
     },
@@ -3111,7 +4031,12 @@ window.SUBJECT_CPIT110 = {
             "A debugging utility built into PyCharm that automatically executes unit tests."
           ],
           "answer": 1,
-          "explanation": "Generative AI creates brand-new content (text, code, media) by predicting patterns learned from massive training datasets."
+          "explanation": "Generative AI is a branch of Artificial Intelligence trained on vast datasets so it can synthesize brand-new outputs (text, code, media) by predicting patterns it learned during training.",
+          "wrongReasons": {
+            "0": "A rule-based compiler deterministically translates source code into binary machine code; it cannot generate novel content from learned data patterns.",
+            "2": "Storing local variables in a call stack is a RAM/runtime memory management mechanism, not Generative AI.",
+            "3": "PyCharm's built-in test runner/debugger executes deterministic checks rather than generating new content with AI models."
+          }
         },
         {
           "id": "cpit_ch7_q2",
@@ -3124,7 +4049,12 @@ window.SUBJECT_CPIT110 = {
             "Text (including code), images, music, and video."
           ],
           "answer": 3,
-          "explanation": "Given a prompt, Generative AI models can generate diverse outputs including text/code, images, music, and video."
+          "explanation": "When prompted, modern Generative AI models can synthesize multimodal digital content including text (and source code), images, music/audio, and video.",
+          "wrongReasons": {
+            "0": "CPU registers, RAM chips, and network cables are physical computer hardware components—AI models generate digital media, not physical hardware.",
+            "1": "Syntax trees and memory addresses are internal compiler/runtime structures, and an AI prompt doesn't simply output a full OS kernel as a standard media category.",
+            "2": "BIOS firmware and pseudocode compilers are specialized low-level/translation tools, not the four core Generative AI output modalities listed in Chapter 7."
+          }
         },
         {
           "id": "cpit_ch7_q3",
@@ -3137,7 +4067,12 @@ window.SUBJECT_CPIT110 = {
             "They always generate 100% bug-free code regardless of how vague the prompt is."
           ],
           "answer": 2,
-          "explanation": "Generative AI produces statistically probable outputs resembling its training data without genuine human reasoning or comprehension."
+          "explanation": "Generative AI predicts statistically likely tokens resembling its training corpus—it does NOT genuinely think, reason logically, or understand the meaning of what it generates.",
+          "wrongReasons": {
+            "0": "AI models simulate fluency via statistical pattern prediction; they lack true human comprehension or logical understanding.",
+            "1": "Models do not run real-world formal verification against your project specifications before outputting code—they can emit plausible-looking bugs.",
+            "3": "Vague or ambiguous prompts frequently produce buggy, incomplete, or completely wrong code."
+          }
         },
         {
           "id": "cpit_ch7_q4",
@@ -3150,7 +4085,12 @@ window.SUBJECT_CPIT110 = {
             "Training a custom neural network from scratch every time a new Python script is created."
           ],
           "answer": 0,
-          "explanation": "AI-Assisted Programming uses AI tools to draft, explain, review, and refine code while the human programmer stays fully accountable for the final result."
+          "explanation": "AI-Assisted Programming pairs AI coding tools (for drafting, explaining, reviewing, and refining code) with human oversight—the programmer always stays responsible for correctness, security, and final decisions.",
+          "wrongReasons": {
+            "1": "Delegating full accountability without human review is unsafe because AI can hallucinate bugs or security flaws.",
+            "2": "AI-assisted programming still produces and runs code in high-level languages like Python rather than eliminating programming languages.",
+            "3": "Programmers call pre-trained AI assistants via plugins/APIs—they never train a brand-new neural network from scratch for each script."
+          }
         },
         {
           "id": "cpit_ch7_q5",
@@ -3163,7 +4103,12 @@ window.SUBJECT_CPIT110 = {
             "Programmer -> Install Plugin -> Restart IDE -> Final Code"
           ],
           "answer": 1,
-          "explanation": "The Chapter 7 workflow is iterative: Programmer → Prompt → AI Assistant → Review → Improve → Final Code."
+          "explanation": "Section 7.1 models AI-assisted development as an iterative human-in-the-loop cycle: Programmer → Prompt → AI Assistant → Review → Improve → Final Code.",
+          "wrongReasons": {
+            "0": "Deploying and ignoring AI output skips human prompting, review, and improvement—violating safe AI-assisted workflow.",
+            "2": "Syntax, runtime, and logic errors are bug categories from Chapter 1, not the steps of the AI-assisted programming workflow.",
+            "3": "Installing the plugin and restarting the IDE is a one-time setup step in Section 7.2, not the iterative coding workflow."
+          }
         },
         {
           "id": "cpit_ch7_q6",
@@ -3176,7 +4121,12 @@ window.SUBJECT_CPIT110 = {
             "Linux, Windows, and macOS"
           ],
           "answer": 2,
-          "explanation": "GitHub Copilot, Gemini Code Assist, and Amazon Q Developer are major AI coding assistants highlighted in the lecture."
+          "explanation": "The Chapter 7 slides highlight GitHub Copilot, Gemini Code Assist, and Amazon Q Developer as leading real-world AI coding assistants.",
+          "wrongReasons": {
+            "0": "PyCharm, IDLE, and Notepad are code editors/IDEs, not AI coding assistants.",
+            "1": "Python, Java, and C++ are high-level programming languages, not AI coding assistants.",
+            "3": "Linux, Windows, and macOS are operating systems, not AI coding assistants."
+          }
         },
         {
           "id": "cpit_ch7_q7",
@@ -3189,7 +4139,12 @@ window.SUBJECT_CPIT110 = {
             "ChatGPT Web Interface"
           ],
           "answer": 0,
-          "explanation": "Chapter 7 uses GitHub Copilot across all hands-on PyCharm coding activities."
+          "explanation": "While several assistants are introduced, Chapter 7 standardizes on GitHub Copilot integrated into PyCharm for every hands-on exercise.",
+          "wrongReasons": {
+            "1": "Amazon Q Developer is mentioned only as an example in Section 7.1, not used for the Chapter 7 lab exercises.",
+            "2": "Gemini Code Assist is listed as an example assistant, not the tool installed in PyCharm for Chapter 7 activities.",
+            "3": "Chapter 7 uses an IDE-integrated plugin (GitHub Copilot in PyCharm), not a standalone web chat interface."
+          }
         },
         {
           "id": "cpit_ch7_q8",
@@ -3202,7 +4157,12 @@ window.SUBJECT_CPIT110 = {
             "Generative AI models can produce incorrect or misleading content."
           ],
           "answer": 3,
-          "explanation": "The Correctness limitation warns that Generative AI can confidently output inaccurate, buggy, or misleading content (hallucinations)."
+          "explanation": "The 'Correctness' limitation warns that Generative AI can confidently produce factually wrong, buggy, or misleading outputs (hallucinations), so every output must be verified.",
+          "wrongReasons": {
+            "0": "LLMs handle typos and spelling errors gracefully; they do not refuse to respond over a typo.",
+            "1": "AI models do not reliably auto-detect and fix every logic flaw in a prompt—they often propagate flawed assumptions.",
+            "2": "Generative AI predicts statistically plausible text rather than outputting mathematically proven algorithms."
+          }
         },
         {
           "id": "cpit_ch7_q9",
@@ -3215,7 +4175,12 @@ window.SUBJECT_CPIT110 = {
             "Because AI models intentionally alter user prompts to favor specific outcomes."
           ],
           "answer": 1,
-          "explanation": "Because models learn statistical patterns from human-created datasets, biases embedded in training data can appear in generated outputs."
+          "explanation": "Because Generative AI learns statistical associations from massive human-authored datasets, any social, cultural, or historical biases in that training data can resurface in the model's outputs.",
+          "wrongReasons": {
+            "0": "The Python interpreter executes code deterministically and has nothing to do with social bias in AI outputs.",
+            "2": "Library access restrictions do not cause biased content generation.",
+            "3": "AI models have no intentions or agency; bias is inherited statistically from training data, not deliberate tampering."
+          }
         },
         {
           "id": "cpit_ch7_q10",
@@ -3228,7 +4193,12 @@ window.SUBJECT_CPIT110 = {
             "Generative AI stops working if two functions share the same variable name."
           ],
           "answer": 2,
-          "explanation": "Generative AI is 'easy to confuse'—vague, incorrect, or ambiguous prompts frequently steer the model toward wrong answers."
+          "explanation": "'Easy to Confuse' highlights that vague, contradictory, or subtly wrong prompts easily steer a Generative AI model off track into incorrect answers.",
+          "wrongReasons": {
+            "0": "Modern AI coding assistants easily process hundreds or thousands of lines of Python, not just 10 lines.",
+            "1": "Confusing integer vs. float division is not what the 'Easy to Confuse' limitation refers to.",
+            "3": "Local variables with identical names in separate functions are normal Python scoping and do not break AI tools."
+          }
         },
         {
           "id": "cpit_ch7_q11",
@@ -3241,7 +4211,12 @@ window.SUBJECT_CPIT110 = {
             "Introduction of syntax errors into open-source Python libraries."
           ],
           "answer": 0,
-          "explanation": "Training on or reproducing copyrighted code/art without authorization raises intellectual property infringement concerns affecting creators."
+          "explanation": "Training on copyrighted works without permission or reproducing protected code/art raises intellectual property infringement concerns that can be seen as stealing and harm creators' livelihoods.",
+          "wrongReasons": {
+            "1": "Environmental impact concerns energy/carbon emissions from training compute, not copyright infringement or laptop e-waste.",
+            "2": "Exposing patient medical records is a Data Security / privacy issue, not an intellectual property (copyright/trademark) issue.",
+            "3": "Syntax errors are technical coding bugs, not copyright or trademark infringement."
+          }
         },
         {
           "id": "cpit_ch7_q12",
@@ -3254,7 +4229,12 @@ window.SUBJECT_CPIT110 = {
             "It requires large amounts of computational resources, resulting in a significant carbon footprint that contributes to climate change."
           ],
           "answer": 3,
-          "explanation": "Training large AI models consumes enormous compute and electricity, producing a substantial carbon footprint."
+          "explanation": "Training massive Generative AI models requires huge data-center compute clusters consuming enormous electricity, generating a heavy carbon footprint that contributes to climate change.",
+          "wrongReasons": {
+            "0": "AI training is purely digital in data centers—it does not involve printing paper pages of code.",
+            "1": "Training large models happens on cloud GPU/TPU clusters, not by running infinite loops on personal laptops.",
+            "2": "Network routers are not physically damaged by training AI models."
+          }
         },
         {
           "id": "cpit_ch7_q13",
@@ -3267,7 +4247,12 @@ window.SUBJECT_CPIT110 = {
             "By hiding syntax errors inside compiled machine-code files."
           ],
           "answer": 1,
-          "explanation": "Candidates can misuse Generative AI to fabricate portfolios or live interview answers, dishonestly misrepresenting their real skills."
+          "explanation": "Generative AI makes it easy to fabricate polished portfolios, assignments, or real-time interview responses, dishonestly misrepresenting a candidate's genuine skills and knowledge.",
+          "wrongReasons": {
+            "0": "Submitting bug reports automatically is unrelated to misrepresenting personal knowledge or qualifications.",
+            "2": "Generative AI tools have no access to alter university grade databases.",
+            "3": "Compiled machine code doesn't 'hide' syntax errors (syntax errors stop compilation) and isn't how AI misrepresents skills."
+          }
         },
         {
           "id": "cpit_ch7_q14",
@@ -3280,7 +4265,12 @@ window.SUBJECT_CPIT110 = {
             "It prevents other researchers from citing the publication in future studies."
           ],
           "answer": 2,
-          "explanation": "Unverified AI hallucinations entering academic papers pollute the scientific record and undermine future research."
+          "explanation": "Because Generative AI can hallucinate fake citations, flawed analyses, or inaccurate facts, publishing unverified AI content risks polluting the scientific record and slowing long-term scientific progress.",
+          "wrongReasons": {
+            "0": "PEP 8 is Python's code style guide, unrelated to scientific publication integrity.",
+            "1": "AI-generated text takes negligible storage and does not push PDF sizes past server limits.",
+            "3": "AI content does not technically block citations—the danger is that future researchers might unknowingly cite fabricated or erroneous claims."
+          }
         },
         {
           "id": "cpit_ch7_q15",
@@ -3293,7 +4283,12 @@ window.SUBJECT_CPIT110 = {
             "Using an AI plugin disables your computer's firewall and antivirus software."
           ],
           "answer": 0,
-          "explanation": "Some AI services store and retrain on user prompts, risking leaking proprietary or private information into future answers for other users."
+          "explanation": "A major Data Security risk is that some AI services retain user prompts on their servers and later train future models on them—potentially surfacing your private information in answers given to other users.",
+          "wrongReasons": {
+            "1": "AI plugins do not automatically wipe local PyCharm project folders after generating code.",
+            "2": "Copilot authenticates via OAuth tokens and never writes your GitHub password into code comments.",
+            "3": "Installing an IDE plugin does not disable your operating system's firewall or antivirus."
+          }
         },
         {
           "id": "cpit_ch7_q16",
@@ -3306,7 +4301,12 @@ window.SUBJECT_CPIT110 = {
             "Variable names, indentation spaces, and blank lines."
           ],
           "answer": 1,
-          "explanation": "Chapter 7 specifically warns never to enter personal data, patient medical data, or confidential information into prompt-storing AI tools."
+          "explanation": "Chapter 7 explicitly warns never to paste personal data, patient (medical) data, or confidential/proprietary data into Generative AI tools that log or train on prompts.",
+          "wrongReasons": {
+            "0": "Public open-source snippets, standard math formulas, and Python keywords are non-sensitive public knowledge.",
+            "2": "Built-in function names, loop counters, and print statements contain zero private or confidential information.",
+            "3": "Generic variable names, indentation, and blank lines carry no personal or confidential risk."
+          }
         },
         {
           "id": "cpit_ch7_q17",
@@ -3319,7 +4319,12 @@ window.SUBJECT_CPIT110 = {
             "A hardware accelerator required to run PyCharm on Windows."
           ],
           "answer": 1,
-          "explanation": "GitHub Copilot is GitHub's AI coding assistant capable of running on multiple underlying large language models."
+          "explanation": "Section 7.2 defines GitHub Copilot as an AI coding tool built by GitHub that can run on top of several different large-language models (LLMs).",
+          "wrongReasons": {
+            "0": "GitHub Copilot is an AI assistant made by GitHub (not a Python compiler made by JetBrains).",
+            "2": "Copilot is an IDE extension/service, not a standard Python module you import with 'import copilot'.",
+            "3": "Copilot is cloud-backed software, not a physical hardware accelerator required for PyCharm."
+          }
         },
         {
           "id": "cpit_ch7_q18",
@@ -3332,7 +4337,12 @@ window.SUBJECT_CPIT110 = {
             "A university faculty email and a local GPU server."
           ],
           "answer": 2,
-          "explanation": "Using GitHub Copilot in PyCharm requires an active GitHub account with GitHub Copilot enabled on it."
+          "explanation": "Before activating Copilot inside PyCharm, you need two prerequisites: a GitHub account and having GitHub Copilot enabled on that account (free tier or Pro via GitHub Education).",
+          "wrongReasons": {
+            "0": "GitHub Copilot works on the free PyCharm Community edition and on Windows, macOS, and Linux—no paid Professional license or Linux requirement.",
+            "1": "Neither an Azure subscription nor an Oracle database account is required to use GitHub Copilot.",
+            "3": "Students (not just faculty) can use Copilot, and inference runs in the cloud—no local GPU server is needed."
+          }
         },
         {
           "id": "cpit_ch7_q19",
@@ -3345,7 +4355,12 @@ window.SUBJECT_CPIT110 = {
             "By enabling Inline Chat in IDLE; access is automatic with any Gmail account."
           ],
           "answer": 0,
-          "explanation": "Students and educators can get GitHub Copilot Pro free via GitHub Education, though verification can take up to 10 days."
+          "explanation": "Verified students and educators can claim GitHub Copilot Pro free by registering for GitHub Education, though verification and access approval may take up to 10 days.",
+          "wrongReasons": {
+            "1": "Copilot Pro for students is obtained through GitHub Education verification, not a 10-second textbook code.",
+            "2": "Verification is handled by GitHub Education (up to 10 days), not by submitting a PyCharm project for 30 days.",
+            "3": "IDLE does not have Copilot Inline Chat, and a generic Gmail account without GitHub Education verification does not automatically unlock Pro."
+          }
         },
         {
           "id": "cpit_ch7_q20",
@@ -3358,7 +4373,12 @@ window.SUBJECT_CPIT110 = {
             "View -> Tool Windows -> Terminal -> Clone Repository"
           ],
           "answer": 1,
-          "explanation": "In PyCharm, plugins are installed via Settings/Preferences → Plugins → search 'GitHub Copilot' → Install."
+          "explanation": "To install Copilot in PyCharm: open Settings (Windows/Linux) or Preferences (macOS) → go to Plugins → search Marketplace for 'GitHub Copilot' → click Install.",
+          "wrongReasons": {
+            "0": "Python Packages installs Python libraries (like numpy) for a project, not PyCharm IDE plugins like Copilot.",
+            "2": "'pip install copilot' does not install the PyCharm IDE plugin.",
+            "3": "Cloning a repository in Terminal downloads project source code rather than installing an IDE plugin."
+          }
         },
         {
           "id": "cpit_ch7_q21",
@@ -3371,7 +4391,12 @@ window.SUBJECT_CPIT110 = {
             "Disable all other plugins in Settings."
           ],
           "answer": 1,
-          "explanation": "After installing the GitHub Copilot plugin from the PyCharm Marketplace, you must restart the IDE before signing in."
+          "explanation": "After PyCharm finishes downloading and installing the GitHub Copilot plugin from the Marketplace, you must click 'Restart IDE' (restart PyCharm) before the plugin loads and lets you sign in.",
+          "wrongReasons": {
+            "0": "Reinstalling Python 3 is completely unnecessary when installing a PyCharm plugin.",
+            "2": "Creating and running main.py will not load a newly installed plugin until PyCharm restarts.",
+            "3": "You do not need to disable your other PyCharm plugins for Copilot to work."
+          }
         },
         {
           "id": "cpit_ch7_q22",
@@ -3384,7 +4409,12 @@ window.SUBJECT_CPIT110 = {
             "Right-click any .py file and select \"Compile with Copilot\"."
           ],
           "answer": 2,
-          "explanation": "Activating Copilot requires signing into GitHub via Tools → GitHub Copilot, authorizing the IDE plugin, and checking 'status: Ready'."
+          "explanation": "Once PyCharm restarts, sign in to GitHub via Tools → GitHub Copilot, authorize the GitHub Copilot IDE Plugin in your browser, and verify the plugin displays 'status: Ready'.",
+          "wrongReasons": {
+            "0": "There is no 'copilot --start' terminal command to activate the PyCharm plugin.",
+            "1": "Keymap settings configure keyboard shortcuts, not GitHub account authentication or activation.",
+            "3": "Python isn't compiled with Copilot, and there is no 'Compile with Copilot' right-click option."
+          }
         },
         {
           "id": "cpit_ch7_q23",
@@ -3397,7 +4427,12 @@ window.SUBJECT_CPIT110 = {
             "When converting Python scripts into standalone hardware circuits."
           ],
           "answer": 0,
-          "explanation": "Using Copilot to explain existing code is especially valuable when reading teammates' code, web snippets, or Copilot's own generated output."
+          "explanation": "Using Copilot to examine existing code shines whenever you receive unfamiliar code from someone else, study examples found online, or carefully review code Copilot itself generated.",
+          "wrongReasons": {
+            "1": "Formatting drives and installing operating systems are system administration tasks outside IDE code explanation.",
+            "2": "Copilot explains code—it does not alter IEEE 754 floating-point hardware precision.",
+            "3": "Copilot does not convert Python scripts into standalone physical hardware circuits."
+          }
         },
         {
           "id": "cpit_ch7_q24",
@@ -3410,7 +4445,12 @@ window.SUBJECT_CPIT110 = {
             "It helps understand the code, integrate it into your own codebase, and expand your knowledge of what is possible in the language."
           ],
           "answer": 3,
-          "explanation": "Asking Copilot to explain code helps you comprehend it, integrate it safely into your project, and learn new language patterns."
+          "explanation": "Section 7.2 lists three core benefits of asking Copilot to explain code: (1) understanding how the code works, (2) integrating it cleanly into your own codebase, and (3) expanding your knowledge of Python's capabilities.",
+          "wrongReasons": {
+            "0": "Explaining code never removes the need to test, shouldn't delete comments, and doesn't speed up CPU execution.",
+            "1": "Copilot explanations clarify code rather than encrypting or obscuring it.",
+            "2": "Explaining code does not rewrite functions into loops or change data types."
+          }
         },
         {
           "id": "cpit_ch7_q25",
@@ -3423,7 +4463,12 @@ window.SUBJECT_CPIT110 = {
             "Rename all variables to single letters and run the Python interpreter."
           ],
           "answer": 1,
-          "explanation": "The fastest way to understand a block is to highlight the target lines and ask Copilot Chat to explain them."
+          "explanation": "The simplest workflow is to highlight (select) the exact lines you want to understand and ask Copilot Chat to explain that selected code.",
+          "wrongReasons": {
+            "0": "Deleting the code removes the exact snippet you are trying to understand.",
+            "2": "Forcing a crash only shows a traceback if an error occurs—it doesn't explain working code.",
+            "3": "Shortening variables to single letters makes code LESS readable and harder to understand."
+          }
         },
         {
           "id": "cpit_ch7_q26",
@@ -3436,7 +4481,12 @@ window.SUBJECT_CPIT110 = {
             "Avoid asking follow-up questions so Copilot's context stays empty."
           ],
           "answer": 2,
-          "explanation": "Effective learning with Copilot means actively checking what you understand, what remains unclear, and how you plan to apply the code."
+          "explanation": "To truly learn when asking Copilot about functions, actively reflect on three things: what you already understand, what you still don't understand, and how you intend to use the code.",
+          "wrongReasons": {
+            "0": "Blindly accepting the first explanation without reading the code prevents real learning and misses AI mistakes.",
+            "1": "Copilot is especially useful for explaining custom user-defined functions, not just built-ins.",
+            "3": "Asking targeted follow-up questions is encouraged—it clarifies confusing parts using the conversation context."
+          }
         },
         {
           "id": "cpit_ch7_q27",
@@ -3449,7 +4499,12 @@ window.SUBJECT_CPIT110 = {
             "Click Run -> Edit Configurations -> select Inline Chat."
           ],
           "answer": 0,
-          "explanation": "In PyCharm, you open Inline Chat by selecting the code, right-clicking, choosing Open Inline Chat, and using Ask mode."
+          "explanation": "In PyCharm's 'Exercise: Understanding Code', you select the target code, right-click it, choose 'Open Inline Chat', and switch to 'Ask' mode so Copilot explains without modifying your file.",
+          "wrongReasons": {
+            "1": "Double-clicking a line number doesn't open Inline Chat, and Terminal/Debug mode aren't Copilot chat modes.",
+            "2": "Pressing Delete erases your selected code instead of asking about it.",
+            "3": "Run → Edit Configurations manages Python run scripts and arguments, not Copilot Inline Chat."
+          }
         },
         {
           "id": "cpit_ch7_q28",
@@ -3462,7 +4517,12 @@ window.SUBJECT_CPIT110 = {
             "The user's answer to whether they are a member, stored as a string value such as \"yes\" or \"no\"."
           ],
           "answer": 3,
-          "explanation": "Because input() always returns text without casting here, member stores a string such as 'yes' or 'no'."
+          "explanation": "Because member = input(\"Are you a member? \") calls input() without any type cast, member stores the user's raw text response as a string (str), such as \"yes\" or \"no\".",
+          "wrongReasons": {
+            "0": "input() NEVER auto-converts text into a Boolean—even typing 'True' returns a string.",
+            "1": "The prompt asks whether the user is a member (compared against \"yes\"), not an integer ID.",
+            "2": "0.9 is a constant multiplier inside the function, not what is stored in member."
+          }
         },
         {
           "id": "cpit_ch7_q29",
@@ -3475,7 +4535,12 @@ window.SUBJECT_CPIT110 = {
             "A Boolean (bool), because it is checked inside an if statement."
           ],
           "answer": 1,
-          "explanation": "Wrapping input() inside float(...) converts the user's entered price into a floating-point number (float)."
+          "explanation": "Although input() initially returns a string, wrapping it in float(input(...)) immediately converts the entered price into a floating-point number (float) so arithmetic like price * 0.9 works.",
+          "wrongReasons": {
+            "0": "input() returns a string first, but float(...) converts it to a float before storing it in price.",
+            "2": "float() explicitly produces a floating-point number (allowing decimals like 19.99), not an int.",
+            "3": "price is never converted to a Boolean; the if statement checks member == \"yes\", not price."
+          }
         },
         {
           "id": "cpit_ch7_q30",
@@ -3488,7 +4553,12 @@ window.SUBJECT_CPIT110 = {
             "It raises a TypeError because \"yes\" cannot be compared with ==."
           ],
           "answer": 0,
-          "explanation": "Since member == 'yes' is True, calculate_discount returns 100.0 * 0.9 = 90.0 and prints 'Final price: 90.0'."
+          "explanation": "price becomes 100.0 (float) and member == \"yes\" is True, so calculate_discount returns 100.0 * 0.9 = 90.0 (a 10% discount) and prints 'Final price: 90.0'.",
+          "wrongReasons": {
+            "1": "Multiplying by 0.9 keeps 90% of the price (a 10% discount), NOT a 90% discount (which would be price * 0.1 = 10.0).",
+            "2": "Leaving the price unchanged (100.0) only happens when member != \"yes\".",
+            "3": "Both member and \"yes\" are strings, so comparing them with == is completely valid and never raises a TypeError."
+          }
         },
         {
           "id": "cpit_ch7_q31",
@@ -3501,7 +4571,12 @@ window.SUBJECT_CPIT110 = {
             "The program enters an infinite loop asking \"Are you a member? \"."
           ],
           "answer": 2,
-          "explanation": "When member is 'no', the if condition is False, so the function skips the discount and returns 100.0 unchanged."
+          "explanation": "When member is \"no\", the condition member == \"yes\" evaluates to False, skipping the discount return and executing 'return price'—returning 100.0 unchanged and printing 'Final price: 100.0'.",
+          "wrongReasons": {
+            "0": "The function has a fallback 'return price' line right after the if block, so it returns 100.0 rather than None.",
+            "1": "The 10% discount (90.0) is applied ONLY when member == \"yes\".",
+            "3": "There is no loop anywhere in calculate_discount—it prompts once and exits cleanly."
+          }
         },
         {
           "id": "cpit_ch7_q32",
@@ -3514,7 +4589,12 @@ window.SUBJECT_CPIT110 = {
             "They cannot replace studying and practicing programming, but act as useful supplementary tools to explain concepts, provide code examples, and answer follow-up questions."
           ],
           "answer": 3,
-          "explanation": "AI assistants cannot replace studying and coding practice—they serve best as tutors that explain concepts, show examples, and answer follow-ups."
+          "explanation": "The 'Learning Programming' slide stresses that AI assistants CANNOT replace studying fundamentals and practicing code yourself—they work best as supplementary tutors that explain concepts, show examples, and answer follow-up questions.",
+          "wrongReasons": {
+            "0": "Relying on AI instead of studying syntax, tracing, and coding leaves you unable to review or debug AI output.",
+            "1": "Using AI to generate unread solutions during exams violates academic integrity and prevents learning.",
+            "2": "AI coding assistants are very capable of explaining beginner concepts clearly when used responsibly."
+          }
         },
         {
           "id": "cpit_ch7_q33",
@@ -3527,7 +4607,12 @@ window.SUBJECT_CPIT110 = {
             "Encrypting passwords, configuring firewalls, and backing up servers."
           ],
           "answer": 1,
-          "explanation": "Section 7.2 divides editing existing code into three core tasks: documenting/commenting, improving readability/quality, and fixing bugs."
+          "explanation": "Section 7.2 organizes 'Editing Existing Code' around three practical workflows: (1) documenting and commenting code, (2) improving code readability/quality, and (3) fixing errors in code.",
+          "wrongReasons": {
+            "0": "Compiling bytecode, memory management, and package installation are runtime/environment tasks, not the three editing workflows.",
+            "2": "Flowcharts and pseudocode belong to Chapter 1's pre-coding design phase, not editing existing code.",
+            "3": "Password encryption, firewalls, and server backups are IT/cybersecurity administration topics."
+          }
         },
         {
           "id": "cpit_ch7_q34",
@@ -3540,7 +4625,12 @@ window.SUBJECT_CPIT110 = {
             "Comments are required by Python syntax before every for loop, and coding assistants enforce this rule."
           ],
           "answer": 2,
-          "explanation": "Clear comments make code maintainable for collaborators, and AI assistants can draft helpful explanations directly from existing logic."
+          "explanation": "Clear documentation and comments make code far easier for teammates (and your future self) to understand and maintain, and AI assistants can quickly draft accurate comments from existing code.",
+          "wrongReasons": {
+            "0": "Python ignores comments completely at runtime, so comments never speed up execution.",
+            "1": "Comments are non-executable text; they cannot prevent runtime errors or turn into runnable code.",
+            "3": "Comments are always optional in Python syntax—never required before for loops."
+          }
         },
         {
           "id": "cpit_ch7_q35",
@@ -3553,7 +4643,12 @@ window.SUBJECT_CPIT110 = {
             "Removing all whitespace and shortening variable names to single letters."
           ],
           "answer": 0,
-          "explanation": "Copilot improved readability by giving meaningful names: calculate_sum instead of f, total instead of s, and number instead of x."
+          "explanation": "To make def f(n): with s and x readable, Copilot suggested descriptive, self-documenting names: calculate_sum for the function, total for s, and number for x.",
+          "wrongReasons": {
+            "1": "Three nested while loops would break both readability and algorithmic correctness (and removing return returns None).",
+            "2": "Converting n to a string and calling eval() inside a loop adds complexity and bugs instead of readability.",
+            "3": "Shortening names to single letters and stripping whitespace makes code WORSE to read—the exact opposite of the improvement."
+          }
         },
         {
           "id": "cpit_ch7_q36",
@@ -3566,7 +4661,12 @@ window.SUBJECT_CPIT110 = {
             "Accept every suggested code edit immediately without testing the program afterward."
           ],
           "answer": 1,
-          "explanation": "Effective bug-fixing prompts provide the exact error message, describe expected vs. actual output, and isolate the smallest faulty snippet."
+          "explanation": "Giving the AI clear diagnostic context—the exact error message, what output you expected vs. got, and the smallest isolated buggy snippet—dramatically improves fix accuracy.",
+          "wrongReasons": {
+            "0": "Dumping an entire multi-file project with no error description overwhelms context and confuses the assistant.",
+            "2": "Hiding the expected output forces the AI to guess your intent, increasing the chance of a wrong fix.",
+            "3": "Accepting AI edits blindly without running and testing them risks introducing new bugs."
+          }
         },
         {
           "id": "cpit_ch7_q37",
@@ -3579,7 +4679,12 @@ window.SUBJECT_CPIT110 = {
             "Because AI assistants always write code in C++ instead of Python."
           ],
           "answer": 1,
-          "explanation": "Because an AI assistant cannot automatically know your exact intent, unreviewed edits can introduce new bugs or miss logic flaws."
+          "explanation": "An AI assistant only guesses intent from your prompt—it doesn't truly know your program's exact requirements, so unreviewed edits can silently introduce new bugs or miss subtle logic errors.",
+          "wrongReasons": {
+            "0": "PyCharm never crashes from accepting suggestions quickly without a delay.",
+            "2": "GitHub Copilot does not charge per accepted suggestion.",
+            "3": "Copilot generates code in the language of your open file (Python here), not C++."
+          }
         },
         {
           "id": "cpit_ch7_q38",
@@ -3592,7 +4697,12 @@ window.SUBJECT_CPIT110 = {
             "Copilot refused to comment the code until the syntax error was manually fixed first."
           ],
           "answer": 2,
-          "explanation": "Prompting Copilot strictly to add comments made it document each line clearly without altering or fixing the underlying syntax and logic bugs."
+          "explanation": "Because the prompt asked ONLY to add comments, Copilot faithfully added clear explanatory comments line-by-line while leaving both the missing colon (syntax error) and wrong range() bound (logic error) completely untouched.",
+          "wrongReasons": {
+            "0": "Copilot followed the prompt literally—it commented the buggy code without fixing either error until prompted to fix them.",
+            "1": "There is no math.sum() function, and Copilot did not delete the for loop.",
+            "3": "Copilot did not refuse—it readily added comments even while the syntax error was still present."
+          }
         },
         {
           "id": "cpit_ch7_q39",
@@ -3605,7 +4715,12 @@ window.SUBJECT_CPIT110 = {
             "Using return inside a function with one parameter."
           ],
           "answer": 0,
-          "explanation": "Python requires a colon (:) at the end of every def function header; omitting it causes a SyntaxError."
+          "explanation": "Every Python function definition header MUST end with a colon (:), so writing 'def calculate_sum(n)' without ':' raises a SyntaxError.",
+          "wrongReasons": {
+            "1": "'def' is the exact right Python keyword for defining functions ('function' is JavaScript, not Python).",
+            "2": "Variable assignments like total = 0 never require parentheses.",
+            "3": "Using return inside a one-parameter function is completely normal and valid."
+          }
         },
         {
           "id": "cpit_ch7_q40",
@@ -3618,7 +4733,12 @@ window.SUBJECT_CPIT110 = {
             "The return total statement was indented inside the for loop; fixed by unindenting it."
           ],
           "answer": 2,
-          "explanation": "range(1, n) stops at n - 1 (summing 1+2+3+4 = 10 for n = 5); changing it to range(1, n + 1) includes 5 to yield 15."
+          "explanation": "Because range() excludes its stop value, range(1, 5) only generated [1, 2, 3, 4] (sum = 10) and skipped 5; changing it to range(1, n + 1) includes n to sum 1+2+3+4+5 = 15.",
+          "wrongReasons": {
+            "0": "Initializing total = 1 would have inflated the sum by +1 (to 11 or 16), not dropped it by 5.",
+            "1": "total = total + i adds i (equivalent to total += i); it does not subtract.",
+            "3": "Indenting return total inside the for loop would have exited on the very first iteration (returning 1, not 10)."
+          }
         }
       ]
     }

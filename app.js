@@ -2,6 +2,7 @@
   "use strict";
   const STORAGE_KEY = "medbio_quizbank_v1";
   const THEME_KEY = "medbio_quizbank_theme_v2";
+  const NAV_KEY = "medbio_quizbank_nav_v1";
   const LETTERS = ["A", "B", "C", "D"];
   const AR_LETTERS = ["أ", "ب", "ج", "د"];
   const DRIVE_LINKS = window.DRIVE_LINKS || {};
@@ -121,6 +122,107 @@
     return { total: t, answered: ans, correct: cor, wrong: wrg, allMistakeIds: m, bookmarkIds: Object.keys(state.bookmarks).filter(id => state.bookmarks[id] && qs.has(id)) };
   }
 
+  function saveNav(view) {
+    try {
+      const payload = {
+        view,
+        subjectId: currentSubjectId,
+        activeDept,
+        searchQuery
+      };
+      if (view === "quiz" || view === "summary") {
+        payload.session = {
+          mode: session.mode,
+          lectureId: session.lectureId,
+          title: session.title,
+          kicker: session.kicker,
+          questionIds: session.questionIds,
+          optionOrders: session.optionOrders,
+          sessionAnswers: session.sessionAnswers,
+          index: session.index,
+          shuffle: session.shuffle,
+          hideOptional: session.hideOptional
+        };
+      }
+      localStorage.setItem(NAV_KEY, JSON.stringify(payload));
+      let hash = "#home";
+      if (view === "dashboard" && currentSubjectId) hash = `#${currentSubjectId}`;
+      else if ((view === "quiz" || view === "summary") && currentSubjectId) {
+        const part = session.lectureId || session.mode || "quiz";
+        hash = view === "summary" ? `#${currentSubjectId}/${part}/summary` : `#${currentSubjectId}/${part}/q${session.index + 1}`;
+      }
+      if (location.hash !== hash) history.replaceState(null, "", hash);
+    } catch {}
+  }
+
+  function openQuizViewUI() {
+    el("landingView").classList.add("hidden");
+    el("dashboardView").classList.add("hidden");
+    el("quizView").classList.remove("hidden");
+    if (el("switchSubjectBtn")) el("switchSubjectBtn").classList.remove("hidden");
+    const s = SUBJECT_MAP[currentSubjectId];
+    if (s) {
+      const _dir = s.rtl ? "rtl" : "ltr";
+      el("dashboardView").dir = _dir; el("quizView").dir = _dir;
+      el("brandBadge").textContent = s.badge; el("headerTitle").textContent = s.fullName; el("headerSub").textContent = s.tagline;
+    }
+    el("quizKicker").textContent = session.kicker; el("quizTitle").textContent = session.title;
+    const isR = session.mode !== "lecture";
+    el("modeBanner").classList.toggle("hidden", !isR);
+    el("modeBanner").textContent = session.mode === "bookmarks" ? "Flagged Questions Mode" : "Mistakes Retry Mode — Answer correctly to clear!";
+    el("shuffleToggle").checked = session.shuffle;
+    const hasOpt = session.mode === "lecture" && LECTURE_MAP[session.lectureId] && LECTURE_MAP[session.lectureId].questions.some(q => q.optional);
+    el("hideOptionalWrap").classList.toggle("hidden", !hasOpt); el("hideOptionalToggle").checked = session.hideOptional;
+    el("resetLectureBtn").classList.toggle("hidden", isR);
+  }
+
+  function restoreLastPlace() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(NAV_KEY) || "null");
+      if (!saved || !saved.view || saved.view === "landing") return renderLanding();
+      if (!saved.subjectId || !SUBJECT_MAP[saved.subjectId]) return renderLanding();
+      currentSubjectId = saved.subjectId;
+      activeDept = saved.activeDept || "All";
+      searchQuery = saved.searchQuery || "";
+      if (el("searchInput")) el("searchInput").value = searchQuery;
+
+      if (saved.view === "dashboard") return renderDashboard();
+
+      if ((saved.view === "quiz" || saved.view === "summary") && saved.session) {
+        const ss = saved.session;
+        const validIds = (ss.questionIds || []).filter(id => QUESTION_MAP[id]);
+        if (!validIds.length) return renderDashboard();
+        session = {
+          mode: ss.mode || "lecture",
+          lectureId: ss.lectureId || null,
+          title: ss.title || "",
+          kicker: ss.kicker || "",
+          questionIds: validIds,
+          optionOrders: ss.optionOrders || {},
+          sessionAnswers: ss.sessionAnswers || {},
+          index: Math.max(0, Math.min(+ss.index || 0, validIds.length - 1)),
+          shuffle: !!ss.shuffle,
+          hideOptional: !!ss.hideOptional
+        };
+        validIds.forEach(qid => {
+          if (!session.optionOrders[qid]) session.optionOrders[qid] = buildOptionOrder(QUESTION_MAP[qid]);
+        });
+        openQuizViewUI();
+        if (saved.view === "summary") {
+          showSummary();
+        } else {
+          el("questionCard").classList.remove("hidden");
+          el("summaryCard").classList.add("hidden");
+          renderQ();
+        }
+        return;
+      }
+      renderLanding();
+    } catch {
+      renderLanding();
+    }
+  }
+
   function renderLanding() {
     currentSubjectId = null;
     el("dashboardView").dir = "ltr"; el("quizView").dir = "ltr";
@@ -147,6 +249,7 @@
     });
 
     if (el("driveHubBox")) el("driveHubBox").classList.add("hidden");
+    saveNav("landing");
   }
 
   function renderDashboard() {
@@ -185,6 +288,7 @@
     const up = s.upcoming || []; el("upcomingPanel").classList.toggle("hidden", !up.length); el("upcomingPanel").open = !hasL;
     el("upcomingCountLabel").textContent = `${up.length} coming soon (${up.map(u => u.code).join(", ")})`;
     el("upcomingGrid").innerHTML = up.map(u => `<div class="upcoming-item"><strong>${esc(u.code)}: ${esc(u.title)}</strong><span>${esc(u.week)} · ${esc(u.department)}${u.tag ? " · " + esc(u.tag) : ""}</span></div>`).join("");
+    saveNav("dashboard");
   }
 
   function renderCards(s) {
@@ -360,6 +464,7 @@
 
     el("prevBtn").disabled = session.index === 0;
     el("nextBtn").textContent = session.index === total - 1 ? "Finish & View Results →" : "Next Question →";
+    saveNav("quiz");
   }
 
   function showSummary() {
@@ -410,6 +515,7 @@
       const wr = getWrongReason(q, r.selected);
       return `<div class="mistake-item"><div class="mistake-item-q">${i + 1}. ${esc(q.q)}</div><div class="mistake-item-row mistake-yours">Your answer: ${selLtr}. ${esc(q.options[r.selected])}${wr ? ` — <em>${esc(wr)}</em>` : ""}</div><div class="mistake-item-row mistake-correct">Correct: ${corLtr}. ${esc(q.options[q.answer])}</div><div class="mistake-exp"><strong>Explanation:</strong> ${esc(q.explanation || "")}</div></div>`;
     }).join("");
+    saveNav("summary");
   }
 
   function resetLec(skip) {
@@ -440,7 +546,7 @@
     session = { mode: "bookmarks", lectureId: null, title: `${s.code} — Flagged Questions`, kicker: `${g.bookmarkIds.length} Flagged`, questionIds: g.bookmarkIds.slice(), optionOrders: {}, sessionAnswers: {}, index: 0, shuffle: false, hideOptional: false };
     openQuiz();
   });
-  el("searchInput").addEventListener("input", e => { searchQuery = e.target.value; if (currentSubjectId) renderCards(SUBJECT_MAP[currentSubjectId]); });
+  el("searchInput").addEventListener("input", e => { searchQuery = e.target.value; if (currentSubjectId) { renderCards(SUBJECT_MAP[currentSubjectId]); saveNav("dashboard"); } });
   el("prevBtn").addEventListener("click", () => { if (session.index > 0) { session.index--; renderQ(); } });
   el("nextBtn").addEventListener("click", () => { if (session.index < session.questionIds.length - 1) { session.index++; renderQ(); } else showSummary(); });
   el("finishEarlyBtn").addEventListener("click", showSummary);
@@ -495,5 +601,5 @@
     fb.textContent = "Cleared."; fb.classList.remove("hidden");
   });
 
-  renderLanding();
+  restoreLastPlace();
 })();
