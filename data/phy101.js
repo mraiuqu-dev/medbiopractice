@@ -2794,7 +2794,12 @@ window.SUBJECT_PHY101 = {
             "90%"
           ],
           "answer": 2,
-          "explanation": "Cytoplasm accounts for roughly 55% of total cell volume, housing cytosol and suspended organelles."
+          "explanation": "The cytoplasm accounts for roughly 55% of total cell volume, occupying the space between the plasma membrane and the nuclear envelope.",
+          "wrongReasons": {
+            "0": "10% is far too small—cytoplasm makes up over half of the entire cell's volume.",
+            "1": "25% underestimates the cytoplasmic volume by more than half.",
+            "3": "90% is the upper water content percentage inside cytosol (75–90% water), not the cytoplasm's share of total cell volume."
+          }
         },
         {
           "id": "l06_q2",
@@ -2807,7 +2812,12 @@ window.SUBJECT_PHY101 = {
             "DNA replication"
           ],
           "answer": 2,
-          "explanation": "Water-soluble metabolic pathways such as glycolysis and fatty acid synthesis take place directly in the cytoplasm."
+          "explanation": "Cytoplasm (75–90% water) hosts soluble metabolic pathways such as glycolysis (anaerobic glucose breakdown) and fatty acid synthesis.",
+          "wrongReasons": {
+            "0": "Oxidative phosphorylation takes place on the inner mitochondrial membrane, not free in the cytoplasm.",
+            "1": "The citric acid (Krebs) cycle occurs inside the mitochondrial matrix, not the cytoplasm.",
+            "3": "Eukaryotic nuclear DNA replication occurs inside the nucleus during S phase."
+          }
         },
         {
           "id": "l06_q3",
@@ -2820,7 +2830,12 @@ window.SUBJECT_PHY101 = {
             "Embedded cholesterol molecules"
           ],
           "answer": 1,
-          "explanation": "The rough ER appears studded ('rough') under electron microscopy because ribosomes are bound to its outer cytosolic membrane."
+          "explanation": "The rough endoplasmic reticulum (rER) looks studded or 'rough' under electron microscopy because ribosomes are bound to its outer cytosolic surface.",
+          "wrongReasons": {
+            "0": "Highly folded cristae are inward folds of the inner mitochondrial membrane, not the rough ER.",
+            "2": "Glycocalyx is the carbohydrate-rich outer coat on the exterior of the plasma membrane.",
+            "3": "Cholesterol molecules are tiny membrane lipids invisible as surface studs on the ER."
+          }
         },
         {
           "id": "l06_q4",
@@ -2833,7 +2848,12 @@ window.SUBJECT_PHY101 = {
             "Detoxification"
           ],
           "answer": 2,
-          "explanation": "Ribosomes attached to the rough ER synthesize secretory, lysosomal, and integral membrane proteins."
+          "explanation": "Ribosomes docked on the rough ER synthesize proteins destined for secretion, insertion into membranes, or delivery to lysosomes.",
+          "wrongReasons": {
+            "0": "Lipid synthesis is the primary job of the SMOOTH ER (which lacks ribosomes).",
+            "1": "ATP production is carried out primarily by mitochondria (and cytoplasmic glycolysis).",
+            "3": "Drug and toxin detoxification is a key function of the SMOOTH ER, not rough ER."
+          }
         },
         {
           "id": "l06_q5",
@@ -2846,7 +2866,12 @@ window.SUBJECT_PHY101 = {
             "Breaking down worn-out organelles"
           ],
           "answer": 2,
-          "explanation": "Smooth ER lacks ribosomes and specializes in lipid/steroid hormone synthesis and detoxification of drugs and toxins."
+          "explanation": "Smooth endoplasmic reticulum (sER) lacks ribosomes and specializes in lipid synthesis, steroid hormone production, and detoxification of drugs and harmful substances.",
+          "wrongReasons": {
+            "0": "Synthesizing proteins for export is the role of the ROUGH ER.",
+            "1": "Storing genetic information is the role of the nucleus.",
+            "3": "Breaking down worn-out organelles (autophagy) is performed by lysosomes."
+          }
         },
         {
           "id": "l06_q6",
@@ -2859,7 +2884,12 @@ window.SUBJECT_PHY101 = {
             "Chloride"
           ],
           "answer": 2,
-          "explanation": "In skeletal muscle, the specialized smooth ER (sarcoplasmic reticulum) stores and releases Ca2+ ions to trigger contraction."
+          "explanation": "In skeletal muscle fibers, the specialized smooth ER (sarcoplasmic reticulum) sequesters and rapidly releases calcium (Ca2+) ions to trigger muscle contraction.",
+          "wrongReasons": {
+            "0": "Sodium (Na+) enters across the sarcolemma to depolarize the muscle fiber rather than being stored in the smooth ER.",
+            "1": "Potassium (K+) is the primary intracellular ion maintaining resting membrane potential and repolarization, not stored in the SR.",
+            "3": "Chloride (Cl-) is mainly an extracellular anion and does not trigger cross-bridge cycling from the smooth ER."
+          }
         },
         {
           "id": "l06_q7",
@@ -2872,7 +2902,12 @@ window.SUBJECT_PHY101 = {
             "It triggers immediate autolysis"
           ],
           "answer": 1,
-          "explanation": "Chronic phenobarbital exposure induces liver hepatocytes to proliferate smooth ER and detoxifying enzymes, producing metabolic drug tolerance."
+          "explanation": "Repeated phenobarbital exposure induces liver hepatocytes to proliferate their smooth ER and drug-metabolizing enzymes, speeding clearance and causing pharmacological tolerance.",
+          "wrongReasons": {
+            "0": "Phenobarbital induces smooth ER proliferation rather than destroying the rough ER.",
+            "2": "Expanding smooth ER increases detoxification capacity rather than impairing lipid synthesis.",
+            "3": "Adaptive enzyme induction is a protective metabolic response, not immediate autolytic cell death."
+          }
         },
         {
           "id": "l06_q8",
@@ -2885,7 +2920,12 @@ window.SUBJECT_PHY101 = {
             "Peroxisome"
           ],
           "answer": 2,
-          "explanation": "The Golgi apparatus consists of stacked curved sacs (cisternae) that modify, sort, and package cellular products."
+          "explanation": "The Golgi apparatus consists of closely packed stacks of curved membranous sacs (cisternae) that modify, sort, and package proteins and lipids for delivery.",
+          "wrongReasons": {
+            "0": "The nucleolus is a non-membranous dense body inside the nucleus that produces rRNA and ribosomal subunits.",
+            "1": "Mitochondria are double-membrane ATP-generating organelles with cristae, not stacked packaging sacs.",
+            "3": "Peroxisomes are single spherical vesicles carrying oxidative enzymes like catalase, not stacked cisternae."
+          }
         },
         {
           "id": "l06_q9",
@@ -2898,7 +2938,12 @@ window.SUBJECT_PHY101 = {
             "The lysosomal face"
           ],
           "answer": 2,
-          "explanation": "The cis (entry) face of the Golgi faces the rough ER to receive incoming transport vesicles."
+          "explanation": "The cis (entry) face of the Golgi apparatus faces the rough ER to receive incoming transport vesicles carrying newly made proteins and lipids.",
+          "wrongReasons": {
+            "0": "The trans (exit) face faces the plasma membrane and buds off finished secretory vesicles or lysosomes.",
+            "1": "The medial cisternae sit in the middle of the stack where intermediate modifications occur after entry.",
+            "3": "'Lysosomal face' is not an anatomical term for a Golgi polarity surface."
+          }
         },
         {
           "id": "l06_q10",
@@ -2911,7 +2956,12 @@ window.SUBJECT_PHY101 = {
             "Addition of carbohydrate components to secretory products"
           ],
           "answer": 1,
-          "explanation": "ATP production occurs primarily in mitochondria (and glycolysis in cytoplasm), not in the Golgi apparatus."
+          "explanation": "The Golgi apparatus performs post-translational modification, glycosylation (adding carbohydrates), sorting, and packaging—ATP production is performed by mitochondria and glycolysis, NOT the Golgi.",
+          "wrongReasons": {
+            "0": "Post-translational modification of proteins received from the ER IS a core Golgi function.",
+            "2": "Sorting and packaging proteins into targeted vesicles IS the signature role of the Golgi.",
+            "3": "Adding carbohydrate chains to form glycoproteins/glycolipids IS a key Golgi modification."
+          }
         },
         {
           "id": "l06_q11",
@@ -2924,7 +2974,12 @@ window.SUBJECT_PHY101 = {
             "The smooth ER"
           ],
           "answer": 2,
-          "explanation": "Lysosomes bud off from the trans-Golgi network packed with hydrolytic enzymes sorted by the Golgi complex."
+          "explanation": "Lysosomes bud directly from the trans face of the Golgi complex after hydrolytic enzymes synthesized in the rER are modified and sorted there.",
+          "wrongReasons": {
+            "0": "The nucleus houses DNA and transcribes RNA; it does not bud off enzyme-filled lysosomes.",
+            "1": "Mitochondria generate ATP and do not form lysosomes.",
+            "3": "Smooth ER synthesizes lipids and detoxifies drugs rather than packaging lysosomal hydrolases."
+          }
         },
         {
           "id": "l06_q12",
@@ -2937,7 +2992,12 @@ window.SUBJECT_PHY101 = {
             "Exocytosis"
           ],
           "answer": 1,
-          "explanation": "Autophagy ('self-eating') is the controlled lysosomal digestion and recycling of worn-out cellular organelles."
+          "explanation": "Autophagy ('self-eating') is the controlled recycling process in which lysosomes engulf and digest worn-out organelles to reuse their building blocks.",
+          "wrongReasons": {
+            "0": "Autolysis ('self-splitting') is the destruction of an ENTIRE damaged or dead cell when lysosomal enzymes rupture into the cytoplasm.",
+            "2": "Endocytosis brings external material INTO the cell from the extracellular fluid, rather than digesting internal worn-out organelles.",
+            "3": "Exocytosis exports vesicular contents OUT of the cell across the plasma membrane."
+          }
         },
         {
           "id": "l06_q13",
@@ -2950,7 +3010,12 @@ window.SUBJECT_PHY101 = {
             "Ribosome → mitochondria → Golgi → exocytosis"
           ],
           "answer": 1,
-          "explanation": "Secretory proteins follow the classic endomembrane route: rough ER -> transport vesicle -> cis-Golgi -> trans-Golgi -> secretory vesicle -> exocytosis."
+          "explanation": "Secretory proteins travel strictly along the endomembrane pathway: synthesized in rough ER → transport vesicle → cis-Golgi → trans-Golgi → secretory vesicle → exocytosis at the plasma membrane.",
+          "wrongReasons": {
+            "0": "This reverses the pathway—proteins move FROM the rough ER TO the Golgi, never Golgi → smooth ER → rough ER.",
+            "2": "Secretory proteins are not made in the nucleus or routed through destructive lysosomes before secretion.",
+            "3": "Mitochondria are not part of the secretory protein trafficking pathway."
+          }
         },
         {
           "id": "l06_q14",
@@ -2963,7 +3028,12 @@ window.SUBJECT_PHY101 = {
             "Nucleolus"
           ],
           "answer": 1,
-          "explanation": "Peroxisomes house oxidative enzymes and catalase, which safely converts toxic hydrogen peroxide (H2O2) into water and oxygen."
+          "explanation": "Peroxisomes house oxidative enzymes and abundant catalase, which rapidly converts toxic hydrogen peroxide (H2O2) into harmless water and oxygen.",
+          "wrongReasons": {
+            "0": "Lysosomes contain acidic hydrolytic enzymes for macromolecule digestion, not catalase for peroxide detoxification.",
+            "2": "Smooth ER detoxifies lipid-soluble drugs (like phenobarbital) and makes lipids, whereas catalase is the hallmark enzyme of peroxisomes.",
+            "3": "The nucleolus assembles ribosomes inside the nucleus and has no role in H2O2 breakdown."
+          }
         },
         {
           "id": "l06_q15",
@@ -2976,7 +3046,12 @@ window.SUBJECT_PHY101 = {
             "Kidney cells"
           ],
           "answer": 2,
-          "explanation": "Mature red blood cells (to maximize hemoglobin space) and terminal keratinocytes lack mitochondria completely."
+          "explanation": "Mature red blood cells (which expel organelles to maximize hemoglobin space) and dead terminal keratinocytes of outer skin completely lack mitochondria.",
+          "wrongReasons": {
+            "0": "Muscle cells have huge ATP demands for contraction and are packed with abundant mitochondria.",
+            "1": "Sperm cells pack dense mitochondria into their midpiece to power flagellar swimming.",
+            "3": "Kidney tubular cells perform intense ATP-driven active transport and are rich in mitochondria."
+          }
         },
         {
           "id": "l06_q16",
@@ -2989,7 +3064,12 @@ window.SUBJECT_PHY101 = {
             "Beta-oxidation exclusively"
           ],
           "answer": 1,
-          "explanation": "Mitochondria generate most cellular ATP aerobically via the citric acid (Krebs) cycle and oxidative phosphorylation."
+          "explanation": "Mitochondria produce the bulk of cellular ATP aerobically via the citric acid (Krebs) cycle in the matrix and oxidative phosphorylation along the inner membrane.",
+          "wrongReasons": {
+            "0": "Glycolysis and anaerobic fermentation occur in the CYTOPLASM outside the mitochondria.",
+            "2": "Photosynthesis and carbon fixation occur in plant chloroplasts, not mitochondria.",
+            "3": "Beta-oxidation breaks down fatty acids into acetyl-CoA, which still feeds into the citric acid cycle and oxidative phosphorylation to generate most ATP."
+          }
         },
         {
           "id": "l06_q17",
@@ -3002,7 +3082,12 @@ window.SUBJECT_PHY101 = {
             "Outer compartment"
           ],
           "answer": 2,
-          "explanation": "The mitochondrial matrix is the innermost compartment enclosed by the inner membrane, containing Krebs cycle enzymes and mtDNA."
+          "explanation": "The mitochondrial matrix is the innermost gel-like compartment enclosed by the inner mitochondrial membrane, containing Krebs cycle enzymes, mtDNA, and 70S ribosomes.",
+          "wrongReasons": {
+            "0": "The intermembrane space is the narrow outer compartment lying BETWEEN the outer and inner membranes.",
+            "1": "Cristae are the inward folds of the inner membrane itself, not the innermost fluid compartment.",
+            "3": "The outer compartment is another name for the intermembrane space, surrounding the inner membrane."
+          }
         },
         {
           "id": "l06_q18",
@@ -3015,7 +3100,12 @@ window.SUBJECT_PHY101 = {
             "Ribosomes"
           ],
           "answer": 3,
-          "explanation": "Ribosomes are non-membranous ribonucleoprotein complexes, whereas nuclei, mitochondria, and Golgi are membrane-bound."
+          "explanation": "Ribosomes are non-membranous ribonucleoprotein particles (rRNA + protein), whereas nuclei, mitochondria, and Golgi apparatus are all membrane-bound organelles.",
+          "wrongReasons": {
+            "0": "The nucleus is enclosed by a double lipid membrane (the nuclear envelope).",
+            "1": "Mitochondria are enclosed by both an outer and a folded inner membrane.",
+            "2": "The Golgi apparatus is built from single-membrane-bound flattened sacs (cisternae)."
+          }
         },
         {
           "id": "l06_q19",
@@ -3028,7 +3118,12 @@ window.SUBJECT_PHY101 = {
             "Phospholipids"
           ],
           "answer": 2,
-          "explanation": "Microtubules are hollow cylindrical polymers assembled from dimers of alpha-tubulin and beta-tubulin."
+          "explanation": "Microtubules are rigid, hollow cylindrical polymers assembled from repeating heterodimers of alpha-tubulin and beta-tubulin.",
+          "wrongReasons": {
+            "0": "Actin forms thin microfilaments (and pairs with myosin for muscle contraction), not microtubules.",
+            "1": "Keratin forms tough intermediate filaments in epithelial cells, hair, and nails.",
+            "3": "Phospholipids build cellular membranes rather than cytoskeletal microtubules."
+          }
         },
         {
           "id": "l06_q20",
@@ -3041,7 +3136,12 @@ window.SUBJECT_PHY101 = {
             "Centrioles"
           ],
           "answer": 1,
-          "explanation": "Intermediate filaments (such as keratin) resist mechanical stress, anchor organelles, and strengthen cell-to-cell desmosomes."
+          "explanation": "Intermediate filaments (such as keratin in epithelia) are rope-like cytoskeletal cables that resist mechanical tension, anchor organelles, and reinforce cell-to-cell desmosomes.",
+          "wrongReasons": {
+            "0": "Microtubules act as transport tracks and mitotic spindle fibers rather than anchoring desmosomes with keratin.",
+            "2": "Microfilaments (actin) drive cell motility, microvilli cores, and cytokinesis cleavage furrows rather than forming keratin desmosome plaques.",
+            "3": "Centrioles are microtubule-based cylinders inside the centrosome that organize the mitotic spindle."
+          }
         }
       ]
     },
@@ -3065,7 +3165,12 @@ window.SUBJECT_PHY101 = {
             "The outer boundary of the cell nucleus"
           ],
           "answer": 1,
-          "explanation": "A chromosome is a thread-like nuclear structure composed of DNA and proteins that carries hereditary genetic information."
+          "explanation": "A chromosome is a thread-like structure inside the cell nucleus composed of DNA tightly packaged with proteins that carries hereditary genetic information.",
+          "wrongReasons": {
+            "0": "The organelle responsible for protein synthesis is the ribosome (and rough ER), not a chromosome.",
+            "2": "A short RNA sequence used for translation describes mRNA/tRNA, not a nuclear DNA chromosome.",
+            "3": "The outer boundary of the nucleus is the nuclear envelope."
+          }
         },
         {
           "id": "l07_q2",
@@ -3078,7 +3183,12 @@ window.SUBJECT_PHY101 = {
             "Proteins"
           ],
           "answer": 2,
-          "explanation": "In the book analogy, the genome is the book, chromosomes are chapters, and genes are the individual sentences coding for traits."
+          "explanation": "In the genome-as-a-book analogy, the genome is the complete book, chromosomes are the chapters, and individual genes are the specific 'sentences' encoding instructions for traits.",
+          "wrongReasons": {
+            "0": "Nucleoli are nuclear bodies where ribosomes are assembled, not informational 'sentences' on a chromosome.",
+            "1": "Ribosomes are cytoplasmic protein-building machines that read mRNA rather than DNA segments.",
+            "3": "Proteins are the final functional products translated from genes, not the sentences written within the chromosome chapter."
+          }
         },
         {
           "id": "l07_q3",
@@ -3091,7 +3201,12 @@ window.SUBJECT_PHY101 = {
             "The sites of crossing over"
           ],
           "answer": 1,
-          "explanation": "Gametes are haploid reproductive cells (sperm and ova) that unite during fertilization."
+          "explanation": "Gametes are specialized haploid (n) reproductive cells—sperm in males and eggs (ova) in females—that fuse during fertilization to form a diploid zygote.",
+          "wrongReasons": {
+            "0": "All body cells except reproductive cells are SOMATIC cells, not gametes.",
+            "2": "The units of heredity controlling traits are genes, not gametes.",
+            "3": "The sites of crossing over during meiosis are chiasmata."
+          }
         },
         {
           "id": "l07_q4",
@@ -3104,7 +3219,12 @@ window.SUBJECT_PHY101 = {
             "A cell that lacks a nucleus"
           ],
           "answer": 2,
-          "explanation": "Somatic cells encompass all diploid body cells other than reproductive germ cells (gametes)."
+          "explanation": "Somatic cells include every diploid (2n) body cell (skin, liver, muscle, nerve, blood precursors) EXCEPT the reproductive germ cells/gametes.",
+          "wrongReasons": {
+            "0": "A reproductive cell (sperm or egg) is a gamete, not a somatic cell.",
+            "1": "A matching chromosome of the same size and shape is a homologous chromosome.",
+            "3": "Most somatic cells contain a nucleus (mature RBCs are a rare specialized exception), so lacking a nucleus does not define somatic cells."
+          }
         },
         {
           "id": "l07_q5",
@@ -3117,7 +3237,12 @@ window.SUBJECT_PHY101 = {
             "Chromosomes from the same parent"
           ],
           "answer": 1,
-          "explanation": "Homologous chromosomes are matched pairs—one maternal and one paternal—of the same size, shape, and gene loci."
+          "explanation": "Homologous chromosomes are matched maternal-and-paternal pairs sharing the same size, centromere position, banding pattern, and gene loci (though they may carry different alleles).",
+          "wrongReasons": {
+            "0": "Sex chromosomes (X and Y in males) determine biological sex and are actually NOT true homologues because they differ in size and gene content.",
+            "2": "Two identical strands connected at one centromere are SISTER CHROMATIDS of a single duplicated chromosome, not a homologous pair.",
+            "3": "In a homologous pair, one chromosome comes from the mother and the other from the father—not both from the same parent."
+          }
         },
         {
           "id": "l07_q6",
@@ -3130,7 +3255,12 @@ window.SUBJECT_PHY101 = {
             "The site of kinetochore assembly"
           ],
           "answer": 0,
-          "explanation": "Following DNA replication, each duplicated chromosome consists of two identical sister chromatids joined at the centromere."
+          "explanation": "After S-phase DNA replication, each duplicated chromosome consists of two identical DNA copies called sister chromatids held together at the centromere.",
+          "wrongReasons": {
+            "1": "A region of highly condensed, silent DNA is heterochromatin, not a chromatid.",
+            "2": "The protective tip of a chromosome arm is a telomere.",
+            "3": "The site of kinetochore assembly is the centromere."
+          }
         },
         {
           "id": "l07_q7",
@@ -3143,7 +3273,12 @@ window.SUBJECT_PHY101 = {
             "Chiasma"
           ],
           "answer": 2,
-          "explanation": "The centromere is the constricted chromosomal region linking sister chromatids and serving as the spindle attachment site."
+          "explanation": "The centromere is the constricted chromosomal region that joins sister chromatids together and serves as the anchor site for kinetochore and spindle microtubule attachment.",
+          "wrongReasons": {
+            "0": "Telomeres cap the ends (tips) of chromosome arms to prevent erosion, rather than holding chromatids together.",
+            "1": "The nucleolus is a nuclear structure that makes rRNA, not a chromosomal constriction.",
+            "3": "A chiasma is the X-shaped crossing-over junction between homologous non-sister chromatids during Prophase I."
+          }
         },
         {
           "id": "l07_q8",
@@ -3156,7 +3291,12 @@ window.SUBJECT_PHY101 = {
             "Karyograms"
           ],
           "answer": 2,
-          "explanation": "Chromatin is the functional complex of nuclear DNA tightly wound around histone and non-histone proteins."
+          "explanation": "Chromatin is the combined complex of nuclear DNA tightly wound around histone and non-histone structural/regulatory proteins.",
+          "wrongReasons": {
+            "0": "Nucleosomes are the individual 'beads' (DNA wrapped around a histone octamer) that make up chromatin, not the collective term for chromosomes + proteins.",
+            "1": "Chromatids are the two identical replicated halves of a duplicated chromosome.",
+            "3": "A karyogram is a laboratory photographic layout of stained metaphase chromosomes."
+          }
         },
         {
           "id": "l07_q9",
@@ -3169,7 +3309,12 @@ window.SUBJECT_PHY101 = {
             "23 (unpaired)"
           ],
           "answer": 1,
-          "explanation": "Normal human somatic cells have 46 chromosomes total: 44 autosomes (22 pairs) plus 2 sex chromosomes (1 pair)."
+          "explanation": "A normal human somatic cell has 46 chromosomes total: 44 autosomes (22 non-sex pairs) plus 2 sex chromosomes (XX or XY).",
+          "wrongReasons": {
+            "0": "46 (23 pairs) is the TOTAL chromosome count—including the 2 sex chromosomes, not just autosomes.",
+            "2": "2 (1 pair) is the number of SEX chromosomes, not autosomes.",
+            "3": "23 unpaired chromosomes is the haploid total inside a gamete (22 autosomes + 1 sex chromosome)."
+          }
         },
         {
           "id": "l07_q10",
@@ -3182,7 +3327,12 @@ window.SUBJECT_PHY101 = {
             "The p and q arms"
           ],
           "answer": 2,
-          "explanation": "Human biological sex is determined by the 23rd pair: the X and Y sex chromosomes (XX female, XY male)."
+          "explanation": "The 23rd chromosome pair consists of the X and Y sex chromosomes (XX produces female development; XY produces male development).",
+          "wrongReasons": {
+            "0": "Chromosomes 1 and 2 are the largest autosomes and do not determine biological sex.",
+            "1": "Chromosomes 21 and 22 are the smallest autosomes (trisomy 21 causes Down syndrome), not sex chromosomes.",
+            "3": "The p and q arms are the short and long arms present on every chromosome, not sex chromosomes themselves."
+          }
         },
         {
           "id": "l07_q11",
@@ -3195,7 +3345,12 @@ window.SUBJECT_PHY101 = {
             "Only females have sex chromosomes"
           ],
           "answer": 2,
-          "explanation": "Unlike autosomal pairs, X and Y chromosomes differ markedly in length, shape, and gene content, so they are not true homologues."
+          "explanation": "Unlike autosomal pairs, the X chromosome is much larger and gene-rich while the Y chromosome is tiny with a different shape and gene set—so X and Y are NOT true homologues.",
+          "wrongReasons": {
+            "0": "Both X and Y chromosomes are composed of DNA carrying real genes (e.g., SRY on Y, clotting factors on X).",
+            "1": "X and Y are visibly very different in size under a microscope—not identical in size.",
+            "3": "Both females (XX) and males (XY) possess a pair of sex chromosomes."
+          }
         },
         {
           "id": "l07_q12",
@@ -3208,7 +3363,12 @@ window.SUBJECT_PHY101 = {
             "The CFTR gene"
           ],
           "answer": 1,
-          "explanation": "The SRY (Sex-determining Region Y) gene on the Y chromosome initiates male testicular development."
+          "explanation": "The SRY (Sex-determining Region Y) gene on the short arm of the Y chromosome acts as the master switch initiating testicular (male) differentiation in the embryo.",
+          "wrongReasons": {
+            "0": "p53 is a tumor suppressor gene on chromosome 17 that guards the G1 cell cycle checkpoint.",
+            "2": "BRCA1/2 are tumor suppressor genes involved in DNA repair and hereditary breast/ovarian cancer risk.",
+            "3": "CFTR is a chloride-channel gene on chromosome 7 mutated in cystic fibrosis."
+          }
         },
         {
           "id": "l07_q13",
@@ -3221,7 +3381,12 @@ window.SUBJECT_PHY101 = {
             "x arm and y arm"
           ],
           "answer": 2,
-          "explanation": "Cytogeneticists designate the shorter chromosome arm as 'p' (petit) and the longer arm as 'q'."
+          "explanation": "Cytogeneticists label the shorter arm of a chromosome 'p' (from French 'petit' = small) and the longer arm 'q' (the next letter of the alphabet).",
+          "wrongReasons": {
+            "0": "Informal labels like 'top' and 'bottom' are not the formal cytogenetic names.",
+            "1": "'a' and 'b' are not used for chromosome arms—standard nomenclature uses p and q.",
+            "3": "X and Y are the names of the sex chromosomes, not the short and long arms of a chromosome."
+          }
         },
         {
           "id": "l07_q14",
@@ -3234,7 +3399,12 @@ window.SUBJECT_PHY101 = {
             "M phase"
           ],
           "answer": 1,
-          "explanation": "DNA replication during the S (synthesis) phase duplicates each chromosome into two identical sister chromatids."
+          "explanation": "During the S (synthesis) phase of interphase, each chromosome's DNA replicates to form two genetically identical sister chromatids joined at the centromere.",
+          "wrongReasons": {
+            "0": "G1 phase involves cell growth and organelle duplication before DNA synthesis begins.",
+            "2": "G2 phase occurs AFTER DNA replication is already finished to prepare for mitosis.",
+            "3": "M phase (mitosis) separates existing sister chromatids into daughter cells rather than replicating them."
+          }
         },
         {
           "id": "l07_q15",
@@ -3247,7 +3417,12 @@ window.SUBJECT_PHY101 = {
             "Coding DNA"
           ],
           "answer": 1,
-          "explanation": "Human centromeres are composed of hundreds of kilobases of tandemly repeated alpha satellite DNA."
+          "explanation": "Human centromeres are built on hundreds of kilobases of tandemly repeated non-coding sequences known as alpha satellite DNA.",
+          "wrongReasons": {
+            "0": "Telomeric DNA (TTAGGG repeats) caps the tips of chromosome arms, not the centromere.",
+            "2": "'Beta satellite DNA' is not the defining centromeric repeat highlighted in lecture.",
+            "3": "Centromeres consist of highly condensed repetitive non-coding heterochromatin, not active coding genes."
+          }
         },
         {
           "id": "l07_q16",
@@ -3260,7 +3435,12 @@ window.SUBJECT_PHY101 = {
             "Nucleolus"
           ],
           "answer": 0,
-          "explanation": "The kinetochore is a multiprotein complex assembled on the centromere where mitotic spindle microtubules attach."
+          "explanation": "The kinetochore is a specialized multiprotein disc that assembles directly on the centromere so mitotic/meiotic spindle microtubules can attach and pull chromosomes apart.",
+          "wrongReasons": {
+            "1": "Telomerase is an enzyme that extends telomere ends, not a centromeric spindle attachment complex.",
+            "2": "Ribosomes synthesize proteins in the cytoplasm and do not attach to centromeres.",
+            "3": "The nucleolus assembles ribosomal subunits inside the interphase nucleus."
+          }
         },
         {
           "id": "l07_q17",
@@ -3273,7 +3453,12 @@ window.SUBJECT_PHY101 = {
             "Satellite"
           ],
           "answer": 2,
-          "explanation": "Telomeres are protective nucleoprotein caps located at the physical ends of linear chromosome arms."
+          "explanation": "The telomere is the specialized repetitive DNA–protein cap located at the physical tip of each linear chromosome arm.",
+          "wrongReasons": {
+            "0": "The centromere is the internal constriction linking sister chromatids, not the arm tip.",
+            "1": "A chromatid is one entire replicated half of a duplicated chromosome.",
+            "3": "Satellite DNA refers to tandem repeats (like centromeric alpha satellite DNA), not the general name for the arm tip."
+          }
         },
         {
           "id": "l07_q18",
@@ -3286,7 +3471,12 @@ window.SUBJECT_PHY101 = {
             "To code for essential structural proteins"
           ],
           "answer": 1,
-          "explanation": "Telomeres seal chromosome ends to prevent degradation, erosion of coding genes, and end-to-end fusion."
+          "explanation": "Telomeres act like plastic tips on shoelaces—sealing linear chromosome ends to protect coding genes from degradation, fraying, and abnormal end-to-end fusion.",
+          "wrongReasons": {
+            "0": "Kinetochore assembly occurs at the centromere, not at the telomeres.",
+            "2": "Sister chromatids are held together at the centromere (by cohesin), not by telomeres.",
+            "3": "Telomeres consist of non-coding TTAGGG repeats and do not encode structural proteins."
+          }
         },
         {
           "id": "l07_q19",
@@ -3299,7 +3489,12 @@ window.SUBJECT_PHY101 = {
             "CGCGCG"
           ],
           "answer": 1,
-          "explanation": "Human telomeres consist of thousands of tandem repeats of the 6-nucleotide sequence TTAGGG."
+          "explanation": "Human telomeres consist of thousands of tandem repeats of the conserved 6-base sequence 5'-TTAGGG-3'.",
+          "wrongReasons": {
+            "0": "GATACA is a pop-culture movie title ('Gattaca'), not the human telomeric repeat.",
+            "2": "AATCCC is not the human telomeric repeat (the complementary strand to TTAGGG is CCCTAA).",
+            "3": "CGCGCG is a CG dinucleotide repeat (CpG island motif), not the human telomere repeat."
+          }
         },
         {
           "id": "l07_q20",
@@ -3312,7 +3507,12 @@ window.SUBJECT_PHY101 = {
             "Kinetochore"
           ],
           "answer": 1,
-          "explanation": "Heterochromatin is densely compacted, gene-poor, and generally transcriptionally inactive."
+          "explanation": "Heterochromatin is tightly compacted, dark-staining, gene-poor chromatin that remains largely transcriptionally silent.",
+          "wrongReasons": {
+            "0": "Euchromatin is the exact opposite—loosely packed, gene-rich, and actively transcribed.",
+            "2": "'Telochromatin' is not one of the two standard functional chromatin categories.",
+            "3": "The kinetochore is the centromeric protein complex for spindle attachment, not a chromatin compaction state."
+          }
         },
         {
           "id": "l07_q21",
@@ -3325,7 +3525,12 @@ window.SUBJECT_PHY101 = {
             "Satellite chromatin"
           ],
           "answer": 1,
-          "explanation": "Euchromatin is loosely packed, rich in active genes, and readily accessible for RNA transcription."
+          "explanation": "Euchromatin ('true chromatin') is loosely coiled, rich in active genes, and physically accessible to RNA polymerase for transcription.",
+          "wrongReasons": {
+            "0": "Heterochromatin is densely condensed, gene-poor, and transcriptionally silent.",
+            "2": "Centromeric chromatin is constitutive heterochromatin (dense and silent).",
+            "3": "Satellite DNA regions are repetitive non-coding heterochromatin, not gene-rich euchromatin."
+          }
         },
         {
           "id": "l07_q22",
@@ -3338,7 +3543,12 @@ window.SUBJECT_PHY101 = {
             "A technique used to stain DNA"
           ],
           "answer": 1,
-          "explanation": "A karyogram is a visual photographic layout of a cell's stained chromosomes arranged in homologous pairs by size and banding."
+          "explanation": "A karyogram is an ordered photographic chart displaying a cell's full metaphase chromosome set arranged in homologous pairs by size, centromere position, and banding.",
+          "wrongReasons": {
+            "0": "Although lymphocytes from blood are often cultured to make one, a karyogram itself is the visual chromosome arrangement, not a general blood chemistry test.",
+            "2": "A diagram showing family inheritance across generations is a pedigree, not a karyogram.",
+            "3": "Staining DNA is a lab preparation step (like G-banding), whereas a karyogram is the resulting arranged chromosome image."
+          }
         },
         {
           "id": "l07_q23",
@@ -3351,7 +3561,12 @@ window.SUBJECT_PHY101 = {
             "C-banding"
           ],
           "answer": 2,
-          "explanation": "G-banding (Giemsa banding) is the gold-standard routine technique in clinical cytogenetics for identifying chromosomal abnormalities."
+          "explanation": "G-banding (Giemsa banding) produces crisp, permanent, high-contrast light/dark bands visible under a standard light microscope, making it the clinical cytogenetics gold standard.",
+          "wrongReasons": {
+            "0": "Q-banding uses fluorescent quinacrine dye that fades rapidly and requires a fluorescence microscope.",
+            "1": "R-banding (reverse banding) is used as a specialized supplement for chromosome ends, not the most common routine clinical method.",
+            "3": "C-banding stains only constitutive heterochromatin around centromeres rather than whole-chromosome diagnostic bands."
+          }
         },
         {
           "id": "l07_q24",
@@ -3364,7 +3579,12 @@ window.SUBJECT_PHY101 = {
             "Catalase"
           ],
           "answer": 2,
-          "explanation": "In G-banding, mild trypsin digestion partially removes chromosomal proteins before Giemsa staining produces characteristic dark/light bands."
+          "explanation": "In G-banding, mild treatment with the protease trypsin partially digests chromosomal proteins so Giemsa stain binds selectively to produce reproducible dark and light bands.",
+          "wrongReasons": {
+            "0": "Amylase digests starch (carbohydrates), not chromosomal proteins.",
+            "1": "Lipase digests triglycerides/lipids, not histone/chromosomal proteins.",
+            "3": "Catalase breaks down hydrogen peroxide in peroxisomes and does not digest chromosomal proteins."
+          }
         },
         {
           "id": "l07_q25",
@@ -3377,7 +3597,12 @@ window.SUBJECT_PHY101 = {
             "A common cold"
           ],
           "answer": 2,
-          "explanation": "Unexplained congenital dysmorphism is a classic clinical indication for karyotyping to detect chromosomal disorders."
+          "explanation": "Unexplained congenital dysmorphism (unusual physical features without a clear diagnosis) is a classic clinical indication for karyotyping to screen for trisomies, deletions, or translocations.",
+          "wrongReasons": {
+            "0": "Healthy individuals undergoing a routine physical exam have no clinical indication for costly chromosomal karyotyping.",
+            "1": "A mild headache is a common benign symptom unrelated to chromosomal abnormalities.",
+            "3": "A common cold is an acute viral infection (rhinovirus), not a genetic chromosomal disorder."
+          }
         }
       ]
     },
@@ -3401,7 +3626,12 @@ window.SUBJECT_PHY101 = {
             "Inorganic chemical reactions"
           ],
           "answer": 1,
-          "explanation": "Cell theory states that every living cell arises exclusively from the division of a pre-existing cell."
+          "explanation": "Cell theory establishes that all living cells arise solely from the division of preexisting living cells.",
+          "wrongReasons": {
+            "0": "Spontaneous generation from non-living matter was disproved centuries ago.",
+            "2": "Merging free proteins cannot assemble a living, self-replicating cell.",
+            "3": "Inorganic chemical reactions alone cannot generate cellular life."
+          }
         },
         {
           "id": "l08_q2",
@@ -3414,7 +3644,12 @@ window.SUBJECT_PHY101 = {
             "To promote genetic variation"
           ],
           "answer": 1,
-          "explanation": "Mitosis accurately divides replicated chromosomes so each of the two daughter somatic cells inherits an identical diploid genome."
+          "explanation": "Mitosis accurately separates duplicated sister chromatids into two genetically identical daughter nuclei so somatic tissues can grow and repair.",
+          "wrongReasons": {
+            "0": "Generating haploid gametes for sexual reproduction is the purpose of MEIOSIS, not mitosis.",
+            "2": "Halving the chromosome number (2n → n) is reduction division (MEIOSIS), whereas mitosis preserves 2n.",
+            "3": "Mitosis produces genetically identical clones; MEIOSIS promotes genetic variation via crossing over and independent assortment."
+          }
         },
         {
           "id": "l08_q3",
@@ -3427,7 +3662,12 @@ window.SUBJECT_PHY101 = {
             "To duplicate organelles"
           ],
           "answer": 2,
-          "explanation": "Meiosis reduces the chromosome number by half to produce haploid gametes for sexual reproduction."
+          "explanation": "Meiosis is a specialized two-round reduction division in gonads that produces genetically diverse haploid (n) gametes (sperm and eggs) for sexual reproduction.",
+          "wrongReasons": {
+            "0": "Repairing damaged skin cells requires identical diploid somatic replacements made by MITOSIS.",
+            "1": "Replacing old blood cells from bone marrow stem cells relies on MITOSIS, not meiosis.",
+            "3": "Duplicating organelles happens during G1 interphase prior to division, not as the purpose of meiosis."
+          }
         },
         {
           "id": "l08_q4",
@@ -3440,7 +3680,12 @@ window.SUBJECT_PHY101 = {
             "Synapsis"
           ],
           "answer": 2,
-          "explanation": "DNA replication during the S phase must precede mitosis so every chromosome is duplicated before division."
+          "explanation": "DNA replication during the S phase of interphase must occur before mitosis so each chromosome has two identical sister chromatids ready to distribute to the two daughter cells.",
+          "wrongReasons": {
+            "0": "Cytokinesis (cytoplasmic splitting) happens AT THE END of mitosis, not before it.",
+            "1": "Apoptosis is programmed cell death, which terminates a cell rather than preparing it for mitosis.",
+            "3": "Synapsis (pairing of homologues) occurs exclusively during Prophase I of meiosis, not before mitosis."
+          }
         },
         {
           "id": "l08_q5",
@@ -3453,7 +3698,12 @@ window.SUBJECT_PHY101 = {
             "The cell contains four copies of each chromosome"
           ],
           "answer": 2,
-          "explanation": "A diploid (2n) cell contains two homologous sets of chromosomes—one inherited from each parent."
+          "explanation": "A diploid (2n) cell carries two complete chromosome sets—meaning each chromosome type is represented by a pair of homologous chromosomes (one maternal, one paternal).",
+          "wrongReasons": {
+            "0": "Having only one copy of each chromosome type defines a HAPLOID (n) cell.",
+            "1": "Having no chromosomes describes an anucleate cell like a mature RBC, not diploidy.",
+            "3": "Having four copies of each chromosome is tetraploidy (4n), a form of polyploidy."
+          }
         },
         {
           "id": "l08_q6",
@@ -3466,7 +3716,12 @@ window.SUBJECT_PHY101 = {
             "The cell is dividing"
           ],
           "answer": 1,
-          "explanation": "A haploid (n) cell contains only a single unpaired representative of each chromosome type."
+          "explanation": "A haploid (n) cell (such as a human sperm or egg with 23 chromosomes) contains only a single unpaired copy of each chromosome type.",
+          "wrongReasons": {
+            "0": "Having two homologous chromosomes per type defines a DIPLOID (2n) cell.",
+            "2": "Haploid gametes definitely have a nucleus housing their single set of chromosomes.",
+            "3": "Haploid describes chromosome count (n), not whether a cell is actively dividing."
+          }
         },
         {
           "id": "l08_q7",
@@ -3479,7 +3734,12 @@ window.SUBJECT_PHY101 = {
             "S phase and G1 phase"
           ],
           "answer": 2,
-          "explanation": "The eukaryotic cell cycle consists of two overarching phases: Interphase (preparation/growth) and Cell Division (M phase)."
+          "explanation": "The eukaryotic cell cycle is divided into two main overarching stages: Interphase (growth and DNA replication) and Cell Division (M phase: mitosis + cytokinesis).",
+          "wrongReasons": {
+            "0": "Prophase and Telophase are just two sub-phases inside mitosis itself, omitting interphase, metaphase, and anaphase.",
+            "1": "Mitosis and Meiosis are two different types of division—somatic cells never run meiosis as part of their cell cycle.",
+            "3": "S phase and G1 phase are both sub-stages within Interphase and omit G2 and Cell Division."
+          }
         },
         {
           "id": "l08_q8",
@@ -3492,7 +3752,12 @@ window.SUBJECT_PHY101 = {
             "Cytokinesis and Mitosis"
           ],
           "answer": 1,
-          "explanation": "Interphase comprises G1 (growth), S (DNA synthesis), and G2 (final preparation for division)."
+          "explanation": "Interphase consists of three sequential preparatory stages: G1 (growth and organelle doubling), S (DNA replication), and G2 (final proteins/preparation for mitosis).",
+          "wrongReasons": {
+            "0": "Prophase, Metaphase, and Anaphase are sub-phases of MITOSIS (M phase), not Interphase.",
+            "2": "Meiosis I and Meiosis II are specialized germ-cell nuclear divisions, not Interphase.",
+            "3": "Mitosis and Cytokinesis together make up the Cell Division (M) phase, not Interphase."
+          }
         },
         {
           "id": "l08_q9",
@@ -3505,7 +3770,12 @@ window.SUBJECT_PHY101 = {
             "M phase"
           ],
           "answer": 0,
-          "explanation": "During G1, the cell grows, doubles its organelles, and synthesizes enzymes and building blocks for DNA replication."
+          "explanation": "During the G1 (first gap) stage, the newly formed cell grows rapidly, doubles its organelles, and accumulates enzymes and nucleotides needed for upcoming DNA synthesis.",
+          "wrongReasons": {
+            "1": "S stage is specifically when chromosomal DNA replication takes place (after G1 preparation).",
+            "2": "G2 stage occurs AFTER DNA replication to synthesize spindle proteins and verify replication before mitosis.",
+            "3": "M phase is active nuclear and cytoplasmic division, not organelle doubling for DNA synthesis."
+          }
         },
         {
           "id": "l08_q10",
@@ -3518,7 +3788,12 @@ window.SUBJECT_PHY101 = {
             "G0 state"
           ],
           "answer": 1,
-          "explanation": "DNA synthesis occurs exclusively during the S stage, turning single chromosomes into paired sister chromatids."
+          "explanation": "DNA replication occurs exclusively during the S (synthesis) stage of interphase, duplicating each chromosome into two joined sister chromatids.",
+          "wrongReasons": {
+            "0": "G1 prepares materials and doubles organelles BEFORE DNA synthesis begins.",
+            "2": "G2 follows S phase to check DNA integrity and synthesize mitotic proteins.",
+            "3": "G0 is a quiescent/resting state where cells are NOT replicating DNA or dividing."
+          }
         },
         {
           "id": "l08_q11",
@@ -3531,7 +3806,12 @@ window.SUBJECT_PHY101 = {
             "M phase"
           ],
           "answer": 2,
-          "explanation": "Terminally differentiated cells like neurons and skeletal muscle fibers exit the cycle into a permanent resting state called G0."
+          "explanation": "Mature, terminally differentiated cells such as neurons and skeletal muscle fibers exit the active cell cycle and remain arrested in the quiescent G0 state.",
+          "wrongReasons": {
+            "0": "S stage is active DNA synthesis—arrested nerve and muscle cells do not sit in S phase.",
+            "1": "G2 stage is an active pre-mitotic preparation stage, not permanent cell-cycle arrest.",
+            "3": "M phase is active cell division, which mature neurons do not undergo."
+          }
         },
         {
           "id": "l08_q12",
@@ -3544,7 +3824,12 @@ window.SUBJECT_PHY101 = {
             "It duplicates the size of the cell without dividing"
           ],
           "answer": 2,
-          "explanation": "Mitosis is a duplication (equational) division because each daughter nucleus retains the exact same chromosome number and type (2n -> 2n)."
+          "explanation": "Mitosis is called a duplication (equational) division because each daughter nucleus inherits the exact same chromosome number and genetic content (2n → 2n) as the parent cell.",
+          "wrongReasons": {
+            "0": "Producing four haploid cells is MEIOSIS (reduction division), not mitosis.",
+            "1": "Halving the chromosome number (2n → n) is MEIOSIS, not mitosis.",
+            "3": "Mitosis divides one nucleus into two daughter nuclei rather than growing without dividing."
+          }
         },
         {
           "id": "l08_q13",
@@ -3557,7 +3842,12 @@ window.SUBJECT_PHY101 = {
             "Nondisjunction"
           ],
           "answer": 2,
-          "explanation": "Apoptosis is tightly regulated programmed cell death that balances cell proliferation to maintain tissue homeostasis."
+          "explanation": "Apoptosis is orderly, genetically programmed cell death that balances mitosis to sculpt developing tissues, remove damaged cells, and keep tissue cell numbers stable.",
+          "wrongReasons": {
+            "0": "Cytokinesis is cytoplasmic splitting at the end of division, not cell death.",
+            "1": "Synapsis is homologous chromosome pairing during Prophase I of meiosis.",
+            "3": "Nondisjunction is an error in chromosome segregation during division, not programmed cell death."
+          }
         },
         {
           "id": "l08_q14",
@@ -3570,7 +3860,12 @@ window.SUBJECT_PHY101 = {
             "Nucleolus"
           ],
           "answer": 2,
-          "explanation": "The centrosome acts as the cell's microtubule-organizing center (MTOC), nucleating the mitotic spindle from opposite poles."
+          "explanation": "The centrosome (containing a pair of centrioles in animal cells) is the microtubule-organizing center (MTOC) that migrates to opposite poles to build the mitotic spindle.",
+          "wrongReasons": {
+            "0": "The centromere is the constricted region ON a chromosome linking sister chromatids, not the spindle pole organelle.",
+            "1": "The kinetochore is the protein disc ON the centromere where spindle fibers attach, not the organizing pole itself.",
+            "3": "The nucleolus produces rRNA inside the interphase nucleus and actually disappears during prophase."
+          }
         },
         {
           "id": "l08_q15",
@@ -3583,7 +3878,12 @@ window.SUBJECT_PHY101 = {
             "Telophase"
           ],
           "answer": 0,
-          "explanation": "In prophase, chromatin condenses into visible chromosomes, the mitotic spindle forms, and the nuclear envelope starts breaking down."
+          "explanation": "During Prophase (first stage of mitosis), chromatin condenses into visible discrete chromosomes, the nucleolus disappears, the spindle begins forming, and the nuclear envelope starts dissolving.",
+          "wrongReasons": {
+            "1": "In Metaphase, the nuclear envelope is already completely gone and chromosomes line up at the equator.",
+            "2": "In Anaphase, sister chromatids are actively pulled apart toward opposite poles.",
+            "3": "In Telophase, chromosomes DECONDENSE and two new nuclear envelopes REFORM (the reverse of prophase)."
+          }
         },
         {
           "id": "l08_q16",
@@ -3596,7 +3896,12 @@ window.SUBJECT_PHY101 = {
             "Telophase"
           ],
           "answer": 1,
-          "explanation": "During prometaphase, the nuclear envelope disintegrates completely and spindle microtubules attach to sister chromatid kinetochores."
+          "explanation": "In Prometaphase, the nuclear envelope finishes disintegrating so spindle microtubules from opposite centrosomes can capture and attach to each sister chromatid's kinetochore.",
+          "wrongReasons": {
+            "0": "In early Prophase, the nuclear envelope is still breaking down and kinetochores have not yet been captured by spindle fibers.",
+            "2": "In Anaphase, already-attached sister chromatids separate and move to opposite poles.",
+            "3": "In Telophase, spindle fibers disassemble and nuclei reform around separated chromosomes."
+          }
         },
         {
           "id": "l08_q17",
@@ -3609,7 +3914,12 @@ window.SUBJECT_PHY101 = {
             "Telophase"
           ],
           "answer": 1,
-          "explanation": "During metaphase, chromosomes align neatly along the cell's midline (the metaphase plate/equator)."
+          "explanation": "During Metaphase ('Middle'), kinetochore microtubules align every duplicated chromosome neatly along the cell's equatorial metaphase plate.",
+          "wrongReasons": {
+            "0": "In Prometaphase, chromosomes are still being captured and moved toward the equator, not yet aligned.",
+            "2": "In Anaphase, sister chromatids have already split apart and are moving away from the equator.",
+            "3": "In Telophase, separated chromosomes have arrived at the opposite poles."
+          }
         },
         {
           "id": "l08_q18",
@@ -3622,7 +3932,12 @@ window.SUBJECT_PHY101 = {
             "Homologous chromosomes pair up"
           ],
           "answer": 2,
-          "explanation": "In anaphase, sister chromatids separate at the centromere as shortening spindle fibers pull them toward opposite poles."
+          "explanation": "During Anaphase ('Apart'), centromeres split and kinetochore spindle fibers shorten, pulling sister chromatids (now individual daughter chromosomes) to opposite poles.",
+          "wrongReasons": {
+            "0": "Nuclear envelopes reform during TELOPHASE, not anaphase.",
+            "1": "Chromosomes decondense back into chromatin during TELOPHASE, not anaphase.",
+            "3": "Homologous chromosomes pair up (synapsis) during PROPHASE I of meiosis, never during mitotic anaphase."
+          }
         },
         {
           "id": "l08_q19",
@@ -3635,7 +3950,12 @@ window.SUBJECT_PHY101 = {
             "Crossing over"
           ],
           "answer": 1,
-          "explanation": "Cytokinesis follows telophase, physically splitting the cytoplasm via an actin-myosin contractile ring forming a cleavage furrow."
+          "explanation": "Cytokinesis follows telophase in animal cells as an actin-myosin contractile ring pinches the plasma membrane inward into a cleavage furrow, dividing the cytoplasm into two separate cells.",
+          "wrongReasons": {
+            "0": "Interkinesis is the short pause between Meiosis I and Meiosis II, not cytoplasmic division.",
+            "2": "Synapsis is homologous chromosome pairing in Prophase I of meiosis.",
+            "3": "Crossing over is genetic exchange between homologous chromosomes during Prophase I."
+          }
         },
         {
           "id": "l08_q20",
@@ -3648,7 +3968,12 @@ window.SUBJECT_PHY101 = {
             "It creates a polyploid zygote"
           ],
           "answer": 2,
-          "explanation": "Meiosis halves the chromosome count (2n -> n) and reshuffles alleles through crossing over and independent assortment."
+          "explanation": "Meiosis accomplishes two vital genetic outcomes: it reduces chromosome number by half (2n → n so fertilization restores 2n) and generates genetic diversity via sexual recombination.",
+          "wrongReasons": {
+            "0": "Maintaining the diploid number (2n → 2n) is the outcome of MITOSIS, not meiosis.",
+            "1": "Producing two genetically identical daughter cells is the outcome of MITOSIS.",
+            "3": "A polyploid zygote (e.g., 3n) is an abnormal error caused by nondisjunction of whole chromosome sets, not the goal of meiosis."
+          }
         },
         {
           "id": "l08_q21",
@@ -3661,7 +3986,12 @@ window.SUBJECT_PHY101 = {
             "Kinetochore"
           ],
           "answer": 0,
-          "explanation": "Paired homologous chromosomes in Prophase I form a four-chromatid structure called a bivalent or tetrad."
+          "explanation": "When two duplicated homologous chromosomes pair during Prophase I, the resulting four-chromatid unit is called either a bivalent (2 chromosomes) or a tetrad (4 chromatids).",
+          "wrongReasons": {
+            "1": "A monad is a single unreplicated chromatid (1), not a four-chromatid paired complex.",
+            "2": "A dyad (diad) consists of just two sister chromatids (one duplicated chromosome), not four.",
+            "3": "A kinetochore is the centromeric protein complex for spindle attachment, not the paired chromosome unit."
+          }
         },
         {
           "id": "l08_q22",
@@ -3674,7 +4004,12 @@ window.SUBJECT_PHY101 = {
             "Apoptosis"
           ],
           "answer": 1,
-          "explanation": "Synapsis is the intimate side-by-side pairing of homologous chromosomes during Prophase I of meiosis."
+          "explanation": "Synapsis is the close, point-by-point side-by-side pairing of homologous chromosomes during Prophase I of meiosis that forms a bivalent/tetrad.",
+          "wrongReasons": {
+            "0": "Crossing over is the physical exchange of DNA segments that happens AFTER synapsis aligns the homologues.",
+            "2": "Cytokinesis is cytoplasmic splitting into daughter cells.",
+            "3": "Apoptosis is programmed cell death."
+          }
         },
         {
           "id": "l08_q23",
@@ -3687,7 +4022,12 @@ window.SUBJECT_PHY101 = {
             "Nondisjunction"
           ],
           "answer": 2,
-          "explanation": "Crossing over exchanges corresponding DNA segments between non-sister chromatids of homologous pairs, generating new allele combinations."
+          "explanation": "Crossing over occurs during Prophase I when non-sister chromatids of paired homologous chromosomes swap corresponding DNA segments, creating recombinant chromatids and boosting genetic diversity.",
+          "wrongReasons": {
+            "0": "Independent assortment shuffles whole maternal/paternal chromosomes at Metaphase I without swapping DNA pieces between chromatids.",
+            "1": "Synapsis is the physical pairing of homologues before exchange occurs.",
+            "3": "Nondisjunction is a segregation error causing abnormal chromosome counts, not normal DNA swapping."
+          }
         },
         {
           "id": "l08_q24",
@@ -3700,7 +4040,12 @@ window.SUBJECT_PHY101 = {
             "Telomeres"
           ],
           "answer": 2,
-          "explanation": "Chiasmata (singular: chiasma) are the X-shaped microscopic sites where crossing over occurs between non-sister chromatids."
+          "explanation": "Chiasmata (singular: chiasma) are the visible X-shaped physical junctions where non-sister chromatids cross over and exchange genetic material during Prophase I.",
+          "wrongReasons": {
+            "0": "Centromeres join SISTER chromatids together and bind spindle fibers, rather than marking crossing-over junctions.",
+            "1": "Kinetochores are protein complexes at centromeres where microtubules attach.",
+            "3": "Telomeres are protective repeat caps at the ends of chromosome arms."
+          }
         },
         {
           "id": "l08_q25",
@@ -3713,7 +4058,12 @@ window.SUBJECT_PHY101 = {
             "The cleavage furrow"
           ],
           "answer": 2,
-          "explanation": "Anaphase I separates homologous chromosome pairs to opposite poles while keeping sister chromatids joined at their centromeres."
+          "explanation": "In Anaphase I of meiosis, homologous chromosomes separate to opposite poles while sister chromatids remain joined at their centromeres—reducing ploidy from 2n to n.",
+          "wrongReasons": {
+            "0": "Sister chromatids stay attached in Anaphase I and do NOT separate until Anaphase II.",
+            "1": "The nuclear envelope already broke down back in Prophase I.",
+            "3": "The cleavage furrow forms during cytokinesis (after anaphase) to divide cytoplasm."
+          }
         },
         {
           "id": "l08_q26",
@@ -3726,7 +4076,12 @@ window.SUBJECT_PHY101 = {
             "The S phase"
           ],
           "answer": 1,
-          "explanation": "Interkinesis is the brief resting interval between Meiosis I and Meiosis II (with no S-phase DNA replication)."
+          "explanation": "Interkinesis is the brief resting interval separating Meiosis I from Meiosis II—crucially, NO DNA replication (S phase) occurs during interkinesis.",
+          "wrongReasons": {
+            "0": "Interphase precedes Meiosis I and includes S-phase DNA replication, unlike interkinesis.",
+            "2": "Synapsis is homologous chromosome pairing inside Prophase I.",
+            "3": "There is NO S phase between Meiosis I and Meiosis II (replicating DNA again would prevent halving the chromosome number)."
+          }
         },
         {
           "id": "l08_q27",
@@ -3739,7 +4094,12 @@ window.SUBJECT_PHY101 = {
             "The bivalent"
           ],
           "answer": 1,
-          "explanation": "Anaphase II splits centromeres and pulls sister chromatids apart, just like mitotic anaphase."
+          "explanation": "During Anaphase II of meiosis, centromeres split and sister chromatids are pulled apart to opposite poles—mirroring mitotic anaphase to yield four haploid cells.",
+          "wrongReasons": {
+            "0": "Homologous chromosomes already separated back in Anaphase I.",
+            "2": "The tetrad (paired homologues) separated during Anaphase I and no longer exists in Meiosis II.",
+            "3": "Bivalent is a synonym for tetrad, which already split in Meiosis I."
+          }
         },
         {
           "id": "l08_q28",
@@ -3752,7 +4112,12 @@ window.SUBJECT_PHY101 = {
             "Both have two divisions and produce four cells."
           ],
           "answer": 0,
-          "explanation": "Mitosis involves one division yielding 2 identical diploid cells; meiosis involves two divisions yielding 4 genetically unique haploid cells."
+          "explanation": "Mitosis completes ONE nuclear division to yield 2 genetically identical diploid (2n) daughter cells; Meiosis completes TWO consecutive divisions (Meiosis I & II) to yield 4 genetically unique haploid (n) cells.",
+          "wrongReasons": {
+            "1": "This reverses mitosis and meiosis completely.",
+            "2": "Meiosis requires TWO divisions yielding 4 cells, not one division yielding 2.",
+            "3": "Mitosis requires only ONE division yielding 2 cells, not two divisions yielding 4."
+          }
         },
         {
           "id": "l08_q29",
@@ -3765,7 +4130,12 @@ window.SUBJECT_PHY101 = {
             "Neither"
           ],
           "answer": 1,
-          "explanation": "Crossing over between homologous chromosomes is a hallmark of Prophase I in meiosis and does not normally occur in mitosis."
+          "explanation": "Crossing over between homologous chromosomes occurs normally ONLY during Prophase I of meiosis to generate recombinant gametes.",
+          "wrongReasons": {
+            "0": "Mitosis keeps daughter cells genetically identical and does not pair homologues for crossing over.",
+            "2": "Homologues do not synapse or undergo routine crossing over during mitosis.",
+            "3": "Crossing over is a normal, essential feature of Prophase I in meiosis."
+          }
         },
         {
           "id": "l08_q30",
@@ -3778,7 +4148,12 @@ window.SUBJECT_PHY101 = {
             "4"
           ],
           "answer": 2,
-          "explanation": "With 23 homologous pairs aligning independently at Metaphase I, humans can produce 2^23 (8,388,608) gamete combinations from assortment alone."
+          "explanation": "Because humans have 23 homologous chromosome pairs and each pair can orient randomly (maternal left/paternal right or vice versa) at Metaphase I, independent assortment alone yields 2²³ = 8,388,608 possible gamete combinations.",
+          "wrongReasons": {
+            "0": "46 is the diploid somatic chromosome count, not the number of independent assortment combinations.",
+            "1": "23 is the number of homologous pairs (n), whereas combinations scale exponentially as 2^n.",
+            "3": "4 is the number of gametes produced per meiotic cycle (or 2² for an organism with only 2 pairs), not 2²³."
+          }
         },
         {
           "id": "l08_q31",
@@ -3791,7 +4166,12 @@ window.SUBJECT_PHY101 = {
             "Apoptosis"
           ],
           "answer": 2,
-          "explanation": "Nondisjunction is the failure of homologous chromosomes (Meiosis I) or sister chromatids (Meiosis II) to separate properly."
+          "explanation": "Nondisjunction is the mechanical failure of homologous chromosomes (in Anaphase I) or sister chromatids (in Anaphase II) to separate, producing gametes with missing or extra chromosomes.",
+          "wrongReasons": {
+            "0": "Synapsis is the normal pairing of homologues in Prophase I, not a failure to separate.",
+            "1": "Crossing over is normal genetic exchange between homologues, not a segregation failure.",
+            "3": "Apoptosis is programmed cell death, not chromosome segregation failure."
+          }
         },
         {
           "id": "l08_q32",
@@ -3804,7 +4184,12 @@ window.SUBJECT_PHY101 = {
             "Monosomy"
           ],
           "answer": 2,
-          "explanation": "Fertilization involving a gamete with an extra chromosome produces a 2n+1 embryo, termed trisomy (e.g., trisomy 21 in Down syndrome)."
+          "explanation": "When a gamete carrying an extra chromosome (n+1) fuses with a normal gamete (n), the resulting embryo has 2n+1 chromosomes—called trisomy (e.g., Trisomy 21 in Down syndrome).",
+          "wrongReasons": {
+            "0": "Haploid (n) means a single set of 23 chromosomes, not 2n+1.",
+            "1": "Diploid (2n) is the normal 46-chromosome state with no extra chromosome.",
+            "3": "Monosomy (2n-1) is the opposite—MISSING one chromosome (e.g., Turner syndrome 45,X) rather than having an extra one."
+          }
         },
         {
           "id": "l08_q33",
@@ -3817,7 +4202,12 @@ window.SUBJECT_PHY101 = {
             "Monosomy"
           ],
           "answer": 0,
-          "explanation": "Failure of entire chromosome sets to separate creates polyploidy (such as triploidy, 3n), rather than single-chromosome aneuploidy."
+          "explanation": "When ENTIRE sets of chromosomes fail to separate (producing a 2n gamete that fuses with an n gamete to make a 3n triploid zygote), the condition is called polyploidy.",
+          "wrongReasons": {
+            "1": "Aneuploidy involves gaining or losing only ONE or a few individual chromosomes (2n+1 or 2n-1), not whole extra sets (3n).",
+            "2": "Haploidy means having only ONE set (n), not three sets (3n).",
+            "3": "Monosomy (2n-1) means missing a single chromosome, not gaining an entire extra set."
+          }
         }
       ]
     },
@@ -3841,7 +4231,12 @@ window.SUBJECT_PHY101 = {
             "Only the mitochondria"
           ],
           "answer": 1,
-          "explanation": "The plasma membrane encloses the cytoplasm (all cellular content outside the nucleus) and regulates exchange with the environment."
+          "explanation": "The plasma membrane encloses the cytoplasm (all cellular content outside the nucleus) and regulates exchange with the extracellular environment.",
+          "wrongReasons": {
+            "0": "Human cells do not have a cell wall, and the plasma membrane encloses the cell interior rather than a cell wall.",
+            "2": "The nucleus has its own nuclear envelope; the plasma membrane surrounds the entire cell outside the nucleus.",
+            "3": "Mitochondria have their own double membranes inside the cytoplasm."
+          }
         },
         {
           "id": "l09_q2",
@@ -3854,7 +4249,12 @@ window.SUBJECT_PHY101 = {
             "Pure DNA only"
           ],
           "answer": 1,
-          "explanation": "Nuclear chromatin consists of DNA wrapped around histone and non-histone structural proteins."
+          "explanation": "Nuclear chromatin consists of genomic DNA packaged together with structural and regulatory proteins (primarily histones and non-histone proteins).",
+          "wrongReasons": {
+            "0": "Chromatin is fundamentally DNA + proteins, not RNA and lipids.",
+            "2": "Structural chromatin is built from DNA and proteins rather than carbohydrates and nucleic acids.",
+            "3": "Chromatin includes histone and non-histone proteins bound to DNA—not naked pure DNA alone."
+          }
         },
         {
           "id": "l09_q3",
@@ -3867,7 +4267,12 @@ window.SUBJECT_PHY101 = {
             "Bound tightly to the nuclear envelope"
           ],
           "answer": 1,
-          "explanation": "During interphase before division, chromatin is loosely dispersed throughout the nucleus as a tangled network of threads."
+          "explanation": "Before condensing into discrete mitotic chromosomes, interphase chromatin is dispersed throughout the nucleus as a tangled network of threads.",
+          "wrongReasons": {
+            "0": "Tightly condensed chromosomes form as the cell enters M phase (division), not as the resting pre-division state.",
+            "2": "Chromosomes align at the cell equator during metaphase of M phase, not before division begins.",
+            "3": "Interphase chromatin is spread loosely through the nucleoplasm rather than bound tightly to the nuclear envelope."
+          }
         },
         {
           "id": "l09_q4",
@@ -3880,7 +4285,12 @@ window.SUBJECT_PHY101 = {
             "Cytokinesis and Apoptosis"
           ],
           "answer": 1,
-          "explanation": "The cell cycle comprises two major phases: Interphase (G1, S, G2) and Cell Division (mitosis + cytokinesis)."
+          "explanation": "The eukaryotic cell cycle consists of two major phases: Interphase (G1, S, G2 preparation) and Cell Division (M phase: mitosis and cytokinesis).",
+          "wrongReasons": {
+            "0": "Mitosis and meiosis are distinct nuclear division mechanisms rather than the two main phases of a somatic cell cycle.",
+            "2": "G1 and G2 are only two sub-stages of interphase and omit S phase and cell division.",
+            "3": "Cytokinesis is cytoplasmic division at the end of M phase, and apoptosis is programmed cell death—not the two main cell cycle stages."
+          }
         },
         {
           "id": "l09_q5",
@@ -3893,7 +4303,12 @@ window.SUBJECT_PHY101 = {
             "To ensure the cell skips the S phase"
           ],
           "answer": 2,
-          "explanation": "Checkpoints act as quality-control brakes that delay progression until DNA integrity, growth signals, and alignment conditions are satisfied."
+          "explanation": "Cell cycle checkpoints act as regulatory control points that pause or delay division until internal conditions (DNA integrity, replication completion, spindle attachment) and external signals are met.",
+          "wrongReasons": {
+            "0": "Checkpoints restrain or delay progression when conditions aren't met—they do not simply speed up division.",
+            "1": "Cellular energy (ATP) comes from metabolism/mitochondria, not from cell cycle checkpoints.",
+            "3": "Passing checkpoints permits normal S-phase DNA replication rather than skipping S phase."
+          }
         },
         {
           "id": "l09_q6",
@@ -3906,7 +4321,12 @@ window.SUBJECT_PHY101 = {
             "G0 checkpoint"
           ],
           "answer": 0,
-          "explanation": "The G1 (restriction) checkpoint is the primary decision point where a cell commits to replicating its DNA and dividing."
+          "explanation": "The G1 checkpoint is the primary decision point ('restriction point') where the cell evaluates growth signals and DNA status and commits to dividing.",
+          "wrongReasons": {
+            "1": "The G2 checkpoint occurs after DNA replication to verify replication completeness and repair DNA damage before M phase.",
+            "2": "The M (spindle) checkpoint checks chromosome attachment to spindle fibers before anaphase begins.",
+            "3": "G0 is a non-dividing resting state, not the primary commitment checkpoint."
+          }
         },
         {
           "id": "l09_q7",
@@ -3919,7 +4339,12 @@ window.SUBJECT_PHY101 = {
             "It proceeds directly to mitosis"
           ],
           "answer": 1,
-          "explanation": "A cell that fails to receive growth signals at the G1 checkpoint exits the active cycle into a quiescent holding phase called G0."
+          "explanation": "If a cell does not pass the G1 checkpoint (for instance, lacking growth signals), it exits active cycling and enters a resting/holding state called G0.",
+          "wrongReasons": {
+            "0": "Failing G1 growth cues leads to G0 arrest; apoptosis is triggered when severe, irreparable DNA damage is detected.",
+            "2": "A cell cannot skip past S phase directly to G2 without replicating its DNA.",
+            "3": "Proceeding straight to mitosis without passing G1 and S phase would distribute unreplicated DNA."
+          }
         },
         {
           "id": "l09_q8",
@@ -3932,7 +4357,12 @@ window.SUBJECT_PHY101 = {
             "Separated sister chromatids"
           ],
           "answer": 1,
-          "explanation": "External growth signals (such as growth factors) are required to push a cell past the G1 checkpoint into S phase."
+          "explanation": "Passing the G1 restriction checkpoint requires appropriate positive growth signals, such as extracellular growth factors.",
+          "wrongReasons": {
+            "0": "High carbon dioxide levels do not drive a cell past the G1 restriction checkpoint.",
+            "2": "A complete mitotic spindle forms during M phase (prophase/prometaphase), long after passing G1.",
+            "3": "Sister chromatids separate during anaphase of M phase, not at the G1 checkpoint."
+          }
         },
         {
           "id": "l09_q9",
@@ -3945,7 +4375,12 @@ window.SUBJECT_PHY101 = {
             "Hemoglobin"
           ],
           "answer": 0,
-          "explanation": "The tumor suppressor protein p53 ('guardian of the genome') halts the cell cycle at G1 whenever DNA damage is detected."
+          "explanation": "The tumor suppressor protein p53 acts as a key intracellular brake that halts the cell cycle at G1 when DNA damage is detected so repair can occur.",
+          "wrongReasons": {
+            "1": "Insulin is a metabolic hormone regulating blood glucose and cellular nutrient uptake, not the G1 DNA-damage arrest protein.",
+            "2": "Tubulin is a cytoskeletal protein forming microtubules and spindle fibers.",
+            "3": "Hemoglobin is the oxygen-carrying protein inside red blood cells."
+          }
         },
         {
           "id": "l09_q10",
@@ -3958,7 +4393,12 @@ window.SUBJECT_PHY101 = {
             "Cytokinesis"
           ],
           "answer": 2,
-          "explanation": "If DNA damage at G1 is irreparable, p53 activates apoptosis (programmed cell death) to prevent propagating dangerous mutations."
+          "explanation": "If DNA damage detected at a checkpoint is too severe to repair, the cell triggers apoptosis (programmed cell death) to eliminate mutated cells safely.",
+          "wrongReasons": {
+            "0": "Rapid division of cells with damaged DNA would pass mutations to daughter cells and promote cancer.",
+            "1": "Meiosis is specialized germ-cell reduction division, not a DNA-damage response.",
+            "3": "Cytokinesis splits the cytoplasm at the end of mitosis and does not eliminate damaged cells."
+          }
         },
         {
           "id": "l09_q11",
@@ -3971,7 +4411,12 @@ window.SUBJECT_PHY101 = {
             "To receive external growth factors"
           ],
           "answer": 1,
-          "explanation": "The G2 checkpoint verifies that DNA replication in S phase finished accurately without damage before mitosis begins."
+          "explanation": "The G2 checkpoint checks that S-phase DNA replication is complete and undamaged before the cell enters M phase (mitosis).",
+          "wrongReasons": {
+            "0": "Checking chromosome alignment on the mitotic spindle is the role of the M checkpoint, not G2.",
+            "2": "Initiating S phase happens after passing the G1 checkpoint, not at G2.",
+            "3": "Receiving external growth factors to commit to division occurs at G1, before S phase."
+          }
         },
         {
           "id": "l09_q12",
@@ -3984,7 +4429,12 @@ window.SUBJECT_PHY101 = {
             "Cytokinesis"
           ],
           "answer": 2,
-          "explanation": "Following UV or X-ray DNA damage, cells arrest at the G2 checkpoint to allow DNA repair enzymes to fix lesions prior to division."
+          "explanation": "DNA damage from UV light or X-rays triggers cell-cycle arrest at the G2 checkpoint so repair mechanisms can fix damaged DNA before M phase starts.",
+          "wrongReasons": {
+            "0": "The M checkpoint monitors spindle fiber attachment during mitosis rather than serving as the primary post-replication UV/X-ray repair pause.",
+            "1": "G0 is a long-term resting state outside the active cycle rather than the G2 pre-mitotic DNA-damage arrest point.",
+            "3": "Cytokinesis is final cytoplasmic separation after mitosis has already occurred."
+          }
         },
         {
           "id": "l09_q13",
@@ -3997,7 +4447,12 @@ window.SUBJECT_PHY101 = {
             "That the nuclear envelope has fully reformed"
           ],
           "answer": 2,
-          "explanation": "The M (spindle assembly) checkpoint ensures every chromosome is properly attached to spindle microtubules and aligned before anaphase starts."
+          "explanation": "The M (mitotic/spindle) checkpoint verifies that all chromosomes are properly attached to spindle microtubules and aligned before anaphase pulls chromatids apart.",
+          "wrongReasons": {
+            "0": "Verifying full DNA replication happens earlier at the G2 checkpoint, before M phase begins.",
+            "1": "External hormones act through signaling pathways rather than being the condition checked at the M spindle checkpoint.",
+            "3": "Nuclear envelope reformation happens later in telophase, after anaphase chromosome separation."
+          }
         },
         {
           "id": "l09_q14",
@@ -4010,7 +4465,12 @@ window.SUBJECT_PHY101 = {
             "Chromatin condensation"
           ],
           "answer": 2,
-          "explanation": "Hormones and growth factors are extracellular (external) chemical signals that regulate whether target cells divide."
+          "explanation": "Hormones and growth factors are extracellular chemical signals (external controls) that bind receptors to regulate whether target cells enter and complete the cell cycle.",
+          "wrongReasons": {
+            "0": "p53 is an intracellular tumor suppressor protein, not an external signal.",
+            "1": "The G2 checkpoint is an internal cell-cycle control checkpoint, not an external signal.",
+            "3": "Chromatin condensation is a physical structural change inside the nucleus during division, not an external control factor."
+          }
         },
         {
           "id": "l09_q15",
@@ -4023,7 +4483,12 @@ window.SUBJECT_PHY101 = {
             "It prevents DNA replication"
           ],
           "answer": 1,
-          "explanation": "Progesterone acts as an external hormonal signal driving endometrial cells lining the uterus through the cell cycle to prepare for implantation."
+          "explanation": "During the menstrual cycle, progesterone acts as an external hormonal signal stimulating uterine lining (endometrial) cells through the cell cycle to prepare for implantation.",
+          "wrongReasons": {
+            "0": "Progesterone acts hormonally on the uterine lining in preparation for pregnancy rather than halting skin cells.",
+            "2": "Progesterone supports endometrial maintenance and implantation rather than inducing apoptosis in unfertilized oocytes.",
+            "3": "Progesterone promotes endometrial proliferation/preparation rather than blocking DNA replication."
+          }
         },
         {
           "id": "l09_q16",
@@ -4036,7 +4501,12 @@ window.SUBJECT_PHY101 = {
             "Trypsin"
           ],
           "answer": 1,
-          "explanation": "Epidermal growth factor (EGF) binds receptors on skin cells near a wound to stimulate cell division and tissue repair."
+          "explanation": "Epidermal growth factor (EGF) is an external growth factor that stimulates nearby skin cells to progress through the cell cycle and repair tissue injury.",
+          "wrongReasons": {
+            "0": "Progesterone regulates uterine lining preparation during the reproductive cycle rather than acting as the wound-healing factor for skin cells.",
+            "2": "p53 is an intracellular regulatory protein that halts the cycle on DNA damage, not the external wound-healing growth factor.",
+            "3": "Trypsin is a digestive/laboratory proteolytic enzyme, not a growth factor."
+          }
         },
         {
           "id": "l09_q17",
@@ -4049,7 +4519,12 @@ window.SUBJECT_PHY101 = {
             "The cell enters the G0 phase"
           ],
           "answer": 1,
-          "explanation": "Signal reception is the first step in external control, where a ligand binds a specific receptor embedded in the plasma membrane."
+          "explanation": "Signal reception occurs when an external signaling molecule binds to a specific receptor protein located in the target cell's plasma membrane.",
+          "wrongReasons": {
+            "0": "Gene transcription in the nucleus occurs downstream after signal reception and transduction.",
+            "2": "Vesicle fusion releasing proteins is exocytosis/secretion, not receptor signal reception.",
+            "3": "Entering G0 is a cellular state outcome, not the molecular event of signal reception."
+          }
         },
         {
           "id": "l09_q18",
@@ -4062,7 +4537,12 @@ window.SUBJECT_PHY101 = {
             "To synthesize DNA during the S phase"
           ],
           "answer": 2,
-          "explanation": "A signal transduction pathway relays and amplifies the receptor's message through intracellular relay proteins to the nucleus."
+          "explanation": "A signal transduction pathway relays and transmits the incoming signal from the plasma membrane receptor through a chain of intracellular molecules to the nucleus.",
+          "wrongReasons": {
+            "0": "Transporting nutrients across the membrane is carried out by membrane channels/carriers/pumps, not a signaling relay cascade.",
+            "1": "Motor proteins and shortening spindle microtubules—not signal transduction cascades—physically move chromosomes in anaphase.",
+            "3": "DNA synthesis is catalyzed by DNA polymerase during S phase."
+          }
         },
         {
           "id": "l09_q19",
@@ -4075,7 +4555,12 @@ window.SUBJECT_PHY101 = {
             "The release of a new hormone"
           ],
           "answer": 1,
-          "explanation": "Once the signal reaches the nucleus, it turns on or off regulatory genes that either stimulate or inhibit cell cycle progression."
+          "explanation": "When a signal transduction pathway reaches the nucleus, it regulates gene expression—turning on genes that stimulate or inhibit the cell cycle.",
+          "wrongReasons": {
+            "0": "Signal transduction to the nucleus regulates genes; nuclear envelope breakdown is a structural event of mitosis.",
+            "2": "Signal transduction can stimulate or inhibit division—it does not cause immediate cell death by default.",
+            "3": "Releasing a hormone is a secretory output from an endocrine cell, not the nuclear endpoint of signal transduction."
+          }
         },
         {
           "id": "l09_q20",
@@ -4088,7 +4573,12 @@ window.SUBJECT_PHY101 = {
             "Inhibitory genes"
           ],
           "answer": 1,
-          "explanation": "Proto-oncogenes encode normal proteins that promote cell growth and division when stimulated (mutations can turn them into oncogenes)."
+          "explanation": "Proto-oncogenes encode normal proteins that stimulate cell growth and division when activated by growth signals (mutations can convert them into hyperactive oncogenes).",
+          "wrongReasons": {
+            "0": "Tumor suppressor genes encode brake proteins that INHIBIT cell division rather than stimulating it.",
+            "2": "Apoptosis genes promote programmed cell death rather than stimulating cell cycle progression.",
+            "3": "'Inhibitory genes' is not the standard name for cell-cycle–stimulating genes."
+          }
         },
         {
           "id": "l09_q21",
@@ -4101,7 +4591,12 @@ window.SUBJECT_PHY101 = {
             "Receptor genes"
           ],
           "answer": 2,
-          "explanation": "Tumor suppressor genes encode brake proteins (such as p53) that inhibit cell division or trigger apoptosis when damage occurs."
+          "explanation": "Tumor suppressor genes (such as p53) encode proteins that inhibit excessive cell division, repair DNA, or trigger apoptosis when damage occurs.",
+          "wrongReasons": {
+            "0": "Proto-oncogenes STIMULATE cell growth and division when activated, whereas tumor suppressors inhibit it.",
+            "1": "Growth factor genes encode extracellular mitogenic ligands, not intracellular brake proteins.",
+            "3": "Receptor genes encode surface/intracellular binding proteins, not tumor suppressors."
+          }
         }
       ]
     },
@@ -4125,7 +4620,12 @@ window.SUBJECT_PHY101 = {
             "To produce identical somatic cells"
           ],
           "answer": 1,
-          "explanation": "Gametogenesis uses meiosis to generate haploid (n) gametes so fertilization restores the normal diploid (2n) chromosome count."
+          "explanation": "Gametogenesis produces haploid (n) gametes via meiosis so that union of sperm and egg at fertilization restores the normal diploid (2n) chromosome number.",
+          "wrongReasons": {
+            "0": "Repairing damaged somatic tissue is performed by mitosis, not gametogenesis.",
+            "2": "Gametogenesis halves chromosome number (2n → n) so fertilization restores 2n—otherwise chromosome number would double every generation.",
+            "3": "Identical diploid somatic cells are produced by mitosis, whereas gametogenesis makes genetically varied haploid gametes."
+          }
         },
         {
           "id": "l10_q2",
@@ -4138,7 +4638,12 @@ window.SUBJECT_PHY101 = {
             "The degradation of polar bodies"
           ],
           "answer": 1,
-          "explanation": "Crossing over in Prophase I and independent assortment in Metaphase I generate immense genetic diversity among gametes."
+          "explanation": "Crossing over during Prophase I (swapping homologous segments) and independent assortment during Metaphase I (random maternal/paternal alignment) generate huge genetic diversity in gametes.",
+          "wrongReasons": {
+            "0": "S-phase DNA replication copies existing DNA strands rather than creating new allele combinations.",
+            "2": "Mitotic spindle formation separates chromosomes accurately without generating meiotic recombination.",
+            "3": "Polar bodies degrade and do not introduce genetic variation into the functional ovum."
+          }
         },
         {
           "id": "l10_q3",
@@ -4151,7 +4656,12 @@ window.SUBJECT_PHY101 = {
             "Vas deferens"
           ],
           "answer": 2,
-          "explanation": "Spermatogenesis takes place inside the coiled seminiferous tubules of the testes."
+          "explanation": "Spermatogenesis takes place inside the coiled seminiferous tubules of the testes.",
+          "wrongReasons": {
+            "0": "The prostate gland secretes prostatic fluid into semen; sperm are not produced there.",
+            "1": "The epididymis stores and matures sperm after production, rather than serving as the primary site of spermatogenesis.",
+            "3": "The vas deferens transports sperm during ejaculation rather than producing them."
+          }
         },
         {
           "id": "l10_q4",
@@ -4164,7 +4674,12 @@ window.SUBJECT_PHY101 = {
             "Only occurs during fetal development"
           ],
           "answer": 1,
-          "explanation": "Unlike female oogenesis, male spermatogenesis starts at puberty and continues throughout adult life."
+          "explanation": "Spermatogenesis begins at puberty and continues throughout adult life in males.",
+          "wrongReasons": {
+            "0": "Spermatogenesis starts at puberty (not before birth) and does not stop at puberty.",
+            "2": "Menopause applies to female ovarian cycles, not male spermatogenesis.",
+            "3": "Spermatogenesis continues into adulthood rather than occurring only in the fetus."
+          }
         },
         {
           "id": "l10_q5",
@@ -4177,7 +4692,12 @@ window.SUBJECT_PHY101 = {
             "Metamorphosis"
           ],
           "answer": 1,
-          "explanation": "Diploid primary spermatocytes (2n) undergo Meiosis I to begin reducing their chromosome number."
+          "explanation": "In spermatogenesis, a diploid primary spermatocyte (2n) enters Meiosis I to begin reducing its chromosome number.",
+          "wrongReasons": {
+            "0": "Spermatogonia divide by mitosis to renew stem cells and form primary spermatocytes, which then enter Meiosis I.",
+            "2": "Meiosis II occurs later in secondary spermatocytes—primary spermatocytes enter Meiosis I first.",
+            "3": "Metamorphosis (spermiogenesis) transforms haploid spermatids into motile sperm at the end of differentiation."
+          }
         },
         {
           "id": "l10_q6",
@@ -4190,7 +4710,12 @@ window.SUBJECT_PHY101 = {
             "Spermatids"
           ],
           "answer": 2,
-          "explanation": "Meiosis I divides each primary spermatocyte into two haploid secondary spermatocytes (n, each chromosome still duplicated)."
+          "explanation": "Completing Meiosis I divides each primary spermatocyte (2n) into two haploid secondary spermatocytes (n, with chromosomes still duplicated as sister chromatids).",
+          "wrongReasons": {
+            "0": "Spermatogonia are the diploid (2n) progenitor stem cells before meiosis begins.",
+            "1": "Primary spermatocytes are the starting diploid (2n) cells entering Meiosis I.",
+            "3": "Spermatids are formed after Meiosis II, not after Meiosis I."
+          }
         },
         {
           "id": "l10_q7",
@@ -4203,7 +4728,12 @@ window.SUBJECT_PHY101 = {
             "One mature sperm"
           ],
           "answer": 2,
-          "explanation": "Meiosis II separates sister chromatids of the two secondary spermatocytes into four haploid spermatids (n, single chromatids)."
+          "explanation": "Meiosis II divides the two secondary spermatocytes by separating sister chromatids, yielding four haploid spermatids (n, single chromatids).",
+          "wrongReasons": {
+            "0": "One primary spermatocyte is the starting diploid cell before Meiosis I.",
+            "1": "Two secondary spermatocytes are the products of Meiosis I, before Meiosis II.",
+            "3": "Spermatids still must undergo final maturation (metamorphosis/spermiogenesis) to become mature motile sperm."
+          }
         },
         {
           "id": "l10_q8",
@@ -4216,7 +4746,12 @@ window.SUBJECT_PHY101 = {
             "They degrade into polar bodies"
           ],
           "answer": 2,
-          "explanation": "Spermatids undergo morphological maturation (spermiogenesis/metamorphosis)—shedding excess cytoplasm and growing a flagellum—to become motile sperm."
+          "explanation": "During the final maturation phase, round spermatids undergo metamorphosis (spermiogenesis)—shedding excess cytoplasm, condensing the nucleus, and forming a flagellum—to become motile spermatozoa (sperm).",
+          "wrongReasons": {
+            "0": "Spermatids are already haploid and do not undergo another round of cell division/mitosis.",
+            "1": "Fertilization (fusion of sperm and egg) occurs later in the female reproductive tract, not during spermatid maturation.",
+            "3": "Polar bodies are non-functional by-products of female oogenesis, not converted spermatids."
+          }
         },
         {
           "id": "l10_q9",
@@ -4229,7 +4764,12 @@ window.SUBJECT_PHY101 = {
             "To store genetic information"
           ],
           "answer": 2,
-          "explanation": "The acrosome caps the sperm head and stores hydrolytic enzymes needed to penetrate the egg's protective layers during fertilization."
+          "explanation": "The acrosome is a cap-like enzyme vesicle at the tip of the sperm head containing hydrolytic enzymes needed to penetrate the egg's outer investments during fertilization.",
+          "wrongReasons": {
+            "0": "Energy (ATP) for sperm motility is generated by mitochondria clustered in the midpiece, not the acrosome.",
+            "1": "Propelling the sperm is the function of the flagellum (tail), not the acrosome.",
+            "3": "Haploid genetic DNA is stored inside the sperm nucleus in the head, whereas the acrosome holds penetration enzymes."
+          }
         },
         {
           "id": "l10_q10",
@@ -4242,7 +4782,12 @@ window.SUBJECT_PHY101 = {
             "The acrosome"
           ],
           "answer": 1,
-          "explanation": "The midpiece is tightly coiled with mitochondria that generate ATP to power tail (flagellar) motility."
+          "explanation": "The sperm midpiece is tightly packed with mitochondria to generate abundant ATP needed for flagellar tail movement.",
+          "wrongReasons": {
+            "0": "The head contains the condensed haploid nucleus and the enzymatic acrosome cap rather than the main mitochondrial power pack.",
+            "2": "The tail (flagellum) provides whip-like propulsion, powered by ATP from the midpiece.",
+            "3": "The acrosome stores hydrolytic enzymes at the tip of the head rather than mitochondria."
+          }
         },
         {
           "id": "l10_q11",
@@ -4255,7 +4800,12 @@ window.SUBJECT_PHY101 = {
             "Eight functional sperm"
           ],
           "answer": 2,
-          "explanation": "Because cytoplasmic division is equal in males, one primary spermatocyte yields four functional mature spermatozoa."
+          "explanation": "Because meiotic cytoplasmic division is symmetrical in spermatogenesis, each primary spermatocyte produces four functional haploid sperm cells.",
+          "wrongReasons": {
+            "0": "One functional gamete plus polar bodies describes female oogenesis, not male spermatogenesis.",
+            "1": "Two cells is the intermediate count after Meiosis I (secondary spermatocytes), before Meiosis II produces four.",
+            "3": "One primary spermatocyte yields four (not eight) spermatids/sperm."
+          }
         },
         {
           "id": "l10_q12",
@@ -4268,7 +4818,12 @@ window.SUBJECT_PHY101 = {
             "Only after fertilization"
           ],
           "answer": 1,
-          "explanation": "Oogenesis starts before birth during fetal development, when oogonia differentiate into primary oocytes."
+          "explanation": "Oogenesis begins early in life—during fetal development before birth—as oogonia differentiate and enter meiosis.",
+          "wrongReasons": {
+            "0": "Oogenesis starts before birth in the fetus and resumes cyclically at puberty—it does not begin at puberty.",
+            "2": "Menopause marks the end of ovarian follicular cycles, not the start of oogenesis.",
+            "3": "Oogenesis begins in the fetus long before fertilization can ever occur."
+          }
         },
         {
           "id": "l10_q13",
@@ -4281,7 +4836,12 @@ window.SUBJECT_PHY101 = {
             "Anaphase II"
           ],
           "answer": 1,
-          "explanation": "By ~5 months of fetal gestation, all primary oocytes enter meiosis and arrest in Prophase I until puberty."
+          "explanation": "All primary oocytes form by ~5 months of fetal gestation and remain arrested in Prophase I until puberty.",
+          "wrongReasons": {
+            "0": "Primary oocytes arrest in Prophase I before birth, not Metaphase I.",
+            "2": "Secondary oocytes—not primary oocytes—arrest at Metaphase II after ovulation.",
+            "3": "Anaphase II occurs only after fertilization triggers completion of meiosis."
+          }
         },
         {
           "id": "l10_q14",
@@ -4294,7 +4854,12 @@ window.SUBJECT_PHY101 = {
             "The polar body fertilizes the egg"
           ],
           "answer": 0,
-          "explanation": "At ovulation, the selected primary oocyte completes Meiosis I, producing one large secondary oocyte and one tiny first polar body."
+          "explanation": "Around ovulation, the selected primary oocyte completes Meiosis I, dividing unequally into one large secondary oocyte and one small first polar body.",
+          "wrongReasons": {
+            "1": "Meiosis II is not completed at ovulation—the resulting secondary oocyte arrests at Metaphase II unless fertilized.",
+            "2": "Oogenesis produces unequal cells (one large oocyte and polar bodies), not four equal eggs.",
+            "3": "Polar bodies do not fertilize the egg; fertilization occurs between a haploid sperm and the oocyte."
+          }
         },
         {
           "id": "l10_q15",
@@ -4307,7 +4872,12 @@ window.SUBJECT_PHY101 = {
             "Telophase II"
           ],
           "answer": 2,
-          "explanation": "After ovulation, the secondary oocyte progresses to Metaphase II and pauses there unless fertilized."
+          "explanation": "After ovulation, the secondary oocyte advances to Metaphase II and pauses there until fertilization occurs.",
+          "wrongReasons": {
+            "0": "Prophase I is the long pre-pubertal arrest stage of the primary oocyte, not the post-ovulation arrest stage of the secondary oocyte.",
+            "1": "Meiosis I finishes around ovulation, so the secondary oocyte is past Metaphase I.",
+            "3": "Telophase II happens only after fertilization triggers completion of Meiosis II."
+          }
         },
         {
           "id": "l10_q16",
@@ -4320,7 +4890,12 @@ window.SUBJECT_PHY101 = {
             "The degradation of the polar body"
           ],
           "answer": 2,
-          "explanation": "Sperm penetration (fertilization) triggers the secondary oocyte to finish Meiosis II and form a mature ovum plus a second polar body."
+          "explanation": "Entry of a sperm (fertilization) triggers the arrested Metaphase II secondary oocyte to complete Meiosis II, yielding a mature ovum and a second polar body.",
+          "wrongReasons": {
+            "0": "Ovulation releases the secondary oocyte arrested at Metaphase II—it does not complete Meiosis II.",
+            "1": "Estrogen drives follicular growth and endometrial proliferation rather than triggering completion of Meiosis II.",
+            "3": "Polar body breakdown does not trigger Meiosis II completion; sperm entry does."
+          }
         },
         {
           "id": "l10_q17",
@@ -4333,7 +4908,12 @@ window.SUBJECT_PHY101 = {
             "One functional ovum and one functional sperm"
           ],
           "answer": 2,
-          "explanation": "Due to unequal cytokinesis, one primary oocyte yields only one functional ovum and up to three small, nonfunctional polar bodies."
+          "explanation": "Because oogenesis divides cytoplasm unequally to conserve nutrients for the embryo, each primary oocyte yields one functional ovum and up to three polar bodies.",
+          "wrongReasons": {
+            "0": "Four functional ova are not produced—three of the four meiotic products become small polar bodies.",
+            "1": "Only one functional ovum (not two) is formed per primary oocyte.",
+            "3": "Oogenesis produces female gametes (ova and polar bodies), not sperm."
+          }
         },
         {
           "id": "l10_q18",
@@ -4346,7 +4926,12 @@ window.SUBJECT_PHY101 = {
             "To prevent genetic variation"
           ],
           "answer": 1,
-          "explanation": "Unequal cytoplasmic division concentrates nutrients, organelles, and mRNA into the single ovum to support early embryonic survival."
+          "explanation": "Unequal cytokinesis ensures the single ovum retains almost all cytoplasm—providing organelles, nutrients, and maternal mRNA essential for early embryonic development.",
+          "wrongReasons": {
+            "0": "The functional ovum is kept LARGE to hold abundant cytoplasm, not made small.",
+            "2": "Polar bodies are small non-functional cells that degenerate rather than needing large energy stores.",
+            "3": "Genetic variation arises from crossing over and independent assortment, not unequal cytoplasmic partitioning."
+          }
         },
         {
           "id": "l10_q19",
@@ -4359,7 +4944,12 @@ window.SUBJECT_PHY101 = {
             "They turn into the placenta"
           ],
           "answer": 0,
-          "explanation": "Polar bodies serve as 'genetic trash cans' that discard extra sets of chromosomes while conserving precious cytoplasm for the egg."
+          "explanation": "Polar bodies act as 'genetic trash cans' that discard extra chromosome sets while leaving nearly all cytoplasmic reserves inside the single functional ovum.",
+          "wrongReasons": {
+            "1": "Polar bodies are non-functional by-products and never fertilize an egg.",
+            "2": "Mitochondria and cytoplasmic resources are retained in the ovum itself, not supplied by polar bodies.",
+            "3": "The placenta develops from embryonic trophoblast and maternal endometrium, not from polar bodies."
+          }
         },
         {
           "id": "l10_q20",
@@ -4372,7 +4962,12 @@ window.SUBJECT_PHY101 = {
             "The planned degradation of polar bodies"
           ],
           "answer": 2,
-          "explanation": "Nondisjunction occurs when homologous chromosomes fail to separate in Meiosis I or sister chromatids fail to separate in Meiosis II."
+          "explanation": "Nondisjunction is the failure of homologous chromosomes to separate in Meiosis I or sister chromatids to separate in Meiosis II.",
+          "wrongReasons": {
+            "0": "Crossing over is normal homologous recombination during Prophase I, not a failure to segregate chromosomes.",
+            "1": "Fertilization is the fusion of sperm and egg nuclei, not chromosome nondisjunction.",
+            "3": "Polar body degeneration is normal disposal of extra chromosome sets, not nondisjunction."
+          }
         },
         {
           "id": "l10_q21",
@@ -4385,7 +4980,12 @@ window.SUBJECT_PHY101 = {
             "A larger than normal ovum"
           ],
           "answer": 1,
-          "explanation": "Fertilization of a nondisjunction gamete produces an aneuploid zygote with an extra (2n+1) or missing (2n-1) chromosome."
+          "explanation": "Fertilization involving a gamete affected by nondisjunction produces an aneuploid zygote with an abnormal chromosome number, such as trisomy (2n+1) or monosomy (2n-1).",
+          "wrongReasons": {
+            "0": "Normal meiosis without nondisjunction yields four haploid cells (or one ovum + polar bodies), whereas nondisjunction causes abnormal chromosome counts.",
+            "2": "Nondisjunction impairs chromosome segregation and does not increase sperm motility.",
+            "3": "Nondisjunction alters chromosome number (aneuploidy), not normal ovum size."
+          }
         },
         {
           "id": "l10_q22",
@@ -4398,7 +4998,12 @@ window.SUBJECT_PHY101 = {
             "Polycystic ovary syndrome"
           ],
           "answer": 2,
-          "explanation": "Male infertility affecting spermatogenesis can stem from varicocele, hormonal imbalances, or structural defects like immotile cilia syndrome."
+          "explanation": "Male infertility involving spermatogenesis can be caused by varicocele, endocrine/hormonal imbalances, or structural defects such as immotile cilia syndrome.",
+          "wrongReasons": {
+            "0": "Diminished ovarian reserve is a female ovarian factor, not a cause of impaired spermatogenesis.",
+            "1": "Age-related decline in oocyte quality is a female reproductive factor, not male spermatogenesis.",
+            "3": "Polycystic ovary syndrome (PCOS) is a female endocrine/ovarian disorder, not a male spermatogenic cause."
+          }
         }
       ]
     },
@@ -4422,7 +5027,12 @@ window.SUBJECT_PHY101 = {
             "The study of the surgical removal of tissues"
           ],
           "answer": 2,
-          "explanation": "Histology is the microscopic study of the structure and function of normal tissues in the human body."
+          "explanation": "Histology is the microscopic study of the structure and function of normal tissues in the human body.",
+          "wrongReasons": {
+            "0": "Studying chemical composition of blood is clinical biochemistry/hematology rather than the definition of histology.",
+            "1": "Studying macroscopic body structures visible to the naked eye is gross anatomy, not histology.",
+            "3": "Surgical removal of tissues is surgery, not histology."
+          }
         },
         {
           "id": "l11_q2",
@@ -4435,7 +5045,12 @@ window.SUBJECT_PHY101 = {
             "Latin: \"histos\" meaning organ, \"logia\" meaning web"
           ],
           "answer": 1,
-          "explanation": "The word derives from Greek: 'histos' (web or tissue) and 'logia' (study or branch of learning)."
+          "explanation": "The term 'histology' comes from Greek: 'histos' (meaning web or tissue) and 'logia' (meaning study or branch of learning).",
+          "wrongReasons": {
+            "0": "The roots are Greek rather than Latin, and 'histos' means web/tissue rather than cell.",
+            "2": "'Logia' means study/science rather than treatment, and 'histos' means web or tissue.",
+            "3": "The roots are Greek (not Latin), and 'histos' means web or tissue rather than organ."
+          }
         },
         {
           "id": "l11_q3",
@@ -4448,7 +5063,12 @@ window.SUBJECT_PHY101 = {
             "To link structure to function"
           ],
           "answer": 2,
-          "explanation": "Histology examines tissue architecture and links structure to normal/abnormal function—DNA sequencing belongs to molecular genetics."
+          "explanation": "Histology reveals normal tissue architecture to link structure with function and recognize disease—sequencing inherited DNA belongs to molecular genetics, not histology.",
+          "wrongReasons": {
+            "0": "Understanding how healthy tissues are built and function IS a core purpose of histology.",
+            "1": "Recognizing normal histology so pathologists can spot abnormal/diseased tissues IS a primary clinical role of histology.",
+            "3": "Relating microscopic structure to physiological function IS a central theme of histology."
+          }
         },
         {
           "id": "l11_q4",
@@ -4461,7 +5081,12 @@ window.SUBJECT_PHY101 = {
             "By diagnosing diseases"
           ],
           "answer": 2,
-          "explanation": "Forensic histology analyzes microscopic tissue injury, healing stages, and pathology to help determine cause or timing of death."
+          "explanation": "In forensic medicine, histological examination of tissues helps evaluate injuries, tissue damage, wound healing, and potential causes or timing of death.",
+          "wrongReasons": {
+            "0": "Comparing anatomy across species is comparative anatomy rather than forensic pathology/histology.",
+            "1": "Studying tissue changes during embryonic development is embryology/developmental biology.",
+            "3": "Diagnosing clinical diseases in patients is diagnostic pathology rather than the specific forensic role asked here."
+          }
         },
         {
           "id": "l11_q5",
@@ -4474,7 +5099,12 @@ window.SUBJECT_PHY101 = {
             "They must be dissolved in a strong acid"
           ],
           "answer": 1,
-          "explanation": "Soft biological tissues must be stabilized and hardened—typically by paraffin embedding or rapid freezing—before ultra-thin slicing."
+          "explanation": "Because fresh biological tissues are soft, they must be hardened/stabilized—commonly by embedding in paraffin wax or by rapid freezing—before thin sectioning.",
+          "wrongReasons": {
+            "0": "Boiling cooks and destroys delicate cellular morphology rather than preparing firm sections.",
+            "2": "Crushing tissue into a powder destroys spatial tissue architecture completely.",
+            "3": "Dissolving tissue in strong acid destroys cellular structure instead of preserving it for slicing."
+          }
         },
         {
           "id": "l11_q6",
@@ -4487,7 +5117,12 @@ window.SUBJECT_PHY101 = {
             "Acid-washing technique"
           ],
           "answer": 1,
-          "explanation": "The paraffin wax embedding technique is the standard, most widely used method for preparing permanent histological slides."
+          "explanation": "The paraffin wax embedding technique is the standard, most widely used routine method for preparing histological tissue sections.",
+          "wrongReasons": {
+            "0": "The freezing technique is used selectively (e.g., rapid intraoperative diagnosis or lipid preservation), whereas paraffin is the most common routine method.",
+            "2": "'Chemical dehydration technique' is just one intermediate step inside paraffin processing, not the overall preparation method.",
+            "3": "'Acid-washing technique' is not a standard routine tissue-sectioning method."
+          }
         },
         {
           "id": "l11_q7",
@@ -4500,7 +5135,12 @@ window.SUBJECT_PHY101 = {
             "Clearing technique"
           ],
           "answer": 2,
-          "explanation": "Cryosectioning (freezing technique) rapidly freezes tissue in liquid nitrogen without chemical fixation or wax embedding for fast diagnosis."
+          "explanation": "The freezing technique (cryosectioning) rapidly freezes tissue using liquid nitrogen without chemical fixatives or paraffin embedding.",
+          "wrongReasons": {
+            "0": "The paraffin technique uses chemical fixation, dehydration, clearing, and wax infiltration—not liquid nitrogen without fixation/embedding.",
+            "1": "Staining applies dyes to sections to create color contrast rather than freezing tissue in liquid nitrogen.",
+            "3": "Clearing replaces dehydrating alcohol with a solvent like xylene prior to wax embedding."
+          }
         },
         {
           "id": "l11_q8",
@@ -4513,7 +5153,12 @@ window.SUBJECT_PHY101 = {
             "Because they become too hard to cut"
           ],
           "answer": 1,
-          "explanation": "Post-mortem autolysis and cellular degeneration begin within minutes, so biopsy/autopsy specimens must be fixed immediately."
+          "explanation": "Tissue samples must be collected and fixed promptly because post-mortem/post-excision cellular changes and autolysis begin within minutes.",
+          "wrongReasons": {
+            "0": "Color loss is not the primary reason—rapid cellular degeneration and autolysis alter structure within minutes.",
+            "2": "Paraffin infiltration depends on dehydration and clearing, not on avoiding age-related non-binding.",
+            "3": "Fresh tissue is actually soft—it only becomes hard after fixation and wax/ice stabilization."
+          }
         },
         {
           "id": "l11_q9",
@@ -4526,7 +5171,12 @@ window.SUBJECT_PHY101 = {
             "All of the above"
           ],
           "answer": 3,
-          "explanation": "Histological specimens are obtained from human surgical biopsies, experimental animals, and cytological body fluids."
+          "explanation": "Histological and cytological specimens can be obtained from human biopsies, experimental animals, and body fluids.",
+          "wrongReasons": {
+            "0": "Human biopsies are one source, but experimental animals and body fluids are also valid sources.",
+            "1": "Experimental animals are one source, alongside human biopsies and body fluids.",
+            "2": "Body fluids are one source (cytology), alongside human biopsies and animal tissues."
+          }
         },
         {
           "id": "l11_q10",
@@ -4539,7 +5189,12 @@ window.SUBJECT_PHY101 = {
             "Microtomy"
           ],
           "answer": 1,
-          "explanation": "Fixation is always the first step in paraffin processing to stop decay and stabilize cellular architecture immediately."
+          "explanation": "Fixation is the very first step in paraffin tissue processing so cells are stabilized and preserved before dehydration or cutting.",
+          "wrongReasons": {
+            "0": "Dehydration removes water with graded alcohols AFTER fixation.",
+            "2": "Staining is performed on cut sections mounted on slides near the end of preparation, not as step one.",
+            "3": "Microtomy slices the hardened paraffin block after fixation, dehydration, clearing, and embedding."
+          }
         },
         {
           "id": "l11_q11",
@@ -4552,7 +5207,12 @@ window.SUBJECT_PHY101 = {
             "Liquid nitrogen"
           ],
           "answer": 2,
-          "explanation": "Neutral buffered 4% formaldehyde (10% formalin) is the standard routine fixative used to preserve tissue morphology."
+          "explanation": "Neutral-buffered 4% formaldehyde (10% formalin) is the standard routine fixative used to preserve tissue structure.",
+          "wrongReasons": {
+            "0": "100% alcohol is a dehydrating agent/coagulant rather than the standard routine tissue fixative.",
+            "1": "Xylene is a clearing solvent used to remove alcohol before wax infiltration, not the standard fixative.",
+            "3": "Liquid nitrogen is used for rapid freezing (cryosectioning), not chemical fixation."
+          }
         },
         {
           "id": "l11_q12",
@@ -4565,7 +5225,12 @@ window.SUBJECT_PHY101 = {
             "To cut the tissue into thin slices"
           ],
           "answer": 2,
-          "explanation": "Fixation preserves natural cellular details, halts autolysis/bacterial decay, and hardens soft tissue for clean sectioning."
+          "explanation": "Fixation preserves cellular and tissue architecture, prevents decay/autolysis, and hardens soft tissue so it sections cleanly.",
+          "wrongReasons": {
+            "0": "Removing water is accomplished during the subsequent dehydration step using graded alcohol.",
+            "1": "Replacing alcohol with a paraffin-miscible solvent occurs during the clearing step.",
+            "3": "Cutting thin slices is performed later with a microtome."
+          }
         },
         {
           "id": "l11_q13",
@@ -4578,7 +5243,12 @@ window.SUBJECT_PHY101 = {
             "Cutting very thin slices"
           ],
           "answer": 0,
-          "explanation": "Because paraffin does not mix with water, dehydration removes tissue water using graded alcohol baths from 0% up to 100%."
+          "explanation": "Dehydration progressively replaces tissue water with ascending concentrations of alcohol (from lower percentages up to 100%) so water doesn't interfere with wax infiltration.",
+          "wrongReasons": {
+            "1": "Replacing alcohol with xylene is the clearing step, not dehydration.",
+            "2": "Infiltrating/filling tissue with molten paraffin wax is the embedding/impregnation step.",
+            "3": "Cutting thin slices is microtomy."
+          }
         },
         {
           "id": "l11_q14",
@@ -4591,7 +5261,12 @@ window.SUBJECT_PHY101 = {
             "To color the tissue to highlight details"
           ],
           "answer": 1,
-          "explanation": "Clearing replaces alcohol with a solvent like xylene that is miscible with molten paraffin wax."
+          "explanation": "Clearing replaces dehydrating alcohol with a solvent like xylene that mixes readily with molten paraffin wax.",
+          "wrongReasons": {
+            "0": "Removing water using alcohol is dehydration, which precedes clearing.",
+            "2": "Mounting sections onto glass slides happens after microtomy.",
+            "3": "Coloring tissue with dyes is staining, not clearing."
+          }
         },
         {
           "id": "l11_q15",
@@ -4604,7 +5279,12 @@ window.SUBJECT_PHY101 = {
             "An electron microscope"
           ],
           "answer": 1,
-          "explanation": "A microtome is a precision cutting instrument that slices paraffin tissue blocks into uniform micrometer-thin ribbons."
+          "explanation": "A microtome is the precision laboratory instrument used to cut ultra-thin sections from a hardened tissue block.",
+          "wrongReasons": {
+            "0": "A scalpel is a surgical/gross dissection blade, not a precision histological sectioning microtome.",
+            "2": "A centrifuge spins liquid suspensions by centrifugal force rather than slicing wax blocks.",
+            "3": "An electron microscope is an imaging instrument, not a section-cutting microtome."
+          }
         },
         {
           "id": "l11_q16",
@@ -4617,7 +5297,12 @@ window.SUBJECT_PHY101 = {
             "Periodic Acid-Schiff (PAS)"
           ],
           "answer": 1,
-          "explanation": "Hematoxylin and Eosin (H&E) is the universal routine stain in histology and pathology laboratories."
+          "explanation": "Hematoxylin and Eosin (H&E) is the standard, most widely used routine stain in histology.",
+          "wrongReasons": {
+            "0": "Iodine and methylene blue are not the standard routine tissue stain combination in histology.",
+            "2": "Silver and Giemsa stains are specialized stains rather than the universal routine histology stain.",
+            "3": "Periodic Acid-Schiff (PAS) is a special stain for glycogen/carbohydrates/fungi, not the routine H&E pair."
+          }
         },
         {
           "id": "l11_q17",
@@ -4630,7 +5315,12 @@ window.SUBJECT_PHY101 = {
             "It binds lipids and stains them black"
           ],
           "answer": 1,
-          "explanation": "Hematoxylin is a basic (cationic) dye that binds acidic basophilic structures (like DNA/RNA in nuclei) and stains them blue/purple."
+          "explanation": "Hematoxylin acts as a basic dye that binds negatively charged acidic components (such as nucleic acids in nuclei) and stains them blue/purple.",
+          "wrongReasons": {
+            "0": "Eosin (an acidic dye) stains basic structures pink/red—hematoxylin binds acidic structures and stains them blue.",
+            "2": "Hematoxylin stains basophilic structures blue/purple, not green.",
+            "3": "Lipids are typically dissolved during organic processing and are not stained blue by hematoxylin."
+          }
         },
         {
           "id": "l11_q18",
@@ -4643,7 +5333,12 @@ window.SUBJECT_PHY101 = {
             "It binds carbohydrates and stains them yellow"
           ],
           "answer": 0,
-          "explanation": "Eosin is an acidic (anionic) dye that binds basic eosinophilic/acidophilic structures (like cytoplasmic proteins) and stains them pink/red."
+          "explanation": "Eosin is an acidic dye that binds positively charged basic structures (such as many cytoplasmic proteins) and stains them pink/red.",
+          "wrongReasons": {
+            "1": "Binding acidic structures and staining them blue describes hematoxylin, not eosin.",
+            "2": "DNA (acidic) is stained blue/purple by hematoxylin, whereas eosin stains acidophilic/basic structures pink/red.",
+            "3": "Eosin stains basic proteinaceous components pink/red rather than staining carbohydrates yellow."
+          }
         },
         {
           "id": "l11_q19",
@@ -4656,7 +5351,12 @@ window.SUBJECT_PHY101 = {
             "Atomic force microscope"
           ],
           "answer": 2,
-          "explanation": "The compound light microscope is the workhorse instrument for routine histology teaching and diagnostic slide review."
+          "explanation": "The light (compound) microscope is the standard microscope used for teaching and routine histological examination of stained tissue slides.",
+          "wrongReasons": {
+            "0": "TEM is far too complex and costly for routine teaching and standard slide review.",
+            "1": "SEM images 3D surface topography rather than serving as the routine histological slide microscope.",
+            "3": "Atomic force microscopy is a specialized surface-scanning probe technique, not the routine histology microscope."
+          }
         },
         {
           "id": "l11_q20",
@@ -4669,7 +5369,12 @@ window.SUBJECT_PHY101 = {
             "Confocal microscope"
           ],
           "answer": 2,
-          "explanation": "Scanning electron microscopy (SEM) scans across the exterior of specimens to generate detailed 3D surface topography."
+          "explanation": "Scanning electron microscopy (SEM) scans a focused electron beam across a specimen's exterior to produce a three-dimensional (3D) view of its surface.",
+          "wrongReasons": {
+            "0": "Standard light microscopes view thin sections in 2D rather than high-resolution 3D electron surface views.",
+            "1": "TEM transmits electrons through ultra-thin sections to show internal ultrastructure rather than 3D surface topography.",
+            "3": "Confocal microscopy is a specialized optical fluorescence method rather than the classic 3D surface electron microscope."
+          }
         }
       ]
     },
@@ -9144,7 +9849,12 @@ window.SUBJECT_PHY101 = {
             "Double nucleic acid"
           ],
           "answer": 0,
-          "explanation": "DNA stands for deoxyribonucleic acid, the hereditary double-stranded nucleic acid storing genetic instructions."
+          "explanation": "DNA stands for deoxyribonucleic acid, the double-stranded nucleic acid molecule that stores hereditary genetic information.",
+          "wrongReasons": {
+            "1": "'Diribonucleic acid' is an invented term—DNA has one deoxyribose sugar per nucleotide and is deoxyribonucleic acid.",
+            "2": "DNA contains deoxyribose sugar and nitrogenous bases, not 'deoxyribose nitrogen acid'.",
+            "3": "DNA stands for deoxyribonucleic acid rather than 'double nucleic acid'."
+          }
         },
         {
           "id": "l29_q2",
@@ -9157,7 +9867,12 @@ window.SUBJECT_PHY101 = {
             "As single-stranded RNA loops"
           ],
           "answer": 1,
-          "explanation": "Genetic information along DNA is organized into discrete functional segments called genes, each coding for a trait or product."
+          "explanation": "Genetic information along DNA is organized into genes—specific DNA segments encoding instructions for particular traits or functional products.",
+          "wrongReasons": {
+            "0": "Chromosomal DNA is organized linearly along chromosomes rather than floating as unorganized free bases in the cytoplasm.",
+            "2": "Amino acid chains make up polypeptides/proteins, whereas DNA is built from nucleotides encoding genes.",
+            "3": "Single-stranded RNA loops describe RNA molecules rather than how DNA stores genetic information."
+          }
         },
         {
           "id": "l29_q3",
@@ -9170,7 +9885,12 @@ window.SUBJECT_PHY101 = {
             "Directly synthesize glucose for cellular energy"
           ],
           "answer": 3,
-          "explanation": "DNA stores genetic data, replicates accurately for cell division, and mutates to allow variability—it does not directly synthesize glucose."
+          "explanation": "DNA replicates for cell division, stores genetic information, and undergoes mutations providing variability—it does not directly synthesize glucose.",
+          "wrongReasons": {
+            "0": "Replicating DNA so daughter cells inherit complete genomes IS a core function of DNA.",
+            "1": "Storing genetic instructions IS a primary function of DNA.",
+            "2": "Undergoing mutations to generate genetic variation IS a biological role of DNA."
+          }
         },
         {
           "id": "l29_q4",
@@ -9183,7 +9903,12 @@ window.SUBJECT_PHY101 = {
             "A polymerase"
           ],
           "answer": 1,
-          "explanation": "Each individual DNA strand is a polynucleotide chain formed by linking nucleotides via phosphodiester bonds."
+          "explanation": "Each individual strand of the DNA double helix is a polynucleotide chain built from linked nucleotides.",
+          "wrongReasons": {
+            "0": "A polypeptide is a chain of amino acids forming a protein, not a single strand of DNA.",
+            "2": "A polysaccharide is a long carbohydrate chain (like starch or glycogen), not a DNA strand.",
+            "3": "A polymerase is an enzyme that synthesizes nucleic acid strands, not the polynucleotide strand itself."
+          }
         },
         {
           "id": "l29_q5",
@@ -9196,7 +9921,12 @@ window.SUBJECT_PHY101 = {
             "Deoxyribose, a hydrogen bond, and a pyrimidine"
           ],
           "answer": 0,
-          "explanation": "Every DNA nucleotide consists of three subunits: a phosphate group, a 5-carbon deoxyribose sugar, and a nitrogenous base."
+          "explanation": "Each DNA nucleotide consists of a phosphate group (phosphoric acid), a 5-carbon deoxyribose sugar, and a nitrogenous base.",
+          "wrongReasons": {
+            "1": "DNA uses a 5-carbon pentose sugar (deoxyribose) and nitrogenous bases—not a hexose sugar or amino acid.",
+            "2": "DNA nucleotides contain deoxyribose (not ribose) and phosphodiester links (not peptide bonds).",
+            "3": "Each nucleotide contains a full phosphate group—not merely a hydrogen bond."
+          }
         },
         {
           "id": "l29_q6",
@@ -9209,7 +9939,12 @@ window.SUBJECT_PHY101 = {
             "Guanine and Cytosine"
           ],
           "answer": 1,
-          "explanation": "Adenine (A) and Guanine (G) are purines characterized by a double-ring nitrogenous base structure."
+          "explanation": "Adenine (A) and Guanine (G) are double-ringed purine nitrogenous bases.",
+          "wrongReasons": {
+            "0": "Cytosine and Thymine are single-ringed PYRIMIDINES, not purines.",
+            "2": "Adenine is a purine, whereas Thymine is a pyrimidine.",
+            "3": "Guanine is a purine, whereas Cytosine is a pyrimidine."
+          }
         },
         {
           "id": "l29_q7",
@@ -9222,7 +9957,12 @@ window.SUBJECT_PHY101 = {
             "Guanine and Thymine"
           ],
           "answer": 0,
-          "explanation": "Cytosine (C) and Thymine (T) (and Uracil in RNA) are pyrimidines characterized by a single-ring structure."
+          "explanation": "Cytosine (C) and Thymine (T) (along with uracil in RNA) are single-ringed pyrimidine bases.",
+          "wrongReasons": {
+            "1": "Adenine and Guanine are double-ringed PURINES, not pyrimidines.",
+            "2": "Adenine is a purine rather than a pyrimidine.",
+            "3": "Guanine is a purine rather than a pyrimidine."
+          }
         },
         {
           "id": "l29_q8",
@@ -9235,7 +9975,12 @@ window.SUBJECT_PHY101 = {
             "By magnetic attraction between purines"
           ],
           "answer": 1,
-          "explanation": "Complementary bases on opposite strands hold the two strands of the DNA double helix together via hydrogen bonds."
+          "explanation": "The two antiparallel strands of the DNA double helix are joined across their interior by hydrogen bonds between complementary base pairs (A=T and G≡C).",
+          "wrongReasons": {
+            "0": "Covalent phosphodiester bonds link nucleotides along EACH individual strand—not holding the two opposite strands together across the helix.",
+            "2": "Negatively charged phosphate groups form the outer sugar-phosphate backbones rather than bonding opposite strands across the center.",
+            "3": "Base pairing is driven by specific hydrogen bonding between complementary purines and pyrimidines, not magnetic attraction."
+          }
         },
         {
           "id": "l29_q9",
@@ -9248,7 +9993,12 @@ window.SUBJECT_PHY101 = {
             "4"
           ],
           "answer": 1,
-          "explanation": "Adenine always pairs with Thymine via exactly 2 hydrogen bonds."
+          "explanation": "In DNA base pairing, Adenine (A) pairs with Thymine (T) via 2 hydrogen bonds.",
+          "wrongReasons": {
+            "0": "A–T base pairing forms 2 hydrogen bonds, not 1.",
+            "2": "3 hydrogen bonds form between Guanine and Cytosine (G≡C), whereas A–T has 2.",
+            "3": "A–T base pairs are stabilized by 2 hydrogen bonds, not 4."
+          }
         },
         {
           "id": "l29_q10",
@@ -9261,7 +10011,12 @@ window.SUBJECT_PHY101 = {
             "4"
           ],
           "answer": 2,
-          "explanation": "Guanine always pairs with Cytosine via 3 hydrogen bonds, making G-C rich regions slightly more stable."
+          "explanation": "In DNA base pairing, Guanine (G) pairs with Cytosine (C) via 3 hydrogen bonds.",
+          "wrongReasons": {
+            "0": "G≡C base pairing forms 3 hydrogen bonds, not 1.",
+            "1": "2 hydrogen bonds form between Adenine and Thymine (A=T), whereas G≡C has 3.",
+            "3": "G≡C base pairs form 3 hydrogen bonds, not 4."
+          }
         },
         {
           "id": "l29_q11",
@@ -9274,7 +10029,12 @@ window.SUBJECT_PHY101 = {
             "They repel each other chemically."
           ],
           "answer": 1,
-          "explanation": "Antiparallel means the two complementary DNA strands run in opposite chemical orientations: one 5'->3' and the other 3'->5'."
+          "explanation": "Antiparallel means the two strands run in opposite directions—one oriented 5'→3' and its complementary partner oriented 3'→5'.",
+          "wrongReasons": {
+            "0": "Complementary strands have opposite/complementary sequences (e.g., A pairs with T, G with C)—not identical sequences.",
+            "2": "Crossing over is chromosomal recombination during meiosis I, not the chemical 5'→3' vs. 3'→5' strand orientation.",
+            "3": "Complementary strands attract and stabilize each other via hydrogen bonding and base stacking rather than repelling."
+          }
         },
         {
           "id": "l29_q12",
@@ -9287,7 +10047,12 @@ window.SUBJECT_PHY101 = {
             "The purine rings"
           ],
           "answer": 2,
-          "explanation": "In the twisted-ladder analogy, the alternating deoxyribose sugars and phosphate groups form the sturdy outer rails (backbones)."
+          "explanation": "In the DNA ladder analogy, the two sugar-phosphate backbones form the outer rails (sides) of the ladder.",
+          "wrongReasons": {
+            "0": "Paired nitrogenous bases project inward to form the HORIZONTAL RUNGS of the ladder, not the side rails.",
+            "1": "Hydrogen bonds hold the base pairs together across the rungs rather than forming the side backbones.",
+            "3": "Purine rings are nitrogenous bases forming part of the rungs, not the sugar-phosphate side rails."
+          }
         },
         {
           "id": "l29_q13",
@@ -9300,7 +10065,12 @@ window.SUBJECT_PHY101 = {
             "The helicase enzymes"
           ],
           "answer": 1,
-          "explanation": "Hydrogen-bonded complementary nitrogenous base pairs project inward to form the horizontal rungs (steps) of the DNA ladder."
+          "explanation": "In the DNA ladder analogy, hydrogen-bonded complementary base pairs form the rungs (steps) spanning between the two sugar-phosphate side rails.",
+          "wrongReasons": {
+            "0": "The sugar-phosphate backbones form the outer SIDES (rails) of the ladder, not the rungs.",
+            "2": "5' and 3' denote chemical directional ends of polynucleotide chains rather than the rungs themselves.",
+            "3": "Helicase is an unwinding enzyme, not a structural rung of the DNA double helix."
+          }
         },
         {
           "id": "l29_q14",
@@ -9313,7 +10083,12 @@ window.SUBJECT_PHY101 = {
             "DNA replication only occurs in half of the cell's chromosomes at a time."
           ],
           "answer": 2,
-          "explanation": "Semiconservative replication ensures each daughter double helix retains one original parental strand paired with one newly built strand."
+          "explanation": "Semiconservative replication means each resulting DNA double helix consists of one conserved parental strand and one newly synthesized complementary strand.",
+          "wrongReasons": {
+            "0": "Keeping the original helix wholly intact while building a brand-new helix from scratch describes conservative replication, not semiconservative.",
+            "1": "Interspersing old and new fragments along both strands describes dispersive replication, not semiconservative.",
+            "3": "DNA replication duplicates the entire genome across all chromosomes prior to cell division, not half at a time."
+          }
         },
         {
           "id": "l29_q15",
@@ -9326,7 +10101,12 @@ window.SUBJECT_PHY101 = {
             "M phase (Mitosis)"
           ],
           "answer": 1,
-          "explanation": "Cells duplicate their entire DNA genome during the S (synthesis) phase of interphase prior to division."
+          "explanation": "DNA replication takes place during the S (synthesis) phase of interphase before cell division.",
+          "wrongReasons": {
+            "0": "G1 phase precedes DNA replication for growth and organelle duplication.",
+            "2": "G2 phase occurs AFTER DNA replication is completed.",
+            "3": "M phase (mitosis) separates replicated chromosomes rather than replicating DNA."
+          }
         },
         {
           "id": "l29_q16",
@@ -9339,7 +10119,12 @@ window.SUBJECT_PHY101 = {
             "It synthesizes short RNA primers."
           ],
           "answer": 1,
-          "explanation": "DNA helicase unwinds and unzips the double helix by breaking hydrogen bonds between complementary bases at the replication fork."
+          "explanation": "DNA helicase unwinds and unzips the double helix by breaking the hydrogen bonds between complementary bases.",
+          "wrongReasons": {
+            "0": "Adding new complementary nucleotides to a growing strand is performed by DNA polymerase, not helicase.",
+            "2": "Sealing nicks in the sugar-phosphate backbone is performed by DNA ligase, not helicase.",
+            "3": "Synthesizing short RNA primers is performed by DNA primase, not helicase."
+          }
         },
         {
           "id": "l29_q17",
@@ -9352,7 +10137,12 @@ window.SUBJECT_PHY101 = {
             "It connects Okazaki fragments."
           ],
           "answer": 1,
-          "explanation": "DNA primase synthesizes short complementary RNA primers so DNA polymerase has a free 3' end to start adding nucleotides."
+          "explanation": "DNA primase synthesizes short RNA primers on template strands so DNA polymerase can initiate nucleotide addition.",
+          "wrongReasons": {
+            "0": "Breaking hydrogen bonds to open the double helix is the job of DNA helicase, not primase.",
+            "2": "Joining complementary DNA nucleotides along the template is carried out by DNA polymerase.",
+            "3": "Connecting Okazaki fragments is completed by DNA ligase after primer removal/replacement."
+          }
         },
         {
           "id": "l29_q18",
@@ -9365,7 +10155,12 @@ window.SUBJECT_PHY101 = {
             "DNA topoisomerase"
           ],
           "answer": 2,
-          "explanation": "DNA polymerase reads each template strand and catalyzes joining of complementary DNA nucleotides into the new strand."
+          "explanation": "DNA polymerase positions and covalently links new complementary DNA nucleotides onto the growing strand using the template strand.",
+          "wrongReasons": {
+            "0": "DNA helicase unwinds and unzips the double helix rather than polymerizing new DNA nucleotides.",
+            "1": "DNA ligase seals backbone breaks between fragments rather than adding each complementary nucleotide along the template.",
+            "3": "Topoisomerase relieves torsional supercoiling ahead of the replication fork rather than building the complementary strand."
+          }
         },
         {
           "id": "l29_q19",
@@ -9378,7 +10173,12 @@ window.SUBJECT_PHY101 = {
             "It does not require a primer."
           ],
           "answer": 1,
-          "explanation": "Because DNA polymerase only builds 5'->3', the leading strand is synthesized smoothly and continuously toward the opening replication fork."
+          "explanation": "The leading strand is synthesized continuously 5'→3' in the same direction as the advancing replication fork.",
+          "wrongReasons": {
+            "0": "Synthesizing in short disconnected segments (Okazaki fragments) describes the LAGGING strand, not the leading strand.",
+            "2": "The leading strand extends continuously toward the opening fork rather than growing backward away from it.",
+            "3": "DNA polymerase requires a primer with a free 3'-OH group to begin synthesis."
+          }
         },
         {
           "id": "l29_q20",
@@ -9391,7 +10191,12 @@ window.SUBJECT_PHY101 = {
             "It uses RNA nucleotides instead of DNA nucleotides."
           ],
           "answer": 1,
-          "explanation": "Running opposite to fork opening, the lagging strand must be synthesized discontinuously in short 5'->3' segments called Okazaki fragments."
+          "explanation": "Because synthesis must proceed 5'→3' away from the advancing fork, the lagging strand is made discontinuously in short segments called Okazaki fragments.",
+          "wrongReasons": {
+            "0": "Continuous synthesis in one uninterrupted strand describes the LEADING strand, not the lagging strand.",
+            "2": "Lagging-strand synthesis still requires DNA polymerase to extend each primed Okazaki fragment.",
+            "3": "Okazaki fragments are built from DNA nucleotides (following short RNA primers), not left as RNA."
+          }
         },
         {
           "id": "l29_q21",
@@ -9404,7 +10209,12 @@ window.SUBJECT_PHY101 = {
             "It checks for and removes mutated bases."
           ],
           "answer": 2,
-          "explanation": "DNA ligase seals remaining nicks in the sugar-phosphate backbone, fusing adjacent Okazaki fragments into one continuous strand."
+          "explanation": "DNA ligase seals breaks in the sugar-phosphate backbone, joining Okazaki fragments into a continuous DNA strand.",
+          "wrongReasons": {
+            "0": "Unzipping the double helix is performed by DNA helicase, not ligase.",
+            "1": "Short RNA primers are laid down by DNA primase rather than ligase.",
+            "3": "Proofreading/excision repair removes mismatched/damaged bases—ligase seals the final backbone nick."
+          }
         },
         {
           "id": "l29_q22",
@@ -9417,7 +10227,12 @@ window.SUBJECT_PHY101 = {
             "Two double helices that contain completely different genetic information"
           ],
           "answer": 1,
-          "explanation": "Complete semiconservative replication yields two identical DNA double helices, each identical to the original parent molecule."
+          "explanation": "Complete DNA replication produces two identical DNA double helices, each matching the original DNA molecule.",
+          "wrongReasons": {
+            "0": "Replication produces TWO separate double helices rather than one double helix of doubled length.",
+            "2": "Each product is a complete double-stranded DNA molecule (two double helices total), not four single strands.",
+            "3": "Accurate replication preserves the exact same genetic sequence—not completely different information."
+          }
         }
       ]
     },
@@ -9441,7 +10256,12 @@ window.SUBJECT_PHY101 = {
             "RNA does not contain any phosphate groups."
           ],
           "answer": 1,
-          "explanation": "RNA is normally a single-stranded nucleic acid, contrasting with the double-stranded helical structure of DNA."
+          "explanation": "RNA is typically single-stranded, whereas DNA is normally a double-stranded helix.",
+          "wrongReasons": {
+            "0": "This reverses them—DNA is typically double-stranded while RNA is typically single-stranded.",
+            "2": "RNA contains the sugar RIBOSE, whereas DNA contains deoxyribose.",
+            "3": "RNA nucleotides contain phosphate groups forming a sugar-phosphate backbone just like DNA."
+          }
         },
         {
           "id": "l30_q2",
@@ -9454,7 +10274,12 @@ window.SUBJECT_PHY101 = {
             "Fructose"
           ],
           "answer": 2,
-          "explanation": "RNA nucleotides incorporate the 5-carbon sugar ribose (which has an -OH group at the 2' carbon, unlike DNA's deoxyribose)."
+          "explanation": "RNA nucleotides contain the 5-carbon sugar ribose.",
+          "wrongReasons": {
+            "0": "Deoxyribose is the sugar found in DNA nucleotides, whereas RNA uses ribose.",
+            "1": "Glucose is a 6-carbon hexose energy sugar, not the pentose sugar of RNA nucleotides.",
+            "3": "Fructose is a 6-carbon hexose sugar, not the sugar component of RNA nucleotides."
+          }
         },
         {
           "id": "l30_q3",
@@ -9467,7 +10292,12 @@ window.SUBJECT_PHY101 = {
             "Uracil (U)"
           ],
           "answer": 3,
-          "explanation": "RNA uses the pyrimidine base Uracil (U) in place of DNA's Thymine (T)."
+          "explanation": "In RNA, Uracil (U) replaces the Thymine (T) found in DNA (pairing with Adenine).",
+          "wrongReasons": {
+            "0": "Adenine (A) is present in BOTH DNA and RNA and pairs with uracil in RNA.",
+            "1": "Cytosine (C) is present in BOTH DNA and RNA and pairs with guanine.",
+            "2": "Guanine (G) is present in BOTH DNA and RNA and pairs with cytosine."
+          }
         },
         {
           "id": "l30_q4",
@@ -9480,7 +10310,12 @@ window.SUBJECT_PHY101 = {
             "U pairs with T, and C pairs with G"
           ],
           "answer": 1,
-          "explanation": "In RNA base pairing, Cytosine pairs with Guanine (C-G) and Adenine pairs with Uracil (A-U)."
+          "explanation": "In RNA base pairing, Cytosine pairs with Guanine (C–G) and Adenine pairs with Uracil (A–U).",
+          "wrongReasons": {
+            "0": "Cytosine pairs with Guanine (not Adenine).",
+            "2": "RNA uses Uracil (U) instead of Thymine (T).",
+            "3": "Uracil pairs with Adenine, and RNA uses U rather than T."
+          }
         },
         {
           "id": "l30_q5",
@@ -9493,7 +10328,12 @@ window.SUBJECT_PHY101 = {
             "Small nuclear RNA (snRNA)"
           ],
           "answer": 2,
-          "explanation": "Messenger RNA (mRNA) is the coding RNA that carries actual codon sequences translated into polypeptide chains."
+          "explanation": "Messenger RNA (mRNA) is coding RNA because its nucleotide codons specify the amino acid sequence of a polypeptide.",
+          "wrongReasons": {
+            "0": "Ribosomal RNA (rRNA) is non-coding structural/catalytic RNA within ribosomes.",
+            "1": "Transfer RNA (tRNA) is non-coding adaptor RNA that delivers amino acids to ribosomes.",
+            "3": "Small nuclear RNA (snRNA) is non-coding regulatory/splicing RNA involved in pre-mRNA splicing."
+          }
         },
         {
           "id": "l30_q6",
@@ -9506,7 +10346,12 @@ window.SUBJECT_PHY101 = {
             "It regulates gene expression by degrading other RNAs."
           ],
           "answer": 2,
-          "explanation": "mRNA acts as the mobile genetic transcript carrying instructions copied from nuclear DNA out to cytoplasmic ribosomes."
+          "explanation": "Messenger RNA (mRNA) carries genetic instructions copied from DNA in the nucleus to ribosomes in the cytoplasm to direct protein synthesis.",
+          "wrongReasons": {
+            "0": "Ribosomal RNA (rRNA) with proteins forms the structural core of ribosomes, not mRNA.",
+            "1": "Transfer RNA (tRNA)—not mRNA—delivers specific amino acids to the ribosome.",
+            "3": "Regulatory small RNAs (like miRNA/siRNA) regulate gene expression/mRNA silencing rather than serving as the primary protein-coding template."
+          }
         },
         {
           "id": "l30_q7",
@@ -9519,7 +10364,12 @@ window.SUBJECT_PHY101 = {
             "On the rough endoplasmic reticulum"
           ],
           "answer": 2,
-          "explanation": "Ribosomal RNA (rRNA) is transcribed and assembled with ribosomal proteins inside the nucleolus of the nucleus."
+          "explanation": "Ribosomal RNA (rRNA) is synthesized in the nucleolus of the nucleus.",
+          "wrongReasons": {
+            "0": "Protein translation happens in the cytoplasm, whereas rRNA synthesis occurs in the nucleolus.",
+            "1": "Mitochondria have their own small mitochondrial rRNAs/ribosomes, whereas cytoplasmic ribosome rRNA is made in the nuclear nucleolus.",
+            "3": "The rough ER is studded with ribosomes for protein synthesis rather than producing rRNA."
+          }
         },
         {
           "id": "l30_q8",
@@ -9532,7 +10382,12 @@ window.SUBJECT_PHY101 = {
             "It forms the cell membrane."
           ],
           "answer": 0,
-          "explanation": "rRNA combines with structural proteins to build the large and small ribosomal subunits that serve as protein-synthesis workbenches."
+          "explanation": "rRNA combines with proteins to form the large and small ribosomal subunits that serve as the workbench for protein synthesis.",
+          "wrongReasons": {
+            "1": "Small interfering RNAs (siRNAs) guide mRNA degradation/silencing, not rRNA-protein subunits.",
+            "2": "Transfer RNA (tRNA) carries amino acids to ribosomes rather than rRNA-protein subunits acting as amino acid shuttles.",
+            "3": "Phospholipids and membrane proteins form the cell membrane, not rRNA subunits."
+          }
         },
         {
           "id": "l30_q9",
@@ -9545,7 +10400,12 @@ window.SUBJECT_PHY101 = {
             "It serves as the template for transcription."
           ],
           "answer": 1,
-          "explanation": "Transfer RNA (tRNA) acts as an adaptor molecule that ferries specific amino acids to the ribosome according to mRNA codons."
+          "explanation": "Transfer RNA (tRNA) transports specific amino acids to the ribosome so they can be linked into a polypeptide chain.",
+          "wrongReasons": {
+            "0": "Small nuclear RNA (snRNA) complexes help splice pre-mRNA in the nucleus, not tRNA.",
+            "2": "DNA helicase unwinds the DNA double helix during replication/transcription, not tRNA.",
+            "3": "A DNA template strand (or mRNA during translation) serves as the sequence template—tRNA carries the amino acids."
+          }
         },
         {
           "id": "l30_q10",
@@ -9558,7 +10418,12 @@ window.SUBJECT_PHY101 = {
             "Hundreds of thousands"
           ],
           "answer": 1,
-          "explanation": "Because proteins are built from 20 standard amino acids, cells require at least 20 distinct tRNA types (at least one per amino acid)."
+          "explanation": "Because there are 20 standard amino acids used to build proteins, a cell needs at least 20 distinct tRNA types (at least one for each amino acid).",
+          "wrongReasons": {
+            "0": "There are 4 nucleotide base types, whereas proteins use 20 standard amino acids requiring at least 20 tRNA types.",
+            "2": "A single tRNA cannot carry all 20 different amino acids with specific anticodons.",
+            "3": "The number of distinct tRNA types needed corresponds to the 20 amino acids (at least 20), not hundreds of thousands."
+          }
         },
         {
           "id": "l30_q11",
@@ -9571,7 +10436,12 @@ window.SUBJECT_PHY101 = {
             "It binds to mRNA and prepares it for degradation."
           ],
           "answer": 1,
-          "explanation": "Small nuclear RNA (snRNA) complexes with proteins (forming spliceosomes) to splice introns out of pre-mRNA inside the nucleus."
+          "explanation": "Small nuclear RNA (snRNA) participates in splicing pre-mRNA inside the nucleus before mature mRNA is exported to the cytoplasm.",
+          "wrongReasons": {
+            "0": "Ribosomes and tRNAs translate mRNA into a polypeptide chain in the cytoplasm rather than snRNA.",
+            "2": "Small nucleolar RNA (snoRNA) modifies rRNAs in the nucleolus, whereas snRNA splices pre-mRNA.",
+            "3": "Binding cytoplasmic mRNA to mark it for degradation/silencing describes siRNA/miRNA rather than nuclear snRNA splicing."
+          }
         },
         {
           "id": "l30_q12",
@@ -9584,7 +10454,12 @@ window.SUBJECT_PHY101 = {
             "Transfer RNA (tRNA)"
           ],
           "answer": 1,
-          "explanation": "MicroRNAs (miRNAs) bind complementary target mRNAs in the cytoplasm to block or silence unnecessary protein translation."
+          "explanation": "MicroRNAs (miRNAs) bind complementary target mRNAs in the cytoplasm to block or prevent unnecessary translation.",
+          "wrongReasons": {
+            "0": "Small nucleolar RNA (snoRNA) guides chemical modifications of rRNA in the nucleolus.",
+            "2": "Small interfering RNA (siRNA) is typically double-stranded and directs mRNA cleavage/degradation or silencing.",
+            "3": "Transfer RNA (tRNA) delivers amino acids during translation rather than silencing unnecessary mRNAs."
+          }
         },
         {
           "id": "l30_q13",
@@ -9597,7 +10472,12 @@ window.SUBJECT_PHY101 = {
             "It links amino acids together via peptide bonds."
           ],
           "answer": 0,
-          "explanation": "Double-stranded small interfering RNAs (siRNAs) guide complexes to complementary mRNAs to trigger cleavage/degradation or block translation."
+          "explanation": "Small interfering RNA (siRNA) is double-stranded and binds target mRNA to direct its degradation or block translation.",
+          "wrongReasons": {
+            "1": "snoRNA modifies rRNA in the nucleolus, not siRNA.",
+            "2": "Messenger RNA (mRNA) carries the genetic code from DNA to the ribosome.",
+            "3": "Peptidyl transferase activity on the ribosome catalyzes peptide bonds between amino acids."
+          }
         },
         {
           "id": "l30_q14",
@@ -9610,7 +10490,12 @@ window.SUBJECT_PHY101 = {
             "DNA bases are A, U, C, G, while RNA bases are A, T, C, G."
           ],
           "answer": 1,
-          "explanation": "DNA serves as the archival master blueprint, whereas RNA executes genetic processing, protein synthesis, and gene expression regulation."
+          "explanation": "DNA stores genetic information, while RNA helps process genetic information (transcription/translation) and regulates gene expression.",
+          "wrongReasons": {
+            "0": "Nuclear DNA is in the nucleus (with a small separate circular mtDNA in mitochondria), and RNA functions in both nucleus and cytoplasm.",
+            "2": "Both DNA and RNA are polynucleotides composed of nucleotides—proteins are composed of amino acids.",
+            "3": "DNA uses bases A, T, C, G, whereas RNA uses A, U, C, G (reversing the statement)."
+          }
         },
         {
           "id": "l30_q15",
@@ -9623,7 +10508,12 @@ window.SUBJECT_PHY101 = {
             "Complementary base pairs"
           ],
           "answer": 2,
-          "explanation": "Like DNA, RNA strands are linked covalently through an alternating sugar (ribose) and phosphate backbone."
+          "explanation": "Like DNA, an RNA strand has a backbone made of alternating sugar (ribose) and phosphate groups.",
+          "wrongReasons": {
+            "0": "The covalent backbone links sugars and phosphates—bases project off the sugars rather than forming the alternating sugar-base backbone.",
+            "1": "Adjacent nucleotides are connected through the sugar (ribose) to phosphate—not phosphate directly to phosphate/base without the sugar.",
+            "3": "Complementary base pairs span across double-stranded structures rather than forming the single-strand covalent backbone."
+          }
         }
       ]
     },
@@ -9647,7 +10537,12 @@ window.SUBJECT_PHY101 = {
             "Protein → RNA → DNA"
           ],
           "answer": 2,
-          "explanation": "The Central Dogma states that DNA provides the blueprint, which is transcribed into RNA, and that RNA is then translated into a functional protein. (Retroviruses are a rare exception)."
+          "explanation": "The Central Dogma describes the standard flow of genetic information from DNA → RNA (transcription) → Protein (translation).",
+          "wrongReasons": {
+            "0": "RNA → DNA (reverse transcription) is a special viral exception (retroviruses), not the standard central dogma flow.",
+            "1": "Proteins are not translated directly from DNA without an RNA intermediate (DNA → RNA → Protein).",
+            "3": "Genetic information does not flow backward from protein to RNA to DNA in cellular systems."
+          }
         },
         {
           "id": "l31_q2",
@@ -9660,7 +10555,12 @@ window.SUBJECT_PHY101 = {
             "Quaternary Structure"
           ],
           "answer": 0,
-          "explanation": "The primary structure is the linear sequence of amino acids held together by peptide bonds. This sequence ultimately dictates how the protein will fold into its secondary and tertiary structures."
+          "explanation": "Primary structure is the specific linear sequence of amino acids linked by peptide bonds in a polypeptide chain.",
+          "wrongReasons": {
+            "1": "Secondary structure refers to local folding such as alpha-helices and beta-pleated sheets stabilized by hydrogen bonds.",
+            "2": "Tertiary structure refers to the overall 3D shape of a single polypeptide chain.",
+            "3": "Quaternary structure refers to the assembly of multiple polypeptide subunits into a functional protein complex."
+          }
         },
         {
           "id": "l31_q3",
@@ -9673,7 +10573,12 @@ window.SUBJECT_PHY101 = {
             "Exons"
           ],
           "answer": 1,
-          "explanation": "A codon is a triplet of nucleotides on the mRNA that codes for one specific amino acid during protein synthesis."
+          "explanation": "A codon is a three-nucleotide sequence along mRNA that specifies a particular amino acid (or a stop signal) during translation.",
+          "wrongReasons": {
+            "0": "An anticodon is the complementary three-base sequence on a tRNA molecule that pairs with an mRNA codon.",
+            "2": "Introns are non-coding intervening segments spliced out of pre-mRNA before translation.",
+            "3": "Exons are expressed segments of a gene/mRNA that remain after intron splicing."
+          }
         },
         {
           "id": "l31_q4",
@@ -9686,7 +10591,12 @@ window.SUBJECT_PHY101 = {
             "AUG"
           ],
           "answer": 3,
-          "explanation": "AUG is the universal start codon. UAA, UAG, and UGA are the three stop codons that signal the end of translation."
+          "explanation": "AUG is the start codon that initiates translation and codes for methionine, whereas UAA, UAG, and UGA are stop codons.",
+          "wrongReasons": {
+            "0": "UAA is a stop (termination) codon, not the start codon.",
+            "1": "UAG is a stop (termination) codon, not the start codon.",
+            "2": "UGA is a stop (termination) codon, not the start codon."
+          }
         },
         {
           "id": "l31_q5",
@@ -9699,7 +10609,12 @@ window.SUBJECT_PHY101 = {
             "It prevents alternative splicing"
           ],
           "answer": 1,
-          "explanation": "Because most amino acids are represented by multiple codons (e.g., Leucine has 6), a minor mutation in the third base of a codon often still codes for the exact same amino acid, causing no harm to the final protein."
+          "explanation": "Redundancy (degeneracy) of the genetic code means multiple codons specify the same amino acid, buffering against harmful effects of certain DNA mutations.",
+          "wrongReasons": {
+            "0": "Codon redundancy does not make ribosome translation run faster.",
+            "2": "DNA replication still requires dedicated replication enzymes (helicase, primase, DNA polymerase, ligase).",
+            "3": "Alternative splicing is an RNA-processing mechanism and is not prevented by codon redundancy."
+          }
         },
         {
           "id": "l31_q6",
@@ -9712,7 +10627,12 @@ window.SUBJECT_PHY101 = {
             "Modifying proteins for transport; occurs in the Golgi apparatus"
           ],
           "answer": 1,
-          "explanation": "Transcription is the process of copying the genetic information from a DNA template into a complementary messenger RNA (mRNA) strand inside the nucleus."
+          "explanation": "Transcription copies a DNA template strand into complementary mRNA inside the eukaryotic nucleus.",
+          "wrongReasons": {
+            "0": "Synthesizing protein from mRNA is TRANSLATION (occurring at ribosomes in the cytoplasm), not transcription.",
+            "2": "Copying the entire DNA genome for cell division is DNA REPLICATION, whereas transcription makes an RNA copy of a gene.",
+            "3": "Modifying proteins for transport occurs in the ER and Golgi apparatus, not nuclear transcription."
+          }
         },
         {
           "id": "l31_q7",
@@ -9725,7 +10645,12 @@ window.SUBJECT_PHY101 = {
             "DNA Ligase"
           ],
           "answer": 2,
-          "explanation": "RNA Polymerase binds to the promoter region, opens the double helix, and begins joining RNA nucleotides complementary to the DNA template strand."
+          "explanation": "During transcription initiation, RNA polymerase binds the promoter, unwinds/opens the DNA double helix, and synthesizes complementary RNA.",
+          "wrongReasons": {
+            "0": "DNA polymerase synthesizes DNA strands during DNA replication rather than transcribing RNA at a gene promoter.",
+            "1": "Helicase unwinds DNA at replication forks during DNA replication, whereas RNA polymerase itself opens the promoter region during transcription.",
+            "3": "DNA ligase seals nicks in DNA sugar-phosphate backbones rather than initiating RNA transcription."
+          }
         },
         {
           "id": "l31_q8",
@@ -9738,7 +10663,12 @@ window.SUBJECT_PHY101 = {
             "A spliceosome cap and a promoter tail"
           ],
           "answer": 1,
-          "explanation": "The 5' cap helps the ribosome bind to the mRNA later, while the 3' poly-A tail protects the mRNA from rapid degradation during transport into the cytoplasm."
+          "explanation": "Eukaryotic pre-mRNA receives a 5' cap (modified guanine) and a 3' poly-A tail (string of adenines) to promote stability, nuclear export, and ribosome binding.",
+          "wrongReasons": {
+            "0": "This reverses the ends—the cap is added to the 5' end and the poly-A tail is added to the 3' end.",
+            "2": "Introns and exons are internal RNA segments involved in splicing, not the protective terminal cap and poly-A tail.",
+            "3": "A spliceosome removes introns, and a promoter is a DNA regulatory region—not RNA terminal modifications."
+          }
         },
         {
           "id": "l31_q9",
@@ -9751,7 +10681,12 @@ window.SUBJECT_PHY101 = {
             "Promoters are removed; terminators are joined"
           ],
           "answer": 2,
-          "explanation": "Introns are intervening, non-coding sequences that must be spliced out. The remaining expressed sequences (exons) are fused together to form the mature mRNA."
+          "explanation": "During RNA splicing, the spliceosome removes non-coding introns and joins coding exons together to form mature mRNA.",
+          "wrongReasons": {
+            "0": "This reverses them—introns are removed and exons are joined together.",
+            "1": "Codons and anticodons are three-base sequences read/paired during translation, not the segments spliced out/joined by the spliceosome.",
+            "3": "Promoters and terminators are DNA sequence landmarks for transcription rather than pre-mRNA introns and exons."
+          }
         },
         {
           "id": "l31_q10",
@@ -9764,7 +10699,12 @@ window.SUBJECT_PHY101 = {
             "By combining multiple entire genes into one mRNA"
           ],
           "answer": 1,
-          "explanation": "Alternative splicing allows a single pre-mRNA transcript to be spliced in various combinations (skipping certain exons), resulting in different mature mRNAs and, consequently, different protein products."
+          "explanation": "Alternative splicing joins different combinations of exons from a single pre-mRNA transcript, allowing ~20,000 genes to generate roughly 100,000 distinct proteins.",
+          "wrongReasons": {
+            "0": "Reversing transcription (reverse transcription) makes cDNA from RNA and does not explain generating ~100,000 proteins from ~20,000 genes.",
+            "2": "Introns are non-coding intervening sequences spliced out—not normally translated into functional proteins.",
+            "3": "Alternative splicing varies exon combinations within a transcript rather than fusing unrelated whole genes into one mRNA."
+          }
         },
         {
           "id": "l31_q11",
@@ -9777,7 +10717,12 @@ window.SUBJECT_PHY101 = {
             "In the smooth ER; to synthesize lipids"
           ],
           "answer": 1,
-          "explanation": "Translation translates the nucleotide \"language\" of mRNA into the amino acid \"language\" of proteins, facilitated by ribosomes in the cytoplasm."
+          "explanation": "Translation takes place in the cytoplasm at ribosomes, synthesizing a polypeptide chain according to the codon sequence of mRNA.",
+          "wrongReasons": {
+            "0": "DNA copying (replication) and transcription occur in the nucleus, whereas translation occurs at cytoplasmic ribosomes.",
+            "2": "Generating most cellular ATP occurs in mitochondria, not translation of mRNA into protein.",
+            "3": "Synthesizing lipids occurs primarily at the smooth endoplasmic reticulum, not translation of mRNA on ribosomes."
+          }
         },
         {
           "id": "l31_q12",
@@ -9790,7 +10735,12 @@ window.SUBJECT_PHY101 = {
             "I (Initiation), E (Elongation), T (Termination)"
           ],
           "answer": 0,
-          "explanation": "The A-site accepts incoming tRNA carrying new amino acids, the P-site holds the growing polypeptide chain, and the E-site is where empty tRNA exits the ribosome."
+          "explanation": "The ribosome has three tRNA-binding sites: A (Aminoacyl/Arrival), P (Peptidyl/Polypeptide), and E (Exit).",
+          "wrongReasons": {
+            "1": "S, M, F are not the names of the three ribosomal tRNA sites.",
+            "2": "X, Y, Z are not the ribosomal tRNA sites.",
+            "3": "Initiation, elongation, and termination are the three STAGES of translation, not the three tRNA binding sites on a ribosome."
+          }
         },
         {
           "id": "l31_q13",
@@ -9803,7 +10753,12 @@ window.SUBJECT_PHY101 = {
             "It unwinds the DNA in the nucleus"
           ],
           "answer": 2,
-          "explanation": "tRNA is the molecular bridge; one end binds a specific amino acid, and the other end features an anticodon that perfectly pairs with the complementary codon on the mRNA."
+          "explanation": "Transfer RNA (tRNA) carries specific amino acids and uses its anticodon to base-pair with complementary mRNA codons during translation.",
+          "wrongReasons": {
+            "0": "Messenger RNA (mRNA) is the template carrying the codons, whereas tRNA brings the matching amino acids.",
+            "1": "Ribosomal RNA (rRNA) combined with proteins forms the structural subunits of the ribosome, not tRNA.",
+            "3": "Unwinding DNA in the nucleus is not the function of tRNA."
+          }
         },
         {
           "id": "l31_q14",
@@ -9816,7 +10771,12 @@ window.SUBJECT_PHY101 = {
             "The mRNA reverses direction"
           ],
           "answer": 2,
-          "explanation": "There are no tRNAs for stop codons. Instead, a protein called a release factor enters the A-site, cutting the finished protein free and causing the ribosome to break apart."
+          "explanation": "At a stop codon (such as UAA), a release factor binds the A-site, hydrolyzing the polypeptide from the final tRNA and releasing the finished protein.",
+          "wrongReasons": {
+            "0": "No tRNA has an anticodon for stop codons—a protein release factor binds instead.",
+            "1": "The ribosome stops translation at a stop codon rather than skipping past it.",
+            "3": "The mRNA does not reverse direction at a stop codon; translation terminates and disassembles."
+          }
         },
         {
           "id": "l31_q15",
@@ -9829,7 +10789,12 @@ window.SUBJECT_PHY101 = {
             "Post-translational control"
           ],
           "answer": 0,
-          "explanation": "Before transcription can even begin, the densely packed chromatin must be physically unwound (pre-transcriptional) to expose the genes to RNA polymerase."
+          "explanation": "Unwinding/uncoiling chromatin and histones so DNA becomes accessible is pre-transcriptional (epigenetic/chromatin) control.",
+          "wrongReasons": {
+            "1": "Transcriptional control regulates RNA polymerase binding and transcription initiation/rate using transcription factors once accessible.",
+            "2": "Translational control regulates how efficiently mRNA is translated into protein in the cytoplasm.",
+            "3": "Post-translational control modifies or regulates proteins after they have already been synthesized."
+          }
         },
         {
           "id": "l31_q16",
@@ -9842,7 +10807,12 @@ window.SUBJECT_PHY101 = {
             "They fold the finished protein into its 3D shape"
           ],
           "answer": 1,
-          "explanation": "Transcription factors determine a cell's specialization by acting as the molecular switches that turn specific genes on or off at the DNA level."
+          "explanation": "Transcription factors are DNA-binding proteins that regulate which genes are transcribed and control the rate of transcription (transcriptional control).",
+          "wrongReasons": {
+            "0": "The spliceosome (snRNAs and proteins) splices introns out of pre-mRNA, not transcription factors.",
+            "2": "Nuclear pore complexes/export factors transport mRNA out of the nucleus rather than transcription factors regulating gene transcription.",
+            "3": "Chaperones and folding enzymes fold polypeptides into 3D shapes after translation."
+          }
         },
         {
           "id": "l31_q17",
@@ -9855,7 +10825,12 @@ window.SUBJECT_PHY101 = {
             "Post-translational control"
           ],
           "answer": 2,
-          "explanation": "Because this regulation occurs in the cytoplasm and targets the mRNA's ability to be read by the ribosome, it is a form of translational control."
+          "explanation": "Regulation of cytoplasmic mRNA translation by small RNAs (such as miRNAs and siRNAs) blocking translation or marking mRNA for destruction is translational control.",
+          "wrongReasons": {
+            "0": "Transcriptional control acts at the DNA-to-RNA transcription step, whereas miRNA/siRNA acts on mRNA in the cytoplasm.",
+            "1": "In this lecture's framework, nuclear mRNA processing/splicing is RNA processing, while cytoplasmic miRNA/siRNA silencing is translational control.",
+            "3": "Post-translational control modifies or regulates already-synthesized proteins rather than silencing mRNA."
+          }
         },
         {
           "id": "l31_q18",
@@ -9868,7 +10843,12 @@ window.SUBJECT_PHY101 = {
             "Binding of RNA polymerase"
           ],
           "answer": 1,
-          "explanation": "Even after a protein is synthesized, it may need to be folded, cleaved, or tagged (post-translational) before it becomes active, and its activity can be managed via feedback control."
+          "explanation": "Post-translational control involves modifications or regulation of a polypeptide after synthesis to make it functional or control its activity.",
+          "wrongReasons": {
+            "0": "Adding a 5' cap to pre-mRNA is a post-transcriptional/RNA-processing step before translation, not post-translational protein control.",
+            "2": "Unwinding DNA histones is pre-transcriptional chromatin remodeling.",
+            "3": "RNA polymerase binding to a promoter is part of transcriptional control."
+          }
         }
       ]
     },
@@ -9892,7 +10872,12 @@ window.SUBJECT_PHY101 = {
             "The study of cell cycle checkpoints"
           ],
           "answer": 1,
-          "explanation": "Biotechnology takes biological processes, organisms, or systems and engineers them to manufacture products or solve human problems (e.g., medicine, agriculture)."
+          "explanation": "Biotechnology uses natural biological systems, organisms, or cellular processes to create useful products or achieve human goals.",
+          "wrongReasons": {
+            "0": "Studying microbes in harsh environments describes microbial ecology/extremophile microbiology rather than the broad definition of biotechnology.",
+            "2": "Classifying diseases is nosology/pathology rather than biotechnology.",
+            "3": "Studying cell cycle checkpoints is cell biology/cancer biology rather than biotechnology."
+          }
         },
         {
           "id": "l32_q2",
@@ -9905,7 +10890,12 @@ window.SUBJECT_PHY101 = {
             "To create a clone of an adult animal"
           ],
           "answer": 2,
-          "explanation": "DNA sequencing literally \"reads\" the genetic blueprint, allowing scientists to identify disease-causing alleles or study evolutionary ancestry."
+          "explanation": "DNA sequencing determines the exact nucleotide sequence (order of A, T, C, and G) along a DNA molecule.",
+          "wrongReasons": {
+            "0": "Mass-producing proteins like human insulin in bacteria uses recombinant gene cloning/expression rather than DNA sequencing.",
+            "1": "Cutting DNA at specific recognition sites is performed by restriction enzymes, not DNA sequencing.",
+            "3": "Creating a cloned animal uses nuclear transfer/cloning techniques rather than DNA sequencing."
+          }
         },
         {
           "id": "l32_q3",
@@ -9918,7 +10908,12 @@ window.SUBJECT_PHY101 = {
             "Uracil nucleotides"
           ],
           "answer": 1,
-          "explanation": "Dye-terminator nucleotides lack a chemical group needed to add the next base. When incorporated, they stop the chain and provide a specific fluorescent color flag for that specific ending letter (A, T, C, or G)."
+          "explanation": "Sanger/dye-terminator sequencing uses fluorescently labeled chain-terminating dideoxynucleotides (ddNTPs) that halt strand growth and color-code each terminating base.",
+          "wrongReasons": {
+            "0": "RNA nucleotides contain ribose/uracil rather than acting as chain-terminating DNA sequencing reagents.",
+            "2": "Standard unlabeled dNTPs allow continuous chain extension rather than terminating synthesis with fluorescent base tags.",
+            "3": "Uracil is an RNA base and is not used as a chain-terminator in standard DNA sequencing."
+          }
         },
         {
           "id": "l32_q4",
@@ -9931,7 +10926,12 @@ window.SUBJECT_PHY101 = {
             "By using magnetic beads"
           ],
           "answer": 1,
-          "explanation": "Capillary gel electrophoresis pulls the fragments through a gel; the smallest fragments move the fastest, allowing a laser to read the fluorescent colors in exact order from shortest to longest."
+          "explanation": "Automated sequencing separates fluorescently terminated fragments by size using capillary gel electrophoresis so a laser can read bases in order from shortest to longest.",
+          "wrongReasons": {
+            "0": "All DNA fragments have a negatively charged sugar-phosphate backbone, so gel/capillary separation resolves them by SIZE (length), not charge alone.",
+            "2": "Sequencing does not weigh individual molecules on a physical micro-scale.",
+            "3": "Magnetic beads are used for sample capture/purification rather than resolving fragment lengths to read the sequence."
+          }
         },
         {
           "id": "l32_q5",
@@ -9944,7 +10944,12 @@ window.SUBJECT_PHY101 = {
             "To splice introns out of pre-mRNA"
           ],
           "answer": 1,
-          "explanation": "PCR takes a minuscule, undetectable trace of DNA (like from a crime scene) and exponentially amplifies it so there is enough physical material to analyze or test."
+          "explanation": "Polymerase Chain Reaction (PCR) acts like a molecular photocopy machine, exponentially amplifying a specific target DNA region into millions of copies.",
+          "wrongReasons": {
+            "0": "PCR amplifies a specific targeted DNA sequence—it does not sequence an entire genome in a single pass.",
+            "2": "PCR copies DNA into more DNA—it does not translate mRNA into proteins.",
+            "3": "Removing introns from pre-mRNA is RNA splicing, not PCR."
+          }
         },
         {
           "id": "l32_q6",
@@ -9957,7 +10962,12 @@ window.SUBJECT_PHY101 = {
             "Reverse Transcriptase"
           ],
           "answer": 3,
-          "explanation": "Reverse Transcriptase is used to turn RNA into cDNA. Standard PCR only requires a DNA template, heat-stable Taq polymerase, targeted primers, and free nucleotides."
+          "explanation": "Standard DNA PCR requires a target DNA template, heat-stable Taq DNA polymerase, primers, and dNTPs—Reverse Transcriptase (which converts RNA to cDNA) is not required for standard DNA-template PCR.",
+          "wrongReasons": {
+            "0": "A target DNA template IS essential to provide the sequence being amplified.",
+            "1": "Heat-stable Taq DNA polymerase IS essential to synthesize new DNA at high temperatures.",
+            "2": "Primers and nucleotides (dNTPs) ARE essential for initiating and building new DNA strands."
+          }
         },
         {
           "id": "l32_q7",
@@ -9970,7 +10980,12 @@ window.SUBJECT_PHY101 = {
             "The DNA forms a double helix"
           ],
           "answer": 1,
-          "explanation": "In the absence of helicase enzymes, PCR uses intense heat to melt the double-stranded DNA apart so it can be copied."
+          "explanation": "During Denaturation (92–95°C), high heat breaks hydrogen bonds between complementary bases, separating double-stranded DNA into two single-stranded templates.",
+          "wrongReasons": {
+            "0": "Primers bind during the cooler Annealing step (50–60°C), not during high-heat denaturation.",
+            "2": "Taq polymerase synthesizes new complementary strands during the Extension step (~72°C), not during denaturation.",
+            "3": "Denaturation melts/separates the double helix into single strands rather than forming a double helix."
+          }
         },
         {
           "id": "l32_q8",
@@ -9983,7 +10998,12 @@ window.SUBJECT_PHY101 = {
             "The DNA strands are cut into fragments"
           ],
           "answer": 1,
-          "explanation": "The temperature must drop just enough so that the synthetic primers can find and attach to the specific start and end points of the target DNA sequence."
+          "explanation": "During Annealing (50–60°C), temperature is lowered so short primers can anneal (base-pair) to their complementary sequences on the single-stranded DNA templates.",
+          "wrongReasons": {
+            "0": "Taq polymerase is a heat-stable polymerase that builds DNA—it does not degrade the template DNA.",
+            "2": "Hydrogen bonds between strands are separated by heat, whereas annealing allows primers to bind complementary sequences.",
+            "3": "PCR does not cut DNA with restriction enzymes during annealing."
+          }
         },
         {
           "id": "l32_q9",
@@ -9996,7 +11016,12 @@ window.SUBJECT_PHY101 = {
             "Ribosomal RNA sequences"
           ],
           "answer": 1,
-          "explanation": "STRs (like CATGCATGCATG) vary wildly in their repeat numbers from person to person. By checking multiple STR loci, scientists can create a statistically unique \"fingerprint.\""
+          "explanation": "DNA fingerprinting (profiling) typically analyzes Short Tandem Repeats (STRs)—short, non-coding tandemly repeated DNA sequences whose repeat counts vary widely between individuals.",
+          "wrongReasons": {
+            "0": "Standard forensic/paternity STR profiling targets polymorphic non-coding tandem repeats rather than conserved coding exons.",
+            "2": "The SRY gene determines biological sex (Y chromosome) rather than serving as the multi-locus individualizing repeat markers in standard STR profiling.",
+            "3": "Ribosomal RNA (rRNA) genes are highly conserved across species/individuals rather than providing variable individual DNA fingerprints."
+          }
         },
         {
           "id": "l32_q10",
@@ -10009,7 +11034,12 @@ window.SUBJECT_PHY101 = {
             "DNA made entirely of RNA"
           ],
           "answer": 1,
-          "explanation": "Recombinant DNA is a hybrid molecule, typically created by splicing a gene of interest (like human insulin) into a bacterial vector."
+          "explanation": "Recombinant DNA (rDNA) is a combined DNA molecule containing genetic material from two or more different sources (such as a human gene spliced into a bacterial plasmid).",
+          "wrongReasons": {
+            "0": "Chemical synthesis of DNA from scratch is synthetic DNA, whereas combining DNA from different sources defines recombinant DNA.",
+            "2": "Recombinant DNA is defined by combining DNA from multiple sources, not by lacking mutations.",
+            "3": "Recombinant DNA is made of DNA (often using bacterial plasmids), not RNA."
+          }
         },
         {
           "id": "l32_q11",
@@ -10022,7 +11052,12 @@ window.SUBJECT_PHY101 = {
             "They convert RNA back into DNA"
           ],
           "answer": 1,
-          "explanation": "Plasmids are small, circular DNA rings naturally found in bacteria. Scientists use them as delivery vehicles (vectors) to sneak foreign genes into host cells."
+          "explanation": "In gene cloning, plasmids serve as vectors that carry recombinant foreign genes into host bacteria.",
+          "wrongReasons": {
+            "0": "Restriction enzymes (not plasmids) act as molecular scissors cutting DNA at recognition sequences.",
+            "2": "DNA ligase (not plasmids) glues/ligates DNA fragments together.",
+            "3": "Reverse transcriptase (not plasmids) synthesizes cDNA from an RNA template."
+          }
         },
         {
           "id": "l32_q12",
@@ -10035,7 +11070,12 @@ window.SUBJECT_PHY101 = {
             "Reverse Transcriptase"
           ],
           "answer": 2,
-          "explanation": "Restriction enzymes target specific palindromic sequences and cut them in a staggered way, leaving overhanging \"sticky ends\" that easily bond with matching DNA fragments."
+          "explanation": "Restriction enzymes act as 'molecular scissors' that cut DNA at specific recognition sequences, often leaving overhanging 'sticky ends'.",
+          "wrongReasons": {
+            "0": "DNA ligase joins/glues DNA strands together rather than cutting them.",
+            "1": "RNA polymerase synthesizes RNA from a DNA template rather than cutting recognition sites to create sticky ends.",
+            "3": "Reverse transcriptase makes cDNA from RNA rather than cutting double-stranded DNA at restriction sites."
+          }
         },
         {
           "id": "l32_q13",
@@ -10048,7 +11088,12 @@ window.SUBJECT_PHY101 = {
             "Cas9"
           ],
           "answer": 1,
-          "explanation": "DNA Ligase finalizes the recombinant DNA molecule by permanently sealing the sugar-phosphate backbone between the foreign gene and the plasmid."
+          "explanation": "DNA ligase acts as molecular 'glue' by forming phosphodiester bonds that seal foreign DNA into cut plasmid vectors.",
+          "wrongReasons": {
+            "0": "Taq polymerase synthesizes new DNA strands during PCR rather than sealing nicks between cut fragments.",
+            "2": "Helicase unwinds double-stranded DNA by breaking hydrogen bonds rather than sealing the sugar-phosphate backbone.",
+            "3": "Cas9 is an RNA-guided endonuclease that cleaves target DNA in CRISPR-Cas9 systems rather than acting as the backbone-sealing ligase."
+          }
         },
         {
           "id": "l32_q14",
@@ -10061,7 +11106,12 @@ window.SUBJECT_PHY101 = {
             "Cas9"
           ],
           "answer": 1,
-          "explanation": "Bacteria cannot splice out human introns. By using Reverse Transcriptase, scientists turn mature (already spliced) mRNA back into a clean DNA gene (cDNA) that the bacteria can easily read."
+          "explanation": "Reverse transcriptase synthesizes intron-free complementary DNA (cDNA) from a mature mRNA template so human coding sequences can be expressed in bacteria.",
+          "wrongReasons": {
+            "0": "DNA polymerase builds DNA from a DNA template (requiring a primer), not from an mRNA template.",
+            "2": "The spliceosome splices pre-mRNA in eukaryotes—it does not convert mRNA into cDNA.",
+            "3": "Cas9 is a CRISPR endonuclease that cuts DNA, not a reverse transcriptase making cDNA from mRNA."
+          }
         },
         {
           "id": "l32_q15",
@@ -10074,7 +11124,12 @@ window.SUBJECT_PHY101 = {
             "They are two names for the exact same process"
           ],
           "answer": 1,
-          "explanation": "Reproductive cloning implants the enucleated egg into a surrogate to birth a clone (like Dolly the sheep). Therapeutic cloning harvests the resulting stem cells in a petri dish to grow replacement tissues (like nerve or muscle cells)."
+          "explanation": "Reproductive cloning aims to produce a genetically identical organism, whereas therapeutic cloning generates embryonic stem cells to differentiate into specialized tissues for medical therapy.",
+          "wrongReasons": {
+            "0": "This reverses the two—reproductive cloning aims at a full organism, while therapeutic cloning focuses on stem cells/specialized tissues.",
+            "2": "Somatic cell nuclear transfer cloning does not rely on normal fertilization with sperm to clone the donor genome.",
+            "3": "Reproductive cloning and therapeutic cloning differ in their goal and outcome (whole organism vs. stem cells/tissues)."
+          }
         },
         {
           "id": "l32_q16",
@@ -10087,7 +11142,12 @@ window.SUBJECT_PHY101 = {
             "It seeks out uracil bases in the DNA"
           ],
           "answer": 1,
-          "explanation": "The gRNA is custom-designed to match the target DNA perfectly. It escorts the Cas9 \"molecular scissors\" directly to the exact spot in the genome that needs editing."
+          "explanation": "In CRISPR-Cas9, a guide RNA (gRNA) directs Cas9 to the exact target locus by complementary base pairing with the target DNA sequence.",
+          "wrongReasons": {
+            "0": "CRISPR-Cas9 is targeted precisely to a specific sequence by the guide RNA rather than cutting DNA randomly.",
+            "2": "Ribosomes translate mRNA into protein—they do not guide Cas9 to target genomic DNA sequences.",
+            "3": "DNA uses thymine rather than uracil, and gRNA guides Cas9 by base-pair complementarity to the target sequence."
+          }
         },
         {
           "id": "l32_q17",
@@ -10100,7 +11160,12 @@ window.SUBJECT_PHY101 = {
             "By using a vaccine that contains edited DNA"
           ],
           "answer": 1,
-          "explanation": "This ex vivo (outside the body) therapy takes the patient's own defective bone marrow cells, fixes the genetic typo using CRISPR, and transplants the now-healthy cells back into the patient."
+          "explanation": "Ex vivo CRISPR approaches for sickle cell disease harvest hematopoietic/blood stem cells from the patient, edit the relevant gene to restore healthy hemoglobin production, and reinfuse them.",
+          "wrongReasons": {
+            "0": "Sickle cell gene editing therapies modify hematopoietic stem cells ex vivo rather than simply injecting raw Cas9 into the bloodstream.",
+            "2": "Producing proteins in animal milk is 'gene pharming'/transgenic livestock, not the ex vivo blood-cell CRISPR strategy for sickle cell disease.",
+            "3": "Sickle cell disease is an inherited hemoglobinopathy rather than an infectious disease prevented by a vaccine containing edited DNA."
+          }
         },
         {
           "id": "l32_q18",
@@ -10113,7 +11178,12 @@ window.SUBJECT_PHY101 = {
             "A cell that has undergone apoptosis"
           ],
           "answer": 1,
-          "explanation": "Also known as GMOs, transgenic organisms (like bacteria producing human insulin or plants resisting herbicides) have been engineered to contain and express DNA from a completely different species."
+          "explanation": "A transgenic organism has a foreign gene (transgene) from another source stably inserted into its genome.",
+          "wrongReasons": {
+            "0": "Natural spontaneous mutation in the wild does not involve inserting a foreign gene via genetic engineering.",
+            "2": "A clone created by nuclear transfer has the same nuclear genome as its donor rather than being defined by carrying a foreign gene.",
+            "3": "Apoptosis is programmed cell death, not creating a transgenic organism."
+          }
         },
         {
           "id": "l32_q19",
@@ -10126,7 +11196,12 @@ window.SUBJECT_PHY101 = {
             "Creating mouse models to study human diseases"
           ],
           "answer": 1,
-          "explanation": "Scientists can insert a human gene for a medicinal protein into a farm animal's DNA alongside the promoter for milk production, causing the animal to produce large quantities of the drug in its milk."
+          "explanation": "'Gene pharming' uses transgenic animals (or plants) engineered to produce valuable pharmaceuticals—such as therapeutic proteins secreted in milk.",
+          "wrongReasons": {
+            "0": "Insect-resistant crops are agricultural transgenic plants rather than pharmaceutical production in transgenic animals ('gene pharming').",
+            "2": "Using microbes to clean up oil spills or pollutants is bioremediation, not gene pharming.",
+            "3": "Creating disease-model mice is biomedical research modeling rather than producing pharmaceuticals in transgenic animals."
+          }
         }
       ]
     },
@@ -10150,7 +11225,12 @@ window.SUBJECT_PHY101 = {
             "Spiral forms"
           ],
           "answer": 1,
-          "explanation": "Cocci are spherical or roughly spherical bacteria."
+          "explanation": "Cocci refers to spherical or oval-shaped bacterial cells.",
+          "wrongReasons": {
+            "0": "Rod-shaped bacteria are called bacilli, whereas cocci are spherical.",
+            "2": "Curved rod-shaped bacteria are called vibrios, not cocci.",
+            "3": "Spiral or corkscrew-shaped bacteria are spirilla or spirochetes, not cocci."
+          }
         },
         {
           "id": "l33_q2",
@@ -10163,7 +11243,12 @@ window.SUBJECT_PHY101 = {
             "Spirochete"
           ],
           "answer": 1,
-          "explanation": "Bacillus refers to a bacterium with a rod-shaped morphology."
+          "explanation": "Rod-shaped bacterial morphology is termed bacillus (plural: bacilli).",
+          "wrongReasons": {
+            "0": "Coccus refers to spherical/oval cells, not rod-shaped cells.",
+            "2": "Vibrio refers to curved comma-shaped rods rather than straight rod-shaped bacilli.",
+            "3": "Spirochete refers to flexible spiral/coiled bacteria rather than rod-shaped bacilli."
+          }
         },
         {
           "id": "l33_q3",
@@ -10176,7 +11261,12 @@ window.SUBJECT_PHY101 = {
             "Staphylococcus"
           ],
           "answer": 2,
-          "explanation": "A tetrad is an arrangement of four cocci in a square shape."
+          "explanation": "Four spherical cells (cocci) arranged in a square packet form a tetrad.",
+          "wrongReasons": {
+            "0": "A diplococcus is a pair of two cocci, not a square group of four.",
+            "1": "A streptococcus is a chain of cocci, not a square tetrad.",
+            "3": "A staphylococcus is an irregular grape-like cluster of cocci rather than a square of four."
+          }
         },
         {
           "id": "l33_q4",
@@ -10189,7 +11279,12 @@ window.SUBJECT_PHY101 = {
             "Single rod"
           ],
           "answer": 2,
-          "explanation": "Staphylococcus bacteria characteristically divide in multiple planes to form irregular, grape-like clusters."
+          "explanation": "Staphylococcus describes spherical cocci arranged in irregular, grape-like clusters.",
+          "wrongReasons": {
+            "0": "A chain of cocci describes a streptococcus, not a staphylococcus.",
+            "1": "A pair of two cocci describes a diplococcus, not a staphylococcus.",
+            "3": "A single rod describes an individual bacillus rather than a cluster of cocci."
+          }
         },
         {
           "id": "l33_q5",
@@ -10202,7 +11297,12 @@ window.SUBJECT_PHY101 = {
             "Nucleoid"
           ],
           "answer": 1,
-          "explanation": "The cell wall provides rigidity and structure, defining the bacterium's shape."
+          "explanation": "The rigid cell wall (peptidoglycan in bacteria) maintains cell shape and protects against osmotic lysis.",
+          "wrongReasons": {
+            "0": "Cytoplasm is the fluid/gel interior of the cell and does not by itself give a bacterium its rigid shape.",
+            "2": "Ribosomes synthesize proteins and do not maintain cell shape.",
+            "3": "The nucleoid houses chromosomal DNA rather than maintaining cell shape."
+          }
         },
         {
           "id": "l33_q6",
@@ -10215,7 +11315,12 @@ window.SUBJECT_PHY101 = {
             "Spore"
           ],
           "answer": 2,
-          "explanation": "Ribosomes are essential for protein synthesis and are found in all bacterial cells."
+          "explanation": "Ribosomes are essential cellular structures present in all living bacteria for protein synthesis.",
+          "wrongReasons": {
+            "0": "A capsule is a non-essential outer polysaccharide layer present only in some bacteria.",
+            "1": "Flagella are non-essential motility appendages present only in flagellated bacteria.",
+            "3": "Endospores are dormant survival structures formed only by certain spore-forming bacteria."
+          }
         },
         {
           "id": "l33_q7",
@@ -10228,7 +11333,12 @@ window.SUBJECT_PHY101 = {
             "Plasmid"
           ],
           "answer": 3,
-          "explanation": "Plasmids carry extra-chromosomal DNA (like antibiotic resistance genes) but are not strictly essential for basic survival."
+          "explanation": "Plasmids are extra-chromosomal DNA rings that are non-essential for basic survival under normal conditions and are possessed by some bacteria.",
+          "wrongReasons": {
+            "0": "The cell wall is an essential structural component for most bacteria.",
+            "1": "The cytoplasmic membrane is an essential barrier in every living cell.",
+            "2": "The nucleoid houses the main chromosome essential for bacterial life."
+          }
         },
         {
           "id": "l33_q8",
@@ -10241,7 +11351,12 @@ window.SUBJECT_PHY101 = {
             "Phospholipid"
           ],
           "answer": 2,
-          "explanation": "Peptidoglycan is the defining polymer that constitutes the rigid bacterial cell wall."
+          "explanation": "Peptidoglycan is the primary structural polymer forming the rigid bacterial cell wall.",
+          "wrongReasons": {
+            "0": "Cellulose forms plant and algal cell walls, not bacterial peptidoglycan walls.",
+            "1": "Chitin is the structural polymer of fungal cell walls.",
+            "3": "Phospholipids form the fluid lipid bilayer of membranes rather than the rigid cell wall polymer."
+          }
         },
         {
           "id": "l33_q9",
@@ -10254,7 +11369,12 @@ window.SUBJECT_PHY101 = {
             "Actin and Myosin"
           ],
           "answer": 1,
-          "explanation": "NAM and NAG are the two alternating amino sugars that form the rigid backbone of peptidoglycan."
+          "explanation": "Peptidoglycan's glycan backbone alternates between N-acetylmuramic acid (NAM) and N-acetylglucosamine (NAG) residues cross-linked by peptides.",
+          "wrongReasons": {
+            "0": "Glucose and fructose are simple hexose sugars, not the alternating sugar derivatives in peptidoglycan.",
+            "2": "Ribose and deoxyribose are pentose sugars in RNA and DNA nucleic acids.",
+            "3": "Actin and myosin are contractile proteins in muscle cells, not peptidoglycan sugars."
+          }
         },
         {
           "id": "l33_q10",
@@ -10267,7 +11387,12 @@ window.SUBJECT_PHY101 = {
             "It appears pink/red after Gram staining."
           ],
           "answer": 2,
-          "explanation": "Gram-positive bacteria have a thick, multi-layered peptidoglycan wall embedded with teichoic acids."
+          "explanation": "A Gram-positive cell wall features a thick peptidoglycan layer containing teichoic acids (and lipoteichoic acids).",
+          "wrongReasons": {
+            "0": "A thin peptidoglycan layer is characteristic of GRAM-NEGATIVE bacteria, whereas Gram-positive walls have a thick peptidoglycan layer.",
+            "1": "An outer membrane containing lipopolysaccharide (LPS) is characteristic of Gram-negative bacteria rather than Gram-positive walls.",
+            "3": "Gram-positive bacteria retain crystal violet and appear purple/violet, whereas Gram-negative cells stain pink/red."
+          }
         },
         {
           "id": "l33_q11",
@@ -10280,7 +11405,12 @@ window.SUBJECT_PHY101 = {
             "They produce antibiotic resistance."
           ],
           "answer": 1,
-          "explanation": "Teichoic acids serve as surface antigens, mediate cell attachment, and can trigger inflammatory responses."
+          "explanation": "Teichoic acids in Gram-positive walls contribute to cell wall structure/adherence and have inflammatory/endotoxin-like properties that can trigger inflammation and shock.",
+          "wrongReasons": {
+            "0": "Flagella are built from flagellin protein—not teichoic acids.",
+            "2": "Energy reserves are stored in cytoplasmic inclusions rather than teichoic acids.",
+            "3": "Teichoic acids are structural/surface wall polymers rather than the primary mechanism producing antibiotic resistance."
+          }
         },
         {
           "id": "l33_q12",
@@ -10293,7 +11423,12 @@ window.SUBJECT_PHY101 = {
             "It has a thin peptidoglycan layer and an outer membrane containing Lipopolysaccharide (LPS)."
           ],
           "answer": 3,
-          "explanation": "Gram-negative walls are structurally complex, featuring a thin peptidoglycan layer surrounded by a toxic LPS-containing outer membrane."
+          "explanation": "A Gram-negative cell wall has a thin peptidoglycan layer and an outer membrane containing lipopolysaccharide (LPS).",
+          "wrongReasons": {
+            "0": "Gram-negative bacteria have a periplasmic space between the cytoplasmic membrane and the outer membrane.",
+            "1": "Gram-negative bacteria do not retain crystal violet (purple)—they decolorize and stain pink/red with safranin.",
+            "2": "A thick peptidoglycan layer with teichoic/lipoteichoic acids describes GRAM-POSITIVE bacteria, not Gram-negative."
+          }
         },
         {
           "id": "l33_q13",
@@ -10306,7 +11441,12 @@ window.SUBJECT_PHY101 = {
             "Mesosome"
           ],
           "answer": 2,
-          "explanation": "The periplasmic space is a gel-filled matrix containing enzymes, located between the inner and outer membranes."
+          "explanation": "The periplasmic space lies between the inner cytoplasmic membrane and the outer membrane in Gram-negative bacteria.",
+          "wrongReasons": {
+            "0": "The nucleoid is the DNA-containing region in the cytoplasm, not the space between inner and outer membranes.",
+            "1": "An inclusion body is a cytoplasmic storage deposit rather than the inter-membrane periplasmic space.",
+            "3": "Mesosomes are infoldings/artifacts associated with membrane invaginations, not the periplasmic space."
+          }
         },
         {
           "id": "l33_q14",
@@ -10319,7 +11459,12 @@ window.SUBJECT_PHY101 = {
             "Teichoic acid"
           ],
           "answer": 1,
-          "explanation": "LPS is famously known as endotoxin because it is an integral structural part of the cell wall that releases toxins upon cell death."
+          "explanation": "Lipopolysaccharide (LPS) in the outer membrane of Gram-negative bacteria is an endotoxin.",
+          "wrongReasons": {
+            "0": "Exotoxins are proteins actively secreted by living bacteria, whereas LPS is an outer-membrane lipopolysaccharide endotoxin.",
+            "2": "Peptidoglycan is the cross-linked sugar-peptide polymer of the cell wall, distinct from LPS.",
+            "3": "Teichoic acid is a polymer associated with Gram-positive cell walls rather than Gram-negative LPS."
+          }
         },
         {
           "id": "l33_q15",
@@ -10332,7 +11477,12 @@ window.SUBJECT_PHY101 = {
             "Porin protein"
           ],
           "answer": 2,
-          "explanation": "Lipid A is the toxic, inner-most lipid component of the LPS molecule that triggers extreme immune responses."
+          "explanation": "Lipid A is the toxic lipid anchor of lipopolysaccharide (LPS) responsible for endotoxin activity, including fever and septic shock.",
+          "wrongReasons": {
+            "0": "The core polysaccharide links Lipid A to the O antigen rather than being the primary toxic moiety.",
+            "1": "The O antigen is the outer variable polysaccharide chain used for serotyping, whereas Lipid A drives endotoxin toxicity.",
+            "3": "Porin proteins form transmembrane channels in the outer membrane rather than serving as the toxic lipid portion of LPS."
+          }
         },
         {
           "id": "l33_q16",
@@ -10345,7 +11495,12 @@ window.SUBJECT_PHY101 = {
             "Their ribosomes specifically bind to the pink dye."
           ],
           "answer": 2,
-          "explanation": "The alcohol wash easily breaches the thin peptidoglycan layer, allowing the primary purple dye to escape so the cells absorb the pink safranin counterstain."
+          "explanation": "Gram-negative bacteria have thin peptidoglycan and an outer membrane, so alcohol decolorizer washes out crystal violet and cells stain pink/red with safranin counterstain.",
+          "wrongReasons": {
+            "0": "Trapping crystal violet in a thick peptidoglycan layer happens in GRAM-POSITIVE bacteria (making them purple), not Gram-negative.",
+            "1": "Gram-negative bacteria DO possess a cell wall (thin peptidoglycan + outer membrane).",
+            "3": "Counterstaining pink/red occurs because crystal violet is washed out and safranin is absorbed, not because ribosomes selectively bind pink dye."
+          }
         },
         {
           "id": "l33_q17",
@@ -10358,7 +11513,12 @@ window.SUBJECT_PHY101 = {
             "Neisseria gonorrhoeae"
           ],
           "answer": 2,
-          "explanation": "Staphylococcus aureus has a thick peptidoglycan wall, staining deep purple as a Gram-positive coccus."
+          "explanation": "Staphylococcus aureus is a Gram-positive bacterium (staining purple), whereas E. coli, Salmonella enterica, and Neisseria gonorrhoeae are Gram-negative.",
+          "wrongReasons": {
+            "0": "Escherichia coli is a Gram-negative rod.",
+            "1": "Salmonella enterica is a Gram-negative rod.",
+            "3": "Neisseria gonorrhoeae is a Gram-negative diplococcus."
+          }
         },
         {
           "id": "l33_q18",
@@ -10371,7 +11531,12 @@ window.SUBJECT_PHY101 = {
             "It forms extremely large spores."
           ],
           "answer": 1,
-          "explanation": "Mycoplasma species are unique because they naturally lack a rigid cell wall, leading to variable (pleomorphic) shapes."
+          "explanation": "Mycoplasma pneumoniae uniquely lacks a cell wall and peptidoglycan, making it naturally resistant to cell-wall antibiotics and highly pleomorphic.",
+          "wrongReasons": {
+            "0": "Mycoplasma lacks a cell wall/outer membrane rather than having an impenetrable outer membrane.",
+            "2": "Bacteria do not undergo meiosis.",
+            "3": "Mycoplasma does not form large endospores."
+          }
         },
         {
           "id": "l33_q19",
@@ -10384,7 +11549,12 @@ window.SUBJECT_PHY101 = {
             "By forming a rigid crystalline structure in the cytoplasm."
           ],
           "answer": 2,
-          "explanation": "To compensate for the missing cell wall, Mycoplasma incorporates rigid sterols into their plasma membrane to prevent lysis."
+          "explanation": "Because Mycoplasma lacks a stabilizing cell wall, its plasma membrane incorporates sterols (cholesterol) to help maintain membrane stability.",
+          "wrongReasons": {
+            "0": "Mycoplasma lacks peptidoglycan entirely.",
+            "1": "Mycoplasma does not rely on a thick capsule to substitute for a cell wall.",
+            "3": "Mycoplasma does not form a rigid intracellular crystalline lattice to replace a cell wall."
+          }
         },
         {
           "id": "l33_q20",
@@ -10397,7 +11567,12 @@ window.SUBJECT_PHY101 = {
             "They are exclusively intracellular viruses."
           ],
           "answer": 2,
-          "explanation": "The waxy mycolic acids repel traditional Gram stains, requiring a specialized acid-fast staining technique for visualization."
+          "explanation": "Mycobacteria have cell walls rich in waxy mycolic acids that resist routine Gram staining and require acid-fast staining.",
+          "wrongReasons": {
+            "0": "Mycobacterium tuberculosis has a complete DNA genome.",
+            "1": "Mycobacteria possess a functional plasma membrane.",
+            "3": "Mycobacterium tuberculosis is a bacterium, not a virus."
+          }
         },
         {
           "id": "l33_q21",
@@ -10410,7 +11585,12 @@ window.SUBJECT_PHY101 = {
             "Capsule"
           ],
           "answer": 3,
-          "explanation": "The capsule is a thick, highly organized protective layer that helps bacteria evade host immune system phagocytes."
+          "explanation": "A capsule is a structured polysaccharide layer external to the bacterial cell wall that helps protect bacteria against phagocytosis.",
+          "wrongReasons": {
+            "0": "A flagellum is a motility appendage rather than an external polysaccharide coat protecting against phagocytosis.",
+            "1": "The nucleoid is the internal chromosomal DNA region.",
+            "2": "Ribosomes are cytoplasmic protein-synthesis complexes."
+          }
         },
         {
           "id": "l33_q22",
@@ -10423,7 +11603,12 @@ window.SUBJECT_PHY101 = {
             "It transfers DNA between bacteria."
           ],
           "answer": 1,
-          "explanation": "The glycocalyx is a sticky external coat that facilitates biofilm formation, adhesion, and protects against desiccation."
+          "explanation": "The glycocalyx (slime layer/capsule) aids surface attachment and protects bacteria from desiccation and phagocytosis.",
+          "wrongReasons": {
+            "0": "ATP production takes place in the cytoplasm and across the plasma membrane, not in the glycocalyx.",
+            "2": "Flagella—not the glycocalyx—propel bacteria through liquid.",
+            "3": "Conjugation/sex pili mediate DNA transfer between bacteria rather than the glycocalyx."
+          }
         },
         {
           "id": "l33_q23",
@@ -10436,7 +11621,12 @@ window.SUBJECT_PHY101 = {
             "Ribosomes"
           ],
           "answer": 1,
-          "explanation": "Fimbriae are bristle-like appendages exclusively used for strong attachment to surfaces or host tissues."
+          "explanation": "Fimbriae are short, thin protein filaments that help bacteria adhere to host cells and surfaces.",
+          "wrongReasons": {
+            "0": "Flagella are longer motility appendages rather than short adherence fibers.",
+            "2": "Endospores are dormant survival structures, not adherence fibers.",
+            "3": "Ribosomes are protein-synthesis complexes inside the cell."
+          }
         },
         {
           "id": "l33_q24",
@@ -10449,7 +11639,12 @@ window.SUBJECT_PHY101 = {
             "Capsule"
           ],
           "answer": 1,
-          "explanation": "The sex pilus acts as a conjugation tube, pulling bacteria together to exchange genetic material like antibiotic resistance plasmids."
+          "explanation": "A sex pilus is a specialized pilus involved in conjugation, enabling transfer of genetic material (such as plasmid DNA) between bacteria.",
+          "wrongReasons": {
+            "0": "A flagellum propels cells for motility rather than acting as the conjugation bridge transferring plasmid DNA.",
+            "2": "Short fimbriae primarily mediate surface attachment rather than conjugation plasmid transfer.",
+            "3": "A capsule is a polysaccharide outer coat rather than a conjugative protein fiber."
+          }
         },
         {
           "id": "l33_q25",
@@ -10462,7 +11657,12 @@ window.SUBJECT_PHY101 = {
             "Protein synthesis"
           ],
           "answer": 2,
-          "explanation": "Flagella are whip-like rotary motors that propel bacteria through liquid environments (chemotaxis)."
+          "explanation": "The primary function of a bacterial flagellum is motility—enabling movement (chemotaxis toward nutrients/attractants and away from repellents).",
+          "wrongReasons": {
+            "0": "DNA transfer during conjugation is mediated by sex pili rather than flagellar swimming.",
+            "1": "Phagocytosis is engulfment of particles by immune cells, not a function of bacterial flagella.",
+            "3": "Protein synthesis is performed by ribosomes."
+          }
         },
         {
           "id": "l33_q26",
@@ -10475,7 +11675,12 @@ window.SUBJECT_PHY101 = {
             "Tip"
           ],
           "answer": 2,
-          "explanation": "The basal body consists of a rod and a series of rings that embed deep into the cell wall and membrane to anchor the motor."
+          "explanation": "The basal body anchors the flagellum into the bacterial cell envelope and acts as its rotary motor base.",
+          "wrongReasons": {
+            "0": "The filament is the long external helical propeller extending outside the cell.",
+            "1": "The hook is the curved coupling segment connecting the filament to the basal body.",
+            "3": "The tip is the distal end of the filament."
+          }
         },
         {
           "id": "l33_q27",
@@ -10488,7 +11693,12 @@ window.SUBJECT_PHY101 = {
             "Peritrichous"
           ],
           "answer": 3,
-          "explanation": "Peritrichous means having flagella projecting from all over the entire surface of the cell."
+          "explanation": "Flagella distributed over the entire surface of a bacterium define a peritrichous arrangement.",
+          "wrongReasons": {
+            "0": "Monotrichous means a single flagellum at one end.",
+            "1": "Lophotrichous means a tuft/cluster of flagella at one or both ends.",
+            "2": "Amphitrichous means flagella (or a single flagellum) at both opposite poles."
+          }
         },
         {
           "id": "l33_q28",
@@ -10501,7 +11711,12 @@ window.SUBJECT_PHY101 = {
             "Exotoxins released to kill rival bacteria."
           ],
           "answer": 2,
-          "explanation": "Endospores are virtually indestructible, dormant states designed purely to survive heat, radiation, and chemicals, not to reproduce."
+          "explanation": "Bacterial endospores are highly resistant dormant structures formed to survive harsh, unfavorable environmental conditions.",
+          "wrongReasons": {
+            "0": "Endospores are dormant survival structures—not reproductive cells for multiplying.",
+            "1": "Endospores are dormant survival structures, not photosynthetic organelles.",
+            "3": "Exotoxins are secreted protein toxins, not dormant survival spores."
+          }
         },
         {
           "id": "l33_q29",
@@ -10514,7 +11729,12 @@ window.SUBJECT_PHY101 = {
             "Yes, it is the primary way bacteria share plasmids."
           ],
           "answer": 1,
-          "explanation": "One vegetative cell produces exactly one endospore. Since there is no increase in cell numbers, it is a survival mechanism, not reproduction."
+          "explanation": "Endospore formation is strictly a survival mechanism—one vegetative cell forms one endospore, so it does not increase cell numbers or reproduce.",
+          "wrongReasons": {
+            "0": "One cell forms a single endospore rather than multiplying into many new cells.",
+            "2": "Endospore formation is a survival mechanism (not reproduction) found mainly in certain Gram-positive bacteria like Bacillus and Clostridium.",
+            "3": "Plasmid sharing occurs via conjugation/horizontal transfer, not endospore formation."
+          }
         }
       ]
     },
@@ -11134,7 +12354,12 @@ window.SUBJECT_PHY101 = {
             "They have multiple linear chromosomes."
           ],
           "answer": 1,
-          "explanation": "Prokaryotes typically possess only one main circular chromosome, meaning they only have one copy of each gene (haploid)."
+          "explanation": "Bacteria are prokaryotic cells that typically possess a single circular DNA chromosome and are haploid.",
+          "wrongReasons": {
+            "0": "Bacteria typically have one circular chromosome (haploid) rather than diploid paired chromosomes.",
+            "2": "Bacteria lack a membrane-bound nucleus—transcription occurs in the cytoplasm.",
+            "3": "Bacteria typically have a single circular chromosome rather than multiple linear chromosomes."
+          }
         },
         {
           "id": "l35_q2",
@@ -11147,7 +12372,12 @@ window.SUBJECT_PHY101 = {
             "Transcription occurs in the plasmid, translation in the cell wall."
           ],
           "answer": 2,
-          "explanation": "Because prokaryotes lack a nuclear membrane, mRNA is immediately translated by ribosomes in the cytoplasm as soon as it is transcribed."
+          "explanation": "Because prokaryotes lack a nucleus, transcription and translation are coupled and both occur in the cytoplasm.",
+          "wrongReasons": {
+            "0": "Transcription in the nucleus and translation in the cytoplasm describes EUKARYOTES, not prokaryotes.",
+            "1": "Prokaryotes lack mitochondria, and transcription/translation occur in the cytoplasm.",
+            "3": "Chromosomal transcription and translation take place in the cytoplasm rather than transcription in a plasmid and translation in the cell wall."
+          }
         },
         {
           "id": "l35_q3",
@@ -11160,7 +12390,12 @@ window.SUBJECT_PHY101 = {
             "A protein used for motility."
           ],
           "answer": 2,
-          "explanation": "A gene is a discrete sequence of DNA nucleotides that codes for a specific functional product, usually a protein."
+          "explanation": "A gene is a unit of heredity—a segment of DNA carrying information for a specific structure or function.",
+          "wrongReasons": {
+            "0": "The fluid inside the cell is cytosol/cytoplasm, not a gene.",
+            "1": "The protective outer layer of a bacterium is the cell wall/capsule, not a gene.",
+            "3": "A protein used for motility (like flagellin) is a gene product, not the definition of a gene."
+          }
         },
         {
           "id": "l35_q4",
@@ -11173,7 +12408,12 @@ window.SUBJECT_PHY101 = {
             "A rigid layer of peptidoglycan."
           ],
           "answer": 1,
-          "explanation": "The bacterial chromosome is a massive, tightly supercoiled, double-stranded circular DNA molecule housed in the nucleoid space."
+          "explanation": "A bacterial chromosome is a single circular double-stranded DNA molecule located in the nucleoid region.",
+          "wrongReasons": {
+            "0": "The bacterial chromosome is double-stranded DNA—not multiple linear strands of RNA.",
+            "2": "The main bacterial chromosome is essential DNA, whereas small extra-chromosomal rings are plasmids (and chromosomes are DNA, not protein).",
+            "3": "Peptidoglycan is the carbohydrate-peptide polymer of the cell wall, not the chromosome."
+          }
         },
         {
           "id": "l35_q5",
@@ -11186,7 +12426,12 @@ window.SUBJECT_PHY101 = {
             "A purine, a pyrimidine, and a peptide bond"
           ],
           "answer": 0,
-          "explanation": "Every nucleic acid building block (nucleotide) requires a 5-carbon sugar, a phosphate backbone, and a specific nitrogenous base."
+          "explanation": "Each nucleotide consists of a phosphate group, a pentose sugar, and a nitrogenous base.",
+          "wrongReasons": {
+            "1": "Nucleotides contain a phosphate group and pentose sugar—not a sulfate group, hexose sugar, or amino acid.",
+            "2": "Nucleotides are nucleic acid monomers, not lipid tails/glycerol heads/proteins.",
+            "3": "A nucleotide includes a phosphate group and sugar alongside a base rather than only a purine, pyrimidine, and peptide bond."
+          }
         },
         {
           "id": "l35_q6",
@@ -11199,7 +12444,12 @@ window.SUBJECT_PHY101 = {
             "Adenine, Thymine, Ribose, Phosphate"
           ],
           "answer": 1,
-          "explanation": "DNA strictly utilizes Adenine (A), Thymine (T), Cytosine (C), and Guanine (G). Uracil is exclusively used in RNA."
+          "explanation": "DNA uses the four nitrogenous bases Adenine (A), Thymine (T), Cytosine (C), and Guanine (G).",
+          "wrongReasons": {
+            "0": "Uracil (U) replaces Thymine in RNA—DNA contains Thymine, not Uracil.",
+            "2": "Thymine and Uracil are both pyrimidines, while DNA uses Adenine (not Uracil).",
+            "3": "Ribose and phosphate are sugar and phosphate groups rather than nitrogenous bases of DNA."
+          }
         },
         {
           "id": "l35_q7",
@@ -11212,7 +12462,12 @@ window.SUBJECT_PHY101 = {
             "Adenine pairs with Uracil; Guanine pairs with Cytosine"
           ],
           "answer": 2,
-          "explanation": "Base pairing is strictly A to T (via 2 hydrogen bonds) and G to C (via 3 stronger hydrogen bonds)."
+          "explanation": "In DNA complementary base pairing, Adenine pairs with Thymine (2 hydrogen bonds) and Guanine pairs with Cytosine (3 hydrogen bonds).",
+          "wrongReasons": {
+            "0": "Adenine pairs with Thymine (not Cytosine), and Guanine pairs with Cytosine (not Thymine).",
+            "1": "Purines pair with pyrimidines (A with T; G with C)—not purine with purine or pyrimidine with pyrimidine.",
+            "3": "DNA uses Thymine rather than Uracil, and Adenine pairs with Thymine."
+          }
         },
         {
           "id": "l35_q8",
@@ -11225,7 +12480,12 @@ window.SUBJECT_PHY101 = {
             "A viral particle that kills the bacterium."
           ],
           "answer": 1,
-          "explanation": "Plasmids are mobile, independent rings of DNA that replicate autonomously alongside the main chromosome."
+          "explanation": "A plasmid is a small, circular, extra-chromosomal double-stranded DNA molecule capable of independent replication.",
+          "wrongReasons": {
+            "0": "The main chromosome is the essential genomic DNA, whereas plasmids are small extra-chromosomal DNA molecules.",
+            "2": "Plasmids are DNA molecules, not outer-membrane protein channels.",
+            "3": "A virus infecting bacteria is a bacteriophage, not a bacterial plasmid."
+          }
         },
         {
           "id": "l35_q9",
@@ -11238,7 +12498,12 @@ window.SUBJECT_PHY101 = {
             "No, they are only found in dead bacteria."
           ],
           "answer": 1,
-          "explanation": "Plasmids do not carry \"housekeeping\" genes necessary for survival; instead, they carry \"bonus\" genes that provide environmental advantages."
+          "explanation": "Plasmids are generally non-essential for basic cell survival under normal conditions, though they often carry advantageous genes like antibiotic resistance.",
+          "wrongReasons": {
+            "0": "Bacteria can survive without plasmids because essential housekeeping genes reside on the main chromosome.",
+            "2": "Ribosomal RNA genes are essential and encoded on the chromosome rather than solely on plasmids.",
+            "3": "Plasmids exist inside living bacteria, not only in dead cells."
+          }
         },
         {
           "id": "l35_q10",
@@ -11251,7 +12516,12 @@ window.SUBJECT_PHY101 = {
             "A type of structural protein in the cell wall."
           ],
           "answer": 2,
-          "explanation": "Transposons are genetic elements capable of excising themselves and hopping to completely different locations on the chromosome or a plasmid."
+          "explanation": "A transposon is a mobile DNA element ('jumping gene') that can transfer/move from one site to another within a genome.",
+          "wrongReasons": {
+            "0": "A transposon is a mobile segment within a genome rather than a separate large circular DNA molecule.",
+            "1": "A virus infecting bacteria is a bacteriophage, not a transposon.",
+            "3": "Transposons are DNA sequences rather than structural cell wall proteins."
+          }
         },
         {
           "id": "l35_q11",
@@ -11264,7 +12534,12 @@ window.SUBJECT_PHY101 = {
             "An antibiotic drug."
           ],
           "answer": 1,
-          "explanation": "A bacteriophage (phage) is a highly specialized virus designed exclusively to latch onto and inject genetic material into bacterial cells."
+          "explanation": "A bacteriophage (phage) is a virus that specifically infects bacteria.",
+          "wrongReasons": {
+            "0": "A white blood cell that engulfs bacteria is a phagocyte (such as a neutrophil or macrophage), not a bacteriophage.",
+            "2": "A bacteriophage is an infectious virus, not an internal organelle of the bacterium.",
+            "3": "An antibiotic is an antimicrobial drug/chemical, whereas a bacteriophage is a bacterial virus."
+          }
         },
         {
           "id": "l35_q12",
@@ -11277,7 +12552,12 @@ window.SUBJECT_PHY101 = {
             "A bacterial plasmid"
           ],
           "answer": 1,
-          "explanation": "The viral capsid remains attached to the outside of the cell like a syringe, injecting only the dangerous viral nucleic acid inside."
+          "explanation": "During infection/replication, a bacteriophage typically injects its viral nucleic acid (mostly DNA, rarely RNA) into the bacterial cell while leaving the protein coat outside.",
+          "wrongReasons": {
+            "0": "The viral protein capsid generally remains outside rather than serving as the genetic material injected into the host.",
+            "2": "Bacteriophages typically inject their nucleic acid genome into the bacterium rather than inserting the whole intact virion inside.",
+            "3": "The inserted material is the viral genome (DNA/RNA), not a native bacterial plasmid."
+          }
         },
         {
           "id": "l35_q13",
@@ -11290,7 +12570,12 @@ window.SUBJECT_PHY101 = {
             "It seals gaps between Okazaki fragments."
           ],
           "answer": 1,
-          "explanation": "Helicase forces the two DNA strands apart by breaking their hydrogen bonds, exposing the bases so they can be copied."
+          "explanation": "DNA helicase unwinds and unzips the double-stranded DNA helix, creating a replication fork.",
+          "wrongReasons": {
+            "0": "Adding new complementary nucleotides to a growing strand is performed by DNA polymerase, not helicase.",
+            "2": "Synthesizing an RNA primer is performed by DNA primase, not helicase.",
+            "3": "Sealing gaps between Okazaki fragments is performed by DNA ligase, not helicase."
+          }
         },
         {
           "id": "l35_q14",
@@ -11303,7 +12588,12 @@ window.SUBJECT_PHY101 = {
             "It destroys the original template strand."
           ],
           "answer": 2,
-          "explanation": "DNA Polymerase cannot start from scratch; it needs Primase to lay down a brief RNA foundation to build upon."
+          "explanation": "DNA primase synthesizes a short RNA primer to provide a free 3' starting point for DNA polymerase.",
+          "wrongReasons": {
+            "0": "Single-strand binding proteins (SSBs) stabilize separated strands—primase synthesizes the short RNA primer.",
+            "1": "DNA ligase joins/seals the sugar-phosphate backbone rather than laying down the initial RNA primer.",
+            "3": "Primase builds a short RNA primer and does not destroy the parental template strand."
+          }
         },
         {
           "id": "l35_q15",
@@ -11316,7 +12606,12 @@ window.SUBJECT_PHY101 = {
             "DNA Polymerase"
           ],
           "answer": 3,
-          "explanation": "DNA Polymerase acts as the primary construction crew, rapidly matching and attaching complementary DNA nucleotides."
+          "explanation": "DNA polymerase synthesizes the new complementary DNA strand by adding nucleotides to the 3' end of the growing strand.",
+          "wrongReasons": {
+            "0": "Helicase unwinds and unzips the double helix rather than polymerizing new DNA nucleotides.",
+            "1": "Ligase seals nicks between DNA fragments rather than extending the growing strand base-by-base.",
+            "2": "Primase synthesizes short RNA primers rather than acting as the main DNA builder enzyme."
+          }
         },
         {
           "id": "l35_q16",
@@ -11329,7 +12624,12 @@ window.SUBJECT_PHY101 = {
             "The template strand"
           ],
           "answer": 2,
-          "explanation": "The leading strand is built seamlessly and continuously without interruption because it moves uniformly toward the opening fork."
+          "explanation": "The strand synthesized continuously 5'→3' as the replication fork opens is called the leading strand.",
+          "wrongReasons": {
+            "0": "The lagging strand is synthesized discontinuously in short segments (Okazaki fragments), not continuously toward the fork.",
+            "1": "'Okazaki strand' is not the standard term—Okazaki fragments are the short segments on the lagging strand.",
+            "3": "The template strand is the existing parental strand being copied, not the newly synthesized continuous daughter strand."
+          }
         },
         {
           "id": "l35_q17",
@@ -11342,7 +12642,12 @@ window.SUBJECT_PHY101 = {
             "Primer fragments"
           ],
           "answer": 1,
-          "explanation": "Because the lagging strand opens backwards, it must be synthesized in stuttering chunks, named Okazaki fragments after their discoverer."
+          "explanation": "Short DNA segments synthesized discontinuously along the lagging strand are called Okazaki fragments.",
+          "wrongReasons": {
+            "0": "Plasmid fragments are pieces of extra-chromosomal plasmid DNA, not lagging-strand replication segments.",
+            "2": "Transposon fragments are mobile genetic elements, not Okazaki fragments.",
+            "3": "Primers are short starting sequences rather than the lagging-strand DNA segments called Okazaki fragments."
+          }
         },
         {
           "id": "l35_q18",
@@ -11355,7 +12660,12 @@ window.SUBJECT_PHY101 = {
             "DNA Polymerase"
           ],
           "answer": 2,
-          "explanation": "DNA Ligase functions as the molecular glue, sealing the broken sugar-phosphate backbone sections between the Okazaki chunks."
+          "explanation": "DNA ligase seals the nicks/gaps between Okazaki fragments to form a continuous DNA strand.",
+          "wrongReasons": {
+            "0": "DNA helicase unwinds the double helix at the replication fork.",
+            "1": "DNA primase synthesizes short RNA primers.",
+            "3": "DNA polymerase extends nucleotides along fragments rather than sealing the final backbone nick between Okazaki fragments."
+          }
         },
         {
           "id": "l35_q19",
@@ -11368,7 +12678,12 @@ window.SUBJECT_PHY101 = {
             "Conjugation and Transformation"
           ],
           "answer": 1,
-          "explanation": "Gene expression requires transcribing the DNA code into an RNA message, and translating that RNA message into a functional protein."
+          "explanation": "Gene expression proceeds through two main stages: transcription (copying DNA into RNA) and translation (translating RNA into protein).",
+          "wrongReasons": {
+            "0": "DNA replication copies the genome, and mitosis is nuclear division—not the two stages of gene expression.",
+            "2": "Mutation is a change in DNA sequence and adaptation is evolutionary/physiological adjustment—not the two stages of gene expression.",
+            "3": "Conjugation and transformation are horizontal gene transfer mechanisms, not transcription and translation."
+          }
         }
       ]
     },
