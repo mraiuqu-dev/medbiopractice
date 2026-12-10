@@ -8575,7 +8575,12 @@ window.SUBJECT_PHY101 = {
             "To produce electrical impulses for the body"
           ],
           "answer": 1,
-          "explanation": "The cardiovascular system circulates blood to deliver oxygen and nutrients to body cells while carrying away CO2 and metabolic wastes."
+          "explanation": "The circulatory system delivers oxygen and nutrients to tissues and removes carbon dioxide and metabolic waste products.",
+          "wrongReasons": {
+            "0": "Generating heat for thermoregulation involves skeletal muscle contraction and metabolic heat, not the primary role of the circulatory system.",
+            "2": "Red blood cells are synthesized in bone marrow (hematopoiesis), while blood transports them.",
+            "3": "Generating electrical impulses is the role of nervous tissue rather than the circulatory system."
+          }
         },
         {
           "id": "l21_q2",
@@ -8588,7 +8593,12 @@ window.SUBJECT_PHY101 = {
             "The kidneys"
           ],
           "answer": 2,
-          "explanation": "The muscular heart serves as the pressurized mechanical pump driving continuous blood flow through pulmonary and systemic circuits."
+          "explanation": "The heart acts as the muscular pump generating the pressure gradient required to drive blood through the circulation.",
+          "wrongReasons": {
+            "0": "Blood vessels act as conduits and resistance/capacitance regulators rather than the primary pressure pump.",
+            "1": "The lungs oxygenate blood and eliminate CO2 rather than pumping systemic blood.",
+            "3": "The kidneys filter blood and regulate fluid/electrolyte balance rather than pumping blood."
+          }
         },
         {
           "id": "l21_q3",
@@ -8601,7 +8611,12 @@ window.SUBJECT_PHY101 = {
             "Vena cavae"
           ],
           "answer": 1,
-          "explanation": "Pulmonary veins carry freshly oxygenated blood from the lungs back into the left atrium of the heart."
+          "explanation": "Pulmonary veins carry oxygenated blood from the lungs back to the left atrium of the heart.",
+          "wrongReasons": {
+            "0": "Pulmonary arteries carry deoxygenated blood FROM the right ventricle TO the lungs (an exception to 'arteries = oxygenated').",
+            "2": "The aorta carries oxygenated blood FROM the left ventricle out into the systemic circulation.",
+            "3": "The superior and inferior venae cavae return deoxygenated blood from systemic tissues to the right atrium."
+          }
         },
         {
           "id": "l21_q4",
@@ -8614,7 +8629,12 @@ window.SUBJECT_PHY101 = {
             "To oxygenate the blood"
           ],
           "answer": 1,
-          "explanation": "Heart valves open and close passively with pressure changes to enforce strictly one-way (unidirectional) blood flow."
+          "explanation": "Heart valves open and close in response to pressure gradients to maintain strictly unidirectional blood flow and prevent backflow.",
+          "wrongReasons": {
+            "0": "Cardiac pacemaker and conductive cells—not valves—generate electrical impulses.",
+            "2": "Cardiac valves are passive flaps that prevent backflow rather than actively pumping blood forward.",
+            "3": "Gas exchange across alveolar capillaries in the lungs—not cardiac valves—oxygenates blood."
+          }
         },
         {
           "id": "l21_q5",
@@ -8627,7 +8647,12 @@ window.SUBJECT_PHY101 = {
             "Pulmonary and Tricuspid valves"
           ],
           "answer": 1,
-          "explanation": "The two atrioventricular (AV) valves separating atria from ventricles are the right tricuspid valve and the left mitral (bicuspid) valve."
+          "explanation": "The atrioventricular (A-V) valves between the atria and ventricles are the tricuspid valve (right) and mitral/bicuspid valve (left).",
+          "wrongReasons": {
+            "0": "Aortic and pulmonary valves are SEMILUNAR valves at the ventricular exits, not AV valves.",
+            "2": "Mitral and bicuspid are two names for the same left AV valve, and aortic is a semilunar valve.",
+            "3": "Pulmonary is a semilunar valve rather than an AV valve."
+          }
         },
         {
           "id": "l21_q6",
@@ -8640,7 +8665,12 @@ window.SUBJECT_PHY101 = {
             "They pump blood into the pulmonary artery"
           ],
           "answer": 0,
-          "explanation": "During ventricular systole (contraction), high ventricular pressure snaps the AV valves shut to prevent blood from regurgitating into the atria."
+          "explanation": "During ventricular systole (contraction), rising ventricular pressure closes the AV valves to prevent blood from flowing backward into the atria.",
+          "wrongReasons": {
+            "1": "During diastole (relaxation), AV valves OPEN so blood flows forward from atria into ventricles.",
+            "2": "Preventing backflow from the aorta into the left ventricle during diastole is the job of the aortic semilunar valve.",
+            "3": "Pumping blood into the pulmonary artery is the contractile pumping action of the right ventricle."
+          }
         },
         {
           "id": "l21_q7",
@@ -8653,7 +8683,12 @@ window.SUBJECT_PHY101 = {
             "They initiate the heartbeat"
           ],
           "answer": 1,
-          "explanation": "Semilunar (aortic and pulmonary) valves close during ventricular diastole to stop blood in great arteries from flowing backward into ventricles."
+          "explanation": "Semilunar valves (aortic and pulmonary) close during ventricular diastole to stop blood in the great arteries from regurgitating back into the relaxing ventricles.",
+          "wrongReasons": {
+            "0": "Preventing backflow from ventricles into atria during systole is performed by the atrioventricular (AV) valves.",
+            "2": "Blood flows from systemic/pulmonary veins into atria during diastole through open venous inlets rather than being controlled by semilunar valves.",
+            "3": "The sinoatrial (SA) node initiates the heartbeat, not the semilunar valves."
+          }
         },
         {
           "id": "l21_q8",
@@ -8666,7 +8701,12 @@ window.SUBJECT_PHY101 = {
             "Veins"
           ],
           "answer": 2,
-          "explanation": "Thin-walled capillaries have a single endothelial layer optimized for rapid exchange of gases, nutrients, and wastes with tissues."
+          "explanation": "Capillaries have thin single-cell walls and a vast exchange surface where oxygen, nutrients, and wastes exchange directly between blood and tissues.",
+          "wrongReasons": {
+            "0": "Large elastic/muscular arteries distribute blood under high pressure rather than serving as the primary site of tissue gas/nutrient exchange.",
+            "1": "Arterioles regulate vascular resistance and blood flow distribution into capillary beds.",
+            "3": "Veins serve mainly as low-pressure capacitance reservoirs returning blood to the heart."
+          }
         },
         {
           "id": "l21_q9",
@@ -8679,7 +8719,12 @@ window.SUBJECT_PHY101 = {
             "High calcium content"
           ],
           "answer": 1,
-          "explanation": "Intercalated discs contain gap junctions that electrically couple cardiac myocytes so the myocardium contracts as a coordinated functional syncytium."
+          "explanation": "Intercalated discs link cardiac muscle cells end-to-end and contain gap junctions allowing rapid electrical spread so the myocardium acts as a functional syncytium.",
+          "wrongReasons": {
+            "0": "Skeletal muscle fibers are multinucleated, whereas cardiac cells usually have a single central nucleus.",
+            "2": "Cardiac muscle IS striated (with sarcomeres), not nonstriated.",
+            "3": "Calcium drives excitation-contraction coupling in muscle, whereas electrical coupling across cells occurs via intercalated disc gap junctions."
+          }
         },
         {
           "id": "l21_q10",
@@ -8692,7 +8737,12 @@ window.SUBJECT_PHY101 = {
             "Autorhythmicity"
           ],
           "answer": 3,
-          "explanation": "Autorhythmicity is the intrinsic ability of cardiac pacemaker cells to fire spontaneous, regular action potentials without neural input."
+          "explanation": "Autorhythmicity is the intrinsic ability of specialized cardiac pacemaker cells to generate spontaneous, rhythmic electrical impulses without external nerve input.",
+          "wrongReasons": {
+            "0": "Contractility is the ability of cardiac muscle fibers to develop force and shorten.",
+            "1": "Conductivity is the ability to propagate an action potential through the myocardium.",
+            "2": "Excitability is the ability to respond to a stimulus by generating an action potential."
+          }
         },
         {
           "id": "l21_q11",
@@ -8705,7 +8755,12 @@ window.SUBJECT_PHY101 = {
             "150-180 beats/min"
           ],
           "answer": 2,
-          "explanation": "The Sinoatrial (SA) node has the highest intrinsic firing rate (90–120 beats/min in the lecture slides; modulated downward at rest by vagal tone)."
+          "explanation": "In the lecture's cardiac conduction model, the SA node has an intrinsic pacemaker rate of 90–120 beats/min (restrained at rest by parasympathetic vagal tone to normal resting heart rate).",
+          "wrongReasons": {
+            "0": "20–40 beats/min is the slow intrinsic escape rate of Purkinje fibers/ventricular pacemakers, not the SA node.",
+            "1": "60–90 beats/min is lower than the SA node's intrinsic discharge rate stated in the lecture.",
+            "3": "150–180 beats/min exceeds the SA node's intrinsic discharge rate."
+          }
         },
         {
           "id": "l21_q12",
@@ -8718,7 +8773,12 @@ window.SUBJECT_PHY101 = {
             "Bundle of His"
           ],
           "answer": 1,
-          "explanation": "Because the fibrous skeleton insulates atria from ventricles, the AV node is the sole normal electrical gateway between them."
+          "explanation": "Because a non-conducting fibrous ring separates atria and ventricles, the AV node is the normal electrical bridge conducting impulses from atria to ventricles.",
+          "wrongReasons": {
+            "0": "The SA node sits in the right atrium as the primary pacemaker, not as the sole bridge across the AV septum.",
+            "2": "Purkinje fibers distribute impulses rapidly throughout the ventricular walls after passing through the AV bundle/branches.",
+            "3": "The Bundle of His carries the impulse further down the interventricular septum after the AV node."
+          }
         },
         {
           "id": "l21_q13",
@@ -8731,7 +8791,12 @@ window.SUBJECT_PHY101 = {
             "Purkinje system"
           ],
           "answer": 3,
-          "explanation": "Purkinje fibers conduct impulses fastest of all cardiac conductive tissue, ensuring near-simultaneous contraction of the ventricular myocardium."
+          "explanation": "The Purkinje system has the fastest conduction velocity in the heart, rapidly delivering depolarization throughout the ventricles so they contract as a coordinated pump.",
+          "wrongReasons": {
+            "0": "The SA node is the pacemaker initiating impulses, with slower conduction than Purkinje fibers.",
+            "1": "The AV node deliberately slows impulse conduction to allow atrial contraction to finish filling the ventricles.",
+            "2": "Internodal pathways carry impulses across the atria to the AV node rather than providing fastest ventricular distribution."
+          }
         },
         {
           "id": "l21_q14",
@@ -8744,7 +8809,12 @@ window.SUBJECT_PHY101 = {
             "Chloride (Cl−)"
           ],
           "answer": 2,
-          "explanation": "During cardiac excitation-contraction coupling, extracellular Ca2+ entry triggers calcium-induced calcium release (CICR) from the sarcoplasmic reticulum."
+          "explanation": "During cardiac excitation-contraction coupling, calcium (Ca2+) enters across the sarcolemma and triggers a much larger release of Ca2+ from the sarcoplasmic reticulum (calcium-induced calcium release).",
+          "wrongReasons": {
+            "0": "Sodium (Na+) influx initiates depolarization, but calcium (Ca2+) is the ion entering and triggering SR Ca2+ release for contraction.",
+            "1": "Potassium (K+) efflux mediates repolarization rather than triggering SR calcium release.",
+            "3": "Chloride (Cl-) is not the trigger ion for SR calcium release in excitation-contraction coupling."
+          }
         },
         {
           "id": "l21_q15",
@@ -8757,7 +8827,12 @@ window.SUBJECT_PHY101 = {
             "Potassium leak channels"
           ],
           "answer": 1,
-          "explanation": "Incoming Ca2+ opens specialized Ryanodine receptor-channels (RyR) on the sarcoplasmic reticulum membrane to flood the cytosol with Ca2+."
+          "explanation": "Calcium entry opens ryanodine receptor-channels (RyR) on the sarcoplasmic reticulum (SR) membrane, releasing stored Ca2+ into the cytosol.",
+          "wrongReasons": {
+            "0": "Voltage-gated Na+ channels drive rapid upstroke depolarization, not SR calcium release.",
+            "2": "Calcium-ATPase pumps actively pump Ca2+ BACK into the SR during relaxation rather than opening to release it for contraction.",
+            "3": "Potassium leak channels help set resting membrane potential rather than releasing SR calcium."
+          }
         },
         {
           "id": "l21_q16",
@@ -8770,7 +8845,12 @@ window.SUBJECT_PHY101 = {
             "Tropomyosin"
           ],
           "answer": 2,
-          "explanation": "Cytosolic Ca2+ binds troponin, shifting tropomyosin away from actin binding sites so myosin cross-bridges can generate force."
+          "explanation": "In cardiac (and skeletal) muscle, released Ca2+ binds troponin, moving tropomyosin aside to expose myosin-binding sites on actin so contraction begins.",
+          "wrongReasons": {
+            "0": "Myosin is the thick filament motor protein—Ca2+ binds troponin rather than directly binding myosin heads.",
+            "1": "Actin is the thin filament protein containing cross-bridge binding sites uncovered after Ca2+ binds troponin.",
+            "3": "Tropomyosin physically blocks actin binding sites until Ca2+ binds troponin to shift tropomyosin."
+          }
         },
         {
           "id": "l21_q17",
@@ -8783,7 +8863,12 @@ window.SUBJECT_PHY101 = {
             "By the release of acetylcholine"
           ],
           "answer": 1,
-          "explanation": "Relaxation occurs as Ca2+ detaches from troponin and is actively pumped back into the SR (SERCA) or extruded via Na+/Ca2+ exchange."
+          "explanation": "Relaxation occurs as Ca2+ unbinds from troponin and is cleared from the cytosol—pumped back into the SR (via Ca2+-ATPase) and extruded via Na+/Ca2+ exchange.",
+          "wrongReasons": {
+            "0": "A sudden influx of Na+ depolarizes/excites the membrane rather than causing muscle relaxation.",
+            "2": "ATP is required to detach myosin from actin and power Ca2+ pumps—without ATP, cross-bridges stay locked (rigor), not relaxed.",
+            "3": "Acetylcholine slows heart rate via vagal muscarinic receptors rather than being the direct intracellular Ca2+ removal step of relaxation."
+          }
         }
       ]
     },
@@ -8807,7 +8892,12 @@ window.SUBJECT_PHY101 = {
             "To facilitate the sense of smell and speech"
           ],
           "answer": 1,
-          "explanation": "The respiratory system's primary physiological role is supplying O2 for cellular metabolism and eliminating waste CO2."
+          "explanation": "The primary function of the respiratory system is supplying oxygen (O2) for cellular metabolism and removing waste carbon dioxide (CO2).",
+          "wrongReasons": {
+            "0": "Airway mucociliary/immune defenses protect airways, but gas exchange (O2 delivery and CO2 removal) is the primary respiratory function.",
+            "2": "The kidneys and blood buffers play major roles in acid-base balance, whereas O2/CO2 exchange is the primary function of the respiratory system.",
+            "3": "Smell and vocalization use upper airway structures, but supplying O2 and removing CO2 is the core physiological function."
+          }
         },
         {
           "id": "l22_q2",
@@ -8820,7 +8910,12 @@ window.SUBJECT_PHY101 = {
             "Alveolar sacs"
           ],
           "answer": 2,
-          "explanation": "The upper respiratory tract comprises the nasal cavity, pharynx, and larynx; the trachea, bronchi, and lungs belong to the lower tract."
+          "explanation": "The larynx belongs to the upper respiratory tract (along with the nose/nasal cavity and pharynx), whereas trachea, bronchi, bronchioles, and alveoli belong to the lower tract.",
+          "wrongReasons": {
+            "0": "The trachea is the main windpipe at the top of the lower respiratory tract.",
+            "1": "Bronchioles branch within the lower respiratory tract/lungs.",
+            "3": "Alveolar sacs are terminal gas-exchange structures deep in the lower respiratory tract."
+          }
         },
         {
           "id": "l22_q3",
@@ -8833,7 +8928,12 @@ window.SUBJECT_PHY101 = {
             "30 divisions"
           ],
           "answer": 2,
-          "explanation": "The tracheobronchial tree branches successively into 23 generations/divisions from the trachea down to the alveolar sacs."
+          "explanation": "The lower respiratory tract (tracheobronchial tree) branches into approximately 23 divisions (generations) from the trachea down to the alveolar sacs.",
+          "wrongReasons": {
+            "0": "10 divisions underestimates the branching generations of the tracheobronchial tree.",
+            "1": "16 divisions corresponds roughly to the conducting zone before respiratory bronchioles, not the full ~23 divisions.",
+            "3": "30 divisions overestimates the standard 23 branching divisions of the tracheobronchial tree."
+          }
         },
         {
           "id": "l22_q4",
@@ -8846,7 +8946,12 @@ window.SUBJECT_PHY101 = {
             "Gas exchange"
           ],
           "answer": 3,
-          "explanation": "The conducting zone transports, filters, warms, and humidifies air—actual gas exchange occurs exclusively in the respiratory zone."
+          "explanation": "The conducting zone conducts, filters, warms, and humidifies air—gas exchange does NOT occur in the conducting zone (it occurs in the respiratory zone).",
+          "wrongReasons": {
+            "0": "Conduction of air to the lungs IS a core function of the conducting zone.",
+            "1": "Filtration of particles via mucus and cilia IS a protective function of the conducting zone.",
+            "2": "Warming and humidifying inspired air IS a primary function of the conducting zone."
+          }
         },
         {
           "id": "l22_q5",
@@ -8859,7 +8964,12 @@ window.SUBJECT_PHY101 = {
             "Nasal cavity and pharynx"
           ],
           "answer": 2,
-          "explanation": "The respiratory zone consists of alveoli-bearing structures: respiratory bronchioles, alveolar ducts, and alveolar sacs."
+          "explanation": "The respiratory zone consists of alveoli-containing passages where gas exchange occurs: respiratory bronchioles, alveolar ducts, and alveolar sacs.",
+          "wrongReasons": {
+            "0": "The trachea and primary bronchi belong to the conducting zone, not the respiratory gas-exchange zone.",
+            "1": "Segmental bronchi and terminal bronchioles are conducting passages (terminal bronchioles end the conducting zone).",
+            "3": "The nasal cavity and pharynx are upper airway passages, not the respiratory zone."
+          }
         },
         {
           "id": "l22_q6",
@@ -8872,7 +8982,12 @@ window.SUBJECT_PHY101 = {
             "Segmental bronchi"
           ],
           "answer": 1,
-          "explanation": "Alveoli are tiny, thin-walled air sacs surrounded by pulmonary capillaries serving as the functional gas-exchange units of the lungs."
+          "explanation": "Alveoli are the functional units of the lungs where O2 and CO2 exchange with surrounding pulmonary capillary blood.",
+          "wrongReasons": {
+            "0": "Terminal bronchioles are the last conducting airways and lack alveoli for gas exchange.",
+            "2": "Pleural cavities contain pleural fluid between visceral and parietal pleura—not gas-exchange air sacs.",
+            "3": "Segmental bronchi are conducting airways that distribute air to bronchopulmonary segments."
+          }
         },
         {
           "id": "l22_q7",
@@ -8885,7 +9000,12 @@ window.SUBJECT_PHY101 = {
             "Goblet cells"
           ],
           "answer": 1,
-          "explanation": "Squamous Type I pneumocytes cover ~95% of the alveolar surface to create an ultra-thin membrane for rapid gas diffusion."
+          "explanation": "Flat Type I pneumocytes cover ~95% of the alveolar surface and form the ultra-thin barrier across which gases diffuse.",
+          "wrongReasons": {
+            "0": "Type II pneumocytes make up ~5% of alveolar cells and secrete surfactant rather than lining 95% of the surface.",
+            "2": "Alveolar macrophages patrol alveoli to engulf microbes and debris rather than forming the 95% epithelial lining.",
+            "3": "Goblet cells secrete mucus in conducting airways rather than lining 95% of alveoli."
+          }
         },
         {
           "id": "l22_q8",
@@ -8898,7 +9018,12 @@ window.SUBJECT_PHY101 = {
             "To produce mucus"
           ],
           "answer": 2,
-          "explanation": "Cuboidal Type II pneumocytes make up ~5% of alveolar cells and secrete lipid-rich pulmonary surfactant."
+          "explanation": "Type II pneumocytes (~5% of alveolar cells) synthesize and secrete pulmonary surfactant.",
+          "wrongReasons": {
+            "0": "Thin Type I pneumocytes—not Type II cells—form the main thin barrier for gas diffusion.",
+            "1": "Alveolar macrophages—not Type II pneumocytes—engulf bacteria and dust particles.",
+            "3": "Mucus is produced by goblet cells and submucosal glands rather than by Type II pneumocytes."
+          }
         },
         {
           "id": "l22_q9",
@@ -8911,7 +9036,12 @@ window.SUBJECT_PHY101 = {
             "It humidifies the air entering the lungs"
           ],
           "answer": 1,
-          "explanation": "Pulmonary surfactant lowers water surface tension lining alveoli, keeping them open and preventing alveolar collapse (atelectasis)."
+          "explanation": "Pulmonary surfactant lowers alveolar surface tension, preventing small alveoli from collapsing during expiration and making inflation easier.",
+          "wrongReasons": {
+            "0": "Mucus and cilia trap dust and particles—surfactant reduces surface tension in alveoli.",
+            "2": "Surfactant keeps alveoli open for ventilation rather than directly increasing partial pressure of oxygen.",
+            "3": "Upper airways/nasal mucosa humidify inspired air rather than surfactant."
+          }
         },
         {
           "id": "l22_q10",
@@ -8924,7 +9054,12 @@ window.SUBJECT_PHY101 = {
             "Diaphragmatic pleura"
           ],
           "answer": 1,
-          "explanation": "The visceral pleura clings directly to the outer lung surface, whereas the parietal pleura lines the inner thoracic wall."
+          "explanation": "The visceral pleura adheres directly to the outer surface of each lung, while the parietal pleura lines the thoracic wall/diaphragm/mediastinum.",
+          "wrongReasons": {
+            "0": "The parietal pleura lines the inner chest wall and diaphragm rather than adhering directly to the lung surface.",
+            "2": "The pleural cavity is the narrow fluid-filled space between the visceral and parietal pleural layers.",
+            "3": "Diaphragmatic pleura is the portion of parietal pleura covering the superior surface of the diaphragm."
+          }
         },
         {
           "id": "l22_q11",
@@ -8937,7 +9072,12 @@ window.SUBJECT_PHY101 = {
             "An active process requiring the abdominal muscles"
           ],
           "answer": 1,
-          "explanation": "Normal quiet inspiration is an active muscular process driven by contraction of the diaphragm and external intercostal muscles."
+          "explanation": "Quiet inspiration is an active process driven by contraction of the diaphragm (flattening downward) and external intercostal muscles (lifting ribs outward/upward).",
+          "wrongReasons": {
+            "0": "Quiet inspiration requires active muscle contraction—passive recoil describes normal quiet expiration.",
+            "2": "Elastic lung recoil drives passive expiration, whereas quiet inspiration requires active inspiratory muscle contraction.",
+            "3": "Abdominal muscles are accessory expiratory muscles used during forced expiration, not normal quiet inspiration."
+          }
         },
         {
           "id": "l22_q12",
@@ -8950,7 +9090,12 @@ window.SUBJECT_PHY101 = {
             "Increased intrapleural pressure forcing air out actively"
           ],
           "answer": 1,
-          "explanation": "Quiet expiration requires no muscle contraction; it occurs passively as inspiratory muscles relax and elastic lungs/chest wall recoil."
+          "explanation": "Quiet expiration is passive—occurring as inspiratory muscles relax and the stretched elastic lungs and chest wall recoil inward.",
+          "wrongReasons": {
+            "0": "Internal intercostal muscles contract during FORCED expiration, not normal quiet expiration.",
+            "2": "The diaphragm relaxes upward passively rather than actively pumping air out during quiet breathing.",
+            "3": "During quiet expiration, intra-alveolar pressure rises slightly above atmospheric (+1 mmHg) due to passive elastic recoil, not negative/sucking pressure."
+          }
         },
         {
           "id": "l22_q13",
@@ -8963,7 +9108,12 @@ window.SUBJECT_PHY101 = {
             "-4 mmHg"
           ],
           "answer": 2,
-          "explanation": "Expanding the thorax during normal inspiration drops intra-alveolar pressure slightly below atmospheric pressure to about -1 mmHg, drawing air in."
+          "explanation": "During normal inspiration, thoracic expansion lowers intra-alveolar pressure to about -1 mmHg (below 0 mmHg atmospheric pressure), driving air into the lungs.",
+          "wrongReasons": {
+            "0": "0 mmHg is intra-alveolar pressure at end-expiration/end-inspiration pause (equal to atmospheric pressure), not during active inspiratory airflow.",
+            "1": "+1 mmHg occurs during EXPIRATION (when intra-alveolar pressure rises slightly above atmospheric to push air out).",
+            "3": "-4 mmHg is typical of subatmospheric intrapleural pressure (IPP) rather than intra-alveolar pressure during normal inspiration."
+          }
         },
         {
           "id": "l22_q14",
@@ -8976,7 +9126,12 @@ window.SUBJECT_PHY101 = {
             "Exactly 0 mmHg"
           ],
           "answer": 2,
-          "explanation": "Under normal quiet breathing, intrapleural pressure stays subatmospheric (negative) due to opposing lung inward recoil and chest outward pull."
+          "explanation": "Intrapleural pressure (IPP) inside the pleural cavity remains negative (subatmospheric) during normal quiet breathing.",
+          "wrongReasons": {
+            "0": "Normal quiet intrapleural pressure is negative (subatmospheric), not positive.",
+            "1": "Because the lungs pull inward and the chest wall pulls outward, IPP stays below atmospheric pressure rather than equal to it.",
+            "3": "IPP is negative (below 0 mmHg atmospheric pressure) during normal quiet breathing."
+          }
         },
         {
           "id": "l22_q15",
@@ -8989,7 +9144,12 @@ window.SUBJECT_PHY101 = {
             "It decreases airway resistance"
           ],
           "answer": 1,
-          "explanation": "Negative intrapleural pressure keeps the lungs inflated against the chest wall and assists venous and lymphatic blood return to the thorax."
+          "explanation": "Negative intrapleural pressure keeps the lungs expanded against the chest wall (preventing collapse) and helps draw venous blood and lymph toward the thorax.",
+          "wrongReasons": {
+            "0": "Warming incoming air is performed by the nasal cavity and conducting airways, not by intrapleural pressure.",
+            "2": "Phrenic motor neurons—not intrapleural pressure—trigger diaphragm contraction.",
+            "3": "Airway resistance is governed mainly by airway radius (bronchodilation/bronchoconstriction), not intrapleural pressure."
+          }
         },
         {
           "id": "l22_q16",
@@ -9002,7 +9162,12 @@ window.SUBJECT_PHY101 = {
             "Osmosis"
           ],
           "answer": 1,
-          "explanation": "O2 and CO2 move across the respiratory membrane passively by simple diffusion down their partial pressure gradients."
+          "explanation": "Gas exchange across the alveolar-capillary membrane occurs passively by simple diffusion down each gas's partial pressure gradient.",
+          "wrongReasons": {
+            "0": "Respiratory gas diffusion is strictly passive and does not consume ATP active transport.",
+            "2": "O2 and CO2 diffuse directly across the thin alveolar-capillary barrier down partial pressure gradients rather than requiring carrier-mediated facilitated diffusion.",
+            "3": "Osmosis is the diffusion of WATER across a semi-permeable membrane, not gas exchange."
+          }
         },
         {
           "id": "l22_q17",
@@ -9015,7 +9180,12 @@ window.SUBJECT_PHY101 = {
             "No dissolved gases"
           ],
           "answer": 0,
-          "explanation": "Deoxygenated venous blood arriving at pulmonary capillaries from systemic tissues carries low PO2 and high PCO2."
+          "explanation": "Systemic venous blood entering pulmonary capillaries has given up O2 and picked up CO2 in tissues, so it has low PO2 and high PCO2.",
+          "wrongReasons": {
+            "1": "High PO2 and low PCO2 describes arterialized blood LEAVING pulmonary capillaries after gas exchange, not venous blood entering them.",
+            "2": "Systemic venous blood arriving at the lungs has distinctly lower PO2 and higher PCO2 than alveolar air.",
+            "3": "Venous blood carries dissolved and bound O2 and CO2—it is not devoid of dissolved gases."
+          }
         }
       ]
     },
@@ -9039,7 +9209,12 @@ window.SUBJECT_PHY101 = {
             "Anal canal"
           ],
           "answer": 2,
-          "explanation": "The GI tract comprises the hollow alimentary canal plus accessory/associated digestive glands—including salivary glands, liver, and pancreas."
+          "explanation": "Associated (accessory) digestive glands—such as salivary glands, liver, and pancreas—secrete fluids/enzymes into the GI tract without food passing through them directly.",
+          "wrongReasons": {
+            "0": "The pharynx is a passage along the alimentary canal, not an associated gland.",
+            "1": "The esophagus is the muscular tube of the alimentary canal connecting pharynx to stomach.",
+            "3": "The anal canal is the terminal segment of the alimentary canal."
+          }
         },
         {
           "id": "l23_q2",
@@ -9052,7 +9227,12 @@ window.SUBJECT_PHY101 = {
             "Pancreas"
           ],
           "answer": 1,
-          "explanation": "Hepatocytes of the liver synthesize bile continuously; the gallbladder only stores and concentrates it."
+          "explanation": "The liver produces (synthesizes) bile continuously.",
+          "wrongReasons": {
+            "0": "The stomach secretes gastric juice (HCl, pepsinogen, mucus, intrinsic factor), not bile.",
+            "2": "The gallbladder stores and concentrates bile produced by the liver rather than synthesizing it.",
+            "3": "The pancreas secretes pancreatic enzymes and bicarbonate juice, not bile."
+          }
         },
         {
           "id": "l23_q3",
@@ -9065,7 +9245,12 @@ window.SUBJECT_PHY101 = {
             "It absorbs water from the feces"
           ],
           "answer": 2,
-          "explanation": "The gallbladder stores, concentrates, and contracts to release liver-produced bile into the duodenum when dietary fats arrive."
+          "explanation": "The gallbladder stores and concentrates bile made by the liver and releases it into the small intestine (duodenum) when needed for fat digestion.",
+          "wrongReasons": {
+            "0": "Bile is synthesized by the LIVER, whereas the gallbladder stores and releases it.",
+            "1": "Carbohydrate-digesting amylase comes from salivary glands and the pancreas, not from gallbladder bile.",
+            "3": "Water absorption from feces occurs primarily in the large intestine (colon), not the gallbladder."
+          }
         },
         {
           "id": "l23_q4",
@@ -9078,7 +9263,12 @@ window.SUBJECT_PHY101 = {
             "Submaxillary gland"
           ],
           "answer": 3,
-          "explanation": "The three paired major salivary glands are the parotid, submandibular, and sublingual glands ('submaxillary' is an older synonym, not a separate fourth pair in the slide list)."
+          "explanation": "The three paired major salivary glands are the parotid, submandibular, and sublingual glands ('submaxillary' is an older term for the submandibular gland, not a separate fourth pair).",
+          "wrongReasons": {
+            "0": "The parotid gland IS one of the three paired major salivary glands.",
+            "1": "The submandibular gland IS one of the three paired major salivary glands.",
+            "2": "The sublingual gland IS one of the three paired major salivary glands."
+          }
         },
         {
           "id": "l23_q5",
@@ -9091,7 +9281,12 @@ window.SUBJECT_PHY101 = {
             "Trypsin"
           ],
           "answer": 2,
-          "explanation": "Salivary alpha-amylase begins chemical digestion of dietary starch (carbohydrates) right inside the mouth."
+          "explanation": "Saliva contains salivary alpha-amylase, which begins chemical digestion of starch in the mouth.",
+          "wrongReasons": {
+            "0": "Pepsin is a protein-digesting protease activated in the acidic stomach, not saliva.",
+            "1": "Lysozyme is an antibacterial enzyme in saliva/tears that cleaves bacterial cell walls rather than digesting starch.",
+            "3": "Trypsin is a pancreatic protease acting in the small intestine, not saliva."
+          }
         },
         {
           "id": "l23_q6",
@@ -9104,7 +9299,12 @@ window.SUBJECT_PHY101 = {
             "It forms the bolus mechanically"
           ],
           "answer": 1,
-          "explanation": "Saliva rinses and protects oral mucosa/teeth and provides alkaline buffering against acidic gastric reflux."
+          "explanation": "Saliva helps keep the mouth and teeth clean and buffers acidic secretions to protect oral tissues.",
+          "wrongReasons": {
+            "0": "Protein digestion into amino acids occurs later via pepsin and intestinal/pancreatic proteases, not salivary amylase.",
+            "2": "Dietary fat digestion occurs primarily in the small intestine using bile salts and pancreatic lipase.",
+            "3": "Chewing (mastication) and tongue movements—not chemical saliva—mechanically form the food bolus."
+          }
         },
         {
           "id": "l23_q7",
@@ -9117,7 +9317,12 @@ window.SUBJECT_PHY101 = {
             "Churning"
           ],
           "answer": 1,
-          "explanation": "Deglutition is the coordinated physiological process of swallowing food from the mouth through the esophagus into the stomach."
+          "explanation": "Deglutition (swallowing) moves food from the mouth through the pharynx and esophagus into the stomach.",
+          "wrongReasons": {
+            "0": "Peristalsis is coordinated wave-like smooth muscle contraction propelling contents along GI tubes, whereas swallowing specifically is deglutition.",
+            "2": "Segmentation is local mixing/churning contractions in the small intestine.",
+            "3": "Churning is mechanical mixing inside the stomach rather than swallowing food down the esophagus."
+          }
         },
         {
           "id": "l23_q8",
@@ -9130,7 +9335,12 @@ window.SUBJECT_PHY101 = {
             "Skeletal muscle"
           ],
           "answer": 1,
-          "explanation": "The lower esophageal sphincter (LES) at the distal esophagus is composed of involuntary smooth muscle."
+          "explanation": "The lower esophageal sphincter (LES) is composed of smooth muscle.",
+          "wrongReasons": {
+            "0": "While the upper esophagus has skeletal/striated muscle, the lower esophageal sphincter is smooth muscle.",
+            "2": "Cardiac muscle exists exclusively in the heart wall, not the lower esophageal sphincter.",
+            "3": "The LES is involuntary smooth muscle rather than voluntary skeletal muscle."
+          }
         },
         {
           "id": "l23_q9",
@@ -9143,7 +9353,12 @@ window.SUBJECT_PHY101 = {
             "G cells"
           ],
           "answer": 2,
-          "explanation": "Gastric parietal cells secrete both hydrochloric acid (HCl) and intrinsic factor (for Vitamin B12 absorption)."
+          "explanation": "Gastric parietal cells secrete hydrochloric acid (HCl) (along with intrinsic factor).",
+          "wrongReasons": {
+            "0": "Mucus cells secrete protective alkaline/viscous mucus rather than HCl.",
+            "1": "Chief cells secrete pepsinogen (the inactive precursor of pepsin), not HCl.",
+            "3": "G cells are endocrine cells releasing gastrin hormone, not hydrochloric acid."
+          }
         },
         {
           "id": "l23_q10",
@@ -9156,7 +9371,12 @@ window.SUBJECT_PHY101 = {
             "Enteroendocrine cells"
           ],
           "answer": 1,
-          "explanation": "Gastric chief cells secrete pepsinogen, an inactive zymogen converted to active protein-digesting pepsin by stomach acid."
+          "explanation": "Gastric chief cells secrete pepsinogen, which is converted to active pepsin in the acidic stomach to digest proteins.",
+          "wrongReasons": {
+            "0": "Mucus cells secrete protective mucus rather than pepsinogen.",
+            "2": "Parietal cells secrete hydrochloric acid (HCl) and intrinsic factor, not pepsinogen.",
+            "3": "Enteroendocrine cells (such as G cells) release regulatory hormones like gastrin."
+          }
         },
         {
           "id": "l23_q11",
@@ -9169,7 +9389,12 @@ window.SUBJECT_PHY101 = {
             "Absorption of alcohol"
           ],
           "answer": 2,
-          "explanation": "Stomach G cells perform an endocrine function by releasing the hormone gastrin into the bloodstream to stimulate acid secretion."
+          "explanation": "The stomach performs an endocrine function by secreting the hormone gastrin into the blood.",
+          "wrongReasons": {
+            "0": "Secreting HCl is an exocrine/luminal secretory function of parietal cells rather than an endocrine hormone function.",
+            "1": "Secreting intrinsic factor is an exocrine/luminal secretory function of parietal cells rather than an endocrine hormone.",
+            "3": "Minimal alcohol absorption across the gastric mucosa is absorptive rather than an endocrine hormone function."
+          }
         },
         {
           "id": "l23_q12",
@@ -9182,7 +9407,12 @@ window.SUBJECT_PHY101 = {
             "Duodenum, Jejunum, Ileum"
           ],
           "answer": 3,
-          "explanation": "Chyme passes sequentially from the stomach through the three small intestine segments: duodenum -> jejunum -> ileum."
+          "explanation": "From the stomach to the large intestine, the three segments of the small intestine in order are: duodenum → jejunum → ileum.",
+          "wrongReasons": {
+            "0": "This puts jejunum and ileum before duodenum—duodenum comes first right after the stomach.",
+            "1": "This swaps jejunum and ileum—jejunum lies between duodenum and ileum.",
+            "2": "This completely reverses the order from distal to proximal."
+          }
         },
         {
           "id": "l23_q13",
@@ -9195,7 +9425,12 @@ window.SUBJECT_PHY101 = {
             "Gastric pits"
           ],
           "answer": 1,
-          "explanation": "Circular folds (plicae circulares), finger-like villi, and microscopic microvilli multiply intestinal absorptive surface area dramatically."
+          "explanation": "Circular folds (plicae circulares), villi, and microvilli dramatically expand the small intestine's surface area for digestion and absorption.",
+          "wrongReasons": {
+            "0": "Rugae are folds of the STOMACH wall that allow expansion, not the primary small-intestinal absorptive amplifiers.",
+            "2": "Haustra are sacculations/pouches of the LARGE intestine (colon).",
+            "3": "Gastric pits are invaginations in the stomach mucosa leading to gastric glands."
+          }
         },
         {
           "id": "l23_q14",
@@ -9208,7 +9443,12 @@ window.SUBJECT_PHY101 = {
             "They are pumped into the bloodstream"
           ],
           "answer": 1,
-          "explanation": "Brush-border enzymes (disaccharidases, peptidases) remain anchored to the microvillar plasma membrane of enterocytes to finish digestion at the surface."
+          "explanation": "Brush-border enzymes remain attached to the microvillar plasma membrane of intestinal epithelial cells rather than floating freely in the lumen.",
+          "wrongReasons": {
+            "0": "Unlike pancreatic enzymes secreted freely into the lumen, brush-border enzymes stay anchored to the enterocyte microvillar membrane.",
+            "2": "Central lacteals are lymphatic vessels inside villi that absorb lipids—brush-border enzymes are membrane-bound digestive enzymes.",
+            "3": "Brush-border enzymes digest substrates at the luminal brush border rather than being pumped into the bloodstream."
+          }
         },
         {
           "id": "l23_q15",
@@ -9221,7 +9461,12 @@ window.SUBJECT_PHY101 = {
             "Mass movements"
           ],
           "answer": 1,
-          "explanation": "Segmentation uses localized, alternating ring-like contractions to churn chyme back and forth, maximizing contact with absorptive mucosa."
+          "explanation": "Segmentation consists of localized ring-like contractions that mix chyme back and forth against the intestinal wall to promote digestion and absorption.",
+          "wrongReasons": {
+            "0": "Peristalsis is propulsive wave-like contraction moving contents forward along the tract rather than localized mixing segmentation.",
+            "2": "Deglutition is swallowing from mouth to stomach.",
+            "3": "Mass movements are strong, prolonged propulsive waves occurring in the colon/large intestine."
+          }
         },
         {
           "id": "l23_q16",
@@ -9234,7 +9479,12 @@ window.SUBJECT_PHY101 = {
             "Secretion of digestive enzymes"
           ],
           "answer": 2,
-          "explanation": "The large intestine reabsorbs remaining water and electrolytes and compacts/stores undigested residue as feces."
+          "explanation": "The large intestine absorbs remaining water and electrolytes and stores/eliminates feces.",
+          "wrongReasons": {
+            "0": "Protein digestion occurs via gastric pepsin and pancreatic/brush-border proteases in the stomach and small intestine.",
+            "1": "Most dietary fat digestion and absorption occur in the SMALL intestine, not the large intestine.",
+            "3": "The large intestine does not secrete major digestive enzymes—it mainly absorbs water/electrolytes and compacts waste."
+          }
         },
         {
           "id": "l23_q17",
@@ -9247,7 +9497,12 @@ window.SUBJECT_PHY101 = {
             "To lubricate the large intestine"
           ],
           "answer": 1,
-          "explanation": "Alkaline pancreatic bicarbonate (pH ~8) neutralizes acidic gastric chyme entering the duodenum so intestinal enzymes can work safely."
+          "explanation": "Pancreatic bicarbonate (HCO3-) makes pancreatic juice alkaline (pH ~8) to neutralize acidic chyme arriving from the stomach.",
+          "wrongReasons": {
+            "0": "Lipid digestion is carried out by pancreatic lipase and bile salts rather than bicarbonate buffering.",
+            "2": "Salivary amylase acts in the mouth and is inactivated by stomach acid—bicarbonate neutralizes chyme for intestinal/pancreatic enzymes.",
+            "3": "Pancreatic juice enters the duodenum of the small intestine to neutralize gastric acid, not to lubricate the large intestine."
+          }
         },
         {
           "id": "l23_q18",
@@ -9260,7 +9515,12 @@ window.SUBJECT_PHY101 = {
             "Storage of urine"
           ],
           "answer": 1,
-          "explanation": "The liver plays central metabolic roles in blood glucose homeostasis through glycogenolysis (breaking down glycogen) and gluconeogenesis (making new glucose)."
+          "explanation": "The liver performs key metabolic functions including glycogenolysis (breaking down glycogen to glucose) and gluconeogenesis (synthesizing glucose from non-carbohydrate precursors).",
+          "wrongReasons": {
+            "0": "Intrinsic factor is secreted by gastric parietal cells in the stomach, not synthesized by the liver.",
+            "2": "Starch digestion is catalyzed by amylase enzymes rather than being a hepatic metabolic pathway.",
+            "3": "Urine is stored in the urinary bladder, not the liver."
+          }
         },
         {
           "id": "l23_q19",
@@ -9273,7 +9533,12 @@ window.SUBJECT_PHY101 = {
             "Parasympathetic ganglia"
           ],
           "answer": 1,
-          "explanation": "Within the enteric nervous system, the myenteric (Auerbach's) plexus regulates smooth muscle motility along the gut wall."
+          "explanation": "The myenteric (Auerbach's) plexus of the enteric nervous system primarily regulates smooth muscle motility along the GI tract wall.",
+          "wrongReasons": {
+            "0": "The submucous (Meissner's) plexus primarily regulates mucosal secretions, local blood flow, and absorption rather than primary smooth muscle motility.",
+            "2": "The sympathetic trunk is an extrinsic paravertebral chain rather than the intrinsic enteric motor plexus.",
+            "3": "Parasympathetic ganglia are extrinsic autonomic ganglia rather than the intrinsic myenteric motility plexus."
+          }
         },
         {
           "id": "l23_q20",
@@ -9286,7 +9551,12 @@ window.SUBJECT_PHY101 = {
             "Enteric"
           ],
           "answer": 1,
-          "explanation": "Parasympathetic ('rest-and-digest') stimulation increases GI motility and digestive secretions, while sympathetic input generally inhibits them."
+          "explanation": "Parasympathetic stimulation generally increases GI smooth muscle motility and glandular secretion.",
+          "wrongReasons": {
+            "0": "Sympathetic stimulation typically inhibits GI motility and secretion (diverting blood during stress/fight-or-flight).",
+            "2": "Somatic nerves control voluntary skeletal muscles, not involuntary GI smooth muscle/glands.",
+            "3": "The enteric nervous system is the intrinsic gut plexus itself rather than one of the two extrinsic autonomic divisions."
+          }
         },
         {
           "id": "l23_q21",
@@ -9299,7 +9569,12 @@ window.SUBJECT_PHY101 = {
             "Holocrine"
           ],
           "answer": 2,
-          "explanation": "Paracrine signaling involves chemical messengers diffusing locally through interstitial fluid to act on neighboring cells without entering blood."
+          "explanation": "Paracrine secretion releases chemical messengers that diffuse locally through interstitial fluid to affect nearby cells without entering the bloodstream.",
+          "wrongReasons": {
+            "0": "Exocrine secretion delivers substances via ducts onto an epithelial surface or lumen rather than acting locally on neighboring cells without ducts/blood.",
+            "1": "Endocrine secretion releases hormones into the BLOODSTREAM to act on distant target cells.",
+            "3": "Holocrine secretion releases entire disintegrated cells (such as sebum-producing sebaceous cells)."
+          }
         },
         {
           "id": "l23_q22",
@@ -9312,7 +9587,12 @@ window.SUBJECT_PHY101 = {
             "Motilin"
           ],
           "answer": 2,
-          "explanation": "Acidic chyme in the duodenum triggers S cells to release secretin, which stimulates pancreatic bicarbonate output to neutralize the acid."
+          "explanation": "Acidic chyme entering the duodenum stimulates secretin release, which promotes pancreatic bicarbonate secretion to neutralize the acid.",
+          "wrongReasons": {
+            "0": "Gastrin is released mainly in the stomach to stimulate gastric acid/motility rather than being the primary duodenal acid trigger for pancreatic bicarbonate.",
+            "1": "Cholecystokinin (CCK) is released mainly in response to dietary fats and proteins to stimulate gallbladder contraction and pancreatic enzyme release.",
+            "3": "Motilin regulates interdigestive migrating motor contractions in the GI tract rather than neutralizing duodenal acid via bicarbonate."
+          }
         }
       ]
     },
@@ -9336,7 +9616,12 @@ window.SUBJECT_PHY101 = {
             "2 kidneys, 2 ureters, 2 urinary bladders, 2 urethras"
           ],
           "answer": 1,
-          "explanation": "The human urinary system consists of two kidneys, two ureters, one urinary bladder, and one urethra."
+          "explanation": "The human urinary system consists of 2 kidneys, 2 ureters, 1 urinary bladder, and 1 urethra.",
+          "wrongReasons": {
+            "0": "Humans have 2 kidneys and 1 urethra (not 1 kidney and 2 urethras).",
+            "2": "Humans have 2 ureters and 1 urinary bladder (not 1 ureter and 2 bladders).",
+            "3": "Humans have 1 urinary bladder and 1 urethra (not 2 of each)."
+          }
         },
         {
           "id": "l24_q2",
@@ -9349,7 +9634,12 @@ window.SUBJECT_PHY101 = {
             "Transporting urine from the kidneys"
           ],
           "answer": 2,
-          "explanation": "The urinary bladder is a distensible muscular reservoir that collects and temporarily stores urine until micturition."
+          "explanation": "The urinary bladder collects and stores urine until micturition (voiding).",
+          "wrongReasons": {
+            "0": "Urine is formed/secreted by the kidneys, whereas the bladder stores it.",
+            "1": "Blood filtration takes place in the glomeruli of the kidneys, not in the bladder.",
+            "3": "The ureters—not the bladder—transport urine from the kidneys to the bladder."
+          }
         },
         {
           "id": "l24_q3",
@@ -9362,7 +9652,12 @@ window.SUBJECT_PHY101 = {
             "Activation of vitamin D"
           ],
           "answer": 2,
-          "explanation": "Kidneys form urine, balance water, secrete erythropoietin, and activate Vitamin D—bile is synthesized by the liver."
+          "explanation": "The kidneys form urine, balance water, secrete erythropoietin, and activate Vitamin D—bile is synthesized by the liver.",
+          "wrongReasons": {
+            "0": "Urine formation and water balance ARE core functions of the kidneys.",
+            "1": "Secreting erythropoietin (stimulating RBC production) IS a core endocrine function of the kidneys.",
+            "3": "Activating Vitamin D (to calcitriol) IS a key metabolic/endocrine function of the kidneys."
+          }
         },
         {
           "id": "l24_q4",
@@ -9375,7 +9670,12 @@ window.SUBJECT_PHY101 = {
             "Salivary amylase"
           ],
           "answer": 1,
-          "explanation": "Renal juxtaglomerular cells secrete the enzyme renin to activate the RAAS cascade and regulate blood pressure."
+          "explanation": "The kidneys produce and secrete the enzyme renin, which initiates the renin-angiotensin-aldosterone system to help regulate blood pressure.",
+          "wrongReasons": {
+            "0": "Pepsin is a protein-digesting enzyme in the stomach, not produced by the kidneys to regulate blood pressure.",
+            "2": "Erythropoietin is a hormone (not an enzyme) from the kidneys that stimulates red blood cell production rather than directly serving as the BP-regulating enzyme asked here.",
+            "3": "Salivary amylase is a starch-digesting enzyme secreted by salivary glands."
+          }
         },
         {
           "id": "l24_q5",
@@ -9388,7 +9688,12 @@ window.SUBJECT_PHY101 = {
             "The descending colon"
           ],
           "answer": 1,
-          "explanation": "The right adrenal (suprarenal) gland sits directly atop the superior pole of the right kidney."
+          "explanation": "The right adrenal (suprarenal) gland sits directly superior to the right kidney.",
+          "wrongReasons": {
+            "0": "The stomach lies in the upper left abdomen/epigastrium rather than directly atop the right kidney.",
+            "2": "The spleen is located in the left upper quadrant near the left kidney/stomach, not superior to the right kidney.",
+            "3": "The descending colon runs down the left side of the abdomen."
+          }
         },
         {
           "id": "l24_q6",
@@ -9401,7 +9706,12 @@ window.SUBJECT_PHY101 = {
             "The ureter"
           ],
           "answer": 2,
-          "explanation": "Collecting ducts empty urine through the renal papilla directly into a cup-like minor calyx."
+          "explanation": "Urine drains from a renal papilla at the tip of a renal pyramid directly into a minor calyx.",
+          "wrongReasons": {
+            "0": "A major calyx is formed by the union of several minor calyces—urine enters a minor calyx first.",
+            "1": "The renal pelvis is formed by the union of major calyces, downstream of the minor calyces.",
+            "3": "The ureter exits the renal pelvis to carry urine to the bladder, after urine passes through calyces and pelvis."
+          }
         },
         {
           "id": "l24_q7",
@@ -9414,7 +9724,12 @@ window.SUBJECT_PHY101 = {
             "The collecting duct"
           ],
           "answer": 2,
-          "explanation": "Minor calyces merge into major calyces, and 2–3 major calyces unite to form the funnel-shaped renal pelvis leading to the ureter."
+          "explanation": "Two or three major calyces join to form the funnel-shaped renal pelvis, which narrows as it exits the kidney as the ureter.",
+          "wrongReasons": {
+            "0": "The renal papilla is the tip of a renal pyramid draining into a minor calyx.",
+            "1": "Minor calyces are the small initial cups that unite into major calyces before forming the renal pelvis.",
+            "3": "Collecting ducts carry urine through the medullary pyramids to the renal papillae."
+          }
         },
         {
           "id": "l24_q8",
@@ -9427,7 +9742,12 @@ window.SUBJECT_PHY101 = {
             "The major calyx"
           ],
           "answer": 1,
-          "explanation": "The nephron (about 1 million per kidney) is the structural and functional unit that filters blood and forms urine."
+          "explanation": "The nephron is the basic structural and functional unit of the kidney that filters blood and forms urine.",
+          "wrongReasons": {
+            "0": "The glomerulus is the capillary tuft filtration unit within a nephron, rather than the complete functional unit of the kidney.",
+            "2": "A renal pyramid is a wedge-shaped region of the renal medulla containing collecting ducts and loops of Henle.",
+            "3": "A major calyx is a urine-collecting funnel formed from minor calyces."
+          }
         },
         {
           "id": "l24_q9",
@@ -9440,7 +9760,12 @@ window.SUBJECT_PHY101 = {
             "The outer capsule of the kidney"
           ],
           "answer": 0,
-          "explanation": "The glomerulus is a high-pressure capillary tuft nestled inside Bowman's capsule where blood plasma is filtered."
+          "explanation": "The glomerulus is a tuft of capillaries where blood filtration occurs into Bowman's capsule.",
+          "wrongReasons": {
+            "1": "Ureters and urethra convey urine toward/out of the bladder—the glomerulus is a filtration capillary tuft.",
+            "2": "Water reabsorption in the medulla occurs along nephron tubules/collecting ducts and vasa recta, not in the glomerulus.",
+            "3": "The fibrous renal capsule surrounds the outer kidney, not the glomerular capillary tuft."
+          }
         },
         {
           "id": "l24_q10",
@@ -9453,7 +9778,12 @@ window.SUBJECT_PHY101 = {
             "Proximal Convoluted Tubule → Bowman's Capsule → Distal Convoluted Tubule → Loop of Henle"
           ],
           "answer": 1,
-          "explanation": "Filtrate flows sequentially through Bowman's capsule -> Proximal Convoluted Tubule -> Loop of Henle -> Distal Convoluted Tubule."
+          "explanation": "Filtered fluid travels sequentially from Bowman's capsule → Proximal Convoluted Tubule (PCT) → Loop of Henle → Distal Convoluted Tubule (DCT).",
+          "wrongReasons": {
+            "0": "This puts Loop of Henle and PCT ahead of Bowman's capsule, where filtration first enters the tubule.",
+            "2": "This swaps PCT and DCT—PCT comes immediately after Bowman's capsule.",
+            "3": "This places PCT before Bowman's capsule and DCT before the Loop of Henle."
+          }
         },
         {
           "id": "l24_q11",
@@ -9466,7 +9796,12 @@ window.SUBJECT_PHY101 = {
             "Tubular secretion"
           ],
           "answer": 2,
-          "explanation": "Urine formation begins with glomerular filtration, followed by selective tubular reabsorption and tubular secretion."
+          "explanation": "Urine formation begins with glomerular filtration (filtering plasma into Bowman's capsule), followed by tubular reabsorption and tubular secretion.",
+          "wrongReasons": {
+            "0": "Selective reabsorption modifies the filtrate AFTER glomerular filtration has already formed it.",
+            "1": "Selective secretion adds substances to tubular fluid after filtration.",
+            "3": "Tubular secretion is a later tubular modification step, not the initial formation of filtrate."
+          }
         },
         {
           "id": "l24_q12",
@@ -9479,7 +9814,12 @@ window.SUBJECT_PHY101 = {
             "Urea and uric acid"
           ],
           "answer": 1,
-          "explanation": "Large blood cells and plasma proteins cannot pass across the healthy glomerular filtration membrane and remain in the blood."
+          "explanation": "Blood cells and large plasma proteins are normally nonfilterable across the glomerular filtration barrier and remain in the blood.",
+          "wrongReasons": {
+            "0": "Water and glucose are small and freely filterable across the glomerular membrane.",
+            "2": "Amino acids and inorganic salts (ions) are small and readily filtered into Bowman's capsule.",
+            "3": "Urea and uric acid are small waste solutes freely filtered at the glomerulus."
+          }
         },
         {
           "id": "l24_q13",
@@ -9492,7 +9832,12 @@ window.SUBJECT_PHY101 = {
             "100%"
           ],
           "answer": 2,
-          "explanation": "The Proximal Convoluted Tubule (PCT) performs bulk reabsorption, reclaiming ~65% of filtered Na+ (and water)."
+          "explanation": "The Proximal Convoluted Tubule (PCT) reabsorbs approximately 65% of filtered sodium (Na+) (along with ~65% of filtered water).",
+          "wrongReasons": {
+            "0": "10% is far lower than the bulk ~65% Na+ reabsorption carried out by the PCT.",
+            "1": "35% underestimates PCT Na+ reabsorption (which accounts for roughly two-thirds / ~65% of filtered Na+).",
+            "3": "100% is the normal reabsorption fraction of filtered glucose and amino acids in the PCT, not Na+."
+          }
         },
         {
           "id": "l24_q14",
@@ -9505,7 +9850,12 @@ window.SUBJECT_PHY101 = {
             "100%"
           ],
           "answer": 3,
-          "explanation": "In healthy individuals below the renal threshold, virtually 100% of filtered glucose and amino acids are reabsorbed in the PCT."
+          "explanation": "Under normal physiological conditions, 100% of filtered glucose and amino acids are reabsorbed in the Proximal Convoluted Tubule (PCT).",
+          "wrongReasons": {
+            "0": "50% is far below normal PCT reabsorption of filtered glucose and amino acids.",
+            "1": "75% underestimates normal PCT reabsorption of glucose and amino acids.",
+            "2": "90% is incomplete—healthy PCT transport reclaims essentially 100% of filtered glucose and amino acids."
+          }
         },
         {
           "id": "l24_q15",
@@ -9518,7 +9868,12 @@ window.SUBJECT_PHY101 = {
             "To store urine before it enters the bladder"
           ],
           "answer": 1,
-          "explanation": "Tubular secretion actively transports metabolic wastes, excess H+/K+ ions, and drugs from peritubular blood into the tubular lumen."
+          "explanation": "Tubular secretion moves metabolic wastes, excess ions (such as H+ and K+), and certain drugs from blood/peritubular capillaries into the renal tubule for excretion.",
+          "wrongReasons": {
+            "0": "Moving water from tubular filtrate back into blood is reabsorption, not secretion.",
+            "2": "Large proteins are retained during glomerular filtration rather than secreted into tubules.",
+            "3": "Storing urine before voiding is the role of the urinary bladder, not tubular secretion."
+          }
         },
         {
           "id": "l24_q16",
@@ -9531,7 +9886,12 @@ window.SUBJECT_PHY101 = {
             "From the breakdown of red blood cells"
           ],
           "answer": 2,
-          "explanation": "Creatinine is a nitrogenous waste generated at a steady rate from muscle creatine phosphate breakdown."
+          "explanation": "Creatinine comes from muscle metabolism (breakdown of creatine phosphate) and is excreted by the kidneys.",
+          "wrongReasons": {
+            "0": "Urea (rather than creatinine) is the primary nitrogenous waste formed in the liver from amino acid deamination/ammonia.",
+            "1": "Purine/nucleic acid breakdown produces uric acid rather than creatinine.",
+            "3": "Red blood cell heme breakdown yields bilirubin rather than creatinine."
+          }
         },
         {
           "id": "l24_q17",
@@ -9544,7 +9904,12 @@ window.SUBJECT_PHY101 = {
             "All glucose is forced back into the bloodstream regardless of concentration"
           ],
           "answer": 1,
-          "explanation": "When hyperglycemia in uncontrolled diabetes overwhelms tubular carriers (transport maximum), excess glucose spills into urine (glucosuria)."
+          "explanation": "When blood glucose exceeds the renal transport maximum/threshold (as in diabetes), unfiltered excess glucose remains in urine—causing glucosuria.",
+          "wrongReasons": {
+            "0": "Excess filtered glucose is not converted into urea by the renal tubules.",
+            "2": "Glomerular filtration does not shut down completely simply because filtered glucose exceeds the transport maximum.",
+            "3": "Tubular carriers saturate at the transport maximum, so excess glucose cannot all be forced back into blood."
+          }
         },
         {
           "id": "l24_q18",
@@ -9557,7 +9922,12 @@ window.SUBJECT_PHY101 = {
             "Erythropoietin"
           ],
           "answer": 1,
-          "explanation": "Adrenal cortex hormone aldosterone acts on the DCT/collecting duct to boost Na+ reabsorption and promote K+ excretion."
+          "explanation": "Aldosterone (from the adrenal cortex) promotes Na+ reabsorption and K+ excretion at the distal convoluted tubule and collecting duct.",
+          "wrongReasons": {
+            "0": "Antidiuretic hormone (ADH/vasopressin) primarily regulates water reabsorption via aquaporins rather than acting as the classic mineralocorticoid for Na+/K+ exchange.",
+            "2": "Atrial natriuretic hormone (ANH) promotes Na+ and water EXCRETION (natriuresis) and inhibits aldosterone.",
+            "3": "Erythropoietin stimulates red blood cell production in bone marrow rather than promoting DCT Na+ reabsorption/K+ secretion."
+          }
         },
         {
           "id": "l24_q19",
@@ -9570,7 +9940,12 @@ window.SUBJECT_PHY101 = {
             "It actively secretes sodium into the urine"
           ],
           "answer": 2,
-          "explanation": "ADH (vasopressin) inserts aquaporin water channels into the DCT and collecting duct, increasing water reabsorption to concentrate urine."
+          "explanation": "Antidiuretic hormone (ADH) increases water reabsorption in the DCT and collecting duct (via aquaporins), conserving body water and concentrating urine.",
+          "wrongReasons": {
+            "0": "ADH INCREASES (not decreases) water reabsorption, producing smaller volumes of more concentrated urine.",
+            "1": "ADH primarily increases distal nephron water permeability rather than acting as the primary inhibitor of renin release.",
+            "3": "ADH promotes water reabsorption rather than actively secreting sodium into the urine."
+          }
         },
         {
           "id": "l24_q20",
@@ -9583,7 +9958,12 @@ window.SUBJECT_PHY101 = {
             "Cortisol"
           ],
           "answer": 2,
-          "explanation": "Atrial Natriuretic Hormone (ANH/ANP) is released by stretched cardiac atria to inhibit renin/aldosterone and promote Na+ and water loss."
+          "explanation": "Atrial Natriuretic Hormone (ANH) is released when blood volume stretches the cardiac atria, inhibiting renin and aldosterone and increasing Na+ and water excretion.",
+          "wrongReasons": {
+            "0": "Aldosterone increases Na+ reabsorption and blood volume—ANH opposes/inhibits it.",
+            "1": "ADH promotes water retention rather than being the cardiac atrial natriuretic peptide released on volume overload.",
+            "3": "Cortisol is a glucocorticoid stress hormone from the adrenal cortex, not the atrial volume-reducing hormone."
+          }
         },
         {
           "id": "l24_q21",
@@ -9596,7 +9976,12 @@ window.SUBJECT_PHY101 = {
             "They cause the bladder to shrink"
           ],
           "answer": 0,
-          "explanation": "Diuretics (such as caffeine or antihypertensive diuretics) inhibit Na+ and water reabsorption, increasing urine output."
+          "explanation": "Diuretics (such as caffeine or certain antihypertensive drugs) increase urine volume by reducing Na+ and water reabsorption along the nephron.",
+          "wrongReasons": {
+            "1": "Diuretics modify tubular reabsorption rather than completely halting glomerular filtration.",
+            "2": "Diuretics promote fluid/Na+ loss in urine rather than increasing blood volume by maximizing water reabsorption.",
+            "3": "Diuretics increase urine flow and do not cause the bladder to shrink."
+          }
         },
         {
           "id": "l24_q22",
@@ -9609,7 +9994,12 @@ window.SUBJECT_PHY101 = {
             "Serosa"
           ],
           "answer": 2,
-          "explanation": "The inner mucosa of the ureter is lined by stretchable transitional epithelium (urothelium)."
+          "explanation": "The inner mucosa of the ureter is lined with transitional epithelium (urothelium).",
+          "wrongReasons": {
+            "0": "The outer fibrous/connective tissue coat (adventitia) surrounds the exterior of the ureter rather than forming its inner mucosa.",
+            "1": "The middle smooth muscle layer produces peristaltic contractions rather than being the inner epithelial mucosa.",
+            "3": "Serosa is an outer serous membrane rather than the inner mucosal lining."
+          }
         },
         {
           "id": "l24_q23",
@@ -9622,7 +10012,12 @@ window.SUBJECT_PHY101 = {
             "Peristaltic contractions of the smooth muscle push it toward the bladder"
           ],
           "answer": 3,
-          "explanation": "Smooth muscle walls of the ureters generate rhythmic peristaltic waves that propel urine to the bladder regardless of body position."
+          "explanation": "Peristaltic contractions of smooth muscle in the ureter walls actively propel urine to the bladder even when lying flat/recumbent.",
+          "wrongReasons": {
+            "0": "Urine moves through ureters by active smooth muscle peristalsis—it does not depend solely on gravity (working even when lying down).",
+            "1": "Ureteral mucosa is non-ciliated—peristalsis, not cilia, propels urine.",
+            "2": "Arterial/glomerular blood pressure drives filtration in the kidney, whereas ureteral smooth muscle peristalsis propels urine down the ureter."
+          }
         },
         {
           "id": "l24_q24",
@@ -9635,7 +10030,12 @@ window.SUBJECT_PHY101 = {
             "Stratified squamous epithelium"
           ],
           "answer": 1,
-          "explanation": "Internal mucosal folds (rugae) combined with elastic transitional epithelium allow the bladder to expand smoothly as it fills."
+          "explanation": "Folds of the bladder mucosa (rugae) and stretchable transitional epithelium allow the bladder to expand smoothly as urine accumulates.",
+          "wrongReasons": {
+            "0": "Keratinized stratified squamous epithelium is found on dry skin, not inside the urinary bladder.",
+            "2": "Dense irregular connective tissue provides tensile strength in dermis/capsules rather than being the specialized expandable mucosal lining of the bladder.",
+            "3": "Stratified squamous epithelium is not the stretchable urothelium of the bladder."
+          }
         },
         {
           "id": "l24_q25",
@@ -9648,7 +10048,12 @@ window.SUBJECT_PHY101 = {
             "Urethral meatus"
           ],
           "answer": 2,
-          "explanation": "The external urethral sphincter consists of skeletal muscle under conscious (voluntary) somatic control."
+          "explanation": "The external urethral sphincter is made of skeletal muscle and is under voluntary control.",
+          "wrongReasons": {
+            "0": "Ureterovesical openings act as one-way valves into the bladder, not the voluntary skeletal urethral sphincter.",
+            "1": "The internal urethral sphincter consists of involuntary smooth muscle rather than voluntary skeletal muscle.",
+            "3": "The external urethral meatus is the opening itself rather than the voluntary skeletal muscle sphincter."
+          }
         },
         {
           "id": "l24_q26",
@@ -9661,7 +10066,12 @@ window.SUBJECT_PHY101 = {
             "800 mL"
           ],
           "answer": 1,
-          "explanation": "At roughly 250 mL of urine, bladder wall stretch receptors fire signals to the spinal cord creating the conscious urge to urinate."
+          "explanation": "Bladder stretch receptors typically trigger signals to the spinal cord creating the urge to urinate when urine volume reaches around 250 mL.",
+          "wrongReasons": {
+            "0": "50 mL is too small to stretch the bladder wall enough to trigger the typical urge to void.",
+            "2": "500 mL exceeds the ~250 mL threshold where the initial urge to urinate typically arises.",
+            "3": "800 mL is well past the typical ~250 mL threshold that initiates the urge to void."
+          }
         }
       ]
     },
@@ -9685,7 +10095,12 @@ window.SUBJECT_PHY101 = {
             "Cellular respiration"
           ],
           "answer": 3,
-          "explanation": "The nervous system operates in three core steps—sensory input, integration, and motor output; cellular respiration is a general metabolic process."
+          "explanation": "The nervous system performs three core functional steps: sensory input, integration, and motor output—cellular respiration is a general metabolic energy process.",
+          "wrongReasons": {
+            "0": "Sensory input (detecting stimuli via receptors) IS one of the three main steps.",
+            "1": "Integration (processing sensory information in the CNS) IS one of the three main steps.",
+            "2": "Motor output (acting on target muscles or glands) IS one of the three main steps."
+          }
         },
         {
           "id": "l25_q2",
@@ -9698,7 +10113,12 @@ window.SUBJECT_PHY101 = {
             "It connects different neurons together"
           ],
           "answer": 2,
-          "explanation": "Sensory input uses specialized peripheral receptors to detect physical or chemical stimuli from external or internal environments."
+          "explanation": "Sensory input uses sensory receptors to detect internal or external stimuli and send signals toward processing centers.",
+          "wrongReasons": {
+            "0": "Processing information in the brain/spinal cord is INTEGRATION, not sensory input.",
+            "1": "Acting on a target muscle or gland is MOTOR OUTPUT, not sensory input.",
+            "3": "Linking neurons together within the CNS is performed by interneurons/synaptic circuits rather than defining sensory input."
+          }
         },
         {
           "id": "l25_q3",
@@ -9711,7 +10131,12 @@ window.SUBJECT_PHY101 = {
             "Peripheral nerves"
           ],
           "answer": 1,
-          "explanation": "Integration takes place in neural circuits of the brain and spinal cord (CNS), which interpret inputs and decide on responses."
+          "explanation": "Incoming sensory signals are integrated and processed by neural circuits in the brain and spinal cord (CNS).",
+          "wrongReasons": {
+            "0": "Muscles and glands are effector organs carrying out motor output, not central information processors.",
+            "2": "Sensory receptors detect stimuli and initiate sensory input rather than processing central integration.",
+            "3": "Peripheral nerves conduct impulses to/from the CNS rather than serving as the primary central integration centers."
+          }
         },
         {
           "id": "l25_q4",
@@ -9724,7 +10149,12 @@ window.SUBJECT_PHY101 = {
             "A sensory neuron"
           ],
           "answer": 1,
-          "explanation": "An effector (muscle or gland) is the target organ that executes a motor response commanded by the nervous system."
+          "explanation": "The target organ or tissue (such as a muscle or gland) that responds to motor commands is called an effector.",
+          "wrongReasons": {
+            "0": "A receptor detects a stimulus and initiates sensory input rather than executing a motor response.",
+            "2": "A ganglion is a cluster of neuronal cell bodies in the PNS, not a motor target tissue.",
+            "3": "A sensory neuron carries afferent signals toward the CNS rather than acting as the motor target effector."
+          }
         },
         {
           "id": "l25_q5",
@@ -9737,7 +10167,12 @@ window.SUBJECT_PHY101 = {
             "Ganglia and peripheral nerves"
           ],
           "answer": 0,
-          "explanation": "The Central Nervous System (CNS) consists strictly of the brain and the spinal cord."
+          "explanation": "The Central Nervous System (CNS) consists of the brain and the spinal cord.",
+          "wrongReasons": {
+            "1": "Peripheral nerves belong to the Peripheral Nervous System (PNS), not the CNS.",
+            "2": "Ganglia are clusters of neuron cell bodies located in the PNS, not part of the CNS.",
+            "3": "Both ganglia and peripheral nerves belong to the PNS."
+          }
         },
         {
           "id": "l25_q6",
@@ -9750,7 +10185,12 @@ window.SUBJECT_PHY101 = {
             "Only sensory receptors"
           ],
           "answer": 2,
-          "explanation": "The Peripheral Nervous System (PNS) encompasses all neural tissue outside the CNS—namely peripheral nerves and ganglia."
+          "explanation": "The Peripheral Nervous System (PNS) consists of nerves and ganglia outside the brain and spinal cord.",
+          "wrongReasons": {
+            "0": "The brain is a core component of the Central Nervous System (CNS), not the PNS.",
+            "1": "The spinal cord is a core component of the Central Nervous System (CNS), not the PNS.",
+            "3": "Sensory receptors detect stimuli across the body and are only part of the broader sensory pathway, whereas nerves and ganglia define the PNS anatomical components."
+          }
         },
         {
           "id": "l25_q7",
@@ -9763,7 +10203,12 @@ window.SUBJECT_PHY101 = {
             "A synapse"
           ],
           "answer": 1,
-          "explanation": "In the PNS, a bundled cable of neuronal axons is termed a nerve (whereas in the CNS it is called a tract)."
+          "explanation": "In the Peripheral Nervous System (PNS), a bundled group of axons is called a nerve.",
+          "wrongReasons": {
+            "0": "A tract is a bundle of axons within the CENTRAL nervous system (CNS), whereas in the PNS it is called a nerve.",
+            "2": "A ganglion is a cluster of neuronal CELL BODIES in the PNS, not a bundle of axons.",
+            "3": "A synapse is the functional junction where two neurons (or a neuron and target cell) communicate."
+          }
         },
         {
           "id": "l25_q8",
@@ -9776,7 +10221,12 @@ window.SUBJECT_PHY101 = {
             "The insulating layer around an axon"
           ],
           "answer": 2,
-          "explanation": "A ganglion is a localized cluster of neuronal cell bodies situated in the PNS."
+          "explanation": "A ganglion is a collection/cluster of neuronal cell bodies situated in the Peripheral Nervous System (PNS).",
+          "wrongReasons": {
+            "0": "A single nerve cell is a neuron, whereas a ganglion is a cluster of cell bodies in the PNS.",
+            "1": "A bundle of axons in the PNS is a NERVE, not a ganglion.",
+            "3": "The insulating wrap around an axon is the myelin sheath."
+          }
         },
         {
           "id": "l25_q9",
@@ -9789,7 +10239,12 @@ window.SUBJECT_PHY101 = {
             "Processing information inside the CNS"
           ],
           "answer": 2,
-          "explanation": "Afferent ('arriving') pathways carry incoming sensory signals from peripheral receptors toward the CNS."
+          "explanation": "Afferent means conducting signals (typically sensory) TOWARD the central nervous system (CNS).",
+          "wrongReasons": {
+            "0": "Carrying signals AWAY from the CNS describes efferent/motor conduction, not afferent.",
+            "1": "Motor commands travel AWAY from the CNS (efferent), whereas afferent carries sensory signals TOWARD the CNS.",
+            "3": "Processing information inside the CNS is integration rather than afferent conduction direction."
+          }
         },
         {
           "id": "l25_q10",
@@ -9802,7 +10257,12 @@ window.SUBJECT_PHY101 = {
             "Releasing neurotransmitters into a synapse"
           ],
           "answer": 1,
-          "explanation": "Efferent ('exiting') pathways conduct outgoing motor commands away from the CNS to peripheral effectors."
+          "explanation": "Efferent means conducting signals (typically motor commands) AWAY from the central nervous system (CNS) toward peripheral targets.",
+          "wrongReasons": {
+            "0": "Carrying sensory information TOWARD the CNS is AFFERENT, the opposite of efferent.",
+            "2": "Connecting two neurons within neural circuits is performed by interneurons.",
+            "3": "Releasing neurotransmitters into a synaptic cleft occurs at axon terminals during synaptic transmission, not the directional meaning of 'efferent'."
+          }
         },
         {
           "id": "l25_q11",
@@ -9815,7 +10275,12 @@ window.SUBJECT_PHY101 = {
             "Skeletal muscle"
           ],
           "answer": 3,
-          "explanation": "The somatic motor division delivers voluntary commands exclusively to skeletal muscle."
+          "explanation": "Somatic motor output innervates skeletal muscle to produce voluntary movement.",
+          "wrongReasons": {
+            "0": "Smooth muscle is innervated involuntarily by the autonomic nervous system, not somatic motor output.",
+            "1": "Cardiac muscle is innervated involuntarily by autonomic fibers/pacemakers rather than somatic motor output.",
+            "2": "Glands are regulated by autonomic/endocrine controls rather than voluntary somatic motor output."
+          }
         },
         {
           "id": "l25_q12",
@@ -9828,7 +10293,12 @@ window.SUBJECT_PHY101 = {
             "Sensory receptors"
           ],
           "answer": 1,
-          "explanation": "The autonomic motor division regulates involuntary targets: smooth muscle, cardiac muscle, and glands."
+          "explanation": "Autonomic motor output operates largely involuntarily and targets smooth muscle, cardiac muscle, and glands.",
+          "wrongReasons": {
+            "0": "Skeletal muscle is the target of SOMATIC motor output, and bone is not a contractile/secretory motor target.",
+            "2": "Autonomic output also regulates smooth muscle and glands—not only cardiac muscle.",
+            "3": "Sensory receptors detect stimuli and send afferent input rather than acting as autonomic motor targets."
+          }
         },
         {
           "id": "l25_q13",
@@ -9841,7 +10311,12 @@ window.SUBJECT_PHY101 = {
             "Myelin sheaths"
           ],
           "answer": 2,
-          "explanation": "Dendrites are branched extensions from the cell body specialized to receive incoming synaptic signals."
+          "explanation": "Dendrites are short, branching extensions from a neuron's cell body that receive incoming signals.",
+          "wrongReasons": {
+            "0": "Axons are long projections conducting action potentials AWAY from the cell body.",
+            "1": "Axon terminals are distal endings releasing neurotransmitters, not the primary receptive branches extending from the cell body.",
+            "3": "Myelin sheaths are glial lipid wrappings insulating axons."
+          }
         },
         {
           "id": "l25_q14",
@@ -9854,7 +10329,12 @@ window.SUBJECT_PHY101 = {
             "Synapse"
           ],
           "answer": 1,
-          "explanation": "The axon conducts all-or-none electrical action potentials away from the soma toward axon terminals."
+          "explanation": "The axon conducts action potentials away from the cell body toward target neurons or effectors.",
+          "wrongReasons": {
+            "0": "Dendrites receive incoming signals toward the cell body rather than carrying action potentials away from it.",
+            "2": "The nucleus houses DNA inside the cell body and does not conduct action potentials.",
+            "3": "A synapse is the junction between cells rather than the conducting process of the neuron itself."
+          }
         },
         {
           "id": "l25_q15",
@@ -9867,7 +10347,12 @@ window.SUBJECT_PHY101 = {
             "It wraps axons in myelin"
           ],
           "answer": 1,
-          "explanation": "Interneurons reside within the CNS to link sensory and motor neurons and perform complex information processing."
+          "explanation": "Interneurons reside within the CNS to connect neurons and integrate/process information.",
+          "wrongReasons": {
+            "0": "Carrying sensory information toward the CNS is performed by sensory (afferent) neurons.",
+            "2": "Carrying motor commands toward an effector is performed by motor (efferent) neurons.",
+            "3": "Wrapping axons in myelin is performed by oligodendrocytes (CNS) and Schwann cells (PNS)."
+          }
         },
         {
           "id": "l25_q16",
@@ -9880,7 +10365,12 @@ window.SUBJECT_PHY101 = {
             "Oligodendrocytes"
           ],
           "answer": 3,
-          "explanation": "Oligodendrocytes wrap myelin sheaths around multiple axons within the Central Nervous System (CNS)."
+          "explanation": "Oligodendrocytes are glial cells that form myelin sheaths around axons within the Central Nervous System (CNS).",
+          "wrongReasons": {
+            "0": "Astrocytes are CNS star-shaped supporting glial cells (involved in blood-brain barrier/ion balance) rather than the primary myelin-forming cells.",
+            "1": "Microglia are CNS immune phagocytes rather than myelin-producing cells.",
+            "2": "Schwann cells myelinate axons in the PERIPHERAL nervous system (PNS), not the CNS."
+          }
         },
         {
           "id": "l25_q17",
@@ -9893,7 +10383,12 @@ window.SUBJECT_PHY101 = {
             "Schwann cells"
           ],
           "answer": 3,
-          "explanation": "Schwann cells form insulating myelin sheaths around axons in the Peripheral Nervous System (PNS)."
+          "explanation": "Schwann cells form myelin sheaths around axons in the Peripheral Nervous System (PNS).",
+          "wrongReasons": {
+            "0": "Astrocytes are CNS glial cells, not PNS myelinating cells.",
+            "1": "Microglia are CNS immune glial cells, not PNS myelinating cells.",
+            "2": "Oligodendrocytes myelinate axons in the CENTRAL nervous system (CNS), not the PNS."
+          }
         },
         {
           "id": "l25_q18",
@@ -9906,7 +10401,12 @@ window.SUBJECT_PHY101 = {
             "To process sensory information"
           ],
           "answer": 2,
-          "explanation": "Myelin electrically insulates axons, enabling rapid saltatory conduction of nerve impulses."
+          "explanation": "The myelin sheath insulates axons and speeds up electrical impulse conduction.",
+          "wrongReasons": {
+            "0": "Axon terminals/vesicles—not the myelin sheath—store and release neurotransmitters.",
+            "1": "Dendrites and soma receive synaptic inputs rather than the insulating myelin sheath.",
+            "3": "Central neural circuits (brain and spinal cord)—not myelin—process sensory information."
+          }
         },
         {
           "id": "l25_q19",
@@ -9919,7 +10419,12 @@ window.SUBJECT_PHY101 = {
             "Axon terminals"
           ],
           "answer": 1,
-          "explanation": "Nodes of Ranvier are regular unmyelinated gaps between myelin segments where action potentials regenerate rapidly."
+          "explanation": "Nodes of Ranvier are the unmyelinated gaps between adjacent myelin segments along an axon.",
+          "wrongReasons": {
+            "0": "Synaptic clefts are the narrow extracellular gaps between a presynaptic terminal and a postsynaptic cell.",
+            "2": "Dendritic spines are small protrusions on dendrites receiving synaptic inputs.",
+            "3": "Axon terminals are the distal endings of an axon."
+          }
         },
         {
           "id": "l25_q20",
@@ -9932,7 +10437,12 @@ window.SUBJECT_PHY101 = {
             "It constantly fluctuates between positive and negative"
           ],
           "answer": 1,
-          "explanation": "At resting membrane potential (around -70 mV), the inside of a neuron is negatively charged relative to the outside."
+          "explanation": "At resting membrane potential, the inside of a neuron is negatively charged relative to the outside.",
+          "wrongReasons": {
+            "0": "The interior becomes relatively positive during DEPOLARIZATION, whereas at rest it is relatively negative.",
+            "2": "A polarized resting membrane has a negative intracellular potential (around -70 mV), not 0 mV.",
+            "3": "Resting membrane potential stays relatively steady (negative inside) until an action potential or graded potential occurs."
+          }
         },
         {
           "id": "l25_q21",
@@ -9945,7 +10455,12 @@ window.SUBJECT_PHY101 = {
             "There are no ions inside the cell at rest"
           ],
           "answer": 1,
-          "explanation": "Na+/K+ ATPase pumps maintain high extracellular Na+ concentration outside the neuron and high intracellular K+ inside."
+          "explanation": "At rest, Na+ concentration is higher outside the neuron and K+ concentration is higher inside (maintained by Na+/K+ pumps and leak channels).",
+          "wrongReasons": {
+            "0": "This reverses the physiological gradients—Na+ is higher outside and K+ is higher inside.",
+            "2": "Unequal ion gradients across the membrane are essential for resting potential and excitability.",
+            "3": "Intracellular and extracellular fluids both contain key dissolved ions (such as K+, Na+, Cl-)."
+          }
         },
         {
           "id": "l25_q22",
@@ -9958,7 +10473,12 @@ window.SUBJECT_PHY101 = {
             "The neuron stops firing"
           ],
           "answer": 1,
-          "explanation": "Because action potentials are all-or-none (fixed amplitude), neurons encode stronger stimuli by firing at a higher frequency."
+          "explanation": "Action potentials are all-or-none in amplitude, so a stronger stimulus increases the FREQUENCY (rate) of action potentials fired while their size remains constant.",
+          "wrongReasons": {
+            "0": "Action potential voltage amplitude stays constant (all-or-none) rather than growing larger with stronger stimuli.",
+            "2": "Action potentials normally propagate forward along the axon toward terminals rather than traveling backward.",
+            "3": "A stronger stimulus increases—rather than stops—action potential firing frequency."
+          }
         },
         {
           "id": "l25_q23",
@@ -9971,7 +10491,12 @@ window.SUBJECT_PHY101 = {
             "Receptors"
           ],
           "answer": 2,
-          "explanation": "At chemical synapses, presynaptic terminals release chemical messengers called neurotransmitters into the synaptic cleft."
+          "explanation": "At a chemical synapse, the presynaptic neuron releases neurotransmitters into the synaptic cleft to signal the postsynaptic cell.",
+          "wrongReasons": {
+            "0": "Calcium enters the presynaptic terminal to trigger vesicle release rather than serving as the released neurotransmitter itself.",
+            "1": "Action potentials travel down the axon to the terminal, where they trigger chemical neurotransmitter release across the cleft.",
+            "3": "Receptors sit on the postsynaptic (or presynaptic) membrane to bind neurotransmitters rather than being released across the cleft."
+          }
         },
         {
           "id": "l25_q24",
@@ -9984,7 +10509,12 @@ window.SUBJECT_PHY101 = {
             "Chloride"
           ],
           "answer": 2,
-          "explanation": "Action potential depolarization opens voltage-gated Ca2+ channels; Ca2+ influx triggers synaptic vesicles to fuse and release neurotransmitter."
+          "explanation": "Influx of calcium (Ca2+) into the presynaptic terminal triggers synaptic vesicles to fuse with the membrane and release neurotransmitters.",
+          "wrongReasons": {
+            "0": "Sodium (Na+) influx drives action potential depolarization, whereas calcium (Ca2+) triggers neurotransmitter exocytosis at the terminal.",
+            "1": "Potassium (K+) efflux repolarizes the membrane rather than triggering synaptic vesicle fusion.",
+            "3": "Chloride (Cl-) does not trigger presynaptic neurotransmitter vesicle release."
+          }
         },
         {
           "id": "l25_q25",
@@ -9997,7 +10527,12 @@ window.SUBJECT_PHY101 = {
             "They travel back up the axon to the cell body"
           ],
           "answer": 2,
-          "explanation": "To terminate signaling cleanly, neurotransmitters are rapidly cleared from the synaptic cleft via reuptake, enzymatic breakdown, or diffusion."
+          "explanation": "After binding postsynaptic receptors, neurotransmitters are cleared via reuptake or enzymatic breakdown so the signal terminates cleanly.",
+          "wrongReasons": {
+            "0": "Permanent binding would keep the postsynaptic receptor continuously activated instead of ending the signal.",
+            "1": "Neurotransmitters bind surface receptors and are cleared—they do not enter the target cell to become part of its DNA.",
+            "3": "Neurotransmitters are cleared/broken down/reuptaken at the synapse rather than traveling back up the axon to the soma."
+          }
         }
       ]
     },
@@ -10021,7 +10556,12 @@ window.SUBJECT_PHY101 = {
             "Sensation only happens in the brain; Perception only happens in the skin"
           ],
           "answer": 2,
-          "explanation": "Sensation is the initial detection of a stimulus by peripheral receptors, while perception is the brain's conscious interpretation of it."
+          "explanation": "Sensation is the initial detection of a stimulus (like heat) by sensory receptors, whereas perception is how the brain interprets and gives meaning to that signal.",
+          "wrongReasons": {
+            "0": "Sensation (receptor detection) and perception (brain interpretation) are distinct stages, not identical.",
+            "1": "This reverses the two terms—receptors detect stimuli (sensation) and the brain interprets them (perception).",
+            "3": "Sensory receptors detect stimuli peripherally (sensation), while perception occurs centrally in the brain."
+          }
         },
         {
           "id": "l26_q2",
@@ -10034,7 +10574,12 @@ window.SUBJECT_PHY101 = {
             "Mechanoreceptors"
           ],
           "answer": 3,
-          "explanation": "Mechanoreceptors respond to physical mechanical deformation such as touch, pressure, stretch, and vibration."
+          "explanation": "Mechanoreceptors detect physical mechanical forces such as touch, pressure, stretch, and vibration.",
+          "wrongReasons": {
+            "0": "Thermoreceptors detect temperature changes (warmth and cold), not touch, pressure, or vibration.",
+            "1": "Nociceptors detect painful/tissue-damaging stimuli rather than routine touch, pressure, and vibration.",
+            "2": "Proprioceptors sense body position and movement in muscles, tendons, and joints."
+          }
         },
         {
           "id": "l26_q3",
@@ -10047,7 +10592,12 @@ window.SUBJECT_PHY101 = {
             "Proprioceptors"
           ],
           "answer": 2,
-          "explanation": "Nociceptors are specialized sensory receptors activated by tissue-damaging or potentially harmful stimuli (pain)."
+          "explanation": "Nociceptors are specialized receptors that detect harmful or potentially damaging stimuli experienced as pain.",
+          "wrongReasons": {
+            "0": "Mechanoreceptors respond to mechanical touch, pressure, and vibration rather than pain stimuli.",
+            "1": "Thermoreceptors respond to temperature changes rather than painful stimuli.",
+            "3": "Proprioceptors monitor limb position and movement rather than painful tissue injury."
+          }
         },
         {
           "id": "l26_q4",
@@ -10060,7 +10610,12 @@ window.SUBJECT_PHY101 = {
             "The movement of a muscle in response to a reflex"
           ],
           "answer": 1,
-          "explanation": "Sensory transduction is the conversion of physical/chemical stimulus energy (heat, pressure, light) into a neural electrical signal."
+          "explanation": "Sensory transduction is the conversion of stimulus energy (such as pressure or heat) into an electrical receptor/nerve signal.",
+          "wrongReasons": {
+            "0": "Neurotransmitter diffusion across a synaptic cleft is synaptic transmission, not sensory transduction.",
+            "2": "Conscious awareness of what a stimulus means is PERCEPTION, not sensory transduction.",
+            "3": "Muscle movement in response to a reflex is motor/effector action, not sensory transduction."
+          }
         },
         {
           "id": "l26_q5",
@@ -10073,7 +10628,12 @@ window.SUBJECT_PHY101 = {
             "Sensory adaptation"
           ],
           "answer": 3,
-          "explanation": "Sensory adaptation occurs when receptors reduce firing during a constant, unchanging stimulus so your brain tunes out background input."
+          "explanation": "Sensory adaptation is reduced sensitivity to a constant, unchanging stimulus (such as no longer noticing a watch on your wrist).",
+          "wrongReasons": {
+            "0": "Sensory transduction is converting a stimulus into an electrical signal, not fading awareness of a steady stimulus.",
+            "1": "Tactile discrimination is the ability to distinguish two closely spaced touches as separate.",
+            "2": "Proprioception is awareness of body position and movement without looking."
+          }
         },
         {
           "id": "l26_q6",
@@ -10086,7 +10646,12 @@ window.SUBJECT_PHY101 = {
             "The back lacks a sensory transduction pathway"
           ],
           "answer": 1,
-          "explanation": "Fingertips pack dense mechanoreceptors with very small receptive fields, enabling sharp two-point tactile discrimination."
+          "explanation": "Fingertips have high tactile discrimination because they contain a high density of sensory receptors with small receptive fields.",
+          "wrongReasons": {
+            "0": "Fewer receptors and large receptive fields (like on the back) produce POORER two-point tactile discrimination, not better.",
+            "2": "Fine tactile discrimination depends on mechanoreceptor density and small receptive fields rather than having more thermoreceptors than mechanoreceptors.",
+            "3": "The back does have sensory transduction pathways—its lower tactile resolution reflects larger receptive fields and lower receptor density."
+          }
         },
         {
           "id": "l26_q7",
@@ -10099,7 +10664,12 @@ window.SUBJECT_PHY101 = {
             "The sharp sensation of pain after an injury"
           ],
           "answer": 2,
-          "explanation": "Proprioception uses stretch/position receptors in muscles, tendons, and joints to inform the brain of body posture and movement without vision."
+          "explanation": "Proprioception is the sense of body position and movement without looking, relying on receptors in muscles, tendons, and joints.",
+          "wrongReasons": {
+            "0": "Sensing temperature is thermoreception, not proprioception.",
+            "1": "Fading sensitivity to a steady odor is sensory adaptation, not proprioception.",
+            "3": "Pain sensation after injury is nociception, not proprioception."
+          }
         }
       ]
     },
@@ -10123,7 +10693,12 @@ window.SUBJECT_PHY101 = {
             "A system strictly controlled by conscious thought"
           ],
           "answer": 1,
-          "explanation": "The endocrine system consists of ductless glands and specialized cells that secrete hormones directly into the bloodstream for slower, longer-lasting control."
+          "explanation": "The endocrine system consists of ductless glands and hormone-secreting cells that release hormones into the bloodstream.",
+          "wrongReasons": {
+            "0": "Secreting through ducts onto surfaces/lumens describes EXOCRINE glands, whereas endocrine glands are ductless.",
+            "2": "Endocrine responses generally have a slower onset and longer duration than rapid nervous system impulses.",
+            "3": "Endocrine regulation operates largely involuntarily via feedback loops and homeostasis rather than conscious control."
+          }
         },
         {
           "id": "l27_q2",
@@ -10136,7 +10711,12 @@ window.SUBJECT_PHY101 = {
             "Transporting oxygen to tissues"
           ],
           "answer": 1,
-          "explanation": "Endocrine hormones coordinate long-term physiological processes including growth, development, metabolism, and homeostasis."
+          "explanation": "The endocrine system helps regulate growth, development, metabolism, and homeostasis.",
+          "wrongReasons": {
+            "0": "Digesting food occurs in the gastrointestinal tract via digestive enzymes and acid rather than being a primary endocrine function.",
+            "2": "Filtering blood to form urine is a renal function of the kidneys.",
+            "3": "Transporting oxygen to tissues is performed by hemoglobin inside red blood cells."
+          }
         },
         {
           "id": "l27_q3",
@@ -10149,7 +10729,12 @@ window.SUBJECT_PHY101 = {
             "Thymus"
           ],
           "answer": 2,
-          "explanation": "The hypothalamus bridges the nervous and endocrine systems by controlling hormone release from the pituitary gland."
+          "explanation": "The hypothalamus links the nervous and endocrine systems and regulates pituitary gland hormone secretion.",
+          "wrongReasons": {
+            "0": "The pineal gland secretes melatonin to regulate circadian rhythms rather than serving as the master link controlling pituitary hormone release.",
+            "1": "The thyroid gland secretes metabolic thyroid hormones (T3/T4) and calcitonin.",
+            "3": "The thymus is a primary lymphoid organ for T-cell maturation rather than the neural-endocrine control center."
+          }
         },
         {
           "id": "l27_q4",
@@ -10162,7 +10747,12 @@ window.SUBJECT_PHY101 = {
             "Adrenal glands"
           ],
           "answer": 0,
-          "explanation": "The pineal gland secretes melatonin in response to darkness to synchronize daily circadian sleep-wake rhythms."
+          "explanation": "The pineal gland secretes melatonin, helping regulate circadian rhythms.",
+          "wrongReasons": {
+            "1": "Parathyroid glands secrete parathyroid hormone (PTH) to regulate blood calcium levels, not melatonin.",
+            "2": "The pancreas has exocrine digestive cells and endocrine islets (insulin/glucagon), not melatonin.",
+            "3": "Adrenal glands secrete corticosteroids, catecholamines, and adrenal androgens—not melatonin."
+          }
         },
         {
           "id": "l27_q5",
@@ -10175,7 +10765,12 @@ window.SUBJECT_PHY101 = {
             "An enzyme that breaks down proteins in the digestive tract"
           ],
           "answer": 1,
-          "explanation": "A hormone is a blood-borne chemical messenger secreted by endocrine cells that alters the activity of specific distant target cells."
+          "explanation": "A hormone is a chemical messenger secreted by endocrine cells into extracellular fluid and carried in the blood to act on specific target cells.",
+          "wrongReasons": {
+            "0": "A red blood cell is a formed element carrying oxygen/CO2, not a chemical hormone messenger.",
+            "2": "An electrical impulse is a membrane potential change in excitable cells, whereas a hormone is a chemical messenger.",
+            "3": "An enzyme catalyzes biochemical reactions (often digesting substrates), whereas a hormone is a signaling messenger."
+          }
         },
         {
           "id": "l27_q6",
@@ -10188,7 +10783,12 @@ window.SUBJECT_PHY101 = {
             "They have no physiological effect until they accumulate for weeks"
           ],
           "answer": 1,
-          "explanation": "Hormones are extraordinarily potent, exerting strong biological effects at minuscule pico- to nanomolar blood concentrations."
+          "explanation": "Hormones act at very low concentrations in the blood to elicit potent biological responses in target cells.",
+          "wrongReasons": {
+            "0": "Hormones are active at very low concentrations—they do not require massive blood concentrations to work.",
+            "2": "Hormones make up a tiny trace fraction of blood plasma volume, not an equal volume.",
+            "3": "Many hormones act within seconds to minutes/hours once secreted rather than requiring weeks of accumulation to have any effect."
+          }
         },
         {
           "id": "l27_q7",
@@ -10201,7 +10801,12 @@ window.SUBJECT_PHY101 = {
             "Hormones are repelled by non-target cells"
           ],
           "answer": 0,
-          "explanation": "Hormone specificity is determined by receptors—only target cells expressing matching receptors can respond to a given hormone."
+          "explanation": "Hormones act selectively on target cells because only those cells possess specific receptors that recognize and bind that hormone.",
+          "wrongReasons": {
+            "1": "Circulating hormones in blood encounter many non-target cells physically, but lack matching receptors on them.",
+            "2": "Non-target cells have intact cell membranes—they simply lack the specific receptor for that hormone.",
+            "3": "Non-target cells do not actively repel hormones; they simply lack specific receptors to bind them."
+          }
         },
         {
           "id": "l27_q8",
@@ -10214,7 +10819,12 @@ window.SUBJECT_PHY101 = {
             "By accumulating in the liver until needed"
           ],
           "answer": 1,
-          "explanation": "Most endocrine glands release hormones in regulated, often pulsatile bursts rather than continuous unregulated floods."
+          "explanation": "Hormone secretion is tightly regulated—often in a pulsatile pattern—in response to physiological signals and feedback loops.",
+          "wrongReasons": {
+            "0": "Unregulated constant release would disrupt homeostasis; endocrine secretion is controlled and frequently pulsatile.",
+            "2": "Hormone secretion is regulated automatically by feedback loops, neural/humoral cues, and pituitary signals—not conscious control alone.",
+            "3": "Endocrine glands regulate secretion dynamically rather than simply storing everything in the liver until needed."
+          }
         },
         {
           "id": "l27_q9",
@@ -10227,7 +10837,12 @@ window.SUBJECT_PHY101 = {
             "Exocrine"
           ],
           "answer": 2,
-          "explanation": "In autocrine signaling, a cell secretes a chemical messenger that binds receptors on the very same cell."
+          "explanation": "Autocrine signaling occurs when a secreted chemical messenger acts back on the same cell that produced it.",
+          "wrongReasons": {
+            "0": "Paracrine signaling acts on nearby neighboring cells rather than the secreting cell itself.",
+            "1": "Endocrine signaling travels through the bloodstream to distant target cells.",
+            "3": "Holocrine describes a mode of exocrine gland secretion involving whole-cell rupture (e.g., sebaceous glands)."
+          }
         },
         {
           "id": "l27_q10",
@@ -10240,7 +10855,12 @@ window.SUBJECT_PHY101 = {
             "Holocrine"
           ],
           "answer": 0,
-          "explanation": "In paracrine signaling, secreted messengers diffuse locally to act on adjacent neighboring cells."
+          "explanation": "Paracrine signaling acts locally on nearby cells via diffusion through interstitial fluid.",
+          "wrongReasons": {
+            "1": "Endocrine signaling travels via the bloodstream to distant targets.",
+            "2": "Autocrine signaling acts on the SAME cell that secreted the messenger.",
+            "3": "Holocrine is a glandular cell-rupture secretion mechanism, not local cell-to-cell chemical signaling."
+          }
         },
         {
           "id": "l27_q11",
@@ -10253,7 +10873,12 @@ window.SUBJECT_PHY101 = {
             "Carbohydrates"
           ],
           "answer": 1,
-          "explanation": "Amine hormones—including catecholamines (epinephrine, norepinephrine) and thyroid hormones—are synthesized from amino acids (tyrosine/tryptophan)."
+          "explanation": "Epinephrine, norepinephrine, and thyroid hormones are amine hormones derived from amino acids (tyrosine/tryptophan).",
+          "wrongReasons": {
+            "0": "Steroid hormones (like cortisol, aldosterone, estrogen, testosterone) are derived from cholesterol, not amino acids.",
+            "2": "Peptide/protein hormones are chains of amino acids (like insulin or GH), whereas epinephrine, norepinephrine, and thyroid hormones are specific amino-acid–derived amines.",
+            "3": "Hormones are not synthesized from simple carbohydrates."
+          }
         },
         {
           "id": "l27_q12",
@@ -10266,7 +10891,12 @@ window.SUBJECT_PHY101 = {
             "Growth hormone (GH)"
           ],
           "answer": 2,
-          "explanation": "Cortisol (along with aldosterone, estrogen, progesterone, and testosterone) is a lipid-soluble steroid hormone derived from cholesterol."
+          "explanation": "Cortisol is a steroid hormone synthesized from cholesterol.",
+          "wrongReasons": {
+            "0": "Insulin is a peptide/protein hormone, not a cholesterol-derived steroid.",
+            "1": "Epinephrine is an amine hormone derived from tyrosine, not a steroid.",
+            "3": "Growth hormone (GH) is a polypeptide/protein hormone, not a steroid."
+          }
         },
         {
           "id": "l27_q13",
@@ -10279,7 +10909,12 @@ window.SUBJECT_PHY101 = {
             "Receptors on the mitochondria"
           ],
           "answer": 1,
-          "explanation": "Hydrophilic (water-soluble) peptide/protein hormones cannot cross lipid bilayers, so they bind cell-surface plasma membrane receptors."
+          "explanation": "Water-soluble peptide and protein hormones cannot easily cross the lipid bilayer, so they bind cell-surface receptors on the plasma membrane.",
+          "wrongReasons": {
+            "0": "Lipid-soluble hormones (like steroids and thyroid hormones)—not water-soluble peptide hormones—typically bind intracellular receptors.",
+            "2": "Water-soluble peptide hormones generally bind plasma membrane receptors and trigger second messengers rather than entering the nucleus directly.",
+            "3": "Mitochondrial receptors are not the standard primary receptors for water-soluble peptide hormones."
+          }
         },
         {
           "id": "l27_q14",
@@ -10292,7 +10927,12 @@ window.SUBJECT_PHY101 = {
             "Receptors floating freely in the blood"
           ],
           "answer": 1,
-          "explanation": "Lipophilic steroid and thyroid hormones diffuse readily across cell membranes to bind intracellular cytoplasmic or nuclear receptors."
+          "explanation": "Lipid-soluble hormones (such as steroid and thyroid hormones) cross the plasma membrane and bind intracellular receptors in the cytoplasm or nucleus.",
+          "wrongReasons": {
+            "0": "Water-soluble peptide/protein hormones typically bind cell-surface membrane receptors, whereas lipid-soluble hormones bind intracellular receptors.",
+            "2": "Steroid/thyroid receptors are intracellular (cytoplasmic or nuclear) rather than located on the rough ER.",
+            "3": "Receptors are cellular proteins on/in target cells, not floating freely in blood."
+          }
         },
         {
           "id": "l27_q15",
@@ -10305,7 +10945,12 @@ window.SUBJECT_PHY101 = {
             "Carried by platelets"
           ],
           "answer": 1,
-          "explanation": "Because lipid-soluble hormones dissolve poorly in watery plasma, they circulate reversibly bound to plasma transport proteins."
+          "explanation": "Because lipid-soluble hormones are poorly soluble in watery plasma, they travel mostly bound reversibly to plasma transport proteins.",
+          "wrongReasons": {
+            "0": "Water-soluble peptide/catecholamine hormones dissolve freely in plasma, whereas lipid-soluble hormones rely mainly on carrier/transport proteins.",
+            "2": "Lipid-soluble hormones are not encased inside red blood cells for transport.",
+            "3": "Platelets mediate clotting rather than serving as the primary blood transport carriers for lipid-soluble hormones."
+          }
         },
         {
           "id": "l27_q16",
@@ -10318,7 +10963,12 @@ window.SUBJECT_PHY101 = {
             "Somatic stimuli"
           ],
           "answer": 0,
-          "explanation": "Humoral stimuli directly trigger hormone secretion in response to shifting blood concentrations of ions or nutrients (e.g., glucose -> insulin)."
+          "explanation": "Humoral stimuli involve changes in blood levels of ions or nutrients (such as rising blood glucose triggering insulin release) directly stimulating hormone secretion.",
+          "wrongReasons": {
+            "1": "Hormonal stimuli occur when one hormone stimulates another endocrine gland to secrete its hormone.",
+            "2": "Neural stimuli occur when nerve fibers directly stimulate hormone secretion (such as sympathetic input to the adrenal medulla).",
+            "3": "'Somatic stimuli' is not one of the three endocrine stimulus categories."
+          }
         },
         {
           "id": "l27_q17",
@@ -10331,7 +10981,12 @@ window.SUBJECT_PHY101 = {
             "Mechanical stimuli"
           ],
           "answer": 1,
-          "explanation": "Hormonal stimuli occur when a tropic hormone from one endocrine gland (e.g., pituitary TSH) triggers another gland (thyroid) to secrete."
+          "explanation": "Hormonal stimuli occur when a hormone released by one endocrine gland stimulates another endocrine gland to secrete its hormone.",
+          "wrongReasons": {
+            "0": "Humoral stimuli respond directly to blood levels of ions or nutrients (like glucose or Ca2+).",
+            "2": "Neural stimuli involve direct nerve fiber stimulation of an endocrine gland.",
+            "3": "'Mechanical stimuli' is not one of the three endocrine stimulus categories."
+          }
         },
         {
           "id": "l27_q18",
@@ -10344,7 +10999,12 @@ window.SUBJECT_PHY101 = {
             "Feedforward regulation"
           ],
           "answer": 1,
-          "explanation": "Negative feedback restores homeostasis by shutting off further hormone secretion once levels or physiological effects reach target range."
+          "explanation": "Negative feedback opposes or turns down further hormone secretion once levels or effects reach the desired range, maintaining homeostasis.",
+          "wrongReasons": {
+            "0": "Positive feedback amplifies/reinforces a stimulus rather than turning down secretion to maintain steady homeostasis.",
+            "2": "'Neutral feedback' is not a physiological homeostatic control mechanism.",
+            "3": "Feedforward anticipates a change before it occurs rather than dampening rising hormone levels back to baseline."
+          }
         },
         {
           "id": "l27_q19",
@@ -10357,7 +11017,12 @@ window.SUBJECT_PHY101 = {
             "Autonomic feedback"
           ],
           "answer": 0,
-          "explanation": "Positive feedback amplifies a response progressively until a decisive endpoint completes it, such as oxytocin surging during childbirth."
+          "explanation": "Positive feedback amplifies or reinforces the stimulus until a specific event completes (such as oxytocin driving uterine contractions during labor).",
+          "wrongReasons": {
+            "1": "Negative feedback dampens and reverses changes to keep variables within a narrow homeostatic set point.",
+            "2": "'Somatic feedback' is not the endocrine mechanism that amplifies stimuli until an endpoint.",
+            "3": "'Autonomic feedback' is not the endocrine term for self-reinforcing amplification."
+          }
         }
       ]
     },
@@ -10381,7 +11046,12 @@ window.SUBJECT_PHY101 = {
             "The outer layer of the ovary"
           ],
           "answer": 2,
-          "explanation": "In females, the perineum anatomically designates the diamond-shaped region between the vaginal opening and the anus."
+          "explanation": "In female anatomy, the perineum is the region between the vaginal orifice and the anus.",
+          "wrongReasons": {
+            "0": "The muscular layer of the uterus is the myometrium, not the perineum.",
+            "1": "The funnel-shaped end of the fallopian tube is the infundibulum.",
+            "3": "The outer layer of the ovary is the tunica albuginea / germinal epithelium."
+          }
         },
         {
           "id": "l28_q2",
@@ -10394,7 +11064,12 @@ window.SUBJECT_PHY101 = {
             "The isthmus"
           ],
           "answer": 2,
-          "explanation": "The cervix is the narrow inferior neck of the uterus that projects into and opens into the vagina."
+          "explanation": "The cervix is the narrow lower neck of the uterus that opens into the vagina.",
+          "wrongReasons": {
+            "0": "The fundus is the rounded upper dome of the uterus above the fallopian tube openings.",
+            "1": "The body (corpus) is the main central region of the uterus.",
+            "3": "The isthmus is the constricted region between the uterine body and the cervix."
+          }
         },
         {
           "id": "l28_q3",
@@ -10407,7 +11082,12 @@ window.SUBJECT_PHY101 = {
             "Cervix"
           ],
           "answer": 1,
-          "explanation": "The inner mucosal layer—the endometrium—thickens cyclically and sheds during menstruation if implantation does not occur."
+          "explanation": "The endometrium is the inner lining of the uterus that undergoes cyclic proliferation, secretory changes, and shedding across the menstrual cycle.",
+          "wrongReasons": {
+            "0": "The myometrium is the thick middle smooth muscle layer of the uterine wall responsible for contractions.",
+            "2": "The perimetrium is the outer serous/connective covering of the uterus.",
+            "3": "The cervix is the lower neck of the uterus rather than the cyclic inner lining layer."
+          }
         },
         {
           "id": "l28_q4",
@@ -10420,7 +11100,12 @@ window.SUBJECT_PHY101 = {
             "Isthmi"
           ],
           "answer": 1,
-          "explanation": "Fimbriae are delicate finger-like projections fringing the infundibulum that sweep the ovulated oocyte into the fallopian tube."
+          "explanation": "Fimbriae are finger-like projections fringing the infundibulum of the fallopian tube that help sweep the ovulated oocyte into the tube.",
+          "wrongReasons": {
+            "0": "Cilia are microscopic hair-like organelles lining epithelial cells rather than the macroscopic finger-like projections around the infundibulum.",
+            "2": "The ampulla is the wide middle segment of the fallopian tube.",
+            "3": "Isthmi (plural of isthmus) are narrower segments of the uterine tube."
+          }
         },
         {
           "id": "l28_q5",
@@ -10433,7 +11118,12 @@ window.SUBJECT_PHY101 = {
             "Cervix"
           ],
           "answer": 1,
-          "explanation": "The ampulla is the widened middle segment of the uterine tube extending from the infundibulum (and the typical site of fertilization)."
+          "explanation": "The ampulla is the wide section of the fallopian tube leading from the infundibulum (and is where fertilization typically occurs).",
+          "wrongReasons": {
+            "0": "The isthmus is the narrower medial segment of the fallopian tube closer to the uterus.",
+            "2": "The fundus is the upper dome of the uterus, not a section of the fallopian tube.",
+            "3": "The cervix is the lower neck of the uterus opening into the vagina."
+          }
         },
         {
           "id": "l28_q6",
@@ -10446,7 +11136,12 @@ window.SUBJECT_PHY101 = {
             "Produce testosterone and sperm"
           ],
           "answer": 0,
-          "explanation": "Ovaries serve dual roles as primary female gonads: producing ova (gametes) and secreting estrogen and progesterone."
+          "explanation": "The ovaries produce female gametes (ova/oocytes) and secrete female sex hormones (estrogen and progesterone).",
+          "wrongReasons": {
+            "1": "Milk production is a mammary gland function during lactation, and body temperature is regulated by hypothalamus/skin/blood.",
+            "2": "Nourishing the embryo and shedding the uterine lining occur in the uterus (endometrium), not the ovaries.",
+            "3": "Testosterone and sperm are produced by the male testes, not the ovaries."
+          }
         },
         {
           "id": "l28_q7",
@@ -10459,7 +11154,12 @@ window.SUBJECT_PHY101 = {
             "Oxytocin"
           ],
           "answer": 2,
-          "explanation": "Anterior pituitary prolactin stimulates mammary alveolar cells to synthesize and increase milk production during lactation."
+          "explanation": "Prolactin stimulates milk synthesis and increased milk secretion by mammary glands during lactation.",
+          "wrongReasons": {
+            "0": "Estrogen promotes female reproductive tract/breast ductal development rather than being the main stimulus for milk secretion during lactation.",
+            "1": "Progesterone prepares the endometrium and maintains pregnancy rather than driving milk secretion after birth.",
+            "3": "Oxytocin triggers milk EJECTION ('let-down') and uterine contraction rather than milk synthesis/secretion."
+          }
         },
         {
           "id": "l28_q8",
@@ -10472,7 +11172,12 @@ window.SUBJECT_PHY101 = {
             "Oxytocin"
           ],
           "answer": 3,
-          "explanation": "Posterior pituitary oxytocin triggers myoepithelial contraction for milk ejection ('let-down' reflex) in response to infant suckling."
+          "explanation": "Oxytocin stimulates contraction of myoepithelial cells to cause milk ejection during suckling.",
+          "wrongReasons": {
+            "0": "Prolactin stimulates milk production/secretion rather than milk ejection.",
+            "1": "Estrogen does not trigger the suckling milk-ejection reflex.",
+            "2": "Progesterone does not trigger milk ejection."
+          }
         },
         {
           "id": "l28_q9",
@@ -10485,7 +11190,12 @@ window.SUBJECT_PHY101 = {
             "Ovary, uterus, and vagina"
           ],
           "answer": 0,
-          "explanation": "The monthly menstrual cycle is governed by the HPO axis: hypothalamus (GnRH), anterior pituitary (FSH/LH), and ovaries (estrogen/progesterone)."
+          "explanation": "The monthly reproductive/menstrual cycle is coordinated by hormonal feedback among the hypothalamus, anterior pituitary, and ovary.",
+          "wrongReasons": {
+            "1": "The thyroid and adrenal glands are not the core axis driving the monthly menstrual cycle.",
+            "2": "The anterior pituitary (not posterior pituitary) secretes FSH and LH governing the ovarian cycle.",
+            "3": "The vagina does not participate in the endocrine control loop of the menstrual cycle."
+          }
         },
         {
           "id": "l28_q10",
@@ -10498,7 +11208,12 @@ window.SUBJECT_PHY101 = {
             "Maturation phase and Degradation phase"
           ],
           "answer": 1,
-          "explanation": "The ovarian cycle divides into the pre-ovulatory Follicular phase and the post-ovulatory Luteal phase."
+          "explanation": "The ovarian cycle consists of two main phases: the follicular phase (before ovulation) and the luteal phase (after ovulation).",
+          "wrongReasons": {
+            "0": "Menstrual and proliferative are phases of the UTERINE (endometrial) cycle, not the ovarian cycle.",
+            "2": "Estrogen and progesterone are ovarian hormones rather than the two phases of the ovarian cycle.",
+            "3": "'Maturation phase and Degradation phase' are not the two standard phases of the ovarian cycle."
+          }
         },
         {
           "id": "l28_q11",
@@ -10511,7 +11226,12 @@ window.SUBJECT_PHY101 = {
             "Progesterone"
           ],
           "answer": 2,
-          "explanation": "A sharp mid-cycle surge of Luteinizing Hormone (LH) triggers follicular rupture and release of the oocyte (ovulation)."
+          "explanation": "A mid-cycle surge of Luteinizing Hormone (LH) triggers ovulation (release of the secondary oocyte from the mature follicle).",
+          "wrongReasons": {
+            "0": "Follicle-stimulating hormone (FSH) stimulates ovarian follicle growth early in the follicular phase rather than acting as the mid-cycle ovulation trigger surge.",
+            "1": "Estrogen rises before the surge and helps trigger the LH surge, whereas LH directly triggers ovulation.",
+            "3": "Progesterone dominates the post-ovulatory luteal phase rather than triggering the mid-cycle ovulation surge."
+          }
         },
         {
           "id": "l28_q12",
@@ -10524,7 +11244,12 @@ window.SUBJECT_PHY101 = {
             "Prolactin"
           ],
           "answer": 2,
-          "explanation": "Estrogen drives maturation of female reproductive organs and development of female secondary sexual characteristics at puberty."
+          "explanation": "Estrogen drives the development of female secondary sexual characteristics at puberty.",
+          "wrongReasons": {
+            "0": "Progesterone prepares/maintains the secretory endometrium and pregnancy rather than serving as the primary driver of puberty secondary sex traits.",
+            "1": "LH is a pituitary gonadotropin regulating ovulation and corpus luteum function rather than the primary steroid driving secondary sex traits.",
+            "3": "Prolactin stimulates milk production during lactation."
+          }
         },
         {
           "id": "l28_q13",
@@ -10537,7 +11262,12 @@ window.SUBJECT_PHY101 = {
             "Within the pelvic bone"
           ],
           "answer": 1,
-          "explanation": "Testes reside outside the abdomen inside the scrotum to keep developing sperm cooler than core body temperature."
+          "explanation": "In males, the testes lie inside the scrotum—an external sac that keeps them cooler than core body temperature for optimal spermatogenesis.",
+          "wrongReasons": {
+            "0": "Keeping the testes inside the warmer abdominal cavity impairs normal spermatogenesis (cryptorchidism).",
+            "2": "The prostate gland lies inferior to the bladder around the urethra, not housing the testes.",
+            "3": "Testes are soft gonads housed in the scrotum, not inside pelvic bone."
+          }
         },
         {
           "id": "l28_q14",
@@ -10550,7 +11280,12 @@ window.SUBJECT_PHY101 = {
             "Ejaculatory ducts"
           ],
           "answer": 0,
-          "explanation": "Spermatogenesis occurs continuously inside the tightly coiled seminiferous tubules of the testes."
+          "explanation": "Sperm are produced within the seminiferous tubules of the testes.",
+          "wrongReasons": {
+            "1": "The epididymis is where sperm mature and are stored—not where spermatogenesis occurs.",
+            "2": "The vas deferens is the duct transporting sperm from the epididymis toward the ejaculatory duct.",
+            "3": "Ejaculatory ducts convey sperm and seminal fluid into the prostatic urethra."
+          }
         },
         {
           "id": "l28_q15",
@@ -10563,7 +11298,12 @@ window.SUBJECT_PHY101 = {
             "It forms the Cowper gland"
           ],
           "answer": 1,
-          "explanation": "Each vas deferens merges with the duct of a seminal vesicle to form an ejaculatory duct entering the prostate."
+          "explanation": "Union of the vas deferens with the duct of the seminal vesicle forms the ejaculatory duct.",
+          "wrongReasons": {
+            "0": "The urethra is the shared urinary and reproductive exit canal, not formed by uniting the vas deferens and seminal vesicle.",
+            "2": "The prostate gland is an accessory gland surrounding the base of the urethra.",
+            "3": "The Cowper (bulbourethral) gland is a small gland near the base of the penis."
+          }
         },
         {
           "id": "l28_q16",
@@ -10576,7 +11316,12 @@ window.SUBJECT_PHY101 = {
             "Epididymis"
           ],
           "answer": 2,
-          "explanation": "Seminal vesicles contribute over 60% of semen volume, supplying fructose and nutrients to energize sperm."
+          "explanation": "Seminal vesicles produce over 60% of semen volume and provide nutrient-rich fluid (including fructose) for sperm.",
+          "wrongReasons": {
+            "0": "The prostate gland contributes roughly 30% of semen volume (alkaline fluid), whereas seminal vesicles provide >60%.",
+            "1": "Cowper (bulbourethral) glands secrete only a small amount of lubricating pre-ejaculate fluid.",
+            "3": "The epididymis stores and matures sperm rather than secreting >60% of seminal fluid volume."
+          }
         },
         {
           "id": "l28_q17",
@@ -10589,7 +11334,12 @@ window.SUBJECT_PHY101 = {
             "Testis"
           ],
           "answer": 2,
-          "explanation": "The prostate gland adds a milky, mildly alkaline fluid (~30% of semen) that helps neutralize acidic vaginal secretions."
+          "explanation": "The prostate gland secretes an alkaline fluid making up about 30% of semen volume.",
+          "wrongReasons": {
+            "0": "Seminal vesicles contribute >60% of semen volume with nutrient-rich fluid.",
+            "1": "Cowper glands contribute only a minor volume of mucus-like fluid.",
+            "3": "The testis produces sperm and testosterone rather than secreting the ~30% alkaline prostatic fluid."
+          }
         },
         {
           "id": "l28_q18",
@@ -10602,7 +11352,12 @@ window.SUBJECT_PHY101 = {
             "Red blood cells"
           ],
           "answer": 2,
-          "explanation": "Sertoli (sustentacular) cells nurse, nourish, protect, and physically support developing germ cells inside seminiferous tubules."
+          "explanation": "Sertoli cells in the seminiferous tubules nourish, support, and shape developing germ cells and spermatozoa.",
+          "wrongReasons": {
+            "0": "Spermatogonia are the diploid germ stem cells that divide and differentiate into sperm rather than nursing other cells.",
+            "1": "Leydig cells lie between tubules and secrete testosterone rather than nursing developing germ cells inside the seminiferous epithelium.",
+            "3": "Red blood cells transport gases in blood vessels rather than nursing germ cells inside seminiferous tubules."
+          }
         },
         {
           "id": "l28_q19",
@@ -10615,7 +11370,12 @@ window.SUBJECT_PHY101 = {
             "Epithelial cells"
           ],
           "answer": 2,
-          "explanation": "Interstitial Leydig cells situated between seminiferous tubules synthesize and secrete male androgens, principally testosterone."
+          "explanation": "Leydig (interstitial) cells in the testes synthesize and secrete male sex hormones (androgens), mainly testosterone.",
+          "wrongReasons": {
+            "0": "Sertoli cells nurse developing germ cells and secrete inhibin rather than serving as the primary androgen-secreting cells.",
+            "1": "Spermatogonia are germ stem cells that become sperm, not hormone-secreting Leydig cells.",
+            "3": "Epithelial cells line surfaces/ducts rather than being the interstitial androgen cells of the testis."
+          }
         },
         {
           "id": "l28_q20",
@@ -10628,7 +11388,12 @@ window.SUBJECT_PHY101 = {
             "Prostatitis"
           ],
           "answer": 1,
-          "explanation": "Cryptorchidism is the failure of one or both testes to descend into the scrotum, risking infertility and testicular cancer if uncorrected."
+          "explanation": "Cryptorchidism is the clinical term for undescended testes, which carries risks of infertility and increased testicular cancer risk if untreated.",
+          "wrongReasons": {
+            "0": "Spermatogenesis is the normal process of sperm production.",
+            "2": "Endometriosis is a female condition where endometrial-like tissue grows outside the uterus.",
+            "3": "Prostatitis is inflammation of the prostate gland."
+          }
         },
         {
           "id": "l28_q21",
@@ -10641,7 +11406,12 @@ window.SUBJECT_PHY101 = {
             "25 degrees Celsius"
           ],
           "answer": 1,
-          "explanation": "Normal spermatogenesis requires ~32°C—about 2.0–2.5°C cooler than 37°C core body temperature."
+          "explanation": "Spermatogenesis occurs optimally at about 32°C—roughly 2.0–2.5°C below normal 37°C body temperature—which is why the testes sit in the scrotum.",
+          "wrongReasons": {
+            "0": "37°C is normal core body temperature, which is too warm for optimal spermatogenesis.",
+            "2": "40°C is fever/hyperthermic temperature, well above the optimal ~32°C for spermatogenesis.",
+            "3": "25°C is cooler than the ~32°C optimal temperature for human spermatogenesis."
+          }
         },
         {
           "id": "l28_q22",
@@ -10654,7 +11424,12 @@ window.SUBJECT_PHY101 = {
             "Progesterone"
           ],
           "answer": 2,
-          "explanation": "Sertoli cells secrete the hormone inhibin, which selectively feeds back to inhibit anterior pituitary FSH release."
+          "explanation": "In males, FSH release is stimulated by GnRH and inhibited by inhibin (secreted by Sertoli cells).",
+          "wrongReasons": {
+            "0": "Testosterone primarily feeds back to inhibit LH and GnRH rather than being the selective feedback inhibitor of FSH.",
+            "1": "Estrogen is the primary female ovarian hormone rather than the main negative-feedback inhibitor of male FSH.",
+            "3": "Progesterone is a female reproductive hormone rather than the male FSH inhibitor."
+          }
         },
         {
           "id": "l28_q23",
@@ -10667,7 +11442,12 @@ window.SUBJECT_PHY101 = {
             "Prolactin"
           ],
           "answer": 1,
-          "explanation": "Rising blood testosterone exerts negative feedback on the hypothalamus and pituitary to curb LH secretion."
+          "explanation": "In males, LH release is stimulated by GnRH and inhibited by negative feedback from testosterone.",
+          "wrongReasons": {
+            "0": "Inhibin selectively inhibits FSH rather than being the primary negative-feedback inhibitor of LH.",
+            "2": "Aldosterone is an adrenal mineralocorticoid regulating Na+/K+ and blood pressure, not the LH feedback inhibitor.",
+            "3": "Prolactin stimulates milk production during lactation."
+          }
         },
         {
           "id": "l28_q24",
@@ -10680,7 +11460,12 @@ window.SUBJECT_PHY101 = {
             "Secretion of breast milk"
           ],
           "answer": 3,
-          "explanation": "Testosterone supports male reproductive development, secondary sex traits, and muscle anabolism—breast milk secretion is driven by prolactin."
+          "explanation": "Testosterone drives male reproductive development, secondary sexual characteristics, and muscle anabolism—breast milk secretion is stimulated by prolactin.",
+          "wrongReasons": {
+            "0": "Supporting male reproductive organ growth during embryogenesis and puberty IS a key function of testosterone.",
+            "1": "Driving male secondary sexual characteristics at puberty IS a key function of testosterone.",
+            "2": "Promoting anabolic muscle growth and body mass IS a physiological action of testosterone."
+          }
         }
       ]
     },
