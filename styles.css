@@ -1491,3 +1491,20 @@ body {
 .device-notice .dn-en { text-align: left !important; }
 .device-notice .dn-ar { text-align: right !important; padding-top: 8px !important; border-top: 1px solid var(--border) !important; }
 .device-notice strong { color: var(--text) !important; }
+
+
+/* === V6 STRUCTURED EXPLANATIONS === */
+.exp-body { display: flex; flex-direction: column; gap: 10px; }
+.exp-block { padding: 10px 13px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); font-size: 0.9rem; line-height: 1.55; }
+.exp-block strong { display: block; font-size: 0.82rem; margin-bottom: 3px; letter-spacing: 0.01em; }
+.exp-block-wrong { border-left: 3px solid var(--danger); }
+.exp-block-wrong strong { color: var(--danger); }
+.exp-block-right { border-left: 3px solid var(--success); }
+.exp-block-right strong { color: var(--success); }
+[dir="rtl"] .exp-block-wrong { border-left: 1px solid var(--border); border-right: 3px solid var(--danger); }
+[dir="rtl"] .exp-block-right { border-left: 1px solid var(--border); border-right: 3px solid var(--success); }
+.exp-distractors { margin-top: 2px; background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 8px 12px; font-size: 0.85rem; }
+.exp-distractors summary { cursor: pointer; font-weight: 700; color: var(--text-muted); user-select: none; }
+.exp-distractors ul { margin: 8px 0 2px 18px; display: flex; flex-direction: column; gap: 6px; color: var(--text-muted); }
+[dir="rtl"] .exp-distractors ul { margin: 8px 18px 2px 0; }
+.exp-distractors li strong { color: var(--text); }

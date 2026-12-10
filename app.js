@@ -1,16 +1,20 @@
 (function () {
   "use strict";
-  const STORAGE_KEY = "medbio_quizbank_v1", THEME_KEY = "medbio_quizbank_theme_v2", LETTERS = ["A","B","C","D"], AR_LETTERS = ["أ","ب","ج","د"];
-  const getLetters = () => (SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl) ? AR_LETTERS : LETTERS;
-  const isRtlSubj = () => Boolean(SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl);
+  const STORAGE_KEY = "medbio_quizbank_v1";
+  const THEME_KEY = "medbio_quizbank_theme_v2";
+  const LETTERS = ["A", "B", "C", "D"];
+  const AR_LETTERS = ["أ", "ب", "ج", "د"];
   const DRIVE_LINKS = window.DRIVE_LINKS || {};
   const SUBJECTS = [window.SUBJECT_PHY101, window.SUBJECT_CPIT110, window.SUBJECT_ISLAMIC101].filter(Boolean);
   const SUBJECT_MAP = {}, LECTURE_MAP = {}, QUESTION_MAP = {};
+
   SUBJECTS.forEach(s => {
     SUBJECT_MAP[s.id] = s;
     (s.lectures || []).forEach(l => {
       LECTURE_MAP[l.id] = { ...l, subjectId: s.id };
-      (l.questions || []).forEach(q => { QUESTION_MAP[q.id] = { ...q, subjectId: s.id, lectureId: l.id, lectureCode: l.code, lectureTitle: l.title }; });
+      (l.questions || []).forEach(q => {
+        QUESTION_MAP[q.id] = { ...q, subjectId: s.id, lectureId: l.id, lectureCode: l.code, lectureTitle: l.title };
+      });
     });
   });
 
@@ -33,91 +37,165 @@
       return st;
     } catch { return { answers: {}, bookmarks: {} }; }
   }
+
   let state = loadState();
   const saveState = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} };
 
   let currentSubjectId = null, activeDept = "All", searchQuery = "";
-  let session = { mode:"lecture", lectureId:null, title:"", kicker:"", questionIds:[], sessionAnswers:{}, index:0, shuffle:false, hideOptional:false };
+  let session = {
+    mode: "lecture", lectureId: null, title: "", kicker: "",
+    questionIds: [], optionOrders: {}, sessionAnswers: {},
+    index: 0, shuffle: false, hideOptional: false
+  };
+
   const el = id => document.getElementById(id);
   const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
   const isUrl = u => typeof u === "string" && /^(https?:\/\/|\.\/)/i.test(u.trim());
-  const shuffleArr = a => { const c = a.slice(); for (let i = c.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [c[i], c[j]] = [c[j], c[i]]; } return c; };
-  const deptCls = d => { const x = d.toLowerCase(); return x.includes("micro") ? "dept-micro" : (x.includes("phys") || x.includes("python")) ? "dept-phys" : (x.includes("gen") || x.includes("logic")) ? "dept-gen" : "dept-anat"; };
+  const isRtlSubj = () => Boolean(SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl);
+  const getLetters = () => isRtlSubj() ? AR_LETTERS : LETTERS;
+
+  function shuffleArr(a) {
+    const c = a.slice();
+    for (let i = c.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [c[i], c[j]] = [c[j], c[i]];
+    }
+    return c;
+  }
+
+  // Smart option shuffler: randomizes A/B/C/D on every question so answers aren't stuck on B,
+  // while pinning "All of the above / جميع ما سبق" to D and preserving literal letter references like "أ + ب معاً".
+  function isPinLastOption(text) {
+    const s = String(text || "").trim();
+    return /^(all|none|both)\s+of\s+the\s+(above|these)\.?$/i.test(s) ||
+      /^(جميع ما سبق|كل ما سبق|لا شيء مما سبق|كل ما ذكر|جميع ما ذكر)\.?$/.test(s);
+  }
+
+  function hasLetterCrossRef(options) {
+    return (options || []).some(opt => {
+      const s = String(opt || "").trim();
+      return /^(both\s+[a-d]\s*(and|&|\+)\s*[a-d]|[a-d]\s*[\+&]\s*[a-d](\s+only)?)\.?$/i.test(s) ||
+        /^[أبجد]\s*\+\s*[أبجد]/.test(s);
+    });
+  }
+
+  function buildOptionOrder(q) {
+    const n = (q && q.options) ? q.options.length : 4;
+    const base = Array.from({ length: n }, (_, i) => i);
+    if (!q || n <= 1 || hasLetterCrossRef(q.options)) return base;
+    if (isPinLastOption(q.options[n - 1])) {
+      return [...shuffleArr(base.slice(0, n - 1)), n - 1];
+    }
+    return shuffleArr(base);
+  }
+
+  function getOptionOrder(qid) {
+    if (!session.optionOrders[qid]) {
+      session.optionOrders[qid] = buildOptionOrder(QUESTION_MAP[qid]);
+    }
+    return session.optionOrders[qid];
+  }
+
+  const deptCls = d => {
+    const x = d.toLowerCase();
+    return x.includes("micro") ? "dept-micro" : (x.includes("phys") || x.includes("python")) ? "dept-phys" : (x.includes("gen") || x.includes("logic")) ? "dept-gen" : "dept-anat";
+  };
 
   function lecStats(l) {
     let ans = 0, cor = 0, wrg = 0; const m = [];
-    (l.questions || []).forEach(q => { const r = state.answers[q.id]; if (r && typeof r.selected === "number") { ans++; r.correct ? cor++ : (wrg++, m.push(q.id)); } });
+    (l.questions || []).forEach(q => {
+      const r = state.answers[q.id];
+      if (r && typeof r.selected === "number") { ans++; r.correct ? cor++ : (wrg++, m.push(q.id)); }
+    });
     const t = (l.questions || []).length;
-    return { total:t, answered:ans, correct:cor, wrong:wrg, mistakeIds:m, pct:t ? Math.round(ans/t*100) : 0, acc:ans ? Math.round(cor/ans*100) : null };
+    return { total: t, answered: ans, correct: cor, wrong: wrg, mistakeIds: m, pct: t ? Math.round(ans / t * 100) : 0, acc: ans ? Math.round(cor / ans * 100) : null };
   }
+
   function subjStats(s) {
     let t = 0, ans = 0, cor = 0, wrg = 0; const m = [], qs = new Set();
-    (s.lectures || []).forEach(l => (l.questions || []).forEach(q => { t++; qs.add(q.id); const r = state.answers[q.id]; if (r && typeof r.selected === "number") { ans++; r.correct ? cor++ : (wrg++, m.push(q.id)); } }));
-    return { total:t, answered:ans, correct:cor, wrong:wrg, allMistakeIds:m, bookmarkIds:Object.keys(state.bookmarks).filter(id => state.bookmarks[id] && qs.has(id)) };
+    (s.lectures || []).forEach(l => (l.questions || []).forEach(q => {
+      t++; qs.add(q.id);
+      const r = state.answers[q.id];
+      if (r && typeof r.selected === "number") { ans++; r.correct ? cor++ : (wrg++, m.push(q.id)); }
+    }));
+    return { total: t, answered: ans, correct: cor, wrong: wrg, allMistakeIds: m, bookmarkIds: Object.keys(state.bookmarks).filter(id => state.bookmarks[id] && qs.has(id)) };
   }
 
   function renderLanding() {
     currentSubjectId = null;
-    el("dashboardView").dir = "ltr"; el("quizView").dir = "ltr"; el("landingView").classList.remove("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.add("hidden"); el("switchSubjectBtn").classList.add("hidden");
-    el("brandBadge").textContent = "SH"; el("headerTitle").textContent = "First Year Study Hub"; el("headerSub").textContent = "Slide-Aligned Interactive Test Banks · Saved on Your Device";
+    el("dashboardView").dir = "ltr"; el("quizView").dir = "ltr";
+    el("landingView").classList.remove("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.add("hidden");
+    if (el("switchSubjectBtn")) el("switchSubjectBtn").classList.add("hidden");
+    el("brandBadge").textContent = "SH";
+    el("headerTitle").textContent = "First Year Study Hub";
+    el("headerSub").textContent = "Slide-Aligned Interactive Test Banks · Progress Saved on This Device Only";
+
     const grid = el("subjectGrid");
     grid.innerHTML = SUBJECTS.map(s => {
-      const st = subjStats(s), n = (s.lectures || []).length, pct = st.total ? Math.round(st.answered/st.total*100) : 0;
+      const st = subjStats(s), n = (s.lectures || []).length, pct = st.total ? Math.round(st.answered / st.total * 100) : 0;
       const drv = DRIVE_LINKS[s.id] || {};
       const drvBar = isUrl(drv.url)
         ? `<div class="subject-drive-bar"><span>${esc(drv.barLabel || "Same PDF testbanks + slide summaries (Google Drive):")}</span><a href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a></div>`
-        : `<div class="subject-drive-bar"><span>Google Drive (${esc(drv.linkText || s.name)} — Summaries + PDFs):</span><span>Add URL in data/drive-links.js</span></div>`;
-      return `<div class="subject-wrap">${drvBar}<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n?"status-live":"status-soon"}">${n?`${n} Lectures · ${st.total} Qs`:"Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n?`<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered?Math.round(st.correct/st.answered*100)+"% acc":"Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>`:""}<div class="subject-card-footer"><span>${n?"Enter Interactive Quizzes →":"Open Interactive Quizzes →"}</span></div></article></div>`;
+        : `<div class="subject-drive-bar"><span>${esc(drv.barLabel || ("Google Drive (" + (drv.linkText || s.name) + " — Summaries + PDFs):"))}</span><span>Add URL in data/drive-links.js</span></div>`;
+      return `<div class="subject-wrap">${drvBar}<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n ? "status-live" : "status-soon"}">${n ? `${n} Lectures · ${st.total} Qs` : "Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n ? `<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered ? Math.round(st.correct / st.answered * 100) + "% acc" : "Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>` : ""}<div class="subject-card-footer"><span>${n ? "Enter Interactive Quizzes →" : "Open Interactive Quizzes →"}</span></div></article></div>`;
     }).join("");
-    grid.querySelectorAll(".subject-card").forEach(c => c.addEventListener("click", () => { currentSubjectId = c.getAttribute("data-subj"); activeDept = "All"; searchQuery = ""; el("searchInput").value = ""; renderDashboard(); }));
-    const mb = DRIVE_LINKS.phy101 || {}, cp = DRIVE_LINKS.cpit110 || {}, isl = DRIVE_LINKS.islamic101 || {}, btns = [];
-    if (isUrl(mb.url)) btns.push(`<a class="btn btn-primary btn-sm" href="${esc(mb.url)}" target="_blank" rel="noopener noreferrer">${esc(mb.label || "Medical Biology Drive")}</a>`);
-    if (isUrl(cp.url)) btns.push(`<a class="btn btn-outline btn-sm" href="${esc(cp.url)}" target="_blank" rel="noopener noreferrer">${esc(cp.label || "CPIT110 Drive")}</a>`);
-    if (isUrl(isl.url)) btns.push(`<a class="btn btn-outline btn-sm" href="${esc(isl.url)}" target="_blank" rel="noopener noreferrer">${esc(isl.label || "ملخص الثقافة الإسلامية")}</a>`);
+
+    grid.querySelectorAll(".subject-card").forEach(c => {
+      const go = () => { currentSubjectId = c.getAttribute("data-subj"); activeDept = "All"; searchQuery = ""; el("searchInput").value = ""; renderDashboard(); };
+      c.addEventListener("click", go);
+      c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+    });
+
     if (el("driveHubBox")) el("driveHubBox").classList.add("hidden");
   }
 
   function renderDashboard() {
     const s = SUBJECT_MAP[currentSubjectId]; if (!s) return renderLanding();
-    const _dir = s.rtl ? "rtl" : "ltr"; el("dashboardView").dir = _dir; el("quizView").dir = _dir; el("landingView").classList.add("hidden"); el("dashboardView").classList.remove("hidden"); el("quizView").classList.add("hidden"); el("switchSubjectBtn").classList.remove("hidden");
+    const _dir = s.rtl ? "rtl" : "ltr";
+    el("dashboardView").dir = _dir; el("quizView").dir = _dir;
+    el("landingView").classList.add("hidden"); el("dashboardView").classList.remove("hidden"); el("quizView").classList.add("hidden");
+    if (el("switchSubjectBtn")) el("switchSubjectBtn").classList.remove("hidden");
     el("brandBadge").textContent = s.badge; el("headerTitle").textContent = s.fullName; el("headerSub").textContent = s.tagline;
     el("bannerTitle").textContent = s.objectiveTitle; el("bannerNote").textContent = s.objectiveNote;
+
     const drv = DRIVE_LINKS[s.id] || {}, bl = el("bannerDriveLink"), ab = el("aboveQuizDriveBox");
     if (isUrl(drv.url)) { bl.href = drv.url; bl.textContent = drv.label || "Open Google Drive"; bl.classList.remove("hidden"); } else bl.classList.add("hidden");
     if (ab) {
       ab.classList.remove("hidden");
       ab.innerHTML = isUrl(drv.url)
-        ? `<div class="above-quiz-drive-text"><strong>Google Drive — Same PDF Testbanks & Slide Summaries</strong><span>${esc(drv.note || "The same test banks in this website are from the PDFs here.")}</span></div><a class="drive-inline-link" href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a>`
+        ? `<div class="above-quiz-drive-text"><strong>${esc(drv.barLabel || "Google Drive — Same PDF Testbanks & Slide Summaries")}</strong><span>${esc(drv.note || "The same test banks in this website are from the PDFs here.")}</span></div><a class="drive-inline-link" href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a>`
         : `<div class="above-quiz-drive-text"><strong>Google Drive — Same PDF Testbanks & Slide Summaries (${esc(drv.linkText || s.name)})</strong><span>Paste your ${esc(s.code)} Drive link in data/drive-links.js to activate this link.</span></div>`;
     }
+
     const lecs = s.lectures || [], hasL = lecs.length > 0;
     el("statsGrid").classList.toggle("hidden", !hasL); el("toolbar").classList.toggle("hidden", !hasL); el("emptySubjectCard").classList.toggle("hidden", hasL);
     if (hasL) {
-      const g = subjStats(s), pct = g.total ? Math.round(g.answered/g.total*100) : 0;
+      const g = subjStats(s), pct = g.total ? Math.round(g.answered / g.total * 100) : 0;
       el("statAnswered").textContent = g.answered; el("statTotal").textContent = g.total; el("overallProgressBar").style.width = pct + "%";
       el("statPercent").textContent = `${pct}% completed across ${lecs.length} lectures`;
-      el("statAccuracy").textContent = g.answered ? Math.round(g.correct/g.answered*100) + "%" : "—";
+      el("statAccuracy").textContent = g.answered ? Math.round(g.correct / g.answered * 100) + "%" : "—";
       el("statCorrect").textContent = g.correct; el("statWrong").textContent = g.wrong;
       el("mistakesCountBadge").textContent = g.allMistakeIds.length; el("bookmarksCountBadge").textContent = g.bookmarkIds.length;
       const depts = ["All", ...new Set(lecs.map(l => l.department))];
-      el("deptTabs").innerHTML = depts.map(d => `<button class="dept-tab ${activeDept===d?"active":""}" data-dept="${esc(d)}">${esc(d)} (${d==="All"?lecs.length:lecs.filter(l=>l.department===d).length})</button>`).join("");
+      el("deptTabs").innerHTML = depts.map(d => `<button class="dept-tab ${activeDept === d ? "active" : ""}" data-dept="${esc(d)}">${esc(d)} (${d === "All" ? lecs.length : lecs.filter(l => l.department === d).length})</button>`).join("");
       el("deptTabs").querySelectorAll(".dept-tab").forEach(b => b.addEventListener("click", () => { activeDept = b.getAttribute("data-dept"); renderDashboard(); }));
       renderCards(s);
     } else el("lectureGrid").innerHTML = "";
+
     const up = s.upcoming || []; el("upcomingPanel").classList.toggle("hidden", !up.length); el("upcomingPanel").open = !hasL;
-    el("upcomingCountLabel").textContent = `${up.length} coming soon (${up.map(u=>u.code).join(", ")})`;
-    el("upcomingGrid").innerHTML = up.map(u => `<div class="upcoming-item"><strong>${esc(u.code)}: ${esc(u.title)}</strong><span>${esc(u.week)} · ${esc(u.department)}${u.tag?" · "+esc(u.tag):""}</span></div>`).join("");
+    el("upcomingCountLabel").textContent = `${up.length} coming soon (${up.map(u => u.code).join(", ")})`;
+    el("upcomingGrid").innerHTML = up.map(u => `<div class="upcoming-item"><strong>${esc(u.code)}: ${esc(u.title)}</strong><span>${esc(u.week)} · ${esc(u.department)}${u.tag ? " · " + esc(u.tag) : ""}</span></div>`).join("");
   }
 
   function renderCards(s) {
     const q = searchQuery.trim().toLowerCase();
-    const list = (s.lectures || []).filter(l => (activeDept==="All" || l.department===activeDept) && (!q || (l.code+" "+l.title+" "+l.subtitle+" "+l.department).toLowerCase().includes(q)));
+    const list = (s.lectures || []).filter(l => (activeDept === "All" || l.department === activeDept) && (!q || (l.code + " " + l.title + " " + l.subtitle + " " + l.department).toLowerCase().includes(q)));
     const grid = el("lectureGrid");
     if (!list.length) { grid.innerHTML = `<div class="stat-card" style="grid-column:1/-1;text-align:center;padding:30px;"><strong>No matching lectures</strong></div>`; return; }
     grid.innerHTML = list.map(l => {
-      const st = lecStats(l), cls = st.acc===null?"":st.acc>=80?"score-good":st.acc>=60?"score-mid":"score-bad";
-      const txt = st.answered===0?"Start Quiz":st.answered<st.total?"Continue Quiz":"Review Lecture";
-      return `<article class="lecture-card" data-open="${l.id}"><div class="lec-card-top"><div class="lec-badges"><span class="lec-code">${esc(l.code)}</span><span class="dept-pill ${deptCls(l.department)}">${esc(l.department)}</span>${l.tag?`<span class="tag-pill">${esc(l.tag)}</span>`:""}</div><span class="lec-qcount">${st.total} Qs</span></div><h3 class="lec-title">${esc(l.title)}</h3><p class="lec-subtitle">${esc(l.subtitle)}</p><div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${st.pct}%)</span><span class="${cls}">${st.acc===null?"Not started":`${st.correct}/${st.answered} (${st.acc}%)`}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${st.pct}%"></div></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-open="${l.id}">${txt}</button>${st.wrong?`<button class="btn btn-danger-outline btn-sm" data-mistakes="${l.id}">Retry Mistakes (${st.wrong})</button>`:""}</div></article>`;
+      const st = lecStats(l), cls = st.acc === null ? "" : st.acc >= 80 ? "score-good" : st.acc >= 60 ? "score-mid" : "score-bad";
+      const txt = st.answered === 0 ? "Start Quiz" : st.answered < st.total ? "Continue Quiz" : "Review Lecture";
+      return `<article class="lecture-card" data-open="${l.id}"><div class="lec-card-top"><div class="lec-badges"><span class="lec-code">${esc(l.code)}</span><span class="dept-pill ${deptCls(l.department)}">${esc(l.department)}</span>${l.tag ? `<span class="tag-pill">${esc(l.tag)}</span>` : ""}</div><span class="lec-qcount">${st.total} Qs</span></div><h3 class="lec-title">${esc(l.title)}</h3><p class="lec-subtitle">${esc(l.subtitle)}</p><div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${st.pct}%)</span><span class="${cls}">${st.acc === null ? "Not started" : `${st.correct}/${st.answered} (${st.acc}%)`}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${st.pct}%"></div></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-open="${l.id}">${txt}</button>${st.wrong ? `<button class="btn btn-danger-outline btn-sm" data-mistakes="${l.id}">Retry Mistakes (${st.wrong})</button>` : ""}</div></article>`;
     }).join("");
     grid.querySelectorAll(".lecture-card").forEach(c => c.addEventListener("click", e => {
       const mb = e.target.closest("[data-mistakes]"); if (mb) { e.stopPropagation(); startMistakes(mb.getAttribute("data-mistakes")); return; }
@@ -130,113 +208,292 @@
     let qs = l.questions.slice(); if (opts.hideOptional) qs = qs.filter(q => !q.optional);
     let ids = qs.map(q => q.id); if (opts.shuffle) ids = shuffleArr(ids);
     const first = opts.shuffle ? 0 : Math.max(0, ids.findIndex(x => !state.answers[x]));
-    session = { mode:"lecture", lectureId:id, title:l.title, kicker:`${l.code} · ${l.department} · ${l.week}`, questionIds:ids, sessionAnswers:{}, index:ids.every(x=>state.answers[x])?0:first, shuffle:!!opts.shuffle, hideOptional:!!opts.hideOptional };
+    session = {
+      mode: "lecture", lectureId: id, title: l.title, kicker: `${l.code} · ${l.department} · ${l.week}`,
+      questionIds: ids, optionOrders: {}, sessionAnswers: {},
+      index: ids.every(x => state.answers[x]) ? 0 : first, shuffle: !!opts.shuffle, hideOptional: !!opts.hideOptional
+    };
     openQuiz();
   }
+
   function startMistakes(id) {
     const l = LECTURE_MAP[id]; if (!l) return;
     const st = lecStats(l); if (!st.mistakeIds.length) return alert("No mistakes in this lecture!");
-    session = { mode:"lecture-mistakes", lectureId:id, title:`${l.title} — Mistakes Retry`, kicker:`${l.code} · ${st.mistakeIds.length} Mistakes`, questionIds:st.mistakeIds.slice(), sessionAnswers:{}, index:0, shuffle:false, hideOptional:false };
+    session = {
+      mode: "lecture-mistakes", lectureId: id, title: `${l.title} — Mistakes Retry`, kicker: `${l.code} · ${st.mistakeIds.length} Mistakes`,
+      questionIds: st.mistakeIds.slice(), optionOrders: {}, sessionAnswers: {}, index: 0, shuffle: false, hideOptional: false
+    };
     openQuiz();
   }
+
   function openQuiz() {
-    el("landingView").classList.add("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.remove("hidden"); el("switchSubjectBtn").classList.remove("hidden");
+    session.optionOrders = {};
+    session.questionIds.forEach(qid => { session.optionOrders[qid] = buildOptionOrder(QUESTION_MAP[qid]); });
+    el("landingView").classList.add("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.remove("hidden");
+    if (el("switchSubjectBtn")) el("switchSubjectBtn").classList.remove("hidden");
     el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden");
     el("quizKicker").textContent = session.kicker; el("quizTitle").textContent = session.title;
     const isR = session.mode !== "lecture";
-    el("modeBanner").classList.toggle("hidden", !isR); el("modeBanner").textContent = session.mode==="bookmarks"?"Flagged Questions Mode":"Mistakes Retry Mode — Answer correctly to clear!";
+    el("modeBanner").classList.toggle("hidden", !isR);
+    el("modeBanner").textContent = session.mode === "bookmarks" ? "Flagged Questions Mode" : "Mistakes Retry Mode — Answer correctly to clear!";
     el("shuffleToggle").checked = session.shuffle;
-    const hasOpt = session.mode==="lecture" && LECTURE_MAP[session.lectureId].questions.some(q => q.optional);
+    const hasOpt = session.mode === "lecture" && LECTURE_MAP[session.lectureId].questions.some(q => q.optional);
     el("hideOptionalWrap").classList.toggle("hidden", !hasOpt); el("hideOptionalToggle").checked = session.hideOptional;
     el("resetLectureBtn").classList.toggle("hidden", isR);
-    renderQ(); window.scrollTo({ top:0, behavior:"smooth" });
+    renderQ(); window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  const getRec = id => session.mode==="lecture" ? (state.answers[id] || null) : (session.sessionAnswers[id] || null);
-  function setRec(id, ch) { const q = QUESTION_MAP[id], r = { selected:ch, correct:ch===q.answer, timestamp:Date.now() }; state.answers[id] = r; saveState(); if (session.mode!=="lecture") session.sessionAnswers[id] = r; }
+  const getRec = id => session.mode === "lecture" ? (state.answers[id] || null) : (session.sessionAnswers[id] || null);
+  function setRec(id, origIdx) {
+    const q = QUESTION_MAP[id], r = { selected: origIdx, correct: origIdx === q.answer, timestamp: Date.now() };
+    state.answers[id] = r; saveState();
+    if (session.mode !== "lecture") session.sessionAnswers[id] = r;
+  }
+
+  function getWrongReason(q, origIdx) {
+    if (!q || !q.wrongReasons) return "";
+    return q.wrongReasons[origIdx] || q.wrongReasons[String(origIdx)] || "";
+  }
+
+  function buildExplanationHtml(q, rec, order) {
+    const ltr = getLetters();
+    const rtl = isRtlSubj();
+    const corDisp = order.indexOf(q.answer);
+    const selDisp = order.indexOf(rec.selected);
+    const corLtr = ltr[corDisp >= 0 ? corDisp : q.answer];
+    const selLtr = ltr[selDisp >= 0 ? selDisp : rec.selected];
+    const parts = [];
+
+    if (!rec.correct) {
+      const specificWrong = getWrongReason(q, rec.selected);
+      const wrongTitle = rtl ? `لماذا اختيارك (${selLtr}) غير صحيح:` : `Why your choice (${selLtr}) is incorrect:`;
+      const wrongText = specificWrong
+        ? esc(specificWrong)
+        : (rtl
+            ? `اخترت «${esc(q.options[rec.selected])}»، وهو لا يطابق المطلوب في السؤال مقارنةً بالإجابة الصحيحة (${corLtr}) أدناه.`
+            : `You selected "${esc(q.options[rec.selected])}" — this does not match what the question asks. Compare it with (${corLtr}) below.`);
+      parts.push(`<div class="exp-block exp-block-wrong"><strong>${wrongTitle}</strong><span>${wrongText}</span></div>`);
+    }
+
+    const rightTitle = rtl ? `لماذا الإجابة (${corLtr}) هي الصحيحة:` : `Why (${corLtr}) is correct:`;
+    const rightText = esc(q.explanation || q.options[q.answer]);
+    parts.push(`<div class="exp-block exp-block-right"><strong>${rightTitle}</strong><span>${rightText}</span></div>`);
+
+    // If per-option wrongReasons exist, offer an expandable breakdown of every other distractor
+    if (q.wrongReasons) {
+      const others = order
+        .map((origIdx, dispIdx) => ({ origIdx, dispIdx, reason: getWrongReason(q, origIdx) }))
+        .filter(item => item.origIdx !== q.answer && (rec.correct || item.origIdx !== rec.selected) && item.reason);
+      if (others.length) {
+        const sumLabel = rtl ? "لماذا الخيارات الأخرى خاطئة؟" : "Why the other options are incorrect";
+        const rows = others.map(item => `<li><strong>${ltr[item.dispIdx]}.</strong> ${esc(item.reason)}</li>`).join("");
+        parts.push(`<details class="exp-distractors"><summary>${sumLabel}</summary><ul>${rows}</ul></details>`);
+      }
+    }
+
+    return parts.join("");
+  }
 
   function renderQ() {
     const total = session.questionIds.length; if (!total) return showSummary();
     session.index = Math.max(0, Math.min(session.index, total - 1));
     let ans = 0, cor = 0, wrg = 0;
     session.questionIds.forEach(id => { const r = getRec(id); if (r) { ans++; r.correct ? cor++ : wrg++; } });
-    el("counterProgress").textContent = `${session.index+1}/${total}`; el("counterCorrect").textContent = cor; el("counterWrong").textContent = wrg;
-    el("counterAcc").textContent = ans ? Math.round(cor/ans*100)+"%" : "0%"; el("quizProgressFill").style.width = Math.round(ans/total*100) + "%";
-    el("qNavStrip").innerHTML = session.questionIds.map((id, i) => { const r = getRec(id), c = ["q-dot"]; if (i===session.index) c.push("is-current"); if (r) c.push(r.correct?"is-correct":"is-wrong"); if (state.bookmarks[id]) c.push("is-flagged"); return `<button class="${c.join(" ")}" data-i="${i}">${i+1}</button>`; }).join("");
-    el("qNavStrip").querySelectorAll(".q-dot").forEach(d => d.addEventListener("click", () => { session.index = +d.getAttribute("data-i"); el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden"); renderQ(); }));
+    el("counterProgress").textContent = `${session.index + 1}/${total}`; el("counterCorrect").textContent = cor; el("counterWrong").textContent = wrg;
+    el("counterAcc").textContent = ans ? Math.round(cor / ans * 100) + "%" : "0%";
+    el("quizProgressFill").style.width = Math.round(ans / total * 100) + "%";
+
+    el("qNavStrip").innerHTML = session.questionIds.map((id, i) => {
+      const r = getRec(id), c = ["q-dot"];
+      if (i === session.index) c.push("is-current");
+      if (r) c.push(r.correct ? "is-correct" : "is-wrong");
+      if (state.bookmarks[id]) c.push("is-flagged");
+      return `<button class="${c.join(" ")}" data-i="${i}">${i + 1}</button>`;
+    }).join("");
+    el("qNavStrip").querySelectorAll(".q-dot").forEach(d => d.addEventListener("click", () => {
+      session.index = +d.getAttribute("data-i");
+      el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden"); renderQ();
+    }));
+
     const qid = session.questionIds[session.index], q = QUESTION_MAP[qid], rec = getRec(qid);
-    el("qNumberBadge").textContent = `Question ${session.index+1} of ${total}`;
-    const showSrc = session.mode==="all-mistakes" || session.mode==="bookmarks";
-    el("qSourceBadge").classList.toggle("hidden", !showSrc); if (showSrc) el("qSourceBadge").textContent = `${q.lectureCode} · ${q.lectureTitle}`;
+    const order = getOptionOrder(qid);
+    const ltr = getLetters();
+
+    el("qNumberBadge").textContent = `Question ${session.index + 1} of ${total}`;
+    const showSrc = session.mode === "all-mistakes" || session.mode === "bookmarks";
+    el("qSourceBadge").classList.toggle("hidden", !showSrc);
+    if (showSrc) el("qSourceBadge").textContent = `${q.lectureCode} · ${q.lectureTitle}`;
     el("qOptionalBadge").classList.toggle("hidden", !q.optional);
     el("studyNoteBanner").classList.toggle("hidden", !q.note); if (q.note) el("studyNoteBanner").textContent = q.note;
     el("flagBtn").classList.toggle("flagged", !!state.bookmarks[qid]); el("flagBtnText").textContent = state.bookmarks[qid] ? "Flagged" : "Flag";
     el("qStem").textContent = q.q;
-    el("optionsList").innerHTML = q.options.map((t, idx) => { const c = ["option-btn"]; if (rec) { if (idx===q.answer) c.push("opt-correct"); else if (idx===rec.selected && !rec.correct) c.push("opt-wrong"); else c.push("opt-dimmed"); } return `<button class="${c.join(" ")}" data-o="${idx}" ${rec?"disabled":""}><span class="opt-letter">${getLetters()[idx]}</span><span>${esc(t)}</span></button>`; }).join("");
-    if (!rec) el("optionsList").querySelectorAll(".option-btn").forEach(b => b.addEventListener("click", () => { setRec(qid, +b.getAttribute("data-o")); renderQ(); }));
+
+    el("optionsList").innerHTML = order.map((origIdx, dispIdx) => {
+      const c = ["option-btn"];
+      if (rec) {
+        if (origIdx === q.answer) c.push("opt-correct");
+        else if (origIdx === rec.selected && !rec.correct) c.push("opt-wrong");
+        else c.push("opt-dimmed");
+      }
+      return `<button class="${c.join(" ")}" data-o="${origIdx}" ${rec ? "disabled" : ""}><span class="opt-letter">${ltr[dispIdx]}</span><span>${esc(q.options[origIdx])}</span></button>`;
+    }).join("");
+    if (!rec) {
+      el("optionsList").querySelectorAll(".option-btn").forEach(b => b.addEventListener("click", () => {
+        setRec(qid, +b.getAttribute("data-o")); renderQ();
+      }));
+    }
+
     const eb = el("explanationBox");
-    if (rec) { eb.classList.remove("hidden","is-correct","is-wrong"); eb.classList.add(rec.correct?"is-correct":"is-wrong"); el("expVerdict").textContent = isRtlSubj() ? (rec.correct ? "✓ إجابة صحيحة!" : "✕ إجابة خاطئة — أُضيفت لقائمة الأخطاء") : (rec.correct ? "✓ Correct!" : "✕ Incorrect — Added to Mistakes"); el("expKey").textContent = isRtlSubj() ? `الإجابة الصحيحة: ${getLetters()[q.answer]}` : `Correct Answer: ${getLetters()[q.answer]}`; el("expBody").textContent = q.explanation || `Correct answer: ${getLetters()[q.answer]}.`; } else eb.classList.add("hidden");
-    el("prevBtn").disabled = session.index === 0; el("nextBtn").textContent = session.index === total - 1 ? "Finish & View Results →" : "Next Question →";
+    if (rec) {
+      const corDisp = order.indexOf(q.answer);
+      const corLtr = ltr[corDisp >= 0 ? corDisp : q.answer];
+      eb.classList.remove("hidden", "is-correct", "is-wrong");
+      eb.classList.add(rec.correct ? "is-correct" : "is-wrong");
+      el("expVerdict").textContent = isRtlSubj()
+        ? (rec.correct ? "✓ إجابة صحيحة!" : "✕ إجابة خاطئة — أُضيفت لقائمة الأخطاء")
+        : (rec.correct ? "✓ Correct!" : "✕ Incorrect — Added to Mistakes");
+      el("expKey").textContent = isRtlSubj() ? `الإجابة الصحيحة: ${corLtr}` : `Correct Answer: ${corLtr}`;
+      el("expBody").innerHTML = buildExplanationHtml(q, rec, order);
+    } else {
+      eb.classList.add("hidden");
+    }
+
+    el("prevBtn").disabled = session.index === 0;
+    el("nextBtn").textContent = session.index === total - 1 ? "Finish & View Results →" : "Next Question →";
   }
 
   function showSummary() {
     el("questionCard").classList.add("hidden"); el("summaryCard").classList.remove("hidden");
     let cor = 0, wrg = 0, un = 0; const ms = [], unIdx = [];
-    session.questionIds.forEach((id, i) => { const r = getRec(id); if (!r) { un++; unIdx.push(i); } else if (r.correct) cor++; else { wrg++; ms.push({ q:QUESTION_MAP[id], r }); } });
-    const ans = cor + wrg, pct = ans ? Math.round(cor/ans*100) : 0;
+    session.questionIds.forEach((id, i) => {
+      const r = getRec(id);
+      if (!r) { un++; unIdx.push(i); }
+      else if (r.correct) cor++;
+      else { wrg++; ms.push({ q: QUESTION_MAP[id], r }); }
+    });
+    const ans = cor + wrg, pct = ans ? Math.round(cor / ans * 100) : 0;
     el("summaryScorePct").textContent = pct + "%"; el("summaryKicker").textContent = session.kicker;
     el("sumCorrect").textContent = cor; el("sumWrong").textContent = wrg; el("sumUnanswered").textContent = un; el("sumTotal").textContent = session.questionIds.length;
     el("summaryHeadline").textContent = !ans ? "No questions answered yet" : (!wrg && !un) ? "Perfect Score! 100% Mastered" : `Session Summary: ${cor}/${ans} Correct`;
-    el("summarySubtext").textContent = wrg ? `You missed ${wrg} question${wrg>1?"s":""}. Retake just your mistakes below!` : "Zero mistakes in this session!";
+    el("summarySubtext").textContent = wrg ? `You missed ${wrg} question${wrg > 1 ? "s" : ""}. Retake just your mistakes below!` : "Zero mistakes in this session!";
+
     const rm = el("retakeMistakesBtn"); rm.classList.toggle("hidden", !ms.length);
-    if (ms.length) { rm.textContent = `Retake Mistakes Only (${ms.length})`; rm.onclick = () => { session = { mode:session.lectureId?"lecture-mistakes":"all-mistakes", lectureId:session.lectureId, title:session.lectureId?`${LECTURE_MAP[session.lectureId].title} — Mistakes Retry`:"Mistakes Retry", kicker:`Retaking ${ms.length} Mistakes`, questionIds:ms.map(x=>x.q.id), sessionAnswers:{}, index:0, shuffle:false, hideOptional:false }; openQuiz(); }; }
+    if (ms.length) {
+      rm.textContent = `Retake Mistakes Only (${ms.length})`;
+      rm.onclick = () => {
+        session = {
+          mode: session.lectureId ? "lecture-mistakes" : "all-mistakes", lectureId: session.lectureId,
+          title: session.lectureId ? `${LECTURE_MAP[session.lectureId].title} — Mistakes Retry` : "Mistakes Retry",
+          kicker: `Retaking ${ms.length} Mistakes`, questionIds: ms.map(x => x.q.id),
+          optionOrders: {}, sessionAnswers: {}, index: 0, shuffle: false, hideOptional: false
+        };
+        openQuiz();
+      };
+    }
+
     const cu = el("continueUnansweredBtn"); cu.classList.toggle("hidden", !unIdx.length);
-    if (unIdx.length) { cu.textContent = `Finish Unanswered (${unIdx.length})`; cu.onclick = () => { session.index = unIdx[0]; el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden"); renderQ(); }; }
+    if (unIdx.length) {
+      cu.textContent = `Finish Unanswered (${unIdx.length})`;
+      cu.onclick = () => { session.index = unIdx[0]; el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden"); renderQ(); };
+    }
+
     const rf = el("retakeFullBtn"); rf.classList.toggle("hidden", !session.lectureId); rf.onclick = () => resetLec(true);
+
+    const ltr = getLetters();
     el("mistakesReviewWrap").classList.toggle("hidden", !ms.length);
-    el("mistakesReviewList").innerHTML = ms.map(({q,r}, i) => `<div class="mistake-item"><div class="mistake-item-q">${i+1}. ${esc(q.q)}</div><div class="mistake-item-row mistake-yours">Your answer: ${getLetters()[r.selected]}. ${esc(q.options[r.selected])}</div><div class="mistake-item-row mistake-correct">Correct: ${getLetters()[q.answer]}. ${esc(q.options[q.answer])}</div><div class="mistake-exp"><strong>Explanation:</strong> ${esc(q.explanation || "")}</div></div>`).join("");
+    el("mistakesReviewList").innerHTML = ms.map(({ q, r }, i) => {
+      const order = getOptionOrder(q.id);
+      const selDisp = order.indexOf(r.selected);
+      const corDisp = order.indexOf(q.answer);
+      const selLtr = ltr[selDisp >= 0 ? selDisp : r.selected];
+      const corLtr = ltr[corDisp >= 0 ? corDisp : q.answer];
+      const wr = getWrongReason(q, r.selected);
+      return `<div class="mistake-item"><div class="mistake-item-q">${i + 1}. ${esc(q.q)}</div><div class="mistake-item-row mistake-yours">Your answer: ${selLtr}. ${esc(q.options[r.selected])}${wr ? ` — <em>${esc(wr)}</em>` : ""}</div><div class="mistake-item-row mistake-correct">Correct: ${corLtr}. ${esc(q.options[q.answer])}</div><div class="mistake-exp"><strong>Explanation:</strong> ${esc(q.explanation || "")}</div></div>`;
+    }).join("");
   }
 
   function resetLec(skip) {
     if (!session.lectureId) return;
     const l = LECTURE_MAP[session.lectureId]; if (!skip && !confirm(`Reset all saved answers for ${l.code}?`)) return;
     l.questions.forEach(q => delete state.answers[q.id]); saveState();
-    startLecture(session.lectureId, { shuffle:session.shuffle, hideOptional:session.hideOptional });
+    startLecture(session.lectureId, { shuffle: session.shuffle, hideOptional: session.hideOptional });
   }
 
   const applyTheme = t => { document.documentElement.setAttribute("data-theme", t); localStorage.setItem(THEME_KEY, t); };
   applyTheme(localStorage.getItem(THEME_KEY) || "dark");
-  el("themeToggle").addEventListener("click", () => applyTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark"));
+  el("themeToggle").addEventListener("click", () => applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"));
   el("homeLogo").addEventListener("click", renderLanding);
-  el("switchSubjectBtn").addEventListener("click", renderLanding);
-  ["dashHomeBtn","quizHomeBtn","summaryHomeBtn"].forEach(id => { if (el(id)) el(id).addEventListener("click", renderLanding); });
+  if (el("switchSubjectBtn")) el("switchSubjectBtn").addEventListener("click", renderLanding);
+  ["dashHomeBtn", "quizHomeBtn", "summaryHomeBtn"].forEach(id => { if (el(id)) el(id).addEventListener("click", renderLanding); });
   el("backToDashBtn").addEventListener("click", renderDashboard);
   el("summaryBackBtn").addEventListener("click", renderDashboard);
-  el("allMistakesCard").addEventListener("click", () => { const s = SUBJECT_MAP[currentSubjectId], g = subjStats(s); if (!g.allMistakeIds.length) return alert("No mistakes yet!"); session = { mode:"all-mistakes", lectureId:null, title:`${s.code} — All Mistakes`, kicker:`${g.allMistakeIds.length} Mistakes`, questionIds:g.allMistakeIds.slice(), sessionAnswers:{}, index:0, shuffle:false, hideOptional:false }; openQuiz(); });
-  el("bookmarksCard").addEventListener("click", () => { const s = SUBJECT_MAP[currentSubjectId], g = subjStats(s); if (!g.bookmarkIds.length) return alert("No flagged questions yet!"); session = { mode:"bookmarks", lectureId:null, title:`${s.code} — Flagged Questions`, kicker:`${g.bookmarkIds.length} Flagged`, questionIds:g.bookmarkIds.slice(), sessionAnswers:{}, index:0, shuffle:false, hideOptional:false }; openQuiz(); });
+
+  el("allMistakesCard").addEventListener("click", () => {
+    const s = SUBJECT_MAP[currentSubjectId], g = subjStats(s);
+    if (!g.allMistakeIds.length) return alert("No mistakes yet!");
+    session = { mode: "all-mistakes", lectureId: null, title: `${s.code} — All Mistakes`, kicker: `${g.allMistakeIds.length} Mistakes`, questionIds: g.allMistakeIds.slice(), optionOrders: {}, sessionAnswers: {}, index: 0, shuffle: false, hideOptional: false };
+    openQuiz();
+  });
+  el("bookmarksCard").addEventListener("click", () => {
+    const s = SUBJECT_MAP[currentSubjectId], g = subjStats(s);
+    if (!g.bookmarkIds.length) return alert("No flagged questions yet!");
+    session = { mode: "bookmarks", lectureId: null, title: `${s.code} — Flagged Questions`, kicker: `${g.bookmarkIds.length} Flagged`, questionIds: g.bookmarkIds.slice(), optionOrders: {}, sessionAnswers: {}, index: 0, shuffle: false, hideOptional: false };
+    openQuiz();
+  });
   el("searchInput").addEventListener("input", e => { searchQuery = e.target.value; if (currentSubjectId) renderCards(SUBJECT_MAP[currentSubjectId]); });
   el("prevBtn").addEventListener("click", () => { if (session.index > 0) { session.index--; renderQ(); } });
   el("nextBtn").addEventListener("click", () => { if (session.index < session.questionIds.length - 1) { session.index++; renderQ(); } else showSummary(); });
   el("finishEarlyBtn").addEventListener("click", showSummary);
   el("resetLectureBtn").addEventListener("click", () => resetLec(false));
   el("flagBtn").addEventListener("click", () => { const id = session.questionIds[session.index]; if (!id) return; state.bookmarks[id] ? delete state.bookmarks[id] : (state.bookmarks[id] = true); saveState(); renderQ(); });
-  el("shuffleToggle").addEventListener("change", e => { if (session.mode==="lecture") startLecture(session.lectureId, { shuffle:e.target.checked, hideOptional:session.hideOptional }); else { session.shuffle = e.target.checked; if (e.target.checked) session.questionIds = shuffleArr(session.questionIds); session.index = 0; renderQ(); } });
-  el("hideOptionalToggle").addEventListener("change", e => { if (session.mode==="lecture") startLecture(session.lectureId, { shuffle:session.shuffle, hideOptional:e.target.checked }); });
+  el("shuffleToggle").addEventListener("change", e => {
+    if (session.mode === "lecture") startLecture(session.lectureId, { shuffle: e.target.checked, hideOptional: session.hideOptional });
+    else { session.shuffle = e.target.checked; if (e.target.checked) session.questionIds = shuffleArr(session.questionIds); session.index = 0; renderQ(); }
+  });
+  el("hideOptionalToggle").addEventListener("change", e => {
+    if (session.mode === "lecture") startLecture(session.lectureId, { shuffle: session.shuffle, hideOptional: e.target.checked });
+  });
+
   document.addEventListener("keydown", e => {
     if (el("quizView").classList.contains("hidden") || !el("summaryCard").classList.contains("hidden") || !el("backupModal").classList.contains("hidden")) return;
-    if (e.target && ["INPUT","TEXTAREA"].includes(e.target.tagName)) return;
-    const k = e.key.toLowerCase(), id = session.questionIds[session.index], idx = { a:0, b:1, c:2, d:3, "1":0, "2":1, "3":2, "4":3 }[k];
-    if (idx !== undefined && !getRec(id)) { setRec(id, idx); renderQ(); }
-    else if (e.key==="ArrowRight" || e.key==="Enter") { e.preventDefault(); el("nextBtn").click(); }
-    else if (e.key==="ArrowLeft") { e.preventDefault(); el("prevBtn").click(); }
-    else if (k==="f") el("flagBtn").click();
+    if (e.target && ["INPUT", "TEXTAREA"].includes(e.target.tagName)) return;
+    const k = e.key.toLowerCase(), id = session.questionIds[session.index];
+    const dispIdx = { a: 0, b: 1, c: 2, d: 3, "1": 0, "2": 1, "3": 2, "4": 3 }[k];
+    if (dispIdx !== undefined && !getRec(id)) {
+      const order = getOptionOrder(id);
+      if (dispIdx < order.length) { setRec(id, order[dispIdx]); renderQ(); }
+    } else if (e.key === "ArrowRight" || e.key === "Enter") { e.preventDefault(); el("nextBtn").click(); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); el("prevBtn").click(); }
+    else if (k === "f") el("flagBtn").click();
   });
+
   const modal = el("backupModal"), fb = el("backupFeedback");
   el("backupBtn").addEventListener("click", () => { fb.classList.add("hidden"); modal.classList.remove("hidden"); });
   el("closeModalBtn").addEventListener("click", () => modal.classList.add("hidden"));
-  modal.addEventListener("click", e => { if (e.target===modal) modal.classList.add("hidden"); });
-  el("exportProgressBtn").addEventListener("click", () => { const a = document.createElement("a"), u = URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:"application/json"})); a.href=u; a.download=`studyhub-progress-${new Date().toISOString().slice(0,10)}.json`; a.click(); URL.revokeObjectURL(u); fb.textContent="Backup downloaded!"; fb.classList.remove("hidden"); });
-  el("importProgressInput").addEventListener("change", e => { const f=e.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=()=>{try{const p=JSON.parse(r.result);state={answers:p.answers||{},bookmarks:p.bookmarks||{}};saveState();currentSubjectId?renderDashboard():renderLanding();fb.textContent="Restored!";fb.classList.remove("hidden");}catch{alert("Invalid JSON.");}}; r.readAsText(f); e.target.value=""; });
-  el("wipeAllProgressBtn").addEventListener("click", () => { if (!confirm("Erase all saved progress?")) return; state={answers:{},bookmarks:{}}; saveState(); currentSubjectId?renderDashboard():renderLanding(); fb.textContent="Cleared."; fb.classList.remove("hidden"); });
+  modal.addEventListener("click", e => { if (e.target === modal) modal.classList.add("hidden"); });
+  el("exportProgressBtn").addEventListener("click", () => {
+    const a = document.createElement("a"), u = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: "application/json" }));
+    a.href = u; a.download = `studyhub-progress-${new Date().toISOString().slice(0, 10)}.json`; a.click(); URL.revokeObjectURL(u);
+    fb.textContent = "Backup downloaded!"; fb.classList.remove("hidden");
+  });
+  el("importProgressInput").addEventListener("change", e => {
+    const f = e.target.files[0]; if (!f) return;
+    const r = new FileReader();
+    r.onload = () => {
+      try {
+        const p = JSON.parse(r.result);
+        state = { answers: p.answers || {}, bookmarks: p.bookmarks || {} };
+        saveState(); currentSubjectId ? renderDashboard() : renderLanding();
+        fb.textContent = "Restored!"; fb.classList.remove("hidden");
+      } catch { alert("Invalid JSON."); }
+    };
+    r.readAsText(f); e.target.value = "";
+  });
+  el("wipeAllProgressBtn").addEventListener("click", () => {
+    if (!confirm("Erase all saved progress?")) return;
+    state = { answers: {}, bookmarks: {} }; saveState(); currentSubjectId ? renderDashboard() : renderLanding();
+    fb.textContent = "Cleared."; fb.classList.remove("hidden");
+  });
+
   renderLanding();
 })();
