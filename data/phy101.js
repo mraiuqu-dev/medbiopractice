@@ -5398,7 +5398,12 @@ window.SUBJECT_PHY101 = {
             "Contractile cells that generate movement"
           ],
           "answer": 1,
-          "explanation": "Epithelial tissue consists of tightly packed sheets of cells with minimal extracellular space."
+          "explanation": "Epithelial tissue consists of tightly packed cells arranged in continuous sheets with minimal intercellular space.",
+          "wrongReasons": {
+            "0": "Loosely packed cells in an abundant matrix describe connective tissue, not epithelial tissue.",
+            "2": "A network of protein fibers with few cells is characteristic of connective tissues, whereas epithelia are cell-dense sheets.",
+            "3": "Contractile cells generating movement define muscular tissue, not epithelial tissue."
+          }
         },
         {
           "id": "l12_q2",
@@ -5411,7 +5416,12 @@ window.SUBJECT_PHY101 = {
             "Storing fat"
           ],
           "answer": 1,
-          "explanation": "Epithelia cover external body surfaces (skin) and line internal body cavities, tubes, and hollow organs."
+          "explanation": "Epithelial tissue covers external body surfaces (such as the skin) and lines internal cavities, tubes, and hollow organs.",
+          "wrongReasons": {
+            "0": "Transmitting electrical impulses is the specialized role of nervous tissue.",
+            "2": "Connecting bones to muscles is performed by dense regular connective tissue (tendons).",
+            "3": "Storing fat is the primary role of adipose connective tissue."
+          }
         },
         {
           "id": "l12_q3",
@@ -5424,7 +5434,12 @@ window.SUBJECT_PHY101 = {
             "By interlocking cilia"
           ],
           "answer": 1,
-          "explanation": "Specialized intercellular junctions—such as tight junctions and desmosomes—seal epithelial cells closely together."
+          "explanation": "Epithelial cells are joined tightly by specialized intercellular junctions—such as tight junctions and desmosomes—leaving virtually no gaps between them.",
+          "wrongReasons": {
+            "0": "An abundant extracellular matrix separates cells in connective tissue rather than packing epithelial cells tightly together.",
+            "2": "Epithelia lack blood vessels (avascular), so blood vessels do not hold epithelial cells together.",
+            "3": "Cilia are apical surface projections for movement, not intercellular junctions holding adjacent cells tightly together."
+          }
         },
         {
           "id": "l12_q4",
@@ -5437,7 +5452,12 @@ window.SUBJECT_PHY101 = {
             "A layer of smooth muscle"
           ],
           "answer": 2,
-          "explanation": "The basement membrane (composed of proteins and carbohydrates) anchors epithelial sheets to underlying connective tissue."
+          "explanation": "A basement membrane (composed of proteins and carbohydrates) anchors the basal surface of epithelial tissue to the underlying connective tissue.",
+          "wrongReasons": {
+            "0": "A layer of fat (adipose tissue) is not the thin sheet separating epithelium from connective tissue.",
+            "1": "The apical surface is the FREE top surface facing a lumen or outside environment, not the boundary with connective tissue.",
+            "3": "A layer of smooth muscle lies deeper in hollow organ walls, not between every epithelium and its underlying connective tissue."
+          }
         },
         {
           "id": "l12_q5",
@@ -5450,7 +5470,12 @@ window.SUBJECT_PHY101 = {
             "It is completely impermeable to water"
           ],
           "answer": 2,
-          "explanation": "Epithelia are avascular (contain no blood vessels) and rely on diffusion of oxygen and nutrients from underlying connective tissue."
+          "explanation": "Epithelial tissue is avascular—it contains no blood vessels, so oxygen and nutrients diffuse from blood vessels in the underlying connective tissue.",
+          "wrongReasons": {
+            "0": "High regeneration capacity is a feature of epithelia, but 'avascular' specifically means lacking blood vessels.",
+            "1": "Epithelia actually contain sensory nerve endings—'avascular' refers to blood vessels, not nerves.",
+            "3": "Many epithelia (like simple squamous or simple columnar) are permeable to water, gases, or solutes—'avascular' means lacking blood vessels."
+          }
         },
         {
           "id": "l12_q6",
@@ -5463,7 +5488,12 @@ window.SUBJECT_PHY101 = {
             "Ciliated and non-ciliated"
           ],
           "answer": 1,
-          "explanation": "By layering, epithelia are classified as simple (one layer), stratified (multiple layers), or pseudostratified."
+          "explanation": "Based on the number of cell layers, epithelia are classified into simple (one layer), stratified (two or more layers), and pseudostratified.",
+          "wrongReasons": {
+            "0": "Squamous, cuboidal, and columnar classify epithelial cells by SHAPE, not number of layers.",
+            "2": "Keratinized and non-keratinized describe surface cornification/moisture adaptation, not the primary layer classification.",
+            "3": "Ciliated and non-ciliated describe apical surface specializations rather than layer classification."
+          }
         },
         {
           "id": "l12_q7",
@@ -5476,7 +5506,12 @@ window.SUBJECT_PHY101 = {
             "It appears layered but is only one layer"
           ],
           "answer": 0,
-          "explanation": "Simple epithelium consists of a single layer of cells resting directly on the basement membrane."
+          "explanation": "A simple epithelium consists of a single layer of cells resting directly on the basement membrane.",
+          "wrongReasons": {
+            "1": "Two layers is stratified (or a bilayer), whereas simple epithelium has only one cell layer.",
+            "2": "Three or more layers describes a thicker stratified epithelium, not simple epithelium.",
+            "3": "Appearing layered while having every cell touch the basement membrane describes pseudostratified epithelium, not simple."
+          }
         },
         {
           "id": "l12_q8",
@@ -5489,7 +5524,12 @@ window.SUBJECT_PHY101 = {
             "Transitional"
           ],
           "answer": 2,
-          "explanation": "In pseudostratified epithelium, nuclei sit at different heights giving a layered appearance, yet every cell touches the basement membrane."
+          "explanation": "Pseudostratified epithelium appears stratified because cell nuclei sit at different heights, yet every cell actually contacts the basement membrane.",
+          "wrongReasons": {
+            "0": "Simple squamous is a single flat layer with nuclei at one level, not pseudostratified.",
+            "1": "Stratified cuboidal genuinely has multiple stacked layers of cube-shaped cells.",
+            "3": "Transitional epithelium is a true multilayered epithelium that stretches in urinary organs."
+          }
         },
         {
           "id": "l12_q9",
@@ -5502,7 +5542,12 @@ window.SUBJECT_PHY101 = {
             "Keratinized and transitional"
           ],
           "answer": 1,
-          "explanation": "By cell shape, epithelia are classified as squamous (flat), cuboidal (cube-shaped), or columnar (tall)."
+          "explanation": "By cell shape, epithelial cells are classified as squamous (flat/scale-like), cuboidal (cube-shaped), or columnar (tall/column-like).",
+          "wrongReasons": {
+            "0": "Simple and stratified classify epithelium by NUMBER OF LAYERS, not cell shape.",
+            "2": "Ciliated and microvillar describe apical surface structures rather than cell shapes.",
+            "3": "Keratinized and transitional are specific epithelial types/adaptations rather than the three basic cell shapes."
+          }
         },
         {
           "id": "l12_q10",
@@ -5515,7 +5560,12 @@ window.SUBJECT_PHY101 = {
             "Ducts of sweat glands"
           ],
           "answer": 1,
-          "explanation": "Simple squamous epithelium lines blood vessels (endothelium) and pulmonary alveoli where ultra-thin barriers are needed."
+          "explanation": "Simple squamous epithelium lines blood vessels (endothelium) and lung alveoli where rapid passive diffusion requires a minimal barrier.",
+          "wrongReasons": {
+            "0": "The stomach and intestines are lined by simple columnar epithelium for secretion and absorption.",
+            "2": "The epidermis of the skin is keratinized stratified squamous epithelium for tough protection.",
+            "3": "Sweat gland ducts typically use cuboidal/stratified cuboidal epithelium rather than simple squamous."
+          }
         },
         {
           "id": "l12_q11",
@@ -5528,7 +5578,12 @@ window.SUBJECT_PHY101 = {
             "Movement of fluids across the surface"
           ],
           "answer": 2,
-          "explanation": "The thin single-cell layer of simple squamous epithelium allows rapid diffusion and exchange of gases, nutrients, and wastes."
+          "explanation": "In thin barriers like lung alveoli and capillary endothelium, simple squamous epithelium facilitates rapid exchange/diffusion of gases, nutrients, and wastes.",
+          "wrongReasons": {
+            "0": "Protection against heavy friction requires thick stratified squamous epithelium, not a single delicate squamous sheet.",
+            "1": "Mucus secretion is performed by goblet cells and columnar/glandular epithelia rather than simple squamous exchange cells.",
+            "3": "Propelling fluids across surfaces is performed by ciliated epithelia, not simple squamous diffusion barriers."
+          }
         },
         {
           "id": "l12_q12",
@@ -5541,7 +5596,12 @@ window.SUBJECT_PHY101 = {
             "Lining the urinary bladder"
           ],
           "answer": 0,
-          "explanation": "Simple cuboidal epithelium is characteristic of secretory gland ducts (thyroid, salivary, pancreas), kidney tubules, and ovarian surface."
+          "explanation": "Simple cuboidal epithelium lines kidney tubules, covers the ovarian surface, and forms ducts/acini of glands such as salivary, thyroid, and pancreas.",
+          "wrongReasons": {
+            "1": "The trachea and bronchi are lined by ciliated pseudostratified columnar epithelium.",
+            "2": "The outer epidermis of the skin is keratinized stratified squamous epithelium.",
+            "3": "The urinary bladder is lined by stretchable transitional epithelium (urothelium)."
+          }
         },
         {
           "id": "l12_q13",
@@ -5554,7 +5614,12 @@ window.SUBJECT_PHY101 = {
             "Stretching to accommodate fluid volume"
           ],
           "answer": 2,
-          "explanation": "Simple columnar epithelium lines the stomach and intestines to secrete digestive enzymes/mucus and absorb nutrients."
+          "explanation": "In the gastrointestinal tract (stomach and intestines), tall simple columnar epithelium specializes in secreting mucus/enzymes and absorbing digested nutrients.",
+          "wrongReasons": {
+            "0": "Gas diffusion across alveoli/capillaries uses ultra-thin simple squamous epithelium, not tall columnar cells.",
+            "1": "Heavy mechanical abrasion protection is handled by stratified squamous epithelium.",
+            "3": "Stretching to accommodate variable fluid volumes is the hallmark of transitional epithelium."
+          }
         },
         {
           "id": "l12_q14",
@@ -5567,7 +5632,12 @@ window.SUBJECT_PHY101 = {
             "It is primarily composed of squamous cells"
           ],
           "answer": 2,
-          "explanation": "Upper respiratory passages (trachea, bronchi) are lined by ciliated pseudostratified columnar epithelium with mucus-secreting goblet cells."
+          "explanation": "In the upper respiratory tract (trachea and bronchi), pseudostratified columnar epithelium is typically ciliated and interspersed with mucus-secreting goblet cells.",
+          "wrongReasons": {
+            "0": "Respiratory pseudostratified epithelium is moist and non-keratinized—not heavily keratinized like dry skin.",
+            "1": "It features cilia and goblet cells (not a microvillar brush border) to trap and sweep inhaled particles.",
+            "3": "Its cells are tall/columnar in arrangement, not primarily flat squamous cells."
+          }
         },
         {
           "id": "l12_q15",
@@ -5580,7 +5650,12 @@ window.SUBJECT_PHY101 = {
             "The surface cells are always dome-shaped"
           ],
           "answer": 1,
-          "explanation": "Stratified squamous epithelium has multiple layers—cuboidal dividing cells at the base flattening to squamous cells at the surface."
+          "explanation": "Stratified squamous epithelium has multiple layers where deeper basal cells are typically cuboidal/columnar and cells flatten into squamous shapes toward the free surface.",
+          "wrongReasons": {
+            "0": "Having only one layer of flat cells defines SIMPLE squamous epithelium, not stratified squamous.",
+            "2": "Having all cells touch the basement membrane describes pseudostratified epithelium, whereas in stratified epithelia upper layers do not touch the basement membrane.",
+            "3": "Dome-shaped surface cells are characteristic of relaxed transitional epithelium (urothelium), not stratified squamous."
+          }
         },
         {
           "id": "l12_q16",
@@ -5593,7 +5668,12 @@ window.SUBJECT_PHY101 = {
             "The lining of the trachea"
           ],
           "answer": 2,
-          "explanation": "Non-keratinized stratified squamous epithelium protects moist, high-friction tracts like the esophagus, vagina, cornea, and conjunctiva."
+          "explanation": "Non-keratinized stratified squamous epithelium protects moist surfaces exposed to mechanical wear, such as the esophagus, vagina, cornea, and conjunctiva.",
+          "wrongReasons": {
+            "0": "The epidermis of the skin is KERATINIZED stratified squamous epithelium to prevent water loss on dry surfaces.",
+            "1": "The stomach is lined by simple columnar epithelium, not stratified squamous.",
+            "3": "The trachea is lined by ciliated pseudostratified columnar epithelium."
+          }
         },
         {
           "id": "l12_q17",
@@ -5606,7 +5686,12 @@ window.SUBJECT_PHY101 = {
             "Gas exchange"
           ],
           "answer": 2,
-          "explanation": "Surface keratin in skin epidermis forms a tough, waterproof shield against mechanical abrasion, desiccation, and microbes."
+          "explanation": "Keratinized stratified squamous cells in the skin epidermis form a tough, water-resistant outer barrier protecting against friction, dehydration, and microbial invasion.",
+          "wrongReasons": {
+            "0": "Digestive enzyme secretion occurs in glandular/columnar cells, not dead keratinized surface squames.",
+            "1": "Nutrient absorption occurs in the small intestine's simple columnar epithelium, not through keratinized epidermis.",
+            "3": "Gas exchange takes place across thin simple squamous alveolar epithelium in the lungs."
+          }
         },
         {
           "id": "l12_q18",
@@ -5619,7 +5704,12 @@ window.SUBJECT_PHY101 = {
             "Transitional"
           ],
           "answer": 1,
-          "explanation": "Stratified cuboidal epithelium is uncommon and primarily lines the larger ducts of sweat and salivary glands."
+          "explanation": "Stratified cuboidal epithelium is relatively rare in the body and is found mainly in the ducts of sweat glands and salivary glands.",
+          "wrongReasons": {
+            "0": "Stratified squamous epithelium is widespread (skin, esophagus, vagina, cornea) rather than rare.",
+            "2": "Pseudostratified columnar epithelium is common throughout the respiratory tract.",
+            "3": "Transitional epithelium lines the urinary tract (ureters, bladder) and is not the ductal lining of sweat/salivary glands."
+          }
         },
         {
           "id": "l12_q19",
@@ -5632,7 +5722,12 @@ window.SUBJECT_PHY101 = {
             "The ducts of the pancreas"
           ],
           "answer": 1,
-          "explanation": "Transitional epithelium (urothelium) lines the ureters, urinary bladder, and upper urethra so the lumen can distend safely."
+          "explanation": "Transitional epithelium (urothelium) lines the urinary tract—ureters, urinary bladder, and part of the urethra—allowing the wall to stretch and thin as urine volume increases.",
+          "wrongReasons": {
+            "0": "Lung alveoli use simple squamous epithelium for thin gas diffusion rather than transitional stretching epithelium.",
+            "2": "The esophagus is lined by non-keratinized stratified squamous epithelium.",
+            "3": "Pancreatic ducts use cuboidal/columnar epithelium rather than urinary transitional epithelium."
+          }
         },
         {
           "id": "l12_q20",
@@ -5645,7 +5740,12 @@ window.SUBJECT_PHY101 = {
             "Keratin"
           ],
           "answer": 2,
-          "explanation": "Microvilli are microscopic apical membrane folds (brush border) that vastly expand surface area for intestinal absorption."
+          "explanation": "Microvilli are finger-like apical plasma membrane projections (brush border) that greatly increase surface area for absorption, especially in the small intestine.",
+          "wrongReasons": {
+            "0": "Cilia are motile hair-like projections that sweep fluid/mucus across surfaces rather than maximizing absorptive surface area.",
+            "1": "Goblet cells are unicellular glands that secrete mucus, not surface absorptive projections.",
+            "3": "Keratin is a tough protective intracellular protein, not an absorptive membrane extension."
+          }
         },
         {
           "id": "l12_q21",
@@ -5658,7 +5758,12 @@ window.SUBJECT_PHY101 = {
             "To produce keratin"
           ],
           "answer": 2,
-          "explanation": "Motile cilia beat rhythmically to propel mucus out of the airways or move an oocyte along the uterine tube (oviduct)."
+          "explanation": "Cilia beat coordinately to propel substances along epithelial surfaces—such as sweeping mucus in the airways or moving an oocyte through the fallopian tube (oviduct).",
+          "wrongReasons": {
+            "0": "Increasing surface area for absorption is the function of microvilli, not cilia.",
+            "1": "Secreting mucus is carried out by goblet cells and mucous glands, not by cilia.",
+            "3": "Keratin is produced by keratinocytes, not by cilia."
+          }
         },
         {
           "id": "l12_q22",
@@ -5671,7 +5776,12 @@ window.SUBJECT_PHY101 = {
             "It thickens the basement membrane excessively"
           ],
           "answer": 1,
-          "explanation": "Tobacco smoke paralyzes and destroys respiratory cilia, impairing mucociliary clearance and predisposing smokers to chronic infections."
+          "explanation": "Smoking damages and paralyzes respiratory cilia so mucus and trapped microbes are not cleared effectively, leading to recurrent respiratory infections.",
+          "wrongReasons": {
+            "0": "Smoking does not convert normal ciliated respiratory mucosa into keratinized skin epidermis.",
+            "2": "Smoking damages cilia rather than causing an overproduction of intestinal microvilli.",
+            "3": "The primary acute effect of smoking on respiratory epithelium highlighted here is ciliary damage impairing mucus clearance."
+          }
         },
         {
           "id": "l12_q23",
@@ -5684,7 +5794,12 @@ window.SUBJECT_PHY101 = {
             "Transitional epithelium becomes rigid"
           ],
           "answer": 2,
-          "explanation": "In Barrett's esophagus, chronic acid reflux triggers metaplasia replacing normal stratified squamous mucosa with columnar epithelium."
+          "explanation": "In Barrett's esophagus (linked to chronic gastroesophageal reflux), normal non-keratinized stratified squamous lining of the lower esophagus undergoes metaplasia into columnar epithelium.",
+          "wrongReasons": {
+            "0": "Barrett's esophagus involves conversion to columnar epithelium, not merely shifting from keratinized to non-keratinized.",
+            "1": "The normal esophageal lining is already stratified squamous—Barrett's changes it to columnar epithelium.",
+            "3": "Transitional epithelium belongs to the urinary tract, not the esophagus."
+          }
         }
       ]
     },
@@ -5708,7 +5823,12 @@ window.SUBJECT_PHY101 = {
             "Bone, cartilage, blood"
           ],
           "answer": 0,
-          "explanation": "The four primary human tissue types are epithelial, connective, muscle, and nervous tissue."
+          "explanation": "The four fundamental tissue types of the human body are epithelial, connective, muscle, and nervous tissue.",
+          "wrongReasons": {
+            "1": "Epidermal, vascular, and skeletal are specific tissue/organ categories rather than the four primary tissue classes.",
+            "2": "Muscular, glandular, and sensory are functional descriptions rather than the four basic histological tissue types.",
+            "3": "Bone, cartilage, and blood are all subtypes WITHIN connective tissue—not the four main tissue types."
+          }
         },
         {
           "id": "l13_q2",
@@ -5721,7 +5841,12 @@ window.SUBJECT_PHY101 = {
             "Neurons and glial cells"
           ],
           "answer": 1,
-          "explanation": "Unlike tightly packed epithelia, connective tissue is built of scattered cells embedded in an abundant extracellular matrix (ECM)."
+          "explanation": "Connective tissue consists of specialized cells scattered within an abundant extracellular matrix (ECM).",
+          "wrongReasons": {
+            "0": "Epithelial cells and a basement membrane describe epithelial tissue, not connective tissue.",
+            "2": "Plasma and formed elements describe blood specifically, rather than connective tissue as a whole.",
+            "3": "Neurons and glial cells make up nervous tissue, not connective tissue."
+          }
         },
         {
           "id": "l13_q3",
@@ -5734,7 +5859,12 @@ window.SUBJECT_PHY101 = {
             "Fibroblasts and macrophages"
           ],
           "answer": 2,
-          "explanation": "The extracellular matrix consists of two main components: protein fibers and amorphous ground substance."
+          "explanation": "The extracellular matrix (ECM) of connective tissue is made up of two main components: extracellular protein fibers and ground substance.",
+          "wrongReasons": {
+            "0": "Blood and lymph are specialized fluid connective tissues rather than the two components of ECM.",
+            "1": "Collagen and elastin are specific fiber proteins rather than the two overarching ECM components (fibers + ground substance).",
+            "3": "Fibroblasts and macrophages are cellular components of connective tissue, not ECM components."
+          }
         },
         {
           "id": "l13_q4",
@@ -5747,7 +5877,12 @@ window.SUBJECT_PHY101 = {
             "The fluid component of blood"
           ],
           "answer": 1,
-          "explanation": "Ground substance is the clear, gel-like hydrated material filling spaces between connective tissue cells and fibers."
+          "explanation": "Ground substance is the clear, amorphous, gel-like hydrated substance filling spaces between connective tissue cells and fibers.",
+          "wrongReasons": {
+            "0": "A dense network of collagen bundles describes dense connective tissue fibers rather than ground substance.",
+            "2": "Calcified matrix describes bone tissue specifically, whereas ground substance is the non-fibrous gel matrix.",
+            "3": "The fluid component of blood is called plasma."
+          }
         },
         {
           "id": "l13_q5",
@@ -5760,7 +5895,12 @@ window.SUBJECT_PHY101 = {
             "Dense irregular tissue"
           ],
           "answer": 2,
-          "explanation": "Cartilage is completely avascular, whereas most other connective tissues are richly vascularized."
+          "explanation": "Unlike most connective tissues which are vascularized, cartilage is completely avascular (lacking internal blood vessels).",
+          "wrongReasons": {
+            "0": "Areolar loose connective tissue is richly vascularized.",
+            "1": "Adipose tissue has a dense capillary network supporting lipid metabolism.",
+            "3": "Dense irregular connective tissue (such as the dermis) contains blood vessels."
+          }
         },
         {
           "id": "l13_q6",
@@ -5773,7 +5913,12 @@ window.SUBJECT_PHY101 = {
             "Epithelium and nervous tissue"
           ],
           "answer": 1,
-          "explanation": "Tendons and ligaments are dense regular connective tissues with relatively poor blood supply, explaining their slower healing."
+          "explanation": "Tendons and ligaments (dense regular connective tissue) have a relatively poor blood supply, which contributes to slow healing after injury.",
+          "wrongReasons": {
+            "0": "Bone is richly vascularized, and blood itself is a circulating fluid tissue.",
+            "2": "Adipose and loose connective tissues have abundant blood supplies.",
+            "3": "Epithelium is avascular (lacks blood vessels), while nervous tissue has a high metabolic blood demand."
+          }
         },
         {
           "id": "l13_q7",
@@ -5786,7 +5931,12 @@ window.SUBJECT_PHY101 = {
             "Providing transport of nutrients, oxygen, and waste products"
           ],
           "answer": 2,
-          "explanation": "Generating electrical impulses is the specialized role of nervous (excitable) tissue, not connective tissue."
+          "explanation": "Generating and conducting electrical impulses is the specialized role of nervous tissue—not a general function of connective tissue.",
+          "wrongReasons": {
+            "0": "Supporting organs and connecting body structures IS a core function of connective tissue.",
+            "1": "Carrying blood vessels and nerves through tissues IS a key function of connective tissue.",
+            "3": "Transporting nutrients, oxygen, and wastes (via fluid connective tissue/blood and tissue fluid) IS a function of connective tissue."
+          }
         },
         {
           "id": "l13_q8",
@@ -5799,7 +5949,12 @@ window.SUBJECT_PHY101 = {
             "Plasma cells"
           ],
           "answer": 2,
-          "explanation": "Fibroblasts are the principal 'builder' cells of connective tissue, synthesizing protein fibers and ground substance."
+          "explanation": "Fibroblasts are the 'builders' of connective tissue that synthesize and secrete protein fibers and ground substance.",
+          "wrongReasons": {
+            "0": "Macrophages are phagocytic defense cells that engulf microbes and debris rather than acting as the main fiber builders.",
+            "1": "Mast cells release histamine and inflammatory mediators rather than building the primary fiber matrix.",
+            "3": "Plasma cells secrete antibodies rather than constructing connective tissue fibers."
+          }
         },
         {
           "id": "l13_q9",
@@ -5812,7 +5967,12 @@ window.SUBJECT_PHY101 = {
             "They release histamine"
           ],
           "answer": 1,
-          "explanation": "Macrophages are phagocytic immune cells that patrol connective tissue to engulf bacteria, dead cells, and debris."
+          "explanation": "Macrophages are phagocytic defense cells in connective tissue that engulf and clear bacteria, dead cells, and foreign debris.",
+          "wrongReasons": {
+            "0": "Antibodies are produced by plasma cells (differentiated B lymphocytes), not by macrophages.",
+            "2": "Fat storage is the specialized role of adipocytes (fat cells).",
+            "3": "Histamine release is characteristic of mast cells and basophils."
+          }
         },
         {
           "id": "l13_q10",
@@ -5825,7 +5985,12 @@ window.SUBJECT_PHY101 = {
             "Adipocytes"
           ],
           "answer": 1,
-          "explanation": "Mast cells store and release histamine and inflammatory mediators during allergic reactions and acute inflammation."
+          "explanation": "Mast cells store and release histamine and other vasoactive mediators that drive inflammation and allergic responses.",
+          "wrongReasons": {
+            "0": "Fibroblasts synthesize connective tissue fibers and ground substance rather than releasing histamine for allergies.",
+            "2": "Plasma cells secrete antibodies, not histamine.",
+            "3": "Adipocytes store triglycerides for energy and insulation."
+          }
         },
         {
           "id": "l13_q11",
@@ -5838,7 +6003,12 @@ window.SUBJECT_PHY101 = {
             "To \"eat up\" debris"
           ],
           "answer": 1,
-          "explanation": "Plasma cells (differentiated B lymphocytes) synthesize and secrete specific antibodies for humoral immunity."
+          "explanation": "Plasma cells are antibody-producing cells in connective tissue that synthesize and secrete immunoglobulins.",
+          "wrongReasons": {
+            "0": "Fibroblasts (not plasma cells) produce connective tissue fibers.",
+            "2": "Adipocytes store fat.",
+            "3": "Macrophages and neutrophils engulf and clear debris."
+          }
         },
         {
           "id": "l13_q12",
@@ -5851,7 +6021,12 @@ window.SUBJECT_PHY101 = {
             "Actin fibers"
           ],
           "answer": 2,
-          "explanation": "Collagen fibers (white fibers), secreted primarily by fibroblasts, are the most abundant connective tissue fibers and provide high tensile strength."
+          "explanation": "Collagen fibers (white fibers), made mainly by fibroblasts, are the most abundant connective tissue fibers and provide high tensile strength.",
+          "wrongReasons": {
+            "0": "Elastic fibers provide stretch and recoil rather than being the most abundant strength fibers.",
+            "1": "Reticular fibers form delicate supporting networks rather than thick strength bundles.",
+            "3": "Actin filaments are intracellular contractile/cytoskeletal proteins, not extracellular connective tissue fibers."
+          }
         },
         {
           "id": "l13_q13",
@@ -5864,7 +6039,12 @@ window.SUBJECT_PHY101 = {
             "To contract muscles"
           ],
           "answer": 1,
-          "explanation": "Reticular fibers are thin collagen strands forming a delicate branching meshwork that supports soft organs like lymph nodes and spleen."
+          "explanation": "Reticular fibers are thin collagen fibers arranged in a delicate branching meshwork that supports soft organs (such as lymphoid organs and glands).",
+          "wrongReasons": {
+            "0": "High stretch and recoil is provided by elastic fibers (elastin), not reticular fibers.",
+            "2": "Calcium is stored in mineralized bone matrix, not in reticular fibers.",
+            "3": "Muscle contraction is driven by actin and myosin within muscle cells."
+          }
         },
         {
           "id": "l13_q14",
@@ -5877,7 +6057,12 @@ window.SUBJECT_PHY101 = {
             "In the matrix of compact bone"
           ],
           "answer": 1,
-          "explanation": "Elastic fibers (made of elastin) allow stretch and recoil in large elastic arteries (aorta), trachea, larynx, and ligamentum flavum."
+          "explanation": "Elastic fibers (yellow fibers composed of elastin) allow tissues to stretch and recoil—found in large arteries (like the aorta), larynx, trachea, and ligamentum flavum.",
+          "wrongReasons": {
+            "0": "Tendons and ligaments consist primarily of strong collagen bundles rather than predominantly elastic fibers.",
+            "2": "The epidermis is epithelial tissue (stratified squamous) and does not contain dermal elastic fibers.",
+            "3": "Compact bone matrix is dominated by calcified collagen/mineral lamellae rather than elastic fibers."
+          }
         },
         {
           "id": "l13_q15",
@@ -5890,7 +6075,12 @@ window.SUBJECT_PHY101 = {
             "Loose connective tissue only contains elastic fibers"
           ],
           "answer": 1,
-          "explanation": "Loose connective tissue has more cells and ground substance relative to fibers, making it flexible and supportive."
+          "explanation": "Loose connective tissue has more cells and ground substance relative to fibers, giving it flexible support.",
+          "wrongReasons": {
+            "0": "Having densely packed fibers exceeding cells describes DENSE connective tissue, not loose connective tissue.",
+            "2": "Loose connective tissue is vascularized, whereas cartilage is avascular.",
+            "3": "Loose connective tissue contains multiple fiber types and ground substance, not elastic fibers alone."
+          }
         },
         {
           "id": "l13_q16",
@@ -5903,7 +6093,12 @@ window.SUBJECT_PHY101 = {
             "In the pubic symphysis"
           ],
           "answer": 2,
-          "explanation": "Areolar loose connective tissue lies beneath the skin and wraps around blood vessels, nerves, and organs."
+          "explanation": "Areolar loose connective tissue is widely distributed beneath the skin and wraps around blood vessels, nerves, and organs.",
+          "wrongReasons": {
+            "0": "Tendons are composed of dense regular connective tissue.",
+            "1": "The main reticular layer of the dermis is dense irregular connective tissue.",
+            "3": "The pubic symphysis is a fibrocartilage joint pad."
+          }
         },
         {
           "id": "l13_q17",
@@ -5916,7 +6111,12 @@ window.SUBJECT_PHY101 = {
             "Connecting muscles to bones"
           ],
           "answer": 1,
-          "explanation": "Adipose tissue specializes in storing triglycerides (energy), cushioning vital organs, and providing thermal insulation."
+          "explanation": "Adipose tissue stores fat (triglycerides) as an energy reserve, cushions organs, and insulates the body against heat loss.",
+          "wrongReasons": {
+            "0": "Oxygen transport is performed by hemoglobin inside red blood cells.",
+            "2": "Providing a delicate reticular framework for soft organs is the role of reticular fibers/tissue.",
+            "3": "Connecting muscles to bones is the role of tendons (dense regular connective tissue)."
+          }
         },
         {
           "id": "l13_q18",
@@ -5929,7 +6129,12 @@ window.SUBJECT_PHY101 = {
             "Dense regular contains fluid matrix; dense irregular contains solid matrix"
           ],
           "answer": 0,
-          "explanation": "Dense regular CT aligns collagen in parallel bundles for unidirectional strength; dense irregular CT weaves fibers randomly to resist multidirectional stress."
+          "explanation": "Dense regular connective tissue aligns fibers in parallel bundles for unidirectional tensile strength, whereas dense irregular connective tissue weaves fibers in varied directions to resist multidirectional stress.",
+          "wrongReasons": {
+            "1": "Both dense regular and dense irregular connective tissues rely heavily on collagen fibers (not exclusively one fiber type).",
+            "2": "This swaps their locations—tendons are dense regular, while the dermis is dense irregular.",
+            "3": "Both are solid fibrous connective tissues, not fluid tissues like blood."
+          }
         },
         {
           "id": "l13_q19",
@@ -5942,7 +6147,12 @@ window.SUBJECT_PHY101 = {
             "Under the skin"
           ],
           "answer": 1,
-          "explanation": "Tendons (muscle-to-bone) and ligaments (bone-to-bone) are classic examples of dense regular connective tissue."
+          "explanation": "Tendons and ligaments are classic examples of dense regular connective tissue with parallel collagen bundles aligned along the direction of pull.",
+          "wrongReasons": {
+            "0": "The dermis of the skin is dense irregular connective tissue.",
+            "2": "Blood plasma is the liquid matrix of fluid connective tissue.",
+            "3": "Subcutaneous/areolar tissue beneath the skin is loose connective tissue."
+          }
         },
         {
           "id": "l13_q20",
@@ -5955,7 +6165,12 @@ window.SUBJECT_PHY101 = {
             "Cartilage"
           ],
           "answer": 1,
-          "explanation": "The dermis of the skin uses dense irregular connective tissue to resist stretching and tearing from multiple directions."
+          "explanation": "Dense irregular connective tissue is found in the dermis of the skin, where randomly oriented fiber bundles resist stretching from multiple directions.",
+          "wrongReasons": {
+            "0": "Tendons are made of dense regular connective tissue with parallel fibers.",
+            "2": "Lymph nodes rely on a reticular fiber meshwork.",
+            "3": "Cartilage is a specialized supportive connective tissue with chondrocytes in lacunae."
+          }
         },
         {
           "id": "l13_q21",
@@ -5968,7 +6183,12 @@ window.SUBJECT_PHY101 = {
             "Osteoblasts and calcium"
           ],
           "answer": 1,
-          "explanation": "Blood is a specialized fluid connective tissue made of liquid plasma (ECM) plus formed cellular elements (RBCs, WBCs, platelets)."
+          "explanation": "Blood is a fluid connective tissue composed of liquid plasma (extracellular matrix) plus formed cellular elements (red blood cells, white blood cells, and platelets).",
+          "wrongReasons": {
+            "0": "Fibroblasts and extracellular collagen fibers characterize fibrous connective tissue rather than blood.",
+            "2": "Chondrocytes in lacunae describe cartilage, not blood.",
+            "3": "Osteoblasts and calcified matrix describe bone, not blood."
+          }
         },
         {
           "id": "l13_q22",
@@ -5981,7 +6201,12 @@ window.SUBJECT_PHY101 = {
             "Macrophages"
           ],
           "answer": 2,
-          "explanation": "Erythrocytes are small, biconcave, anucleate discs packed with hemoglobin for oxygen transport."
+          "explanation": "Erythrocytes (red blood cells) are small, biconcave discs that lack a nucleus and carry hemoglobin to transport gases.",
+          "wrongReasons": {
+            "0": "Leukocytes (white blood cells) have nuclei and defend against infection rather than acting as biconcave hemoglobin discs.",
+            "1": "Platelets are small cell fragments for clotting, not biconcave red blood cells.",
+            "3": "Macrophages are large phagocytic cells in tissues, not circulating anucleate biconcave RBCs."
+          }
         },
         {
           "id": "l13_q23",
@@ -5994,7 +6219,12 @@ window.SUBJECT_PHY101 = {
             "Plasma cells"
           ],
           "answer": 2,
-          "explanation": "Platelets (thrombocytes) are cytoplasmic fragments of giant bone marrow megakaryocytes that plug injured vessels to stop bleeding."
+          "explanation": "Platelets (thrombocytes) are cytoplasmic fragments of giant bone marrow cells (megakaryocytes) that aggregate to plug damaged blood vessels and stop bleeding.",
+          "wrongReasons": {
+            "0": "Erythrocytes are intact biconcave cells transporting oxygen/CO2, not cell fragments plugging leaks.",
+            "1": "Leukocytes are nucleated immune cells defending against pathogens.",
+            "3": "Plasma cells are differentiated B lymphocytes that secrete antibodies."
+          }
         },
         {
           "id": "l13_q24",
@@ -6007,7 +6237,12 @@ window.SUBJECT_PHY101 = {
             "It prevents fibroblasts from dividing"
           ],
           "answer": 1,
-          "explanation": "Marfan syndrome results from FBN1 (fibrillin-1) mutations that weaken elastic fibers, notably risking aortic dilation and dissection."
+          "explanation": "Marfan syndrome stems from mutations in the fibrillin (FBN1) gene, impairing elastic fiber integrity and reducing elasticity—most dangerously in the aortic wall.",
+          "wrongReasons": {
+            "0": "Marfan syndrome involves defective fibrillin/elastic fibers rather than excess collagen causing stiff joints.",
+            "2": "Uncontrolled clotting is thrombosis/hypercoagulability, not the primary fibrillin defect of Marfan syndrome.",
+            "3": "Marfan syndrome is caused by a fibrillin gene mutation rather than a block on fibroblast division."
+          }
         }
       ]
     },
@@ -6031,7 +6266,12 @@ window.SUBJECT_PHY101 = {
             "To line the digestive tract"
           ],
           "answer": 1,
-          "explanation": "Supportive connective tissues (bone and cartilage) provide rigid/flexible framework, shape, mechanical support, and organ protection."
+          "explanation": "Supportive connective tissues (cartilage and bone) provide structural framework, body shape, mechanical protection, and support.",
+          "wrongReasons": {
+            "0": "Antibody production is carried out by plasma cells/B lymphocytes, not by bone or cartilage matrix.",
+            "2": "Transporting oxygen and nutrients is the role of blood (fluid connective tissue) and the cardiovascular system.",
+            "3": "Lining the digestive tract is performed by epithelial mucosa, not rigid bone or cartilage."
+          }
         },
         {
           "id": "l14_q2",
@@ -6044,7 +6284,12 @@ window.SUBJECT_PHY101 = {
             "Canaliculi"
           ],
           "answer": 2,
-          "explanation": "Cartilage cells reside inside small cavities within the firm extracellular matrix called lacunae."
+          "explanation": "Cartilage cells sit inside small spaces or cavities within the extracellular matrix called lacunae.",
+          "wrongReasons": {
+            "0": "Osteons (Haversian systems) are cylindrical structural units of compact bone, not the cavities holding cartilage cells.",
+            "1": "Trabeculae are the bony lattice plates of spongy bone.",
+            "3": "Canaliculi are microscopic channels connecting bone osteocytes, not cartilage cell cavities."
+          }
         },
         {
           "id": "l14_q3",
@@ -6057,7 +6302,12 @@ window.SUBJECT_PHY101 = {
             "Chondroblasts produce elastic fibers; chondrocytes produce collagen"
           ],
           "answer": 1,
-          "explanation": "Chondroblasts are young, metabolically active cells that secrete new cartilage matrix; once trapped in lacunae, they mature into chondrocytes that maintain it."
+          "explanation": "Chondroblasts are immature/young cells that actively synthesize and secrete cartilage matrix, whereas chondrocytes are mature cells within lacunae that maintain it.",
+          "wrongReasons": {
+            "0": "This reverses their roles—chondroblasts build matrix, while osteoclasts (in bone) break matrix down.",
+            "2": "Both chondroblasts and chondrocytes are CARTILAGE cells (bone cells are osteoblasts/osteocytes/osteoclasts).",
+            "3": "Neither cell type is defined solely by making elastic fibers vs. collagen."
+          }
         },
         {
           "id": "l14_q4",
@@ -6070,7 +6320,12 @@ window.SUBJECT_PHY101 = {
             "The network of fibers within hyaline cartilage"
           ],
           "answer": 1,
-          "explanation": "The perichondrium is a vascular dense irregular connective tissue sheath enveloping most cartilage surfaces."
+          "explanation": "The perichondrium is a dense fibrous connective tissue membrane containing blood vessels that surrounds most cartilage.",
+          "wrongReasons": {
+            "0": "Synovial fluid is the lubricating fluid inside a joint cavity, not the perichondrium.",
+            "2": "The endosteum lines the inner marrow/canal surfaces of bone rather than surrounding cartilage.",
+            "3": "Internal collagen/elastic fibers lie within the cartilage matrix itself, whereas the perichondrium is the outer fibrous sheath."
+          }
         },
         {
           "id": "l14_q5",
@@ -6083,7 +6338,12 @@ window.SUBJECT_PHY101 = {
             "They produce their own nutrients via photosynthesis"
           ],
           "answer": 1,
-          "explanation": "Because cartilage lacks internal blood vessels, oxygen and nutrients diffuse to chondrocytes from capillaries in the surrounding perichondrium."
+          "explanation": "Because cartilage has no internal blood vessels, nutrients and oxygen reach chondrocytes by diffusion from vessels in the surrounding perichondrium.",
+          "wrongReasons": {
+            "0": "Cartilage is avascular—it lacks direct blood vessels running through its matrix.",
+            "2": "Lymphatic vessels do not supply nutrients directly to avascular cartilage cells.",
+            "3": "Animal cartilage cells are heterotrophic and do not photosynthesize nutrients."
+          }
         },
         {
           "id": "l14_q6",
@@ -6096,7 +6356,12 @@ window.SUBJECT_PHY101 = {
             "Because chondrocytes cannot divide"
           ],
           "answer": 0,
-          "explanation": "Cartilage heals very slowly after injury specifically because it is avascular and receives nutrients only by slow diffusion."
+          "explanation": "Cartilage heals very slowly after damage primarily because it is avascular (lacking a direct blood supply for rapid repair cells and nutrients).",
+          "wrongReasons": {
+            "1": "Cartilage is firm yet flexible—not too hard to heal.",
+            "2": "Cartilage lacks blood vessels and nerves (unlike the perichondrium); excess nerves do not slow healing.",
+            "3": "Chondroblasts and young chondrocytes can divide, but slow diffusion in avascular tissue limits repair."
+          }
         },
         {
           "id": "l14_q7",
@@ -6109,7 +6374,12 @@ window.SUBJECT_PHY101 = {
             "Transmitting electrical signals"
           ],
           "answer": 2,
-          "explanation": "Cartilage forms low-friction articular surfaces on joints and supports flexible structures such as the nose, ears, and larynx."
+          "explanation": "Cartilage provides smooth, low-friction articular surfaces on joints and flexible structural support in areas like the nose, larynx, and external ear.",
+          "wrongReasons": {
+            "0": "Storing large amounts of calcium is a primary function of mineralized BONE, not cartilage.",
+            "1": "Red blood cell production (hematopoiesis) occurs in bone marrow, not cartilage.",
+            "3": "Transmitting electrical impulses is the function of nervous tissue."
+          }
         },
         {
           "id": "l14_q8",
@@ -6122,7 +6392,12 @@ window.SUBJECT_PHY101 = {
             "Calcified cartilage"
           ],
           "answer": 2,
-          "explanation": "Hyaline cartilage is the most abundant type, featuring a smooth, glassy matrix with fine, barely visible collagen fibers."
+          "explanation": "Hyaline cartilage is the most abundant cartilage type, featuring a smooth, glassy matrix with fine collagen fibers.",
+          "wrongReasons": {
+            "0": "Elastic cartilage contains abundant elastic fibers and is more flexible, rather than the most common glassy type.",
+            "1": "Fibrocartilage contains thick, coarse bundles of collagen fibers for heavy compression/tension.",
+            "3": "'Calcified cartilage' is not one of the three standard histological cartilage types (hyaline, elastic, fibrocartilage)."
+          }
         },
         {
           "id": "l14_q9",
@@ -6135,7 +6410,12 @@ window.SUBJECT_PHY101 = {
             "Menisci of the knee joint"
           ],
           "answer": 2,
-          "explanation": "Hyaline cartilage forms the nose, costal (rib) cartilages, tracheal rings, articular ends of long bones, and the embryonic skeleton."
+          "explanation": "Hyaline cartilage is found in the nose, ends of long bones (articular cartilage), costal cartilages of ribs, tracheal rings, and the fetal skeleton.",
+          "wrongReasons": {
+            "0": "The outer ear (pinna) and epiglottis are composed of ELASTIC cartilage.",
+            "1": "Intervertebral discs and the pubic symphysis are composed of FIBROCARTILAGE.",
+            "3": "Knee menisci are composed of fibrocartilage."
+          }
         },
         {
           "id": "l14_q10",
@@ -6148,7 +6428,12 @@ window.SUBJECT_PHY101 = {
             "It lacks chondrocytes"
           ],
           "answer": 1,
-          "explanation": "Elastic cartilage adds dense networks of elastic fibers to collagen, giving it superior flexibility and springy recoil."
+          "explanation": "Elastic cartilage contains dense networks of elastic fibers alongside collagen, giving it greater flexibility and elastic recoil than hyaline cartilage.",
+          "wrongReasons": {
+            "0": "Thick bundles of collagen make FIBROCARTILAGE tough, whereas elastic cartilage is distinguished by elastic fibers.",
+            "2": "Elastic cartilage is flexible and uncalcified, not completely calcified.",
+            "3": "Elastic cartilage contains chondrocytes inside lacunae just like other cartilages."
+          }
         },
         {
           "id": "l14_q11",
@@ -6161,7 +6446,12 @@ window.SUBJECT_PHY101 = {
             "Intervertebral discs"
           ],
           "answer": 2,
-          "explanation": "Elastic cartilage supports flexible structures that maintain shape, notably the outer ear (pinna) and epiglottis."
+          "explanation": "Elastic cartilage is located where flexible recoil is required, such as the outer ear (pinna) and the epiglottis.",
+          "wrongReasons": {
+            "0": "Tracheal rings are composed of hyaline cartilage.",
+            "1": "Costal (rib) cartilages are composed of hyaline cartilage.",
+            "3": "Intervertebral discs are composed of fibrocartilage."
+          }
         },
         {
           "id": "l14_q12",
@@ -6174,7 +6464,12 @@ window.SUBJECT_PHY101 = {
             "Articular cartilage"
           ],
           "answer": 2,
-          "explanation": "Fibrocartilage is packed with thick, tough collagen bundles designed to withstand heavy compression and tension."
+          "explanation": "Fibrocartilage contains thick, dense bundles of collagen fibers, making it very tough and resistant to strong compression and tension.",
+          "wrongReasons": {
+            "0": "Hyaline cartilage has only fine collagen fibers and a smooth glassy matrix.",
+            "1": "Elastic cartilage emphasizes elastic fibers for flexibility rather than thick collagen bundles for heavy compression.",
+            "3": "Articular cartilage on joints is hyaline cartilage rather than a distinct third histological class."
+          }
         },
         {
           "id": "l14_q13",
@@ -6187,7 +6482,12 @@ window.SUBJECT_PHY101 = {
             "The tip of the nose"
           ],
           "answer": 2,
-          "explanation": "Fibrocartilage forms shock-absorbing pads in intervertebral discs, the pubic symphysis, and the menisci of the knee."
+          "explanation": "Fibrocartilage is found in tough load-bearing structures such as intervertebral discs, the pubic symphysis, and the menisci of the knee.",
+          "wrongReasons": {
+            "0": "Most of the fetal skeleton is initially formed from hyaline cartilage.",
+            "1": "The epiglottis is made of elastic cartilage.",
+            "3": "The tip of the nose is supported by hyaline cartilage."
+          }
         }
       ]
     },
@@ -6211,7 +6511,12 @@ window.SUBJECT_PHY101 = {
             "Plasma and platelets"
           ],
           "answer": 1,
-          "explanation": "Bone matrix combines organic collagen fibers (flexibility/tensile strength) with inorganic calcium phosphate/carbonate salts (hardness/rigidity)."
+          "explanation": "Bone matrix combines organic collagen fibers (giving tensile strength and toughness) with inorganic calcium salts (calcium phosphate/carbonate giving hardness and rigidity).",
+          "wrongReasons": {
+            "0": "Bone relies on collagen and inorganic calcium salts rather than elastin as its primary matrix.",
+            "2": "Reticular fibers and water do not account for bone's calcified hardness.",
+            "3": "Plasma and platelets are components of blood, not calcified bone matrix."
+          }
         },
         {
           "id": "l15_q2",
@@ -6224,7 +6529,12 @@ window.SUBJECT_PHY101 = {
             "They produce blood cells"
           ],
           "answer": 2,
-          "explanation": "Osteoblasts are bone-forming cells that synthesize and secrete new organic bone matrix (osteoid) for calcification."
+          "explanation": "Osteoblasts are bone-building cells that synthesize and secrete new organic bone matrix for mineralization.",
+          "wrongReasons": {
+            "0": "Mature bone cells maintaining matrix within lacunae are osteocytes, not osteoblasts.",
+            "1": "Breaking down bone matrix is the role of OSTEOCLASTS, not osteoblasts.",
+            "3": "Blood cells are formed by hematopoietic stem cells in bone marrow, not by osteoblasts."
+          }
         },
         {
           "id": "l15_q3",
@@ -6237,7 +6547,12 @@ window.SUBJECT_PHY101 = {
             "They form the perichondrium"
           ],
           "answer": 2,
-          "explanation": "Osteoclasts are large multinucleated cells that resorb (break down) bone matrix for remodeling and blood calcium regulation."
+          "explanation": "Osteoclasts break down (resorb) bone matrix, enabling bone remodeling and regulating blood calcium levels.",
+          "wrongReasons": {
+            "0": "Building new bone matrix is the job of OSTEOBLASTS, not osteoclasts.",
+            "1": "Mature bone cells inside lacunae are osteocytes.",
+            "3": "The perichondrium is a fibrous connective tissue sheath around cartilage, formed by fibroblasts/chondroblasts."
+          }
         },
         {
           "id": "l15_q4",
@@ -6250,7 +6565,12 @@ window.SUBJECT_PHY101 = {
             "Releasing histamine during inflammation"
           ],
           "answer": 3,
-          "explanation": "Releasing histamine is a mast cell function in connective tissue, not a function of bone."
+          "explanation": "Releasing histamine is a function of mast cells (and basophils) in connective tissue—not a function of bone.",
+          "wrongReasons": {
+            "0": "Providing the structural framework of the skeleton IS a primary function of bone.",
+            "1": "Storing minerals like calcium and phosphorus IS a major metabolic function of bone.",
+            "2": "Housing bone marrow for hematopoiesis IS a key function of bone."
+          }
         },
         {
           "id": "l15_q5",
@@ -6263,7 +6583,12 @@ window.SUBJECT_PHY101 = {
             "Into parallel bundles of elastic fibers"
           ],
           "answer": 1,
-          "explanation": "Compact bone in long-bone shafts (diaphyses) is organized into cylindrical osteons (Haversian systems) with concentric lamellae around a central canal."
+          "explanation": "Compact bone in the shaft (diaphysis) of long bones is organized into osteons (Haversian systems), each having a central canal surrounded by concentric rings of bone matrix.",
+          "wrongReasons": {
+            "0": "A network of thin plates (trabeculae) describes SPONGY bone, not compact bone osteons.",
+            "2": "A gel-like matrix with chondrocytes describes cartilage, not calcified compact bone.",
+            "3": "Parallel bundles of elastic fibers describe dense elastic tissue, not compact bone osteons."
+          }
         },
         {
           "id": "l15_q6",
@@ -6276,7 +6601,12 @@ window.SUBJECT_PHY101 = {
             "In the cartilaginous rings of the trachea"
           ],
           "answer": 1,
-          "explanation": "Spongy (cancellous) bone occupies the expanded ends (epiphyses) of long bones and the interior of flat bones."
+          "explanation": "Spongy (cancellous) bone is located at the ends (epiphyses) of long bones and within the interior of flat bones.",
+          "wrongReasons": {
+            "0": "The shaft (diaphysis) of long bones is composed primarily of dense compact bone.",
+            "2": "The outer shell of bones is formed by compact bone, not spongy bone.",
+            "3": "Tracheal rings are made of hyaline cartilage, not bone."
+          }
         },
         {
           "id": "l15_q7",
@@ -6289,7 +6619,12 @@ window.SUBJECT_PHY101 = {
             "Central canals; filled with blood vessels"
           ],
           "answer": 1,
-          "explanation": "Spongy bone forms a honeycomb lattice of thin bony plates called trabeculae, whose open spaces house bone marrow."
+          "explanation": "Spongy bone consists of a lattice of thin bony plates called trabeculae, with spaces between them filled by bone marrow.",
+          "wrongReasons": {
+            "0": "Osteons are cylindrical units of compact bone, and spaces contain bone marrow rather than plasma.",
+            "2": "Lacunae are small cavities housing cells, whereas the bony plates themselves are trabeculae.",
+            "3": "Central canals run through compact bone osteons rather than naming the spongy plates."
+          }
         },
         {
           "id": "l15_q8",
@@ -6302,7 +6637,12 @@ window.SUBJECT_PHY101 = {
             "Reflux esophagitis"
           ],
           "answer": 2,
-          "explanation": "Osteoporosis is marked by progressive loss of bone mineral density and calcium, leaving bones porous, weak, and fracture-prone."
+          "explanation": "Osteoporosis is characterized by decreased bone mass and calcium loss, making bones brittle and prone to fractures.",
+          "wrongReasons": {
+            "0": "Arthritis involves joint inflammation and articular cartilage degeneration rather than systemic calcium loss from bone.",
+            "1": "Osteomalacia is softening of bone matrix due to defective mineralization/Vitamin D deficiency.",
+            "3": "Reflux esophagitis is acid irritation of the esophageal lining, unrelated to bone calcium loss."
+          }
         },
         {
           "id": "l15_q9",
@@ -6315,7 +6655,12 @@ window.SUBJECT_PHY101 = {
             "A lack of iron in the blood"
           ],
           "answer": 0,
-          "explanation": "Vitamin D deficiency impairs intestinal calcium absorption and bone mineralization, causing soft bones—Rickets in children and Osteomalacia in adults."
+          "explanation": "Vitamin D deficiency impairs calcium absorption and bone mineralization, causing soft, weak bones—known as rickets in growing children and osteomalacia in adults.",
+          "wrongReasons": {
+            "1": "Degeneration of joint cartilage is associated with arthritis, not rickets/osteomalacia from Vitamin D deficiency.",
+            "2": "Mutations in the fibrillin gene cause Marfan syndrome.",
+            "3": "Iron deficiency causes anemia rather than soft unmineralized bones."
+          }
         },
         {
           "id": "l15_q10",
@@ -6328,7 +6673,12 @@ window.SUBJECT_PHY101 = {
             "Overproduction of synovial fluid"
           ],
           "answer": 2,
-          "explanation": "Arthritis produces joint pain and stiffness primarily due to degeneration and inflammation of articular cartilage."
+          "explanation": "Joint pain and stiffness in arthritis are closely tied to degeneration and loss of smooth articular cartilage within joints.",
+          "wrongReasons": {
+            "0": "Calcium loss from bone mass characterizes osteoporosis rather than joint cartilage degeneration in arthritis.",
+            "1": "Vitamin D deficiency causes rickets/osteomalacia rather than joint cartilage wear.",
+            "3": "Joint stiffness and pain in arthritis reflect cartilage degeneration/inflammation rather than excess synovial fluid."
+          }
         }
       ]
     },
@@ -6352,7 +6702,12 @@ window.SUBJECT_PHY101 = {
             "Synovial fluid and cerebrospinal fluid"
           ],
           "answer": 1,
-          "explanation": "The human body contains two fluid connective tissues: blood (in cardiovascular vessels) and lymph (in lymphatic vessels)."
+          "explanation": "The human body has two specialized fluid connective tissues: blood (circulating within cardiovascular vessels) and lymph (flowing through lymphatic vessels).",
+          "wrongReasons": {
+            "0": "Serum is blood plasma after clotting factors (fibrinogen) have been removed—not a separate fluid connective tissue from blood.",
+            "2": "Extracellular and intracellular fluid describe fluid compartments by anatomical location rather than naming the two fluid connective tissues.",
+            "3": "Synovial and cerebrospinal fluids are specialized lubricating/cushioning fluids, whereas blood and lymph are the two fluid connective tissues."
+          }
         },
         {
           "id": "l16_q2",
@@ -6365,7 +6720,12 @@ window.SUBJECT_PHY101 = {
             "Red blood cells and platelets"
           ],
           "answer": 1,
-          "explanation": "Whole blood consists of a liquid extracellular matrix (plasma) and suspended cellular formed elements."
+          "explanation": "Whole blood consists of a liquid extracellular matrix called plasma together with suspended cellular formed elements (erythrocytes, leukocytes, and platelets).",
+          "wrongReasons": {
+            "0": "Listing only erythrocytes and leukocytes omits platelets and the liquid plasma matrix.",
+            "2": "Water and hemoglobin describe chemical/molecular constituents rather than blood's two structural components (plasma + formed elements).",
+            "3": "Listing only red blood cells and platelets omits white blood cells and plasma."
+          }
         },
         {
           "id": "l16_q3",
@@ -6378,7 +6738,12 @@ window.SUBJECT_PHY101 = {
             "Thrombocytes (Platelets)"
           ],
           "answer": 2,
-          "explanation": "Plasma is the liquid matrix of blood; formed elements specifically refer to RBCs, WBCs, and platelets."
+          "explanation": "Plasma is the fluid extracellular matrix of blood, whereas 'formed elements' specifically refers to the cellular components—erythrocytes, leukocytes, and platelets.",
+          "wrongReasons": {
+            "0": "Erythrocytes (RBCs) ARE formed elements of blood.",
+            "1": "Leukocytes (WBCs) ARE formed elements of blood.",
+            "3": "Thrombocytes (platelets) ARE formed elements of blood."
+          }
         },
         {
           "id": "l16_q4",
@@ -6391,7 +6756,12 @@ window.SUBJECT_PHY101 = {
             "90%"
           ],
           "answer": 1,
-          "explanation": "Plasma makes up roughly 55% of whole blood volume, while formed elements account for about 45%."
+          "explanation": "Plasma typically makes up about 55% of whole blood volume, while formed elements account for roughly 45% (hematocrit).",
+          "wrongReasons": {
+            "0": "45% is the approximate volume share of formed elements (especially RBCs), not plasma.",
+            "2": "10% is far too low—plasma forms over half of whole blood volume.",
+            "3": "90% is roughly the water percentage INSIDE plasma itself, not plasma's share of whole blood."
+          }
         },
         {
           "id": "l16_q5",
@@ -6404,7 +6774,12 @@ window.SUBJECT_PHY101 = {
             "Digesting food in the stomach"
           ],
           "answer": 2,
-          "explanation": "Blood is the body's main transport highway—delivering oxygen, nutrients, and hormones while removing CO2 and metabolic wastes."
+          "explanation": "Blood serves as the body's internal transport medium—delivering oxygen, nutrients, and hormones to tissues while carrying away carbon dioxide and metabolic wastes.",
+          "wrongReasons": {
+            "0": "Generating electrical impulses is the specialized function of nervous tissue, not blood.",
+            "1": "Producing estrogen is an endocrine role of the ovaries, whereas blood transports hormones.",
+            "3": "Digesting food occurs in the gastrointestinal tract via digestive enzymes and acid, not inside circulating blood."
+          }
         },
         {
           "id": "l16_q6",
@@ -6417,7 +6792,12 @@ window.SUBJECT_PHY101 = {
             "It regulates bone growth directly"
           ],
           "answer": 1,
-          "explanation": "Beyond transport and immunity, blood distributes body heat and regulates fluid volume, electrolyte balance, and blood pH."
+          "explanation": "Beyond transport and immune defense, blood helps distribute body heat and maintains homeostasis of tissue fluid volume, electrolytes, and blood pH.",
+          "wrongReasons": {
+            "0": "Conscious thought is a higher cortical function of the brain, not blood.",
+            "2": "Bile is synthesized by hepatocytes in the liver, not by blood.",
+            "3": "Bone growth is regulated by osteoblasts/osteoclasts and hormones rather than direct control by blood."
+          }
         },
         {
           "id": "l16_q7",
@@ -6430,7 +6810,12 @@ window.SUBJECT_PHY101 = {
             "Macrophages"
           ],
           "answer": 2,
-          "explanation": "Erythrocytes (red blood cells) vastly outnumber white blood cells and platelets, making them the most abundant formed element."
+          "explanation": "Erythrocytes (red blood cells) are by far the most abundant formed elements in blood, outnumbering leukocytes and platelets.",
+          "wrongReasons": {
+            "0": "Leukocytes (WBCs) are far fewer in number than erythrocytes.",
+            "1": "Platelets are numerous cell fragments, but erythrocytes remain the most abundant blood cell component.",
+            "3": "Macrophages reside primarily in tissues rather than circulating as the most abundant blood element."
+          }
         },
         {
           "id": "l16_q8",
@@ -6443,7 +6828,12 @@ window.SUBJECT_PHY101 = {
             "Cube-shaped and tightly packed"
           ],
           "answer": 1,
-          "explanation": "Mature human RBCs are small, flexible, biconcave discs without a nucleus, optimizing surface area for gas diffusion."
+          "explanation": "A mature human erythrocyte is a small, biconcave disc that lacks a nucleus—maximizing surface area-to-volume ratio and flexibility for oxygen/CO2 exchange.",
+          "wrongReasons": {
+            "0": "Mature RBCs are small, flattened biconcave discs lacking a nucleus—not large multinucleated spheres.",
+            "2": "Star-shaped cells with dendrites describe neurons or dendritic cells, not erythrocytes.",
+            "3": "Cube-shaped cells describe cuboidal epithelium, not biconcave red blood cells."
+          }
         },
         {
           "id": "l16_q9",
@@ -6456,7 +6846,12 @@ window.SUBJECT_PHY101 = {
             "To produce antibodies"
           ],
           "answer": 2,
-          "explanation": "Erythrocytes transport O2 from the lungs to systemic tissues and carry CO2 back from tissues to the lungs."
+          "explanation": "Erythrocytes carry oxygen from the lungs to peripheral tissues and transport carbon dioxide from tissues back to the lungs for exhalation.",
+          "wrongReasons": {
+            "0": "Fighting infections is the primary role of leukocytes (white blood cells), not erythrocytes.",
+            "1": "Forming blood clots is carried out by platelets and clotting factors rather than red blood cells.",
+            "3": "Antibodies are produced by B-cell–derived plasma cells, not erythrocytes."
+          }
         },
         {
           "id": "l16_q10",
@@ -6469,7 +6864,12 @@ window.SUBJECT_PHY101 = {
             "Bilirubin"
           ],
           "answer": 2,
-          "explanation": "Hemoglobin is the iron-containing respiratory pigment responsible for the red color of erythrocytes and blood."
+          "explanation": "Hemoglobin is the iron-containing protein pigment inside red blood cells that gives erythrocytes and blood their red color.",
+          "wrongReasons": {
+            "0": "Melanin is the dark pigment produced by melanocytes in the skin, not the red pigment of blood.",
+            "1": "Carotene is a yellow-orange pigment, not the red oxygen-carrying pigment of RBCs.",
+            "3": "Bilirubin is a yellowish breakdown product of heme metabolism, not the normal red pigment of intact hemoglobin."
+          }
         },
         {
           "id": "l16_q11",
@@ -6482,7 +6882,12 @@ window.SUBJECT_PHY101 = {
             "A calcium-based matrix"
           ],
           "answer": 2,
-          "explanation": "Each hemoglobin molecule has four subunits, each pairing a globin polypeptide chain with an iron-containing heme group."
+          "explanation": "Each hemoglobin molecule has four subunits, each consisting of a globin protein chain paired with an iron-containing heme group.",
+          "wrongReasons": {
+            "0": "Hemoglobin is a conjugated metalloprotein (globin + heme), not a simple lipid.",
+            "1": "Hemoglobin is a four-subunit protein-heme complex, not a single carbohydrate chain.",
+            "3": "Bone matrix contains calcium salts, whereas hemoglobin relies on iron within heme groups."
+          }
         },
         {
           "id": "l16_q12",
@@ -6495,7 +6900,12 @@ window.SUBJECT_PHY101 = {
             "Potassium"
           ],
           "answer": 1,
-          "explanation": "Each heme group contains a central iron (Fe2+) atom that reversibly binds one oxygen molecule for transport."
+          "explanation": "Iron (within each heme ring) forms a reversible, loose association with oxygen, enabling hemoglobin to load O2 in the lungs and unload it in tissues.",
+          "wrongReasons": {
+            "0": "Calcium is essential for bone matrix, muscle contraction, and clotting, but oxygen binds to IRON in heme.",
+            "2": "Magnesium is central to plant chlorophyll, not human hemoglobin.",
+            "3": "Potassium is a major intracellular cation rather than the oxygen-binding atom in hemoglobin."
+          }
         },
         {
           "id": "l16_q13",
@@ -6508,7 +6918,12 @@ window.SUBJECT_PHY101 = {
             "High blood pressure"
           ],
           "answer": 1,
-          "explanation": "Anemia is clinically defined as a decreased number of RBCs or reduced hemoglobin concentration, lowering oxygen-carrying capacity."
+          "explanation": "Anemia is clinically defined as a reduced number of red blood cells (RBCs) or a decreased hemoglobin level, lowering blood oxygen-carrying capacity.",
+          "wrongReasons": {
+            "0": "An elevated white blood cell count is leukocytosis (or leukemia if malignant), not anemia.",
+            "2": "Impaired blood clotting occurs in conditions like hemophilia or thrombocytopenia, not anemia.",
+            "3": "High blood pressure is hypertension, distinct from anemia."
+          }
         },
         {
           "id": "l16_q14",
@@ -6521,7 +6936,12 @@ window.SUBJECT_PHY101 = {
             "Hypertension"
           ],
           "answer": 2,
-          "explanation": "Reduced hemoglobin perfusion makes skin and mucous membranes (such as nail beds and conjunctiva) appear pale (pallor)."
+          "explanation": "Pallor (paleness of skin and mucous membranes such as nail beds) is a classic clinical sign of anemia due to reduced hemoglobin/red cell perfusion.",
+          "wrongReasons": {
+            "0": "Leukemia is a malignancy of white blood cell precursors rather than the primary condition signaled by classic anemic pallor.",
+            "1": "Hemophilia is a bleeding/coagulation disorder rather than the hallmark cause of pallor.",
+            "3": "Hypertension is elevated arterial pressure and does not cause paleness of the nail beds/skin."
+          }
         },
         {
           "id": "l16_q15",
@@ -6534,7 +6954,12 @@ window.SUBJECT_PHY101 = {
             "Increased appetite"
           ],
           "answer": 1,
-          "explanation": "Insufficient oxygen delivery in anemia classically causes fatigue, shortness of breath, dizziness, and headaches."
+          "explanation": "Reduced tissue oxygen delivery in anemia commonly causes fatigue, weakness, shortness of breath, dizziness, and headache.",
+          "wrongReasons": {
+            "0": "Yellowing of the skin/sclera is jaundice (hyperbilirubinemia), not a typical symptom of simple anemia.",
+            "2": "Muscle hypertrophy is enlargement of muscle fibers from exercise/anabolism, not an anemia symptom.",
+            "3": "Anemia typically causes fatigue and reduced stamina rather than an increased appetite."
+          }
         },
         {
           "id": "l16_q16",
@@ -6547,7 +6972,12 @@ window.SUBJECT_PHY101 = {
             "They are red, while RBCs are white"
           ],
           "answer": 2,
-          "explanation": "Unlike anucleate RBCs, white blood cells retain a distinct nucleus (which stains clearly under microscopy)."
+          "explanation": "Unlike anucleate mature RBCs, leukocytes (white blood cells) possess a nucleus—and appear translucent/colorless in fresh state unless stained.",
+          "wrongReasons": {
+            "0": "White blood cells are generally larger than biconcave RBCs and are not biconcave discs.",
+            "1": "Mature human RBCs lack a nucleus, whereas leukocytes DO have a nucleus.",
+            "3": "In fresh unstained blood, WBCs are actually white/translucent—not 'red'—and RBCs appear red due to hemoglobin."
+          }
         },
         {
           "id": "l16_q17",
@@ -6560,7 +6990,12 @@ window.SUBJECT_PHY101 = {
             "To transport lipids"
           ],
           "answer": 2,
-          "explanation": "All leukocyte subtypes cooperate to defend the body against pathogens, toxins, and abnormal cells."
+          "explanation": "The overarching function of all white blood cells (leukocytes) is protecting the body against infectious agents, foreign invaders, and disease.",
+          "wrongReasons": {
+            "0": "Oxygen transport is performed by hemoglobin inside erythrocytes, not by white blood cells.",
+            "1": "Blood clotting is driven by platelets and plasma coagulation factors.",
+            "3": "Lipid transport is carried by lipoproteins and chylomicrons/lacteals rather than serving as the primary role of WBCs."
+          }
         },
         {
           "id": "l16_q18",
@@ -6573,7 +7008,12 @@ window.SUBJECT_PHY101 = {
             "They transport carbon dioxide"
           ],
           "answer": 1,
-          "explanation": "Phagocytic leukocytes (like neutrophils and macrophages) engulf and enzymatically digest invading microbes and cellular debris."
+          "explanation": "Phagocytic leukocytes (such as neutrophils and macrophages) engulf and enzymatically digest invading pathogens like bacteria and cellular debris.",
+          "wrongReasons": {
+            "0": "Producing antibodies is carried out by B lymphocytes/plasma cells, whereas 'phagocytic' means engulfing and digesting particles.",
+            "2": "Clumping together to plug vessel leaks is performed by platelets, not phagocytosis.",
+            "3": "Carbon dioxide transport is carried largely as bicarbonate/carbaminohemoglobin/dissolved CO2, not by engulfing CO2."
+          }
         },
         {
           "id": "l16_q19",
@@ -6586,7 +7026,12 @@ window.SUBJECT_PHY101 = {
             "Lymphocytes"
           ],
           "answer": 0,
-          "explanation": "Neutrophils are the most abundant WBCs and act as rapid first responders arriving first at sites of acute infection."
+          "explanation": "Neutrophils are the most abundant white blood cells and are typically the first to arrive and respond at sites of acute infection.",
+          "wrongReasons": {
+            "1": "Eosinophils primarily target parasites and mediate allergic responses rather than acting as the first acute bacterial responders.",
+            "2": "Basophils are rare granulocytes involved in allergy/histamine release rather than first-line acute infection response.",
+            "3": "Lymphocytes mediate slower adaptive immune responses (or NK killing) rather than being the initial acute neutrophil wave."
+          }
         },
         {
           "id": "l16_q20",
@@ -6599,7 +7044,12 @@ window.SUBJECT_PHY101 = {
             "Neutrophils"
           ],
           "answer": 2,
-          "explanation": "Lymphocytes—specifically B cells differentiating into plasma cells—produce targeted antibodies against foreign antigens."
+          "explanation": "Lymphocytes—specifically B cells that differentiate into plasma cells—produce targeted antibodies to neutralize pathogens and toxins.",
+          "wrongReasons": {
+            "0": "Monocytes differentiate into tissue macrophages for phagocytosis rather than producing antibodies.",
+            "1": "Eosinophils release toxins against parasites and participate in allergies rather than producing antibodies.",
+            "3": "Neutrophils are acute phagocytes and do not produce antibodies."
+          }
         },
         {
           "id": "l16_q21",
@@ -6612,7 +7062,12 @@ window.SUBJECT_PHY101 = {
             "Neutrophils"
           ],
           "answer": 0,
-          "explanation": "Eosinophils participate in allergic inflammatory reactions and defense against parasitic worms."
+          "explanation": "Eosinophils are white blood cells closely associated with allergic reactions and defense against parasitic infections.",
+          "wrongReasons": {
+            "1": "Lymphocytes mediate adaptive cellular/humoral immunity rather than being the classic allergy granulocytes.",
+            "2": "Monocytes become tissue macrophages to clear debris.",
+            "3": "Neutrophils are acute bacterial phagocytes forming pus."
+          }
         },
         {
           "id": "l16_q22",
@@ -6625,7 +7080,12 @@ window.SUBJECT_PHY101 = {
             "Eosinophils"
           ],
           "answer": 1,
-          "explanation": "Monocytes migrate from blood into tissues and differentiate into macrophages to phagocytize dead cells and debris."
+          "explanation": "Monocytes circulate in blood and migrate into tissues where they become macrophages specialized in phagocytizing dead cells and debris.",
+          "wrongReasons": {
+            "0": "Basophils release histamine in inflammation/allergy rather than serving as the primary tissue cleaners of dead cells.",
+            "2": "Lymphocytes mediate specific immune recognition and antibody/cell-mediated responses.",
+            "3": "Eosinophils combat parasites and participate in allergic reactions."
+          }
         },
         {
           "id": "l16_q23",
@@ -6638,7 +7098,12 @@ window.SUBJECT_PHY101 = {
             "Specialized red blood cells"
           ],
           "answer": 1,
-          "explanation": "Platelets are membrane-bound cytoplasmic fragments shed from giant bone marrow cells (megakaryocytes)."
+          "explanation": "Platelets (thrombocytes) are small cell fragments pinched off from giant megakaryocyte cells in the bone marrow.",
+          "wrongReasons": {
+            "0": "Platelets are cytoplasmic cell fragments lacking a nucleus, not whole nucleated cells.",
+            "2": "Platelets are membrane-bound cellular fragments, not long fibrous proteins.",
+            "3": "Platelets are distinct fragments from megakaryocytes, not specialized red blood cells."
+          }
         },
         {
           "id": "l16_q24",
@@ -6651,7 +7116,12 @@ window.SUBJECT_PHY101 = {
             "To produce antibodies"
           ],
           "answer": 2,
-          "explanation": "When a blood vessel tears, platelets adhere and aggregate to form a temporary hemostatic plug that halts bleeding."
+          "explanation": "Platelets adhere and clump together at injury sites to form a hemostatic plug that seals damaged blood vessels and stops bleeding.",
+          "wrongReasons": {
+            "0": "Oxygen transport is performed by hemoglobin in red blood cells.",
+            "1": "Phagocytizing bacteria is performed by phagocytic white blood cells like neutrophils and macrophages.",
+            "3": "Antibodies are produced by B-cell–derived plasma cells."
+          }
         },
         {
           "id": "l16_q25",
@@ -6664,7 +7134,12 @@ window.SUBJECT_PHY101 = {
             "A leukocyte wall"
           ],
           "answer": 1,
-          "explanation": "Coagulation cascades weave insoluble fibrin threads into a stable mesh that reinforces and seals the platelet plug."
+          "explanation": "During coagulation, a meshwork of insoluble fibrin threads forms over and through the platelet plug to stabilize and seal the clot.",
+          "wrongReasons": {
+            "0": "Collagen is a connective tissue fiber, whereas the clotting mesh securing a platelet plug is made of fibrin.",
+            "2": "The endothelium is the inner cellular lining of blood vessels, not the fibrin clot mesh.",
+            "3": "Leukocytes are white blood cells rather than the fibrous mesh holding a blood clot together."
+          }
         },
         {
           "id": "l16_q26",
@@ -6677,7 +7152,12 @@ window.SUBJECT_PHY101 = {
             "The digestive fluid in the stomach"
           ],
           "answer": 1,
-          "explanation": "Lymph is clear fluid formed when excess interstitial tissue fluid enters lymphatic capillaries, carrying immune white blood cells."
+          "explanation": "Lymph is clear fluid formed from interstitial tissue fluid that enters lymphatic vessels and carries white blood cells (lymphocytes).",
+          "wrongReasons": {
+            "0": "Plasma is the fluid component of BLOOD inside cardiovascular vessels, whereas lymph is fluid inside lymphatic vessels.",
+            "2": "Fluid inside red blood cells is intracellular cytoplasm/hemoglobin solution, not lymph.",
+            "3": "Digestive fluid in the stomach is gastric juice, not lymph."
+          }
         },
         {
           "id": "l16_q27",
@@ -6690,7 +7170,12 @@ window.SUBJECT_PHY101 = {
             "To produce red blood cells"
           ],
           "answer": 1,
-          "explanation": "Lymphatic vessels collect excess interstitial fluid and leaked proteins from tissues and return them to the venous circulation."
+          "explanation": "Lymphatic vessels collect excess interstitial fluid and leaked proteins from tissues and return them to the bloodstream to prevent edema.",
+          "wrongReasons": {
+            "0": "The heart—not lymphatic vessels—pumps blood through the circulatory system.",
+            "2": "Red blood cells in blood vessels—not lymphatic vessels—transport oxygen to tissues.",
+            "3": "Red blood cells are produced in red bone marrow, not by lymphatic vessels."
+          }
         },
         {
           "id": "l16_q28",
@@ -6703,7 +7188,12 @@ window.SUBJECT_PHY101 = {
             "Water"
           ],
           "answer": 2,
-          "explanation": "Specialized intestinal lymphatic capillaries (lacteals) absorb dietary fats from the small intestine."
+          "explanation": "In the small intestine, specialized lymphatic capillaries (lacteals) absorb digested dietary fat molecules that are too large to enter blood capillaries directly.",
+          "wrongReasons": {
+            "0": "Monosaccharides (digested carbohydrates) are absorbed primarily into intestinal blood capillaries rather than lacteals.",
+            "1": "Amino acids (digested proteins) are absorbed primarily into intestinal blood capillaries rather than lacteals.",
+            "3": "Most water is absorbed across intestinal epithelium into blood capillaries rather than primarily via lacteals."
+          }
         },
         {
           "id": "l16_q29",
@@ -6716,7 +7206,12 @@ window.SUBJECT_PHY101 = {
             "Bone; in the skeletal system"
           ],
           "answer": 1,
-          "explanation": "Lymph nodes are encapsulated fibrous connective tissue organs stationed along lymphatic vessels to filter lymph."
+          "explanation": "Lymph nodes are encapsulated structures with fibrous connective tissue located along lymphatic vessels to filter lymph.",
+          "wrongReasons": {
+            "0": "Lymph nodes are not muscle tissue located inside the heart.",
+            "2": "Lymph nodes are lymphoid/fibrous structures along lymphatic vessels, not nervous tissue in the brain.",
+            "3": "Lymph nodes are soft encapsulated lymphoid organs, not calcified bone."
+          }
         },
         {
           "id": "l16_q30",
@@ -6729,7 +7224,12 @@ window.SUBJECT_PHY101 = {
             "Because they produce red blood cells during illness"
           ],
           "answer": 1,
-          "explanation": "During infection, WBCs proliferate and accumulate inside lymph nodes while cleansing lymph, causing palpable node swelling."
+          "explanation": "During infection, lymph nodes swell as they filter pathogens/antigens and white blood cells multiply and congregate to mount an immune response.",
+          "wrongReasons": {
+            "0": "Lymph nodes filter lymph rather than filling up with excess blood.",
+            "2": "Fat absorption occurs in intestinal lacteals, not as the cause of infection-related lymph node swelling.",
+            "3": "Red blood cell production occurs in bone marrow, not by causing swollen lymph nodes during infection."
+          }
         }
       ]
     },
@@ -6753,7 +7253,12 @@ window.SUBJECT_PHY101 = {
             "To secrete hormones into the bloodstream"
           ],
           "answer": 2,
-          "explanation": "Muscular (contractile) tissue is uniquely specialized to shorten (contract) and generate force for movement."
+          "explanation": "Muscular tissue is specialized for contraction—shortening and generating mechanical force to produce movement.",
+          "wrongReasons": {
+            "0": "Generating and transmitting electrical impulses is the specialized property of nervous tissue.",
+            "1": "Providing a protective surface barrier is a primary function of epithelial tissue.",
+            "3": "Secreting hormones into the blood is performed by endocrine glands/cells."
+          }
         },
         {
           "id": "l17_q2",
@@ -6766,7 +7271,12 @@ window.SUBJECT_PHY101 = {
             "Osteoblast, Chondroblast, Fibroblast"
           ],
           "answer": 1,
-          "explanation": "The human body contains three distinct muscle types: skeletal, cardiac, and smooth muscle."
+          "explanation": "The three types of muscular tissue in the human body are skeletal, cardiac, and smooth muscle.",
+          "wrongReasons": {
+            "0": "Epithelial, connective, and nervous are the other three fundamental tissue classes—not muscle subtypes.",
+            "2": "Striated, nonstriated, and voluntary are descriptive classifications rather than the three anatomical muscle types.",
+            "3": "Osteoblasts, chondroblasts, and fibroblasts are connective tissue cells."
+          }
         },
         {
           "id": "l17_q3",
@@ -6779,7 +7289,12 @@ window.SUBJECT_PHY101 = {
             "Long and short"
           ],
           "answer": 1,
-          "explanation": "Morphologically under light microscopy, muscle is divided into striated (cross-banded) and nonstriated (smooth)."
+          "explanation": "Morphologically under light microscopy, muscle is divided into striated (showing cross-striations/bands) and nonstriated or smooth (lacking cross-striations).",
+          "wrongReasons": {
+            "0": "Voluntary and involuntary classify muscle FUNCTIONALLY by neural/conscious control, not morphologically by appearance.",
+            "2": "Skeletal and cardiac are two specific muscle types (both striated), leaving out smooth muscle and morphological grouping.",
+            "3": "Long and short are general shape/size terms rather than the morphological classification of muscle tissue."
+          }
         },
         {
           "id": "l17_q4",
@@ -6792,7 +7307,12 @@ window.SUBJECT_PHY101 = {
             "Fast-twitch and slow-twitch"
           ],
           "answer": 1,
-          "explanation": "Functionally, muscle is classified as voluntary (under conscious somatic control) or involuntary (autonomic/unconscious control)."
+          "explanation": "Functionally, muscle is classified as voluntary (under conscious control) or involuntary (operating without conscious control).",
+          "wrongReasons": {
+            "0": "Striated and smooth describe MORPHOLOGICAL appearance under a microscope, not functional control.",
+            "2": "Contracting and relaxing are phases of the contraction cycle rather than functional muscle classes.",
+            "3": "Fast-twitch and slow-twitch describe fiber contraction speed/fatigue traits rather than the basic voluntary vs. involuntary classification."
+          }
         },
         {
           "id": "l17_q5",
@@ -6805,7 +7325,12 @@ window.SUBJECT_PHY101 = {
             "Fibrin and globulin"
           ],
           "answer": 2,
-          "explanation": "Sliding interactions between thin actin filaments and thick myosin filaments generate muscular contraction."
+          "explanation": "Interaction between thin actin filaments and thick myosin filaments drives sarcomere shortening and muscle contraction.",
+          "wrongReasons": {
+            "0": "Collagen and elastin are extracellular connective tissue fibers, not intracellular contractile myofilaments.",
+            "1": "Keratin (intermediate filaments) and tubulin (microtubules) are cytoskeletal proteins rather than the contractile filaments of muscle.",
+            "3": "Fibrin forms blood clots and globulins are plasma/immune proteins."
+          }
         },
         {
           "id": "l17_q6",
@@ -6818,7 +7343,12 @@ window.SUBJECT_PHY101 = {
             "Visceral muscle"
           ],
           "answer": 2,
-          "explanation": "Skeletal muscles anchor to bones via dense regular connective tissue tendons to move the skeleton."
+          "explanation": "Skeletal muscle attaches via tendons to bones of the skeleton to move body parts and maintain posture.",
+          "wrongReasons": {
+            "0": "Cardiac muscle is found exclusively in the heart wall, not attached to skeletal bones.",
+            "1": "Smooth muscle lines hollow internal organs and vessels rather than attaching bones via tendons to move the skeleton.",
+            "3": "Visceral muscle is another name for smooth muscle in internal organs."
+          }
         },
         {
           "id": "l17_q7",
@@ -6831,7 +7361,12 @@ window.SUBJECT_PHY101 = {
             "Box-shaped with no nucleus"
           ],
           "answer": 2,
-          "explanation": "Skeletal muscle fibers are extremely long, unbranched cylindrical cells containing multiple flattened nuclei pushed to the periphery."
+          "explanation": "Skeletal muscle fibers are long, cylindrical, unbranched cells containing multiple nuclei located peripherally beneath the sarcolemma.",
+          "wrongReasons": {
+            "0": "Short, spindle-shaped, unbranched cells with a single nucleus describe SMOOTH muscle cells.",
+            "1": "Branched cells with intercalated discs and a single central nucleus describe CARDIAC muscle cells.",
+            "3": "Skeletal muscle fibers are multinucleated cylindrical cells, not box-shaped anucleate cells."
+          }
         },
         {
           "id": "l17_q8",
@@ -6844,7 +7379,12 @@ window.SUBJECT_PHY101 = {
             "Neither; they operate autonomously"
           ],
           "answer": 0,
-          "explanation": "Skeletal muscle is controlled consciously by the somatic nervous system, making it voluntary."
+          "explanation": "Skeletal muscles are under voluntary (conscious) control via the somatic nervous system.",
+          "wrongReasons": {
+            "1": "Cardiac and smooth muscles are involuntary, whereas skeletal muscle is under voluntary control.",
+            "2": "Skeletal muscle is characteristically voluntary rather than both voluntary and involuntary.",
+            "3": "Skeletal muscle requires motor nerve input from the nervous system and is voluntary."
+          }
         },
         {
           "id": "l17_q9",
@@ -6857,7 +7397,12 @@ window.SUBJECT_PHY101 = {
             "The presence of intercalated discs"
           ],
           "answer": 1,
-          "explanation": "The highly ordered overlap of actin and myosin myofilaments creates alternating dark (A) and light (I) cross-striations."
+          "explanation": "Cross-striations (alternating light and dark bands) result from the regular, overlapping arrangement of actin and myosin myofilaments inside the myofibrils.",
+          "wrongReasons": {
+            "0": "Peripheral multiple nuclei are a cellular feature of skeletal fibers, not the cause of light/dark cross-striations.",
+            "2": "Blood vessels run through connective tissue sheaths around fibers and do not create sarcomere striations.",
+            "3": "Intercalated discs are junctions unique to cardiac muscle, whereas skeletal muscle is also striated."
+          }
         },
         {
           "id": "l17_q10",
@@ -6870,7 +7415,12 @@ window.SUBJECT_PHY101 = {
             "The H zone"
           ],
           "answer": 2,
-          "explanation": "The sarcomere—spanning from one Z disc to the next Z disc—is the fundamental contractile unit of striated muscle."
+          "explanation": "The sarcomere—defined as the segment from one Z disc to the next Z disc—is the basic structural and functional contractile unit of striated muscle.",
+          "wrongReasons": {
+            "0": "The A band is the dark band corresponding to the length of the thick myosin filaments, not the full unit between Z discs.",
+            "1": "The I band is the light band containing thin actin filaments not overlapped by myosin.",
+            "3": "The H zone is the central region of the A band where thin filaments do not overlap thick filaments."
+          }
         },
         {
           "id": "l17_q11",
@@ -6883,7 +7433,12 @@ window.SUBJECT_PHY101 = {
             "In the heart wall"
           ],
           "answer": 3,
-          "explanation": "Cardiac muscle is located exclusively within the muscular wall (myocardium) of the heart."
+          "explanation": "Cardiac muscle is found exclusively in the heart wall (myocardium).",
+          "wrongReasons": {
+            "0": "The digestive tract wall contains smooth muscle, not cardiac muscle.",
+            "1": "Muscles attached to the skeleton are skeletal muscles.",
+            "2": "Blood vessel walls contain smooth muscle rather than cardiac muscle."
+          }
         },
         {
           "id": "l17_q12",
@@ -6896,7 +7451,12 @@ window.SUBJECT_PHY101 = {
             "Both are strictly involuntary"
           ],
           "answer": 1,
-          "explanation": "Cardiac muscle contracts rhythmically without conscious thought (involuntary), whereas skeletal muscle is voluntary."
+          "explanation": "Cardiac muscle is involuntary (pumping automatically without conscious control), whereas skeletal muscle is voluntary.",
+          "wrongReasons": {
+            "0": "This reverses them—cardiac muscle is involuntary and skeletal muscle is voluntary.",
+            "2": "Cardiac muscle is involuntary, not voluntary.",
+            "3": "Skeletal muscle is voluntary, not involuntary."
+          }
         },
         {
           "id": "l17_q13",
@@ -6909,7 +7469,12 @@ window.SUBJECT_PHY101 = {
             "They have multiple nuclei located peripherally"
           ],
           "answer": 2,
-          "explanation": "Cardiac myocytes are branched, typically have a single central nucleus, and join end-to-end via electrical/mechanical intercalated discs."
+          "explanation": "Cardiac muscle cells are branched, typically have a single centrally located nucleus, and connect end-to-end via intercalated discs.",
+          "wrongReasons": {
+            "0": "Cardiac muscle IS striated (like skeletal muscle), not non-striated.",
+            "1": "Cardiac cells are branched and shorter than unbranched skeletal muscle fibers.",
+            "3": "Multiple peripheral nuclei characterize skeletal muscle fibers, whereas cardiac cells usually have one central nucleus."
+          }
         },
         {
           "id": "l17_q14",
@@ -6922,7 +7487,12 @@ window.SUBJECT_PHY101 = {
             "Myocardial muscle"
           ],
           "answer": 1,
-          "explanation": "Smooth muscle is often called visceral muscle because it forms the walls of hollow internal organs (viscera)."
+          "explanation": "Smooth muscle is often called visceral muscle because it forms the walls of hollow internal organs (viscera) such as the GI tract, bladder, and airways.",
+          "wrongReasons": {
+            "0": "Somatic muscle refers to voluntary skeletal muscle of the body wall/limbs, not smooth muscle.",
+            "2": "Striated describes banded skeletal and cardiac muscle, whereas smooth muscle lacks striations.",
+            "3": "Myocardial refers to cardiac muscle of the heart."
+          }
         },
         {
           "id": "l17_q15",
@@ -6935,7 +7505,12 @@ window.SUBJECT_PHY101 = {
             "Rectangular with alternating light and dark bands"
           ],
           "answer": 2,
-          "explanation": "Smooth muscle cells are spindle-shaped (tapered ends) with a single central nucleus and no visible cross-striations."
+          "explanation": "Smooth muscle cells are spindle-shaped (tapered at both ends) with a single central nucleus and no cross-striations.",
+          "wrongReasons": {
+            "0": "Cylindrical multinucleated fibers describe skeletal muscle, not spindle-shaped single-nucleus smooth muscle cells.",
+            "1": "Branched cells with intercalated discs describe cardiac muscle, not smooth muscle.",
+            "3": "Smooth muscle cells are spindle-shaped and nonstriated, lacking alternating light/dark bands."
+          }
         },
         {
           "id": "l17_q16",
@@ -6948,7 +7523,12 @@ window.SUBJECT_PHY101 = {
             "Smooth muscle relies on collagen for contraction instead of actin"
           ],
           "answer": 1,
-          "explanation": "Smooth muscle contracts slowly and smoothly yet can sustain prolonged tonic contractions with minimal fatigue."
+          "explanation": "Compared to skeletal muscle, smooth muscle contracts more slowly but can sustain prolonged contractions with high resistance to fatigue.",
+          "wrongReasons": {
+            "0": "Smooth muscle contracts MORE slowly (not much faster) than skeletal muscle.",
+            "2": "Smooth muscle contraction is involuntary and not under conscious will.",
+            "3": "Smooth muscle still uses actin and myosin filaments for contraction—not collagen."
+          }
         },
         {
           "id": "l17_q17",
@@ -6961,7 +7541,12 @@ window.SUBJECT_PHY101 = {
             "Striated muscle"
           ],
           "answer": 2,
-          "explanation": "Smooth muscle in blood vessels, GI tract, and airways regulates lumen diameter and propels luminal contents."
+          "explanation": "Smooth muscle in the walls of hollow organs and blood vessels propels contents and regulates lumen diameter (such as peristalsis in the gut or vasoconstriction/vasodilation in vessels).",
+          "wrongReasons": {
+            "0": "Skeletal muscle moves bones of the skeleton rather than serving as the primary wall muscle moving luminal contents in viscera/vessels.",
+            "1": "Cardiac muscle pumps blood within the heart rather than lining digestive/vascular lumens generally.",
+            "3": "'Striated muscle' describes skeletal and cardiac muscle rather than the smooth muscle of hollow lumens."
+          }
         },
         {
           "id": "l17_q18",
@@ -6974,7 +7559,12 @@ window.SUBJECT_PHY101 = {
             "Visceral muscle"
           ],
           "answer": 2,
-          "explanation": "Skeletal muscle is the only muscle type that is both striated and under voluntary control."
+          "explanation": "Skeletal muscle is both striated (banded sarcomeres) and voluntary (consciously controlled).",
+          "wrongReasons": {
+            "0": "Smooth muscle is nonstriated and involuntary.",
+            "1": "Cardiac muscle is striated, but it is involuntary rather than voluntary.",
+            "3": "Visceral muscle is another term for smooth muscle (nonstriated and involuntary)."
+          }
         },
         {
           "id": "l17_q19",
@@ -6987,7 +7577,12 @@ window.SUBJECT_PHY101 = {
             "Myocardial muscle"
           ],
           "answer": 1,
-          "explanation": "Smooth muscle lacks striations and operates involuntarily under autonomic regulation."
+          "explanation": "Smooth muscle is involuntary and nonstriated (lacking cross-striations).",
+          "wrongReasons": {
+            "0": "Skeletal muscle is voluntary and striated.",
+            "2": "Cardiac muscle is striated, not nonstriated.",
+            "3": "'Myocardial muscle' refers to cardiac muscle, which is striated."
+          }
         },
         {
           "id": "l17_q20",
@@ -7000,7 +7595,12 @@ window.SUBJECT_PHY101 = {
             "Visceral muscle"
           ],
           "answer": 2,
-          "explanation": "Cardiac muscle combines striated sarcomere organization with involuntary rhythmic contraction."
+          "explanation": "Cardiac muscle is involuntary and striated.",
+          "wrongReasons": {
+            "0": "Skeletal muscle is voluntary rather than involuntary.",
+            "1": "Smooth muscle is nonstriated rather than striated.",
+            "3": "Visceral muscle refers to nonstriated smooth muscle."
+          }
         }
       ]
     },
@@ -7024,7 +7624,12 @@ window.SUBJECT_PHY101 = {
             "Muscular tissue"
           ],
           "answer": 2,
-          "explanation": "Nervous tissue forms the cellular foundation of the brain, spinal cord, and peripheral nerves."
+          "explanation": "Nervous tissue forms the cellular foundation of the nervous system (brain, spinal cord, and peripheral nerves) for rapid communication and control.",
+          "wrongReasons": {
+            "0": "Epithelial tissue forms covering sheets and glands rather than the nervous system's signaling foundation.",
+            "1": "Connective tissue supports, binds, and protects organs rather than forming neural signaling networks.",
+            "3": "Muscular tissue specializes in mechanical contraction rather than nervous communication."
+          }
         },
         {
           "id": "l18_q2",
@@ -7037,7 +7642,12 @@ window.SUBJECT_PHY101 = {
             "Erythrocytes and leukocytes"
           ],
           "answer": 2,
-          "explanation": "Nervous tissue contains two main cell classes: impulse-conducting neurons and supporting neuroglia (glial cells)."
+          "explanation": "Nervous tissue consists of two main cell types: excitable neurons (which transmit impulses) and neuroglia (supporting glial cells).",
+          "wrongReasons": {
+            "0": "Fibroblasts and macrophages are connective tissue cells, not the two primary cell types of nervous tissue.",
+            "1": "Osteoblasts and osteoclasts are bone cells.",
+            "3": "Erythrocytes and leukocytes are blood cells."
+          }
         },
         {
           "id": "l18_q3",
@@ -7050,7 +7660,12 @@ window.SUBJECT_PHY101 = {
             "Microglia"
           ],
           "answer": 2,
-          "explanation": "Neurons are the excitable functional units specialized to generate and transmit electrochemical nerve impulses."
+          "explanation": "Neurons are the functional signaling units of the nervous system specialized to generate and transmit nerve impulses.",
+          "wrongReasons": {
+            "0": "Schwann cells are peripheral supporting glial cells that myelinate PNS axons rather than acting as the primary impulse-conducting neuron unit.",
+            "1": "Astrocytes are CNS star-shaped supporting glial cells.",
+            "3": "Microglia are CNS immune/phagocytic glial cells."
+          }
         },
         {
           "id": "l18_q4",
@@ -7063,7 +7678,12 @@ window.SUBJECT_PHY101 = {
             "Cell wall, vacuole, and chloroplast"
           ],
           "answer": 1,
-          "explanation": "Every typical neuron has three main regions: receiving dendrites, an integrating cell body (soma), and a conducting axon."
+          "explanation": "A typical neuron has three main structural regions: dendrites (input), a cell body/soma (integration/metabolic center), and an axon (output impulse conduction).",
+          "wrongReasons": {
+            "0": "Nucleus, mitochondria, and cytoplasm are general cellular components found in all eukaryotic cells, not the three classic neuron regions.",
+            "2": "Myelin sheath, nodes of Ranvier, and synaptic knobs are specific features along/at the end of an axon rather than the three main parts of a neuron.",
+            "3": "Cell walls, vacuoles, and chloroplasts belong to plant/algal cells, not neurons."
+          }
         },
         {
           "id": "l18_q5",
@@ -7076,7 +7696,12 @@ window.SUBJECT_PHY101 = {
             "To store neurotransmitters"
           ],
           "answer": 2,
-          "explanation": "Dendrites branch outward from the cell body to receive incoming signals from sensory receptors or other neurons."
+          "explanation": "Dendrites are branched neuronal processes specialized to receive incoming signals from sensory receptors or other neurons and direct them toward the cell body.",
+          "wrongReasons": {
+            "0": "Conducting impulses away from the cell body is the function of the AXON, not dendrites.",
+            "1": "Producing myelin is performed by Schwann cells (PNS) and oligodendrocytes (CNS).",
+            "3": "Neurotransmitters are stored in synaptic vesicles at axon terminals, not primarily synthesized/stored as the main role of dendrites."
+          }
         },
         {
           "id": "l18_q6",
@@ -7089,7 +7714,12 @@ window.SUBJECT_PHY101 = {
             "The myelin sheath"
           ],
           "answer": 1,
-          "explanation": "The cell body (soma) contains the nucleus and metabolic organelles that sustain the neuron."
+          "explanation": "The neuronal cell body (soma) contains the nucleus and most cellular organelles needed to maintain neuronal metabolism.",
+          "wrongReasons": {
+            "0": "The axon terminal is the distal ending that releases neurotransmitters into the synapse.",
+            "2": "Dendrites are receptive processes branching from the soma, not the main organelle-housing body.",
+            "3": "The myelin sheath is an insulating lipid wrap formed by glial cells around the axon."
+          }
         },
         {
           "id": "l18_q7",
@@ -7102,7 +7732,12 @@ window.SUBJECT_PHY101 = {
             "To produce antibodies"
           ],
           "answer": 1,
-          "explanation": "The axon is a single elongated projection that conducts outgoing action potentials away from the cell body."
+          "explanation": "The axon conducts nerve impulses (action potentials) away from the cell body toward target cells or other neurons.",
+          "wrongReasons": {
+            "0": "Receiving incoming signals from other cells is the primary role of dendrites and the soma.",
+            "2": "Nourishing and supporting neurons is performed by neuroglia (glial cells).",
+            "3": "Antibodies are produced by B-cell–derived plasma cells, not by axons."
+          }
         },
         {
           "id": "l18_q8",
@@ -7115,7 +7750,12 @@ window.SUBJECT_PHY101 = {
             "Kinetochore"
           ],
           "answer": 2,
-          "explanation": "Myelin is a lipid-rich insulating sheath wrapped around many axons to speed up impulse conduction."
+          "explanation": "Myelin is a lipid-rich insulating substance wrapped around many nerve axons to speed up impulse propagation.",
+          "wrongReasons": {
+            "0": "An axon terminal is the branched tip at the end of an axon, not the lipid insulating sheath.",
+            "1": "Nissl's granules (bodies) are clusters of rough endoplasmic reticulum inside the neuronal cell body.",
+            "3": "A kinetochore is a centromeric protein complex involved in chromosome segregation during cell division."
+          }
         },
         {
           "id": "l18_q9",
@@ -7128,7 +7768,12 @@ window.SUBJECT_PHY101 = {
             "To store calcium"
           ],
           "answer": 1,
-          "explanation": "Neuroglia outnumber neurons and provide structural support, nourishment, insulation, and immune protection."
+          "explanation": "Neuroglia (glial cells) support, protect, insulate, and nourish neurons so they can function effectively.",
+          "wrongReasons": {
+            "0": "Transmitting electrical impulses directly to muscles is performed by motor neurons, not neuroglia.",
+            "2": "Contraction and movement are functions of muscular tissue.",
+            "3": "Calcium storage in muscle is a function of the sarcoplasmic reticulum (and bone stores calcium)."
+          }
         },
         {
           "id": "l18_q10",
@@ -7141,7 +7786,12 @@ window.SUBJECT_PHY101 = {
             "Schwann cells"
           ],
           "answer": 3,
-          "explanation": "Schwann cells myelinate axons in the peripheral nervous system (PNS), whereas astrocytes, microglia, and oligodendrocytes reside in the CNS."
+          "explanation": "Schwann cells form myelin sheaths in the Peripheral Nervous System (PNS), whereas microglia, astrocytes, and oligodendrocytes are CNS glial cells.",
+          "wrongReasons": {
+            "0": "Microglia are resident immune/phagocytic glial cells of the Central Nervous System (CNS).",
+            "1": "Astrocytes are supportive star-shaped glial cells of the Central Nervous System (CNS).",
+            "2": "Oligodendrocytes myelinate axons inside the Central Nervous System (CNS), not the PNS."
+          }
         },
         {
           "id": "l18_q11",
@@ -7154,7 +7804,12 @@ window.SUBJECT_PHY101 = {
             "A bundle of connective tissue"
           ],
           "answer": 2,
-          "explanation": "Histologically, a 'nerve fiber' refers specifically to an axon together with its surrounding myelin sheath."
+          "explanation": "Histologically, a 'nerve fiber' is defined as an axon together with its surrounding myelin sheath.",
+          "wrongReasons": {
+            "0": "A dendrite is a receptive branch, not the histological definition of a nerve fiber.",
+            "1": "The cell body is the soma containing the nucleus and organelles.",
+            "3": "A bundle of nerve fibers wrapped in connective tissue is a NERVE, whereas a single nerve fiber is the axon plus its myelin sheath."
+          }
         },
         {
           "id": "l18_q12",
@@ -7167,7 +7822,12 @@ window.SUBJECT_PHY101 = {
             "A tract"
           ],
           "answer": 1,
-          "explanation": "A peripheral nerve is a cable-like bundle of many nerve fibers bound together by connective tissue sheaths."
+          "explanation": "In the PNS, a nerve is a bundle of nerve fibers bound together by connective tissue coverings.",
+          "wrongReasons": {
+            "0": "A ganglion is a cluster of neuronal cell bodies in the PNS, not a bundle of nerve fibers.",
+            "2": "A synapse is the junction where a neuron communicates with another neuron or effector cell.",
+            "3": "A tract is a bundle of axons within the CENTRAL nervous system (CNS), whereas in the PNS it is called a nerve."
+          }
         },
         {
           "id": "l18_q13",
@@ -7180,7 +7840,12 @@ window.SUBJECT_PHY101 = {
             "From one muscle to another"
           ],
           "answer": 2,
-          "explanation": "Sensory (afferent) neurons conduct impulses inward from peripheral receptors toward the spinal cord and brain (CNS)."
+          "explanation": "Sensory (afferent) neurons carry impulses from peripheral sensory receptors/organs inward toward the central nervous system (spinal cord and brain).",
+          "wrongReasons": {
+            "0": "Carrying impulses from the brain to a muscle describes efferent/motor signaling, not sensory input.",
+            "1": "Carrying signals from the spinal cord to a gland describes efferent/motor signaling.",
+            "3": "Sensory neurons relay sensory inputs toward the CNS rather than linking muscle to muscle."
+          }
         },
         {
           "id": "l18_q14",
@@ -7193,7 +7858,12 @@ window.SUBJECT_PHY101 = {
             "In the muscles"
           ],
           "answer": 2,
-          "explanation": "The spinal cord and brain (CNS) serve as the integration center where sensory inputs are processed and interpreted."
+          "explanation": "Incoming sensory signals are integrated and processed within the central nervous system—the spinal cord and brain.",
+          "wrongReasons": {
+            "0": "Peripheral nerves conduct signals to and from the CNS rather than serving as the primary central integration site.",
+            "1": "Sensory receptors detect stimuli and transduce them rather than integrating central responses.",
+            "3": "Muscles are motor effectors, not central neural processing centers."
+          }
         },
         {
           "id": "l18_q15",
@@ -7206,7 +7876,12 @@ window.SUBJECT_PHY101 = {
             "Glial cell"
           ],
           "answer": 1,
-          "explanation": "Motor (efferent) neurons carry outgoing commands from the CNS to peripheral effectors (muscles and glands)."
+          "explanation": "Motor (efferent) neurons transmit commands from the CNS outward to effector organs such as muscles and glands.",
+          "wrongReasons": {
+            "0": "Sensory neurons carry sensory signals TOWARD the CNS, not motor commands out from it.",
+            "2": "Interneurons connect neurons within the CNS rather than directly innervating peripheral muscles/glands.",
+            "3": "Glial cells support and insulate neurons rather than acting as motor neurons."
+          }
         },
         {
           "id": "l18_q16",
@@ -7219,7 +7894,12 @@ window.SUBJECT_PHY101 = {
             "Blood clotting"
           ],
           "answer": 1,
-          "explanation": "Motor commands delivered to effector organs trigger either muscle contraction or glandular secretion."
+          "explanation": "Motor output to effectors triggers either muscle contraction or gland secretion.",
+          "wrongReasons": {
+            "0": "Sensation arises from sensory input reaching the brain, not from motor effector output.",
+            "2": "Oxygen transport is performed by hemoglobin in red blood cells.",
+            "3": "Blood clotting involves platelets and coagulation proteins, not motor effector contraction/secretion."
+          }
         },
         {
           "id": "l18_q17",
@@ -7232,7 +7912,12 @@ window.SUBJECT_PHY101 = {
             "The blood vessels supplying the brain"
           ],
           "answer": 2,
-          "explanation": "Multiple Sclerosis (MS) is an autoimmune CNS disorder in which immune cells attack and strip away the myelin sheath."
+          "explanation": "In Multiple Sclerosis (MS), the immune system mistakenly attacks and damages the myelin sheath covering neurons in the CNS.",
+          "wrongReasons": {
+            "0": "MS targets the myelin covering rather than primarily attacking motor neuron cell bodies.",
+            "1": "MS is a demyelinating disorder targeting myelin rather than sensory dendrites.",
+            "3": "MS involves autoimmune demyelination of myelin sheaths rather than primary attack on cerebral blood vessels."
+          }
         },
         {
           "id": "l18_q18",
@@ -7245,7 +7930,12 @@ window.SUBJECT_PHY101 = {
             "The sensory receptors stop functioning"
           ],
           "answer": 1,
-          "explanation": "Demyelination disrupts saltatory conduction, slowing or scrambling neural signals and causing motor/sensory neurological deficits."
+          "explanation": "Loss or damage of insulating myelin scrambles or slows nerve impulse conduction, producing diverse neurological symptoms.",
+          "wrongReasons": {
+            "0": "Mature neurons do not divide/reproduce uncontrollably in MS—myelin is lost.",
+            "2": "Demyelination disrupts/weakens/scrambles signal conduction rather than causing permanent muscle lock.",
+            "3": "Sensory receptors are not the primary target destroyed in MS; conduction along myelinated pathways is disrupted."
+          }
         },
         {
           "id": "l18_q19",
@@ -7258,7 +7948,12 @@ window.SUBJECT_PHY101 = {
             "A lack of calcium in the diet"
           ],
           "answer": 2,
-          "explanation": "MS risk arises from an interplay between inherited genetic susceptibility and environmental triggers."
+          "explanation": "Multiple sclerosis arises from a combination of inherited genetic susceptibility and unidentified environmental triggers.",
+          "wrongReasons": {
+            "0": "MS is multifactorial and not caused by a single purely inherited mutation.",
+            "1": "No single specific virus has been proven to solely cause MS.",
+            "3": "Dietary calcium deficiency causes bone mineralization disorders (like rickets/osteomalacia), not MS."
+          }
         }
       ]
     },
@@ -7282,7 +7977,12 @@ window.SUBJECT_PHY101 = {
             "2.5 m² and 20% of body weight"
           ],
           "answer": 2,
-          "explanation": "Adult skin is the body's largest organ by area and mass, covering roughly 1.8 m² and comprising about 15% of body weight."
+          "explanation": "Adult skin covers roughly 1.8 m² and accounts for about 15% of total body weight, making it the body's largest organ.",
+          "wrongReasons": {
+            "0": "0.5 m² and 5% severely underestimate adult skin surface area and mass.",
+            "1": "1.0 m² and 10% are lower than the standard ~1.8 m² and ~15% body weight figures.",
+            "3": "2.5 m² and 20% overestimate standard adult skin surface area and weight share."
+          }
         },
         {
           "id": "l19_q2",
@@ -7295,7 +7995,12 @@ window.SUBJECT_PHY101 = {
             "Red blood cell production"
           ],
           "answer": 3,
-          "explanation": "Skin synthesizes Vitamin D, regulates temperature, and defends against microbes—red blood cell production occurs in bone marrow."
+          "explanation": "Skin performs Vitamin D synthesis, thermoregulation, and immune defense—red blood cell production (hematopoiesis) takes place in bone marrow, not skin.",
+          "wrongReasons": {
+            "0": "Vitamin D synthesis (via UVB acting on 7-dehydrocholesterol) IS a vital skin function.",
+            "1": "Thermoregulation (via cutaneous blood flow and sweating) IS a key skin function.",
+            "2": "Immune defense (via physical barrier and epidermal dendritic/Langerhans cells) IS a skin function."
+          }
         },
         {
           "id": "l19_q3",
@@ -7308,7 +8013,12 @@ window.SUBJECT_PHY101 = {
             "Adipocytes in the hypodermis release it during lipolysis"
           ],
           "answer": 1,
-          "explanation": "Solar UVB radiation strikes 7-dehydrocholesterol (7DHC) in epidermal cells to initiate cutaneous Vitamin D synthesis."
+          "explanation": "Sunlight UVB rays convert 7-dehydrocholesterol (7DHC) in the epidermis into the precursor of Vitamin D.",
+          "wrongReasons": {
+            "0": "Vitamin D is not absorbed as a gas from the atmosphere.",
+            "2": "Melanocytes produce melanin pigment, whereas UVB acting on 7-dehydrocholesterol initiates Vitamin D synthesis.",
+            "3": "Hypodermal adipocytes store lipids rather than converting fat into Vitamin D under UV light."
+          }
         },
         {
           "id": "l19_q4",
@@ -7321,7 +8031,12 @@ window.SUBJECT_PHY101 = {
             "It directly phagocytizes infectious agents"
           ],
           "answer": 0,
-          "explanation": "Active Vitamin D regulates intestinal absorption and metabolism of calcium and phosphorus required for healthy bone mineralization."
+          "explanation": "Vitamin D regulates calcium and phosphorus metabolism, which is essential for proper bone growth and mineralization.",
+          "wrongReasons": {
+            "1": "Vitamin D is a secosteroid hormone/vitamin supporting calcium/phosphate balance, not a primary neurotransmitter.",
+            "2": "Sweating and vasodilation cool the body—Vitamin D regulates calcium/phosphorus homeostasis rather than directly lowering temperature via sweat.",
+            "3": "Phagocytosis of microbes is performed by immune cells like macrophages and neutrophils, not by Vitamin D."
+          }
         },
         {
           "id": "l19_q5",
@@ -7334,7 +8049,12 @@ window.SUBJECT_PHY101 = {
             "The hypodermis thickens to provide more insulation"
           ],
           "answer": 1,
-          "explanation": "When overheated, dermal blood vessels vasodilate to bring warm blood close to the surface so heat radiates away."
+          "explanation": "When body temperature rises, dermal blood vessels dilate (vasodilation) to bring warm blood toward the surface so excess heat can dissipate.",
+          "wrongReasons": {
+            "0": "Constricting skin blood vessels (vasoconstriction) CONSERVES heat when cold—the opposite of cooling when overheated.",
+            "2": "Arrector pili contraction causes 'goosebumps' in cold/fear rather than cooling an overheated body by friction.",
+            "3": "The hypodermis is a fat/loose-CT layer beneath the skin that does not rapidly thicken to cool the body."
+          }
         },
         {
           "id": "l19_q6",
@@ -7347,7 +8067,12 @@ window.SUBJECT_PHY101 = {
             "Stratum basale"
           ],
           "answer": 2,
-          "explanation": "Sebaceous glands, sweat glands, hair, and nails are accessory structures of the integumentary system."
+          "explanation": "Accessory structures of the integumentary system include sebaceous glands, sweat glands, hair, and nails.",
+          "wrongReasons": {
+            "0": "Bone belongs to the skeletal system rather than being an accessory organ of the skin.",
+            "1": "Sensory neurons belong to the nervous system.",
+            "3": "Stratum basale is the deepest cellular layer of the epidermis itself, not an accessory organ."
+          }
         },
         {
           "id": "l19_q7",
@@ -7360,7 +8085,12 @@ window.SUBJECT_PHY101 = {
             "Epidermis and Hypodermis"
           ],
           "answer": 0,
-          "explanation": "True skin consists of two distinct histological layers: the superficial epidermis and the deeper dermis."
+          "explanation": "The skin is composed of two main layers: the superficial epidermis and the deeper dermis.",
+          "wrongReasons": {
+            "1": "The hypodermis sits beneath the skin rather than forming a layer of the skin alongside the dermis.",
+            "2": "Stratum corneum is just the outermost sublayer of the epidermis, and the subcutaneous layer is outside the skin.",
+            "3": "The hypodermis is subcutaneous tissue beneath the skin, not one of the two skin layers."
+          }
         },
         {
           "id": "l19_q8",
@@ -7373,7 +8103,12 @@ window.SUBJECT_PHY101 = {
             "No, it is part of the muscular system"
           ],
           "answer": 2,
-          "explanation": "The hypodermis (subcutaneous layer) lies beneath the dermis anchoring skin to underlying structures, so it is not technically part of the skin."
+          "explanation": "The hypodermis (subcutaneous layer) lies beneath the skin anchoring it to underlying tissues, so it is not technically part of the skin.",
+          "wrongReasons": {
+            "0": "The dermis (not the hypodermis) is the deepest layer of the skin itself.",
+            "1": "The hypodermis lies deep beneath the dermis, well below the epidermis.",
+            "3": "The hypodermis consists of loose connective and adipose tissue rather than forming the muscular system."
+          }
         },
         {
           "id": "l19_q9",
@@ -7386,7 +8121,12 @@ window.SUBJECT_PHY101 = {
             "Adipose tissue"
           ],
           "answer": 2,
-          "explanation": "The epidermis is composed of keratinized stratified squamous epithelium adapted to resist friction and desiccation."
+          "explanation": "The epidermis is composed of stratified squamous epithelium (keratinized on dry skin).",
+          "wrongReasons": {
+            "0": "Dense fibrous connective tissue forms the DERMIS, not the epidermis.",
+            "1": "Loose connective tissue is found in areolar/papillary/subcutaneous layers, not the stratified squamous epidermis.",
+            "3": "Adipose tissue is fat-storing connective tissue found mainly in the hypodermis."
+          }
         },
         {
           "id": "l19_q10",
@@ -7399,7 +8139,12 @@ window.SUBJECT_PHY101 = {
             "Dendritic cells"
           ],
           "answer": 1,
-          "explanation": "Mitotically active basal stem cells in the deepest epidermal layer continuously divide to renew shed or injured skin."
+          "explanation": "Basal stem cells in the deepest layer of the epidermis divide to continuously renew shed or injured skin cells.",
+          "wrongReasons": {
+            "0": "Melanocytes produce melanin pigment rather than serving as the primary keratinocyte stem cells renewing the epidermis.",
+            "2": "Adipocytes store fat in adipose/subcutaneous tissue rather than renewing the epidermis.",
+            "3": "Dendritic (Langerhans) cells are immune antigen-presenting cells in the epidermis, not epithelial stem cells."
+          }
         },
         {
           "id": "l19_q11",
@@ -7412,7 +8157,12 @@ window.SUBJECT_PHY101 = {
             "To store excess energy as fat"
           ],
           "answer": 1,
-          "explanation": "Keratinocytes synthesize the tough, fibrous, waterproof protein keratin that protects against water loss and abrasion."
+          "explanation": "Keratinocytes produce keratin, a tough waterproof protein that helps protect the body and prevent excessive water loss.",
+          "wrongReasons": {
+            "0": "Melanin is produced by MELANOCYTES, not keratinocytes.",
+            "2": "Phagocytizing microbes is the role of immune cells (such as dendritic/Langerhans cells and macrophages), not keratinocytes.",
+            "3": "Storing excess energy as fat is the role of adipocytes."
+          }
         },
         {
           "id": "l19_q12",
@@ -7425,7 +8175,12 @@ window.SUBJECT_PHY101 = {
             "The lunula"
           ],
           "answer": 1,
-          "explanation": "Thick dead keratinized ridges arranged in spiral and concentric patterns over dermal papillae form unique fingerprints and footprints."
+          "explanation": "Fingerprints and footprints are formed by thick layers of dead keratinized cells arranged in spiral and concentric ridge patterns.",
+          "wrongReasons": {
+            "0": "Hair follicles are invaginations producing hair shafts, not spiral/concentric ridge patterns on fingertips and toes.",
+            "2": "Sebaceous glands are oil-secreting glands associated with hair follicles.",
+            "3": "The lunula is the pale crescent-shaped base of a fingernail."
+          }
         },
         {
           "id": "l19_q13",
@@ -7438,7 +8193,12 @@ window.SUBJECT_PHY101 = {
             "Skin grafting"
           ],
           "answer": 2,
-          "explanation": "Dandruff develops when scalp epidermal turnover and keratinization accelerate 2–3 times faster than normal, shedding visible flakes."
+          "explanation": "Dandruff occurs when keratinization in the scalp speeds up to two or three times its normal rate, shedding excess scales.",
+          "wrongReasons": {
+            "0": "Acne is inflammation of sebaceous glands (often in adolescence), not accelerated scalp keratinization causing dandruff.",
+            "1": "Melanoma is a malignant cancer of melanocytes.",
+            "3": "Skin grafting is a surgical procedure transplanting skin tissue."
+          }
         },
         {
           "id": "l19_q14",
@@ -7451,7 +8211,12 @@ window.SUBJECT_PHY101 = {
             "They detect pressure and touch"
           ],
           "answer": 1,
-          "explanation": "Melanocytes produce the brown-black pigment melanin, which absorbs damaging UV radiation and determines baseline skin tone."
+          "explanation": "Melanocytes synthesize melanin, which protects against UV radiation and contributes to skin pigmentation.",
+          "wrongReasons": {
+            "0": "Keratin is produced by KERATINOCYTES, not melanocytes.",
+            "2": "Phagocytizing infectious agents is carried out by dendritic/Langerhans cells and macrophages.",
+            "3": "Detecting touch and pressure is performed by sensory receptors/nerve endings."
+          }
         },
         {
           "id": "l19_q15",
@@ -7464,7 +8229,12 @@ window.SUBJECT_PHY101 = {
             "Carotene production is drastically increased in the hypodermis"
           ],
           "answer": 0,
-          "explanation": "UV light stimulates melanocytes to synthesize extra melanin and transfer pigment granules to surrounding keratinocytes, darkening skin (tanning)."
+          "explanation": "Tanning happens when UV exposure stimulates melanocytes to increase melanin synthesis and transfer pigment granules to surrounding epidermal cells.",
+          "wrongReasons": {
+            "1": "Permanent dilation of dermal vessels is not tanning (transient vasodilation causes redness/flushing).",
+            "2": "Dead surface keratinocytes do not turn brown to produce tanning—increased melanin synthesis and transfer by melanocytes does.",
+            "3": "Carotene is a dietary yellow-orange pigment rather than the UV-induced tanning pigment produced by melanocytes."
+          }
         },
         {
           "id": "l19_q16",
@@ -7477,7 +8247,12 @@ window.SUBJECT_PHY101 = {
             "Keratin"
           ],
           "answer": 2,
-          "explanation": "Carotene is an orange-yellow dietary pigment stored in skin that contributes a yellowish hue in some Asian populations."
+          "explanation": "Carotene is a yellow-orange pigment contributing to the yellowish skin hue seen in some Asian populations.",
+          "wrongReasons": {
+            "0": "Melanin is the primary brown/black pigment determining diverse baseline skin tones.",
+            "1": "Hemoglobin in dermal blood vessels imparts a red/pinkish hue in fair skin rather than a yellow carotene tint.",
+            "3": "Keratin is a tough structural protein rather than the yellow-orange pigment carotene."
+          }
         },
         {
           "id": "l19_q17",
@@ -7490,7 +8265,12 @@ window.SUBJECT_PHY101 = {
             "A high concentration of dendritic cells"
           ],
           "answer": 1,
-          "explanation": "In lightly pigmented skin, oxygenated red hemoglobin circulating through dermal capillaries shows through as a pinkish tint."
+          "explanation": "In fair-skinned individuals, oxygenated red hemoglobin in dermal blood vessels shows through, giving the skin a pinkish tint.",
+          "wrongReasons": {
+            "0": "High melanin levels darken skin toward brown/black rather than creating a fair pinkish hue.",
+            "2": "Inflammation of the stratum corneum is not the normal physiological cause of fair skin's pinkish tone.",
+            "3": "Dendritic cells are immune cells and do not give fair skin its pinkish color."
+          }
         },
         {
           "id": "l19_q18",
@@ -7503,7 +8283,12 @@ window.SUBJECT_PHY101 = {
             "They detect temperature changes"
           ],
           "answer": 1,
-          "explanation": "Epidermal dendritic (Langerhans) cells are resident antigen-presenting immune cells that capture and phagocytize invading microbes."
+          "explanation": "Epidermal dendritic (Langerhans) cells are antigen-presenting immune cells that phagocytize infectious agents and alert immune defenses.",
+          "wrongReasons": {
+            "0": "Sebum is secreted by sebaceous glands, not dendritic cells.",
+            "2": "Vitamin D precursor synthesis involves UVB acting on 7-dehydrocholesterol in keratinocytes.",
+            "3": "Temperature sensing is performed by thermoreceptors/sensory neurons."
+          }
         }
       ]
     },
@@ -7527,7 +8312,12 @@ window.SUBJECT_PHY101 = {
             "Loose connective tissue"
           ],
           "answer": 2,
-          "explanation": "The dermis consists mainly of strong dense fibrous connective tissue rich in collagen, elastic fibers, vessels, and nerves."
+          "explanation": "The dermis consists primarily of dense fibrous connective tissue containing collagen and elastic fibers, blood vessels, and nerves.",
+          "wrongReasons": {
+            "0": "Stratified squamous epithelium forms the EPIDERMIS, not the dermis.",
+            "1": "Adipose tissue predominates in the hypodermis beneath the skin rather than forming the dense fibrous dermis.",
+            "3": "While a thin superficial papillary layer has loose areolar tissue, the dermis as a whole is characterized by dense fibrous connective tissue."
+          }
         },
         {
           "id": "l20_q2",
@@ -7540,7 +8330,12 @@ window.SUBJECT_PHY101 = {
             "Keratinocytes"
           ],
           "answer": 2,
-          "explanation": "Tough dermal collagen fibers provide tensile strength that prevents skin from tearing when stretched."
+          "explanation": "Strong collagen fibers in the dermis resist overstretching and prevent the skin from tearing.",
+          "wrongReasons": {
+            "0": "Elastic fibers provide stretch and recoil (elasticity), whereas collagen fibers provide high tensile strength against tearing.",
+            "1": "Adipocytes store fat rather than providing tensile tear resistance in the dermis.",
+            "3": "Keratinocytes reside in the epidermis rather than forming the dense collagen fiber network of the dermis."
+          }
         },
         {
           "id": "l20_q3",
@@ -7553,7 +8348,12 @@ window.SUBJECT_PHY101 = {
             "The hypodermis rapidly expands"
           ],
           "answer": 2,
-          "explanation": "Chronic UV exposure and aging deplete dermal collagen and elastin, causing skin to lose elasticity, sag, and wrinkle."
+          "explanation": "With aging and sun exposure, collagen and elastic fibers in the dermis decrease, making skin less supple and more prone to wrinkling.",
+          "wrongReasons": {
+            "0": "Aging skin typically becomes drier with reduced oil/sebum rather than overproducing sebum.",
+            "1": "Loss of dermal fibers and elasticity does not make skin 'completely waterproof'.",
+            "3": "The hypodermis does not simply expand rapidly to prevent wrinkling as dermal fibers decline."
+          }
         },
         {
           "id": "l20_q4",
@@ -7566,7 +8366,12 @@ window.SUBJECT_PHY101 = {
             "Arrector pili muscles contract rapidly"
           ],
           "answer": 1,
-          "explanation": "Blushing occurs when facial dermal blood vessels suddenly dilate and fill with warm blood."
+          "explanation": "Blushing occurs when blood rushes into dilated blood vessels within the dermis.",
+          "wrongReasons": {
+            "0": "Melanin production and transfer is a slower tanning response, not instant blushing.",
+            "2": "Sebaceous glands release sebum oil, which does not cause blushing.",
+            "3": "Arrector pili contraction causes 'goosebumps' rather than blushing."
+          }
         },
         {
           "id": "l20_q5",
@@ -7579,7 +8384,12 @@ window.SUBJECT_PHY101 = {
             "Cartilage and bone"
           ],
           "answer": 1,
-          "explanation": "The subcutaneous hypodermis is composed primarily of loose connective tissue and adipose (fat) tissue."
+          "explanation": "The hypodermis (subcutaneous layer) is composed mainly of loose connective tissue and adipose (fat) tissue.",
+          "wrongReasons": {
+            "0": "Stratified squamous epithelium and dense fibrous connective tissue describe the epidermis and dermis, not the hypodermis.",
+            "2": "Nervous and skeletal muscle tissues are distinct from the loose connective and adipose tissue of the hypodermis.",
+            "3": "Cartilage and bone are supportive connective tissues, not the main components of the hypodermis."
+          }
         },
         {
           "id": "l20_q6",
@@ -7592,7 +8402,12 @@ window.SUBJECT_PHY101 = {
             "Generating sweat to cool the body"
           ],
           "answer": 2,
-          "explanation": "Subcutaneous adipose tissue insulates against heat loss, cushions deep structures from mechanical shock, and stores energy."
+          "explanation": "Adipose tissue in the hypodermis insulates the body, cushions/absorbs mechanical shock, and stores energy.",
+          "wrongReasons": {
+            "0": "Melanin is produced by melanocytes in the epidermis, not by hypodermal fat.",
+            "1": "Vitamin D precursor formation occurs in the epidermis under UVB light.",
+            "3": "Sweat glands—not hypodermal fat—secrete sweat to cool the body."
+          }
         },
         {
           "id": "l20_q7",
@@ -7605,7 +8420,12 @@ window.SUBJECT_PHY101 = {
             "The eccrine sweat gland"
           ],
           "answer": 1,
-          "explanation": "Smooth arrector pili muscles attach to hair follicles and contract in response to cold or fear, pulling hairs upright ('goosebumps')."
+          "explanation": "Contraction of the arrector pili muscle pulls hair follicles upright, producing 'goosebumps'.",
+          "wrongReasons": {
+            "0": "The hair cuticle is the outer scaly protein layer of a hair shaft, not a contracting muscle.",
+            "2": "A sebaceous gland is an oil-secreting exocrine gland, not the muscle causing goosebumps.",
+            "3": "An eccrine sweat gland secretes watery sweat for thermoregulation."
+          }
         },
         {
           "id": "l20_q8",
@@ -7618,7 +8438,12 @@ window.SUBJECT_PHY101 = {
             "An excess of sulfur in the hair cortex"
           ],
           "answer": 2,
-          "explanation": "Hair turns white when melanin production ceases and tiny air bubbles become trapped within the hair shaft."
+          "explanation": "Hair appears white when melanin pigment decreases/stops and air becomes trapped within the hair shaft.",
+          "wrongReasons": {
+            "0": "Overproducing melanin darkens hair rather than turning it white.",
+            "1": "Fungal scalp infections cause scaling/tinea rather than normal white hair graying from trapped air and loss of melanin.",
+            "3": "Keratin contains disulfide bonds/sulfur, but trapped air and loss of melanin explain white hair."
+          }
         },
         {
           "id": "l20_q9",
@@ -7631,7 +8456,12 @@ window.SUBJECT_PHY101 = {
             "It acts as an antigen-presenting macrophage"
           ],
           "answer": 1,
-          "explanation": "Sebaceous glands secrete oily, mildly acidic sebum that lubricates skin and hair while inhibiting bacterial growth."
+          "explanation": "Sebaceous glands secrete sebum—an oily, slightly acidic substance that lubricates skin and hair and inhibits bacterial growth.",
+          "wrongReasons": {
+            "0": "Evaporation of watery SWEAT (from sweat glands), not oily sebum, cools the body.",
+            "2": "Melanin (from melanocytes), not sebum, is the skin pigment.",
+            "3": "Dendritic/Langerhans cells (not sebum) are antigen-presenting immune cells."
+          }
         },
         {
           "id": "l20_q10",
@@ -7644,7 +8474,12 @@ window.SUBJECT_PHY101 = {
             "When sweat mixes with dirt on the skin surface"
           ],
           "answer": 1,
-          "explanation": "A blackhead (open comedone) forms when trapped sebum inside a blocked sebaceous pore reacts with oxygen and oxidizes dark."
+          "explanation": "A blackhead forms when sebum trapped in a blocked sebaceous gland (whitehead) is exposed to air and oxidizes.",
+          "wrongReasons": {
+            "0": "Blackheads result from oxidized sebum in a pore, not localized melanin overproduction in a single pore.",
+            "2": "A blackhead is not caused by a dead decaying hair follicle.",
+            "3": "Blackheads form from oxidized sebum inside a blocked follicle/pore rather than sweat mixing with surface dirt."
+          }
         },
         {
           "id": "l20_q11",
@@ -7657,7 +8492,12 @@ window.SUBJECT_PHY101 = {
             "A burn injury destroying the basal stem cells"
           ],
           "answer": 0,
-          "explanation": "Acne results from hormonal overstimulation and subsequent inflammation of blocked sebaceous glands, most commonly in adolescence."
+          "explanation": "Acne is inflammation of the sebaceous glands, frequently appearing in adolescence due to hormonal changes.",
+          "wrongReasons": {
+            "1": "Melanoma is a malignant cancer of melanocytes, whereas acne is sebaceous gland inflammation.",
+            "2": "Acne is driven by hormonal stimulation, sebum/keratin blockage, and inflammation—not primarily an autoimmune attack on hair follicles.",
+            "3": "Acne is not a burn injury destroying basal stem cells."
+          }
         },
         {
           "id": "l20_q12",
@@ -7670,7 +8510,12 @@ window.SUBJECT_PHY101 = {
             "Into the sebaceous gland"
           ],
           "answer": 2,
-          "explanation": "Eccrine sweat glands originate in the dermis and open via coiled ducts onto the skin surface (or into hair follicles)."
+          "explanation": "Eccrine sweat glands originate as coiled tubules in the dermis and open via ducts into a hair follicle or onto the skin surface.",
+          "wrongReasons": {
+            "0": "Exocrine sweat glands secrete onto surfaces/ducts—not directly into the bloodstream like endocrine glands.",
+            "1": "Their ducts lead outward to the skin surface or follicle rather than opening into the hypodermis.",
+            "3": "Eccrine sweat glands open onto the skin surface or follicle rather than emptying into a sebaceous gland."
+          }
         },
         {
           "id": "l20_q13",
@@ -7683,7 +8528,12 @@ window.SUBJECT_PHY101 = {
             "The nail matrix"
           ],
           "answer": 1,
-          "explanation": "The lunula is the pale, crescent-shaped ('half-moon') region visible at the proximal base of the nail plate."
+          "explanation": "The lunula is the pale, half-moon–shaped area visible near the base of a nail.",
+          "wrongReasons": {
+            "0": "The cuticle (eponychium) is the fold of stratum corneum overlapping the proximal nail plate.",
+            "2": "The nail bed is the vascularized epidermis lying beneath the nail plate.",
+            "3": "The nail matrix is the actively dividing germinative region at the root where nail growth originates."
+          }
         },
         {
           "id": "l20_q14",
@@ -7696,7 +8546,12 @@ window.SUBJECT_PHY101 = {
             "Adenocarcinoma"
           ],
           "answer": 2,
-          "explanation": "Melanoma is an aggressive malignant skin cancer arising directly from pigment-producing melanocytes in the epidermis."
+          "explanation": "Melanoma is a serious malignant skin cancer originating from pigment-producing melanocytes in the epidermis.",
+          "wrongReasons": {
+            "0": "Basal cell carcinoma arises from basal cells of the epidermis rather than melanocytes.",
+            "1": "Squamous cell carcinoma arises from squamous keratinocytes of the epidermis rather than melanocytes.",
+            "3": "Adenocarcinoma arises from glandular epithelial cells rather than epidermal melanocytes."
+          }
         }
       ]
     },
