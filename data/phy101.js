@@ -29,7 +29,12 @@ window.SUBJECT_PHY101 = {
             "The organelle"
           ],
           "answer": 2,
-          "explanation": "Cell theory establishes the cell as the smallest structural and functional unit capable of carrying out life processes."
+          "explanation": "Cell theory defines the cell as the smallest structural and functional unit capable of carrying out all life processes independently.",
+          "wrongReasons": {
+            "0": "Atoms are the basic units of chemical elements, not living organisms.",
+            "1": "Molecules are non-living chemical assemblies that only support life when organized inside a cell.",
+            "3": "Organelles are specialized subunits within a cell and cannot sustain life independently outside it."
+          }
         },
         {
           "id": "l01_q2",
@@ -42,7 +47,12 @@ window.SUBJECT_PHY101 = {
             "Extracellular fluid"
           ],
           "answer": 1,
-          "explanation": "Virchow's principle of cell theory states that new cells only form by the division of pre-existing cells, disproving spontaneous generation."
+          "explanation": "Virchow's principle of cell theory states that every new cell arises exclusively from the division of a pre-existing cell.",
+          "wrongReasons": {
+            "0": "Spontaneous generation (life emerging from non-living matter) was historically disproved by Pasteur and cell theory.",
+            "2": "Simply mixing non-living organic or inorganic matter cannot spontaneously generate living cells.",
+            "3": "Extracellular fluid bathes and nourishes cells but does not generate new cells on its own."
+          }
         },
         {
           "id": "l01_q3",
@@ -55,7 +65,12 @@ window.SUBJECT_PHY101 = {
             "All cells contain a true nucleus."
           ],
           "answer": 3,
-          "explanation": "Prokaryotic cells are living cells that lack a true membrane-bound nucleus, so having a nucleus is not a universal principle of cell theory."
+          "explanation": "Prokaryotic cells (bacteria and archaea) are living cells that lack a true membrane-bound nucleus, so containing a true nucleus is NOT a universal principle of cell theory.",
+          "wrongReasons": {
+            "0": "All living organisms being composed of one or more cells is the first core tenet of cell theory.",
+            "1": "The cell being the basic structural and functional unit of life is the second core tenet of cell theory.",
+            "2": "All cells arising from pre-existing cells via division is the third core tenet of cell theory."
+          }
         },
         {
           "id": "l01_q4",
@@ -68,7 +83,12 @@ window.SUBJECT_PHY101 = {
             "It is a new field with unknown potential."
           ],
           "answer": 1,
-          "explanation": "Because every living organism is built from cells, cell biology underpins genetics, microbiology, molecular biology, and clinical medicine."
+          "explanation": "Because all living organisms are built from cells, cell biology forms the shared foundation for genetics, microbiology, molecular biology, and clinical medicine.",
+          "wrongReasons": {
+            "0": "Biology encompasses many disciplines (ecology, anatomy, physiology, genetics), not just cell biology.",
+            "2": "Cell biology applies across all domains of life (microbes, plants, fungi, animals), not exclusively human health.",
+            "3": "Cell biology is a well-established foundational science with centuries of proven medical and biological discoveries."
+          }
         },
         {
           "id": "l01_q5",
@@ -81,7 +101,12 @@ window.SUBJECT_PHY101 = {
             "Somatic and Germ cells"
           ],
           "answer": 1,
-          "explanation": "Cells are fundamentally divided into prokaryotic cells (no membrane-bound nucleus) and eukaryotic cells (true membrane-bound nucleus)."
+          "explanation": "Structurally, all living cells fall into two fundamental categories: prokaryotic cells (lacking a membrane-bound nucleus) and eukaryotic cells (possessing a true nucleus).",
+          "wrongReasons": {
+            "0": "Animal and plant cells are both subtypes of eukaryotic cells and omit all bacteria, archaea, and fungi.",
+            "2": "Viruses are acellular infectious particles, not true cells.",
+            "3": "Somatic and germ cells are subdivisions of multicellular eukaryotic body cells, not the two primary structural categories of all cells."
+          }
         },
         {
           "id": "l01_q6",
@@ -94,7 +119,12 @@ window.SUBJECT_PHY101 = {
             "Single circular chromosome"
           ],
           "answer": 1,
-          "explanation": "Eukaryotic cells house their linear DNA inside a membrane-bound nucleus, whereas prokaryotes keep DNA free in the nucleoid."
+          "explanation": "The defining hallmark of eukaryotic cells is a true membrane-bound nucleus that houses and protects their linear chromosomes.",
+          "wrongReasons": {
+            "0": "Lacking a membrane-bound nucleus is the defining characteristic of prokaryotic cells, not eukaryotes.",
+            "2": "Eukaryotic cells are generally much larger and more complex than prokaryotic cells.",
+            "3": "A single circular chromosome is typical of prokaryotes, whereas eukaryotes carry multiple linear chromosomes."
+          }
         },
         {
           "id": "l01_q7",
@@ -107,7 +137,12 @@ window.SUBJECT_PHY101 = {
             "Viruses and Prions"
           ],
           "answer": 2,
-          "explanation": "Domain Bacteria and Domain Archaea consist of prokaryotic organisms; animals, plants, fungi, and protists are eukaryotic."
+          "explanation": "Prokaryotic cells make up two of the three domains of life: Domain Bacteria and Domain Archaea.",
+          "wrongReasons": {
+            "0": "Animals and plants are multicellular organisms composed of eukaryotic cells.",
+            "1": "Fungi and protists belong to Domain Eukarya and have eukaryotic cells.",
+            "3": "Viruses and prions are acellular non-living infectious agents—neither has prokaryotic cells."
+          }
         },
         {
           "id": "l01_q8",
@@ -120,7 +155,12 @@ window.SUBJECT_PHY101 = {
             "Golgi apparatus"
           ],
           "answer": 2,
-          "explanation": "All cells—both prokaryotic and eukaryotic—require a plasma membrane to enclose the cytoplasm and regulate transport."
+          "explanation": "Every living cell—both prokaryotic and eukaryotic—is bounded by a plasma (cell) membrane that encloses cytoplasm and regulates transport.",
+          "wrongReasons": {
+            "0": "Mitochondria are membrane-bound organelles found only in eukaryotic cells.",
+            "1": "A true membrane-bound nucleus is exclusive to eukaryotic cells.",
+            "3": "The Golgi apparatus is an internal endomembrane organelle absent in prokaryotes."
+          }
         },
         {
           "id": "l01_q9",
@@ -133,7 +173,12 @@ window.SUBJECT_PHY101 = {
             "Generating energy (ATP)"
           ],
           "answer": 1,
-          "explanation": "The plasma membrane acts as a selective, semi-permeable boundary controlling what enters and exits the cell."
+          "explanation": "The plasma membrane serves as a selective, semi-permeable barrier that protects the cell and regulates entry of nutrients and exit of wastes.",
+          "wrongReasons": {
+            "0": "Protein synthesis is carried out by ribosomes, not the plasma membrane.",
+            "2": "Genetic information is stored in nuclear chromosomes (eukaryotes) or the nucleoid (prokaryotes).",
+            "3": "Generating ATP is primarily the function of mitochondria in eukaryotes (and respiratory enzymes, not the entire defining role of a membrane barrier)."
+          }
         },
         {
           "id": "l01_q10",
@@ -146,7 +191,12 @@ window.SUBJECT_PHY101 = {
             "Periplasm"
           ],
           "answer": 0,
-          "explanation": "Cytoplasm is the gel-like intracellular medium that fills the cell and suspends cellular components."
+          "explanation": "The cytoplasm is the gel-like intracellular substance filling the cell interior and suspending ribosomes, enzymes, and organelles.",
+          "wrongReasons": {
+            "1": "The nucleoid is specifically the non-membrane-bound region housing bacterial DNA, not the entire gel filling the cell.",
+            "2": "A capsule is a sticky protective outer layer external to the bacterial cell wall.",
+            "3": "Periplasm is the narrow gel-like space between the inner and outer membranes of Gram-negative bacteria, not the main intracellular matrix."
+          }
         },
         {
           "id": "l01_q11",
@@ -159,7 +209,12 @@ window.SUBJECT_PHY101 = {
             "Breaking down waste materials"
           ],
           "answer": 1,
-          "explanation": "Ribosomes read genetic instructions (mRNA from DNA) to assemble amino acids into proteins."
+          "explanation": "Ribosomes translate genetic instructions copied from DNA (mRNA) into specific sequences of amino acids to synthesize proteins.",
+          "wrongReasons": {
+            "0": "Lipid synthesis is performed by the smooth endoplasmic reticulum, not ribosomes.",
+            "2": "Aerobic energy (ATP) production occurs primarily in mitochondria.",
+            "3": "Breaking down cellular waste and debris is the job of lysosomes."
+          }
         },
         {
           "id": "l01_q12",
@@ -172,7 +227,12 @@ window.SUBJECT_PHY101 = {
             "Nuclear envelope"
           ],
           "answer": 2,
-          "explanation": "Lacking a nuclear envelope, prokaryotes localize their genetic material in an unenclosed cytoplasmic region called the nucleoid."
+          "explanation": "Because prokaryotes lack a nuclear membrane, their circular chromosome is condensed freely in an open cytoplasmic region called the nucleoid.",
+          "wrongReasons": {
+            "0": "A membrane-bound nucleus exists only in eukaryotic cells.",
+            "1": "The nucleolus is a sub-structure inside the eukaryotic nucleus that makes rRNA.",
+            "3": "The nuclear envelope is the double membrane enclosing a eukaryotic nucleus, absent in prokaryotes."
+          }
         },
         {
           "id": "l01_q13",
@@ -185,7 +245,12 @@ window.SUBJECT_PHY101 = {
             "Prokaryotic cells have paired chromosomes; eukaryotic cells have a single chromosome."
           ],
           "answer": 2,
-          "explanation": "Prokaryotes typically have circular, naked DNA (not bound to histones), while eukaryotes have linear DNA packaged with histone proteins."
+          "explanation": "Prokaryotic chromosomes are typically circular and 'naked' (not wrapped around histones), whereas eukaryotic DNA is linear and tightly packaged with histone proteins.",
+          "wrongReasons": {
+            "0": "This reverses the two—eukaryotic DNA is bound to histone proteins, while bacterial DNA is naked.",
+            "1": "This reverses chromosome shape—prokaryotic DNA is circular, while eukaryotic nuclear DNA is linear.",
+            "3": "This reverses ploidy—most prokaryotes carry a single haploid chromosome, whereas eukaryotic somatic cells carry paired diploid chromosomes."
+          }
         },
         {
           "id": "l01_q14",
@@ -198,7 +263,12 @@ window.SUBJECT_PHY101 = {
             "30S"
           ],
           "answer": 0,
-          "explanation": "Prokaryotes possess smaller 70S ribosomes (made of 50S and 30S subunits), making them a selective target for certain antibiotics."
+          "explanation": "Prokaryotic cells contain smaller 70S ribosomes (built from 50S and 30S subunits), a structural difference exploited by selective antibacterial drugs.",
+          "wrongReasons": {
+            "1": "80S ribosomes are the larger cytoplasmic ribosomes found in eukaryotic cells.",
+            "2": "50S is only the large subunit of the prokaryotic ribosome, not the complete assembled ribosome.",
+            "3": "30S is only the small subunit of the prokaryotic ribosome, not the complete 70S complex."
+          }
         },
         {
           "id": "l01_q15",
@@ -211,7 +281,12 @@ window.SUBJECT_PHY101 = {
             "120S"
           ],
           "answer": 1,
-          "explanation": "Eukaryotic cytoplasmic ribosomes are larger 80S complexes (composed of 60S and 40S subunits)."
+          "explanation": "Eukaryotic cytoplasmic ribosomes are larger 80S complexes composed of a 60S large subunit and a 40S small subunit.",
+          "wrongReasons": {
+            "0": "70S ribosomes are found in prokaryotes (as well as inside mitochondria/chloroplasts), not eukaryotic cytoplasm.",
+            "2": "100S is not the standard sedimentation size of functional eukaryotic cytoplasmic ribosomes.",
+            "3": "120S is not a eukaryotic ribosome size."
+          }
         },
         {
           "id": "l01_q16",
@@ -224,7 +299,12 @@ window.SUBJECT_PHY101 = {
             "Budding"
           ],
           "answer": 2,
-          "explanation": "Most prokaryotes reproduce asexually by binary fission, replicating their circular chromosome and splitting into two daughter cells."
+          "explanation": "Prokaryotes reproduce asexually by binary fission—replicating their single circular chromosome and splitting directly into two genetically identical daughter cells.",
+          "wrongReasons": {
+            "0": "Mitosis uses a mitotic spindle to segregate multiple linear chromosomes in eukaryotic somatic cells.",
+            "1": "Meiosis is a specialized eukaryotic reduction division that produces haploid gametes.",
+            "3": "Budding is characteristic of certain yeasts (eukaryotes) and a few atypical bacteria, not the primary reproductive method of prokaryotes."
+          }
         },
         {
           "id": "l01_q17",
@@ -237,7 +317,12 @@ window.SUBJECT_PHY101 = {
             "No chromosomes, only plasmids"
           ],
           "answer": 1,
-          "explanation": "Most bacteria carry a single circular chromosome, making them haploid (one copy of each gene)."
+          "explanation": "Most prokaryotes possess a single circular chromosome (one copy of each gene), making them functionally haploid.",
+          "wrongReasons": {
+            "0": "Paired diploid chromosomes are characteristic of eukaryotic somatic cells, not prokaryotes.",
+            "2": "Multiple linear chromosomes are a eukaryotic feature housed inside a nucleus.",
+            "3": "Plasmids are optional accessory DNA; bacteria still depend on one main essential chromosome."
+          }
         },
         {
           "id": "l01_q18",
@@ -250,7 +335,12 @@ window.SUBJECT_PHY101 = {
             "Motility"
           ],
           "answer": 2,
-          "explanation": "The nucleoid region organizes, compacts, and protects the bacterial chromosome within the cytoplasm."
+          "explanation": "The bacterial nucleoid region houses, compacts, and organizes the cell's essential chromosomal DNA within the cytoplasm.",
+          "wrongReasons": {
+            "0": "Protein synthesis takes place on 70S ribosomes, not inside the nucleoid itself.",
+            "1": "Prokaryotic ATP generation occurs in the cytoplasm and across the plasma membrane.",
+            "3": "Bacterial motility is powered by flagella or pili, not the nucleoid."
+          }
         },
         {
           "id": "l01_q19",
@@ -263,7 +353,12 @@ window.SUBJECT_PHY101 = {
             "80S assembled complex"
           ],
           "answer": 3,
-          "explanation": "A prokaryotic 70S ribosome is assembled from a 50S large subunit (including 5S rRNA) and a 30S small subunit—not an 80S eukaryotic complex."
+          "explanation": "A prokaryotic 70S ribosome comprises a 50S large subunit (which includes 5S rRNA) and a 30S small subunit; an 80S assembled complex is eukaryotic.",
+          "wrongReasons": {
+            "0": "The 50S large subunit (LSU) IS a core component of the prokaryotic 70S ribosome.",
+            "1": "The 30S small subunit (SSU) IS the other core component of the prokaryotic 70S ribosome.",
+            "2": "5S rRNA IS part of the prokaryotic 50S large ribosomal subunit."
+          }
         },
         {
           "id": "l01_q20",
@@ -276,7 +371,12 @@ window.SUBJECT_PHY101 = {
             "Phospholipids"
           ],
           "answer": 2,
-          "explanation": "Bacterial cell walls are built primarily from peptidoglycan, a mesh-like polymer unique to bacteria."
+          "explanation": "Bacterial cell walls are constructed primarily from peptidoglycan—a rigid, cross-linked sugar-peptide mesh unique to bacteria.",
+          "wrongReasons": {
+            "0": "Cellulose is the polysaccharide forming plant and algal cell walls, not bacterial walls.",
+            "1": "Chitin is the structural polymer of fungal cell walls (and arthropod exoskeletons).",
+            "3": "Phospholipids form the fluid plasma membrane bilayer beneath the cell wall, not the rigid cell wall itself."
+          }
         },
         {
           "id": "l01_q21",
@@ -289,7 +389,12 @@ window.SUBJECT_PHY101 = {
             "Storing reserve nutrients"
           ],
           "answer": 1,
-          "explanation": "The rigid peptidoglycan cell wall maintains bacterial shape and prevents osmotic lysis under environmental stress."
+          "explanation": "The rigid peptidoglycan cell wall gives bacteria their characteristic shape and shields them from osmotic bursting and environmental stress.",
+          "wrongReasons": {
+            "0": "Selective permeability is controlled by the underlying plasma membrane, not the porous cell wall.",
+            "2": "Protein synthesis is carried out by ribosomes in the cytoplasm.",
+            "3": "Reserve nutrients are stored inside cytoplasmic inclusions, not in the cell wall."
+          }
         },
         {
           "id": "l01_q22",
@@ -302,7 +407,12 @@ window.SUBJECT_PHY101 = {
             "Polysaccharide matrix"
           ],
           "answer": 1,
-          "explanation": "The plasma membrane follows the fluid mosaic model: a phospholipid bilayer embedded with functional proteins."
+          "explanation": "Both prokaryotic and eukaryotic plasma membranes are structured as a fluid mosaic phospholipid bilayer embedded with functional proteins.",
+          "wrongReasons": {
+            "0": "Peptidoglycan forms the external bacterial cell wall, not the plasma membrane.",
+            "2": "Capsules are outer polysaccharide (rarely polypeptide) coats external to the cell wall.",
+            "3": "A polysaccharide matrix describes capsules or biofilms rather than the lipid plasma membrane."
+          }
         },
         {
           "id": "l01_q23",
@@ -315,7 +425,12 @@ window.SUBJECT_PHY101 = {
             "They synthesize DNA."
           ],
           "answer": 1,
-          "explanation": "Membrane proteins perform active/passive transport, energy transduction, enzymatic activity, and cellular signaling."
+          "explanation": "In the fluid mosaic model, embedded membrane proteins perform active roles including solute transport, energy transduction, enzymatic catalysis, and cell signaling.",
+          "wrongReasons": {
+            "0": "Membrane proteins are highly dynamic and functional—far more than passive structural scaffolding.",
+            "2": "The hydrophobic fatty acid core of the phospholipid bilayer (not proteins) forms the primary barrier to water-soluble molecules.",
+            "3": "DNA synthesis is catalyzed by DNA polymerase in the nucleoid or nucleus, not by plasma membrane proteins."
+          }
         },
         {
           "id": "l01_q24",
@@ -328,7 +443,12 @@ window.SUBJECT_PHY101 = {
             "Fimbriae"
           ],
           "answer": 2,
-          "explanation": "A capsule is a well-organized, sticky outer polysaccharide coat found outside the cell wall of certain bacteria."
+          "explanation": "A capsule is a sticky, well-organized outer polysaccharide layer external to the cell wall in many pathogenic bacteria.",
+          "wrongReasons": {
+            "0": "The cell wall is the rigid peptidoglycan layer lying beneath the capsule.",
+            "1": "The plasma membrane is the innermost lipid bilayer enclosing the cytoplasm.",
+            "3": "Fimbriae are thin, hair-like protein filaments (made of pilin), not a sticky polysaccharide coat."
+          }
         },
         {
           "id": "l01_q25",
@@ -341,7 +461,12 @@ window.SUBJECT_PHY101 = {
             "Cell division"
           ],
           "answer": 2,
-          "explanation": "Capsules help bacteria adhere to surfaces and shield them from host immune phagocytosis."
+          "explanation": "A bacterial capsule promotes adherence to host tissues/surfaces and acts as a slippery virulence factor that resists engulfment (phagocytosis) by host immune cells.",
+          "wrongReasons": {
+            "0": "ATP production happens in the cytoplasm and across the plasma membrane, not in the external capsule.",
+            "1": "Protein synthesis takes place on cytoplasmic ribosomes.",
+            "3": "Cell division occurs via binary fission inside the cell, not via the outer capsule."
+          }
         },
         {
           "id": "l01_q26",
@@ -354,7 +479,12 @@ window.SUBJECT_PHY101 = {
             "DNA"
           ],
           "answer": 2,
-          "explanation": "Pili (fimbriae) are hair-like protein appendages assembled from repeating subunits of the protein pilin."
+          "explanation": "Pili (or fimbriae) are fine, hair-like surface appendages assembled from repeating subunits of the protein pilin.",
+          "wrongReasons": {
+            "0": "Peptidoglycan builds the bacterial cell wall, not pili.",
+            "1": "Phospholipids form cellular membranes, not filamentous pili.",
+            "3": "Although sex pili help transfer plasmid DNA, the pilus tube itself is made of pilin protein—not DNA."
+          }
         },
         {
           "id": "l01_q27",
@@ -367,7 +497,12 @@ window.SUBJECT_PHY101 = {
             "Primary energy storage"
           ],
           "answer": 3,
-          "explanation": "Pili mediate surface adhesion, twitching motility, and biofilm formation—not primary energy storage."
+          "explanation": "Pili/fimbriae mediate surface attachment, twitching motility, and biofilm formation; primary energy storage is handled by cytoplasmic inclusions (like glycogen or lipids), NOT pili.",
+          "wrongReasons": {
+            "0": "Surface attachment (adhesion) to host tissues or substrates is the classic primary role of fimbriae/pili.",
+            "1": "Type IV pili extend and retract to pull bacteria across surfaces in twitching motility.",
+            "2": "Pili help anchor bacteria together and onto surfaces during biofilm formation."
+          }
         },
         {
           "id": "l01_q28",
@@ -380,7 +515,12 @@ window.SUBJECT_PHY101 = {
             "Secretion pili"
           ],
           "answer": 2,
-          "explanation": "Sex pili bridge two bacterial cells during conjugation to transfer plasmid DNA between them."
+          "explanation": "Sex pili (conjugation pili) connect donor and recipient bacteria during conjugation to transfer plasmid DNA horizontally.",
+          "wrongReasons": {
+            "0": "Attachment pili (fimbriae) anchor bacteria to host cells or surfaces rather than mediating DNA transfer.",
+            "1": "Motility (Type IV) pili drive twitching locomotion across surfaces.",
+            "3": "'Secretion pili' is not the term for conjugation structures that transfer bacterial genetic material."
+          }
         },
         {
           "id": "l01_q29",
@@ -393,7 +533,12 @@ window.SUBJECT_PHY101 = {
             "Actin"
           ],
           "answer": 1,
-          "explanation": "The external whip-like filament of a bacterial flagellum is polymerized from the protein flagellin."
+          "explanation": "The external helical propeller filament of a bacterial flagellum is polymerized from repeating subunits of the protein flagellin.",
+          "wrongReasons": {
+            "0": "Pilin is the structural protein of pili/fimbriae, not flagella.",
+            "2": "Tubulin forms eukaryotic microtubules (and eukaryotic flagella/cilia), NOT bacterial flagella.",
+            "3": "Actin forms eukaryotic microfilaments involved in cell shape and muscle contraction."
+          }
         },
         {
           "id": "l01_q30",
@@ -406,7 +551,12 @@ window.SUBJECT_PHY101 = {
             "Protein storage granules"
           ],
           "answer": 2,
-          "explanation": "Plasmids are small, circular, independently replicating extra-chromosomal DNA molecules common in bacteria."
+          "explanation": "Plasmids are small, circular, double-stranded extra-chromosomal DNA rings that replicate independently of the main bacterial chromosome.",
+          "wrongReasons": {
+            "0": "Bacterial chromosomes are circular and essential, whereas plasmids are small, circular, and extra-chromosomal (non-essential).",
+            "1": "Cellular respiration in bacteria occurs in the cytoplasm and along the plasma membrane, not on plasmids.",
+            "3": "Protein/nutrient storage granules are bacterial inclusions, not DNA plasmids."
+          }
         },
         {
           "id": "l01_q31",
@@ -419,7 +569,12 @@ window.SUBJECT_PHY101 = {
             "Genes for the cell wall"
           ],
           "answer": 2,
-          "explanation": "Plasmids carry non-essential accessory genes that confer survival advantages such as antibiotic resistance or virulence factors."
+          "explanation": "Plasmids typically carry non-essential accessory genes that confer major survival advantages under stress—such as antibiotic resistance genes or toxin/virulence factors.",
+          "wrongReasons": {
+            "0": "Essential housekeeping and core metabolic genes reside on the main bacterial chromosome.",
+            "1": "Ribosomal RNA genes are essential and encoded on the main chromosome.",
+            "3": "Core cell-wall synthesis genes are carried on the main chromosome, not optional plasmids."
+          }
         },
         {
           "id": "l01_q32",
@@ -432,7 +587,12 @@ window.SUBJECT_PHY101 = {
             "The region containing the main chromosome"
           ],
           "answer": 2,
-          "explanation": "Bacterial inclusions are cytoplasmic storage deposits (e.g., glycogen, polyphosphate, or lipids) serving as metabolic reserves."
+          "explanation": "Bacterial inclusions are intracellular storage deposits (such as glycogen, polyphosphate, sulfur, or lipid granules) that serve as metabolic reserves.",
+          "wrongReasons": {
+            "0": "Inclusions are dense deposits of stored macromolecules or specialized compartments—not empty voids.",
+            "1": "Photosynthetic organelles (chloroplasts) occur only in eukaryotic plants and algae.",
+            "3": "The region containing the main bacterial chromosome is the nucleoid, not an inclusion."
+          }
         },
         {
           "id": "l01_q33",
@@ -445,7 +605,12 @@ window.SUBJECT_PHY101 = {
             "Endoplasmic reticulum"
           ],
           "answer": 2,
-          "explanation": "Aquatic prokaryotes can form gas vacuoles—specialized protein-shelled inclusions that regulate buoyancy."
+          "explanation": "Aquatic prokaryotes (like cyanobacteria) form specialized protein-shelled gas vacuoles (inclusions) to adjust buoyancy and float at optimal light depths.",
+          "wrongReasons": {
+            "0": "Mitochondria are double-membrane organelles found exclusively in eukaryotes.",
+            "1": "A membrane-bound nucleus exists only in eukaryotic cells.",
+            "3": "The endoplasmic reticulum is a eukaryotic endomembrane organelle absent in prokaryotes."
+          }
         },
         {
           "id": "l01_q34",
@@ -458,7 +623,12 @@ window.SUBJECT_PHY101 = {
             "Only animals"
           ],
           "answer": 1,
-          "explanation": "Eukaryotes include animals, plants, fungi, and protists; bacteria and archaea are prokaryotes, and viruses/prions are acellular."
+          "explanation": "Domain Eukarya comprises four major eukaryotic groups: animals, plants, fungi, and protists.",
+          "wrongReasons": {
+            "0": "Bacteria and Archaea are prokaryotic domains lacking a true nucleus.",
+            "2": "Viruses and prions are acellular non-living infectious agents.",
+            "3": "Plants, fungi, and protists are all eukaryotic too—not just animals."
+          }
         },
         {
           "id": "l01_q35",
@@ -471,7 +641,12 @@ window.SUBJECT_PHY101 = {
             "Golgi apparatus"
           ],
           "answer": 1,
-          "explanation": "The nucleus stores and protects the eukaryotic genome and directs cellular activities via gene expression."
+          "explanation": "The nucleus acts as the eukaryotic cell's control center by housing chromosomal DNA and directing cellular activity through gene transcription.",
+          "wrongReasons": {
+            "0": "Mitochondria are the powerhouses generating ATP rather than the primary genome control center.",
+            "2": "Lysosomes are digestive recycling vesicles, not the genetic control center.",
+            "3": "The Golgi apparatus modifies, sorts, and ships proteins and lipids."
+          }
         },
         {
           "id": "l01_q36",
@@ -484,7 +659,12 @@ window.SUBJECT_PHY101 = {
             "Chloroplast"
           ],
           "answer": 2,
-          "explanation": "Mitochondria produce the vast majority of cellular ATP via aerobic cellular respiration."
+          "explanation": "Mitochondria generate the vast majority of eukaryotic cellular ATP through aerobic respiration (citric acid cycle and oxidative phosphorylation).",
+          "wrongReasons": {
+            "0": "The nucleus stores and transcribes genetic information rather than generating ATP.",
+            "1": "The endoplasmic reticulum synthesizes proteins (rough ER) and lipids (smooth ER).",
+            "3": "Chloroplasts capture light to make sugars in plants/algae, whereas mitochondria generate most cellular ATP across eukaryotes."
+          }
         },
         {
           "id": "l01_q37",
@@ -497,7 +677,12 @@ window.SUBJECT_PHY101 = {
             "Waste breakdown"
           ],
           "answer": 1,
-          "explanation": "Ribosomes studding the surface of the rough ER synthesize proteins destined for secretion, membranes, or lysosomes."
+          "explanation": "Ribosomes docked on the surface of the rough Endoplasmic Reticulum (ER) synthesize proteins destined for membranes, lysosomes, or export.",
+          "wrongReasons": {
+            "0": "Lipid and steroid synthesis is the job of the SMOOTH ER (lacking ribosomes).",
+            "2": "DNA replication takes place inside the nucleus during S phase.",
+            "3": "Cellular waste breakdown occurs inside lysosomes."
+          }
         },
         {
           "id": "l01_q38",
@@ -510,7 +695,12 @@ window.SUBJECT_PHY101 = {
             "Nucleolus"
           ],
           "answer": 2,
-          "explanation": "The Golgi apparatus modifies, sorts, packages, and ships proteins and lipids received from the ER."
+          "explanation": "The Golgi apparatus receives products from the ER, modifies them (e.g., glycosylation), sorts them, and packages them into vesicles for transport.",
+          "wrongReasons": {
+            "0": "Lysosomes digest worn-out organelles and debris rather than packaging and shipping products.",
+            "1": "The cytoskeleton provides structural shape and tracks for movement rather than biochemical packaging.",
+            "3": "The nucleolus is a nuclear sub-region that synthesizes rRNA and assembles ribosomal subunits."
+          }
         },
         {
           "id": "l01_q39",
@@ -523,7 +713,12 @@ window.SUBJECT_PHY101 = {
             "Photosynthetic pigments"
           ],
           "answer": 2,
-          "explanation": "Lysosomes are acidic vesicles packed with hydrolytic digestive enzymes that recycle cellular debris and macromolecules."
+          "explanation": "Lysosomes are acidic, membrane-bound vesicles packed with hydrolytic digestive enzymes that break down worn-out organelles, macromolecules, and engulfed debris.",
+          "wrongReasons": {
+            "0": "ATP synthase sits on the inner mitochondrial membrane to generate ATP.",
+            "1": "Chromosomal DNA is stored in the nucleus (and small circular DNA in mitochondria), not lysosomes.",
+            "3": "Photosynthetic pigments (chlorophyll) are housed inside plant chloroplasts."
+          }
         },
         {
           "id": "l01_q40",
@@ -536,7 +731,12 @@ window.SUBJECT_PHY101 = {
             "The structure that builds ribosomes"
           ],
           "answer": 1,
-          "explanation": "The cytoskeleton is a dynamic network of protein filaments that maintains cell shape, anchors organelles, and drives movement."
+          "explanation": "The cytoskeleton is an internal meshwork of protein filaments (microtubules, microfilaments, intermediate filaments) that maintains cell shape, supports organelles, and enables movement.",
+          "wrongReasons": {
+            "0": "The rigid outer layer of a plant cell is the cellulose cell wall, outside the plasma membrane.",
+            "2": "The fluid inside the nucleus is nucleoplasm, not the cytoskeleton.",
+            "3": "The nucleolus builds ribosomal subunits inside the nucleus."
+          }
         },
         {
           "id": "l01_q41",
@@ -549,7 +749,12 @@ window.SUBJECT_PHY101 = {
             "Nucleus"
           ],
           "answer": 2,
-          "explanation": "Chloroplasts capture solar energy via chlorophyll to drive photosynthesis in plant and algal cells."
+          "explanation": "Chloroplasts contain chlorophyll and thylakoid membranes where solar energy drives photosynthesis to convert CO2 and water into sugars.",
+          "wrongReasons": {
+            "0": "Mitochondria break down organic fuels via cellular respiration to make ATP (the reverse of photosynthesis).",
+            "1": "The Golgi apparatus modifies and packages proteins and lipids.",
+            "3": "The nucleus houses genetic material and does not capture light for photosynthesis."
+          }
         },
         {
           "id": "l01_q42",
@@ -562,7 +767,12 @@ window.SUBJECT_PHY101 = {
             "The process of DNA replication"
           ],
           "answer": 2,
-          "explanation": "Metabolism encompasses all cellular biochemical reactions, combining catabolism (breakdown) and anabolism (biosynthesis)."
+          "explanation": "Cellular metabolism is the complete sum of biochemical reactions sustaining growth, survival, and reproduction—combining catabolism (energy-releasing breakdown) and anabolism (biosynthesis).",
+          "wrongReasons": {
+            "0": "Breaking down complex molecules alone describes catabolism—only half of metabolism.",
+            "1": "Building complex molecules alone describes anabolism—only the other half of metabolism.",
+            "3": "DNA replication is just one specific biosynthetic process within overall cellular metabolism."
+          }
         },
         {
           "id": "l01_q43",
@@ -575,7 +785,12 @@ window.SUBJECT_PHY101 = {
             "They rely solely on photosynthesis."
           ],
           "answer": 2,
-          "explanation": "Prokaryotes exploit remarkably varied carbon and energy sources, allowing them to inhabit nearly every niche on Earth."
+          "explanation": "Prokaryotes display unmatched metabolic versatility across carbon and energy sources (aerobic, anaerobic, photosynthetic, chemosynthetic), letting them thrive in virtually every habitat on Earth.",
+          "wrongReasons": {
+            "0": "Many prokaryotes are obligate or facultative anaerobes that thrive without oxygen.",
+            "1": "Prokaryotes colonize almost every environment on Earth, from human bodies to boiling vents and salt lakes.",
+            "3": "Only a subset (like cyanobacteria) photosynthesize; most medically important bacteria are chemoheterotrophs."
+          }
         },
         {
           "id": "l01_q44",
@@ -588,7 +803,12 @@ window.SUBJECT_PHY101 = {
             "It involves multiple linear chromosomes simultaneously."
           ],
           "answer": 2,
-          "explanation": "Prokaryotic DNA replication is fast and accurate, copying the single circular chromosome efficiently prior to binary fission."
+          "explanation": "Because bacteria have a single compact circular chromosome, prokaryotic DNA replication is rapid and highly accurate—duplicating the genome cleanly before binary fission.",
+          "wrongReasons": {
+            "0": "Prokaryotic DNA polymerases work rapidly with proofreading accuracy, not slowly and error-prone.",
+            "1": "DNA must replicate BEFORE cell division so each daughter cell receives a full chromosome copy.",
+            "3": "Multiple linear chromosomes are replicated in eukaryotic cells, not prokaryotes."
+          }
         },
         {
           "id": "l01_q45",
@@ -601,7 +821,12 @@ window.SUBJECT_PHY101 = {
             "They only occur when the cell is not dividing."
           ],
           "answer": 1,
-          "explanation": "With no nuclear membrane separating DNA from ribosomes, prokaryotes transcribe mRNA and translate it into protein simultaneously."
+          "explanation": "With no nuclear membrane separating DNA from ribosomes, prokaryotes couple transcription and translation—ribosomes begin translating an mRNA strand while it is still being transcribed in the cytoplasm.",
+          "wrongReasons": {
+            "0": "Spatial separation (nucleus vs. cytoplasm) occurs in EUKARYOTES, not prokaryotes.",
+            "2": "Translation always depends on an mRNA template, so it can never occur before transcription begins.",
+            "3": "Prokaryotes actively transcribe and translate proteins continuously throughout growth and division."
+          }
         },
         {
           "id": "l01_q46",
@@ -614,7 +839,12 @@ window.SUBJECT_PHY101 = {
             "A type of eukaryotic cell division"
           ],
           "answer": 2,
-          "explanation": "Binary fission is the standard asexual division process by which one prokaryotic cell splits into two genetically identical cells."
+          "explanation": "Binary fission is the primary asexual reproduction mechanism in prokaryotes, splitting one parent cell into two genetically identical daughter cells.",
+          "wrongReasons": {
+            "0": "Binary fission is strictly asexual (no fusion of gametes or parental genomes).",
+            "1": "Transferring a plasmid between two bacteria is called conjugation, not binary fission.",
+            "3": "Eukaryotes divide by mitosis or meiosis, not prokaryotic binary fission."
+          }
         },
         {
           "id": "l01_q47",
@@ -627,7 +857,12 @@ window.SUBJECT_PHY101 = {
             "By fusing with eukaryotic cells"
           ],
           "answer": 1,
-          "explanation": "Because binary fission yields clones, prokaryotes gain major genetic variation through horizontal gene transfer (transformation, transduction, conjugation)."
+          "explanation": "Because asexual binary fission produces identical clones, bacteria rapidly acquire new traits (like antibiotic resistance) through horizontal gene transfer (transformation, transduction, and conjugation).",
+          "wrongReasons": {
+            "0": "Replication proofreading keeps mutation rates relatively low per division; horizontal gene transfer is the primary driver of rapid genetic diversity.",
+            "2": "Meiosis occurs only in sexually reproducing eukaryotes, never in prokaryotes.",
+            "3": "Prokaryotes do not fuse with eukaryotic cells to diversify their genomes."
+          }
         }
       ]
     },
@@ -651,7 +886,12 @@ window.SUBJECT_PHY101 = {
             "The different types of cells within a human body."
           ],
           "answer": 1,
-          "explanation": "Microbial diversity encompasses the vast range of bacteria, archaea, fungi, protozoa, algae, and viruses occupying diverse habitats."
+          "explanation": "Microbial diversity refers to the vast variety of microorganisms—bacteria, archaea, fungi, protozoa, algae, and viruses—inhabiting Earth's varied ecosystems.",
+          "wrongReasons": {
+            "0": "The human gut microbiome is just one niche and omits archaea, fungi, protozoa, algae, viruses, and environmental microbes.",
+            "2": "Morphological variation within a single species (pleomorphism) is far narrower than overall microbial diversity.",
+            "3": "Different human cell types (neurons, myocytes, etc.) represent tissue specialization in one multicellular organism, not microbial diversity."
+          }
         },
         {
           "id": "l02_q2",
@@ -664,7 +904,12 @@ window.SUBJECT_PHY101 = {
             "Human skin cells"
           ],
           "answer": 3,
-          "explanation": "Human skin cells are somatic cells of a multicellular host, not independent microorganisms."
+          "explanation": "Human skin cells are somatic cells belonging to a multicellular animal host—not independent microorganisms.",
+          "wrongReasons": {
+            "0": "Bacteria are classic unicellular prokaryotic microorganisms.",
+            "1": "Fungi (yeasts and microscopic molds) are classic eukaryotic microorganisms.",
+            "2": "Viruses are acellular microscopic infectious agents studied as part of microbiology."
+          }
         },
         {
           "id": "l02_q3",
@@ -677,7 +922,12 @@ window.SUBJECT_PHY101 = {
             "They cause emerging infectious diseases."
           ],
           "answer": 1,
-          "explanation": "Normal microbiota benefit the host by crowding out pathogens, aiding digestion, and synthesizing essential vitamins like K and B12."
+          "explanation": "Normal microbiota protect human health by outcompeting invading pathogens (colonization resistance), assisting nutrient digestion, and synthesizing essential vitamins like K and B12.",
+          "wrongReasons": {
+            "0": "Normal commensals protect against infection rather than acting as primary disease-causing pathogens.",
+            "2": "Clinically used antibiotics mainly come from environmental soil fungi and bacteria (e.g., Penicillium, Streptomyces), not solely from human normal flora.",
+            "3": "Emerging infectious diseases are driven by novel or spreading pathogens, not our beneficial resident microbiota."
+          }
         },
         {
           "id": "l02_q4",
@@ -690,7 +940,12 @@ window.SUBJECT_PHY101 = {
             "Antimicrobials only come from plants, not microbes."
           ],
           "answer": 1,
-          "explanation": "Many clinically vital antibiotics—including penicillin and streptomycin—were discovered from microbes such as Penicillium and Streptomyces."
+          "explanation": "Nature's vast microbial diversity is our richest pharmacy: microbes like the fungus Penicillium and the soil bacterium Streptomyces naturally produce vital antibiotics to outcompete rivals.",
+          "wrongReasons": {
+            "0": "Pathogens are actually becoming MORE diverse and drug-resistant, not less diverse.",
+            "2": "Wiping out all microbes would be impossible and lethal—we depend on beneficial microbiota for digestion, immunity, and ecology.",
+            "3": "Most major clinical antibiotics come from fungi and bacteria (like Penicillium and Streptomyces), not only plants."
+          }
         },
         {
           "id": "l02_q5",
@@ -703,7 +958,12 @@ window.SUBJECT_PHY101 = {
             "Algae and Fungi"
           ],
           "answer": 1,
-          "explanation": "Both Domain Bacteria and Domain Archaea contain prokaryotic cells lacking a membrane-bound nucleus."
+          "explanation": "In Woese's three-domain overview of the microbial world, both Domain Bacteria and Domain Archaea consist of prokaryotic cells.",
+          "wrongReasons": {
+            "0": "Domain Eukarya (Eucarya) contains eukaryotic organisms with true nuclei, not prokaryotes.",
+            "2": "Viruses and prions are acellular non-living entities, not prokaryotic domains.",
+            "3": "Algae and fungi are eukaryotic organisms within Domain Eukarya."
+          }
         },
         {
           "id": "l02_q6",
@@ -716,7 +976,12 @@ window.SUBJECT_PHY101 = {
             "They possess a true nucleus."
           ],
           "answer": 2,
-          "explanation": "Archaea lack peptidoglycan, are generally non-pathogenic to humans, and are famous for thriving in extreme habitats (extremophiles)."
+          "explanation": "Archaea are unique prokaryotes famous as extremophiles that thrive in extreme salt, heat, or acidity, lack peptidoglycan, and are not known human pathogens.",
+          "wrongReasons": {
+            "0": "Peptidoglycan is found in Domain Bacteria cell walls—Archaeal walls lack peptidoglycan.",
+            "1": "Unlike many bacteria, Archaea are generally non-pathogenic to humans.",
+            "3": "As prokaryotes, Archaea lack a true membrane-bound nucleus."
+          }
         },
         {
           "id": "l02_q7",
@@ -729,7 +994,12 @@ window.SUBJECT_PHY101 = {
             "Helminths"
           ],
           "answer": 2,
-          "explanation": "Fungi are eukaryotic organisms that exist as unicellular yeasts or multicellular filamentous molds."
+          "explanation": "Kingdom Fungi includes eukaryotic microorganisms that grow either as unicellular yeasts (e.g., Candida) or multicellular filamentous molds (e.g., Aspergillus, Penicillium).",
+          "wrongReasons": {
+            "0": "Protozoa are unicellular animal-like eukaryotes and do not form multicellular molds.",
+            "1": "Algae are photosynthetic eukaryotes, not divided into yeasts and molds.",
+            "3": "Helminths are macroscopic multicellular parasitic worms, not yeasts or molds."
+          }
         },
         {
           "id": "l02_q8",
@@ -742,7 +1012,12 @@ window.SUBJECT_PHY101 = {
             "Viruses"
           ],
           "answer": 2,
-          "explanation": "Plasmodium is a unicellular eukaryotic parasite belonging to the protozoa."
+          "explanation": "Plasmodium (the malaria parasite transmitted by Anopheles mosquitoes) is a unicellular eukaryotic organism classified under the protozoa.",
+          "wrongReasons": {
+            "0": "Bacteria are prokaryotes, whereas Plasmodium is a eukaryotic parasite.",
+            "1": "Fungi are yeasts/molds with chitin cell walls, not blood-borne protozoan parasites like Plasmodium.",
+            "3": "Viruses are acellular particles, whereas Plasmodium is a cellular eukaryotic protozoan."
+          }
         },
         {
           "id": "l02_q9",
@@ -755,7 +1030,12 @@ window.SUBJECT_PHY101 = {
             "No, they are considered a type of pathogenic bacteria."
           ],
           "answer": 2,
-          "explanation": "Viruses are acellular, nonliving infectious entities composed of nucleic acid and a protein coat rather than cells."
+          "explanation": "In standard microbiological classification, viruses are non-living, acellular infectious agents (nucleic acid + protein capsid) because they lack cellular structure and independent metabolism.",
+          "wrongReasons": {
+            "0": "Domain Archaea contains living prokaryotic cells, not acellular viruses.",
+            "1": "Viruses have no cell membrane, nucleus, or organelles, so they are not eukaryotes.",
+            "3": "Bacteria are living prokaryotic cells, fundamentally distinct from acellular viruses."
+          }
         },
         {
           "id": "l02_q10",
@@ -768,7 +1048,12 @@ window.SUBJECT_PHY101 = {
             "They are the only microbes that cause pandemics."
           ],
           "answer": 1,
-          "explanation": "Viruses lack their own metabolic machinery and ribosomes, so they must hijack a living host cell to replicate."
+          "explanation": "Viruses are obligate intracellular parasites because they lack ribosomes and metabolic machinery and MUST hijack a living host cell to replicate.",
+          "wrongReasons": {
+            "0": "Many viral infections are asymptomatic or latent—'obligate parasite' refers to needing a host cell to replicate, not guaranteed disease.",
+            "2": "Only bacteriophages infect bacteria; viruses infect animals, plants, fungi, and bacteria alike.",
+            "3": "Bacteria (like Yersinia pestis or Vibrio cholerae) have also caused historic pandemics—not viruses alone."
+          }
         },
         {
           "id": "l02_q11",
@@ -781,7 +1066,12 @@ window.SUBJECT_PHY101 = {
             "Plasmids"
           ],
           "answer": 2,
-          "explanation": "Prions are misfolded infectious proteins devoid of nucleic acids that trigger progressive neurodegenerative diseases."
+          "explanation": "Prions ('proteinaceous infectious particles') are abnormally misfolded proteins containing zero DNA or RNA that trigger fatal neurodegenerative diseases.",
+          "wrongReasons": {
+            "0": "Viroids are infectious naked circular RNA molecules (mainly plant pathogens), not proteins.",
+            "1": "Virions are complete, assembled infectious virus particles containing nucleic acid and a protein capsid.",
+            "3": "Plasmids are small circular extra-chromosomal DNA rings inside bacteria."
+          }
         },
         {
           "id": "l02_q12",
@@ -794,7 +1084,12 @@ window.SUBJECT_PHY101 = {
             "Causing food spoilage"
           ],
           "answer": 1,
-          "explanation": "Bacteriophages (viruses that infect bacteria) are used clinically in phage therapy to target drug-resistant bacterial infections."
+          "explanation": "Bacteriophages (viruses that specifically infect and lyse bacteria) are harnessed beneficially in phage therapy to combat antibiotic-resistant bacterial infections.",
+          "wrongReasons": {
+            "0": "Causing COVID-19 (SARS-CoV-2) is a harmful viral disease, not a beneficial application.",
+            "2": "Penicillin is produced by the fungus Penicillium, not by viruses.",
+            "3": "Food spoilage is an undesirable destructive process, not a beneficial use of viruses."
+          }
         },
         {
           "id": "l02_q13",
@@ -807,7 +1102,12 @@ window.SUBJECT_PHY101 = {
             "Escherichia coli"
           ],
           "answer": 1,
-          "explanation": "Staphylococcus epidermidis is a major commensal bacterium dominating the normal flora of healthy human skin."
+          "explanation": "Staphylococcus epidermidis is the signature dominant commensal bacterium colonizing healthy human skin.",
+          "wrongReasons": {
+            "0": "Streptococcus viridans dominates the oral cavity, not the skin.",
+            "2": "Lactobacillus spp. dominate the healthy female urogenital tract (and GI tract), not the skin.",
+            "3": "Escherichia coli is a classic resident of the lower gastrointestinal tract (gut)."
+          }
         },
         {
           "id": "l02_q14",
@@ -820,7 +1120,12 @@ window.SUBJECT_PHY101 = {
             "It produces Vitamin B12."
           ],
           "answer": 1,
-          "explanation": "On healthy skin, S. epidermidis competes for space, maintains mild acidity, and secretes antimicrobial substances that deter pathogens."
+          "explanation": "On healthy skin, S. epidermidis defends against harmful invaders by occupying surface niches, keeping skin mildly acidic, and producing natural antimicrobial peptides.",
+          "wrongReasons": {
+            "0": "In healthy people with intact skin, S. epidermidis is protective (it only causes opportunistic infections if skin/devices are breached).",
+            "2": "Its primary protective role highlighted is antimicrobial defense and colonization resistance, not oil digestion.",
+            "3": "Vitamin B12 and Vitamin K synthesis is performed by gut microbiota, not skin S. epidermidis."
+          }
         },
         {
           "id": "l02_q15",
@@ -833,7 +1138,12 @@ window.SUBJECT_PHY101 = {
             "Candida albicans"
           ],
           "answer": 1,
-          "explanation": "Streptococcus viridans is a dominant oral commensal that provides first-line colonization resistance in the mouth."
+          "explanation": "Streptococcus viridans is the dominant resident commensal of the mouth, serving as the first line of microbial defense in the oral cavity.",
+          "wrongReasons": {
+            "0": "E. coli resides primarily in the lower intestine (colon), not the oral cavity.",
+            "2": "Staphylococcus aureus commonly colonizes the anterior nares and can be pathogenic, rather than being the signature oral defense commensal.",
+            "3": "Candida albicans is an opportunistic yeast that causes oral thrush when normal flora is disrupted."
+          }
         },
         {
           "id": "l02_q16",
@@ -846,7 +1156,12 @@ window.SUBJECT_PHY101 = {
             "Urogenital tract"
           ],
           "answer": 2,
-          "explanation": "The gut hosts the body's most diverse microbiome, assisting nutrient digestion and synthesizing vitamins K and B12."
+          "explanation": "The gastrointestinal tract (gut) harbors the body's most diverse microbial ecosystem, aiding food digestion and synthesizing essential vitamins K and B12.",
+          "wrongReasons": {
+            "0": "Skin flora (led by S. epidermidis) protects the external barrier rather than digesting food or making vitamins K and B12.",
+            "1": "Oral flora (like S. viridans) provides initial oral defense, not major digestion or vitamin K/B12 synthesis.",
+            "3": "Urogenital flora (Lactobacillus) maintains acidic vaginal pH rather than digesting food or synthesizing vitamin K."
+          }
         },
         {
           "id": "l02_q17",
@@ -859,7 +1174,12 @@ window.SUBJECT_PHY101 = {
             "Viridans streptococci"
           ],
           "answer": 1,
-          "explanation": "Lactobacillus species ferment glycogen into lactic acid, keeping the female urogenital tract acidic to inhibit pathogens."
+          "explanation": "Lactobacillus species dominate the healthy female urogenital tract, fermenting glycogen into lactic acid to maintain an acidic pH that inhibits pathogens and yeast overgrowth.",
+          "wrongReasons": {
+            "0": "Staphylococcus epidermidis is the dominant commensal of the skin, not the female urogenital tract.",
+            "2": "Bacteroides are strict anaerobes dominating the colon (gut), not responsible for acidic vaginal pH.",
+            "3": "Viridans streptococci are the signature normal flora of the oral cavity."
+          }
         },
         {
           "id": "l02_q18",
@@ -872,7 +1192,12 @@ window.SUBJECT_PHY101 = {
             "Any microbe found in the gut."
           ],
           "answer": 2,
-          "explanation": "True pathogens possess virulence factors enabling them to invade tissues and cause disease even in healthy hosts."
+          "explanation": "A true (harmful) pathogen possesses dedicated virulence factors that allow it to invade, damage host tissues, and cause disease even in healthy individuals.",
+          "wrongReasons": {
+            "0": "A microbe causing disease only when immunity is weakened describes an OPPORTUNISTIC pathogen, not a true primary pathogen.",
+            "1": "Living harmlessly on the skin describes normal commensal microbiota.",
+            "3": "Most microbes in the gut are beneficial commensals, not harmful pathogens."
+          }
         },
         {
           "id": "l02_q19",
@@ -885,7 +1210,12 @@ window.SUBJECT_PHY101 = {
             "They are typically found in sterile areas like the blood."
           ],
           "answer": 2,
-          "explanation": "Commensal normal microbiota defend the host via colonization resistance and help train and stimulate the immune system."
+          "explanation": "Commensal normal microbiota actively benefit the host by blocking pathogen attachment (colonization resistance) and educating/stimulating the immune system.",
+          "wrongReasons": {
+            "0": "Severe diseases like tuberculosis are caused by true pathogens (M. tuberculosis), not normal commensals.",
+            "1": "Strong tissue-damaging virulence factors characterize harmful pathogens, not healthy commensals.",
+            "3": "Blood and internal organs are normally sterile—commensals colonize external/mucosal surfaces (skin, mouth, gut, vagina)."
+          }
         },
         {
           "id": "l02_q20",
@@ -898,7 +1228,12 @@ window.SUBJECT_PHY101 = {
             "Streptococcus viridans"
           ],
           "answer": 1,
-          "explanation": "Mycobacterium tuberculosis is a classic true pathogen capable of causing serious disease (tuberculosis) via virulence mechanisms."
+          "explanation": "Mycobacterium tuberculosis is a textbook true pathogen equipped with virulence mechanisms that cause tuberculosis in human hosts.",
+          "wrongReasons": {
+            "0": "Staphylococcus epidermidis is protective normal skin flora.",
+            "2": "Lactobacillus is beneficial normal flora of the urogenital and GI tracts.",
+            "3": "Streptococcus viridans is normal protective flora of the oral cavity."
+          }
         },
         {
           "id": "l02_q21",
@@ -911,7 +1246,12 @@ window.SUBJECT_PHY101 = {
             "They only affect viral pathogens, not bacterial ones."
           ],
           "answer": 2,
-          "explanation": "Global travel rapidly disperses emerging infections, while climate change expands geographic habitats for microbes and insect vectors."
+          "explanation": "Rapid global travel spreads emerging pathogens across continents within hours, while climate change warms new regions so microbes and insect vectors (like mosquitoes) expand into new habitats.",
+          "wrongReasons": {
+            "0": "Both travel and climate shifts profoundly reshape infectious disease epidemiology worldwide.",
+            "1": "Rather than reducing diversity globally, these factors redistribute and introduce pathogens into naive populations.",
+            "3": "Travel and climate change affect viruses, bacteria, fungi, and vector-borne protozoa (like malaria) alike."
+          }
         },
         {
           "id": "l02_q22",
@@ -924,7 +1264,12 @@ window.SUBJECT_PHY101 = {
             "AMR is a natural process unrelated to diversity."
           ],
           "answer": 0,
-          "explanation": "Diverse microbial communities act as genetic reservoirs from which antimicrobial resistance genes spread via horizontal gene transfer."
+          "explanation": "Diverse microbial ecosystems serve as vast genetic reservoirs of antimicrobial resistance (AMR) genes that bacteria can swap rapidly into human pathogens via horizontal gene transfer.",
+          "wrongReasons": {
+            "1": "Greater microbial diversity actually INCREASES the pool of resistance genes available for horizontal transfer.",
+            "2": "AMR occurs across virtually all bacterial, fungal, parasitic, and viral pathogen groups—never just one species.",
+            "3": "AMR evolution and spread are tightly linked to microbial genetic diversity and antibiotic selection pressure."
+          }
         },
         {
           "id": "l02_q23",
@@ -937,7 +1282,12 @@ window.SUBJECT_PHY101 = {
             "Diagnostics are only used for treating viral infections."
           ],
           "answer": 1,
-          "explanation": "Molecular diagnostics like PCR and sequencing rapidly identify diverse microbes and detect resistant strains accurately."
+          "explanation": "Modern molecular diagnostics (PCR, genomic sequencing) rapidly and precisely identify diverse microbes and detect resistance genes, preventing misdiagnosis and guiding targeted therapy.",
+          "wrongReasons": {
+            "0": "DNA/RNA-based PCR and sequencing distinguish closely related species and strains far more accurately than morphology alone.",
+            "2": "Many microbes are slow-growing or unculturable in standard lab media—culture alone misses huge portions of microbial diversity.",
+            "3": "Molecular diagnostics identify bacteria, fungi, protozoa, and viruses alike—not only viruses."
+          }
         },
         {
           "id": "l02_q24",
@@ -950,7 +1300,12 @@ window.SUBJECT_PHY101 = {
             "A technique used to diagnose a bacterial infection."
           ],
           "answer": 2,
-          "explanation": "FMT restores healthy gut flora from a donor to treat dysbiosis and recurrent Clostridioides (Clostridium) difficile infection."
+          "explanation": "Fecal Microbiota Transplantation (FMT) transfers healthy donor gut microbes to restore balanced flora and cure recurrent, antibiotic-refractory Clostridioides difficile infections.",
+          "wrongReasons": {
+            "0": "FMT TREATS dysbiosis rather than causing it.",
+            "1": "FMT uses live beneficial microbiota (not antibiotics—in fact, antibiotics often trigger C. difficile overgrowth).",
+            "3": "FMT is a therapeutic treatment, not a diagnostic laboratory test."
+          }
         },
         {
           "id": "l02_q25",
@@ -963,7 +1318,12 @@ window.SUBJECT_PHY101 = {
             "Only for producing recombinant insulin."
           ],
           "answer": 1,
-          "explanation": "Microbial enzymes such as amylases and proteases are harnessed commercially in food processing, laundry detergents, and pharmaceuticals."
+          "explanation": "Microbially derived industrial enzymes such as amylases (starch breakdown) and proteases (protein breakdown) are widely used across food manufacturing, stain-removing detergents, and pharmaceuticals.",
+          "wrongReasons": {
+            "0": "Their commercial uses extend far beyond clinical therapy into everyday food processing and detergents.",
+            "2": "Amylases and proteases are digestive/industrial enzymes, not antibiotics.",
+            "3": "Recombinant insulin is a biopharmaceutical hormone produced by engineered microbes, separate from industrial amylases and proteases."
+          }
         },
         {
           "id": "l02_q26",
@@ -976,7 +1336,12 @@ window.SUBJECT_PHY101 = {
             "Engineering microbes to make new antibiotics."
           ],
           "answer": 1,
-          "explanation": "Bioremediation uses the metabolic capabilities of microorganisms to degrade or detoxify environmental pollutants like oil spills and heavy metals."
+          "explanation": "Bioremediation harnesses the natural metabolic pathways of microorganisms to break down, neutralize, or detoxify environmental pollutants like oil spills, toxic chemicals, and heavy metals.",
+          "wrongReasons": {
+            "0": "Using engineered microbes to make medicines like insulin is biopharmaceutical production (biotechnology), not bioremediation.",
+            "2": "Environmental spread of AMR is a public health hazard, not bioremediation.",
+            "3": "Engineering microbes for new drugs is antimicrobial discovery/biotechnology rather than environmental pollutant cleanup."
+          }
         }
       ]
     },
@@ -1000,7 +1365,12 @@ window.SUBJECT_PHY101 = {
             "Spectroscopy"
           ],
           "answer": 1,
-          "explanation": "Microscopy is the discipline dedicated to visualizing microscopic objects beyond the resolution of the unaided human eye."
+          "explanation": "Microscopy is the branch of science and technique dedicated to using microscopes to visualize objects too small for the unaided human eye.",
+          "wrongReasons": {
+            "0": "Macroscopy refers to examining large structures visible directly to the naked eye without a microscope.",
+            "2": "Endoscopy uses a flexible camera/scope inserted inside body cavities to view internal organs macroscopically.",
+            "3": "Spectroscopy measures how matter absorbs or emits light across wavelengths to analyze chemical composition, not microscopic imaging."
+          }
         },
         {
           "id": "l03_q2",
@@ -1013,7 +1383,12 @@ window.SUBJECT_PHY101 = {
             "Manufacturing food products"
           ],
           "answer": 2,
-          "explanation": "Clinical laboratories rely on microscopy daily to identify pathogens such as malaria parasites in blood smears and TB bacilli in sputum."
+          "explanation": "In clinical medicine, microscopy is essential for rapid diagnosis—such as spotting malaria parasites (Plasmodium) in blood smears and tuberculosis bacilli in sputum.",
+          "wrongReasons": {
+            "0": "Identifying industrial engineering materials is a materials-science application, not medical diagnosis.",
+            "1": "Viewing stars and planets uses telescopes (astronomy), not microscopes.",
+            "3": "Food manufacturing is an industrial/agricultural process rather than clinical medical diagnosis."
+          }
         },
         {
           "id": "l03_q3",
@@ -1026,7 +1401,12 @@ window.SUBJECT_PHY101 = {
             "The numerical aperture of the objective lens"
           ],
           "answer": 2,
-          "explanation": "Magnification measures how many times larger an image appears relative to the specimen's actual physical size."
+          "explanation": "Magnification measures the ratio by which a microscope enlarges the apparent size of an image compared to the specimen's real physical size.",
+          "wrongReasons": {
+            "0": "Distinguishing two closely spaced points as separate objects defines resolution (resolving power), not magnification.",
+            "1": "The difference in light intensity or color between specimen and background defines contrast.",
+            "3": "Numerical aperture (NA) is a lens property measuring light-gathering ability that influences resolution, not the definition of magnification."
+          }
         },
         {
           "id": "l03_q4",
@@ -1039,8 +1419,13 @@ window.SUBJECT_PHY101 = {
             "Ocular Lens Magnification - Objective Lens Magnification"
           ],
           "answer": 2,
-          "explanation": "Total magnification of a compound light microscope equals the objective lens magnification multiplied by the ocular (eyepiece) magnification.",
-          "note": "Study Note: You are not required to memorize the formula."
+          "explanation": "In a compound light microscope, the objective lens magnifies the specimen first and the ocular (eyepiece) lens magnifies that image again, so total magnification = Objective × Ocular.",
+          "note": "Study Note: You are not required to memorize the formula.",
+          "wrongReasons": {
+            "0": "Adding objective and ocular magnifications underestimates enlargement because the two lenses compound (multiply) each other's effect.",
+            "1": "Dividing objective by ocular magnification would shrink rather than compound total enlargement.",
+            "3": "Subtracting ocular from objective magnification is mathematically meaningless for compound optical systems."
+          }
         },
         {
           "id": "l03_q5",
@@ -1053,7 +1438,12 @@ window.SUBJECT_PHY101 = {
             "It provides higher resolution"
           ],
           "answer": 2,
-          "explanation": "Lower-power objectives like 40x provide a wider field of view and greater depth of focus than 100x oil-immersion objectives."
+          "explanation": "Compared to a high-power 100x oil-immersion objective, a 40x objective provides a wider field of view, greater depth of focus, and easier focusing without needing oil.",
+          "wrongReasons": {
+            "0": "A narrower field of view and finer detail are characteristics of the HIGHER magnification 100x lens, not 40x.",
+            "1": "Only the 100x oil-immersion lens requires immersion oil; 40x is a dry high-power objective.",
+            "3": "The 100x oil-immersion objective has a higher numerical aperture and therefore higher resolution than 40x."
+          }
         },
         {
           "id": "l03_q6",
@@ -1066,7 +1456,12 @@ window.SUBJECT_PHY101 = {
             "Refraction"
           ],
           "answer": 2,
-          "explanation": "Resolution (resolving power) is the shortest distance at which two adjacent points can still be seen as distinct objects."
+          "explanation": "Resolution (resolving power) is the ability of an optical system to distinguish two closely spaced objects as separate, distinct entities rather than one blur.",
+          "wrongReasons": {
+            "0": "Magnification merely makes an image larger—enlarging a blurry image without sufficient resolution ('empty magnification') adds no new detail.",
+            "1": "Contrast is the brightness or color difference between the specimen and background, not spatial separation of two points.",
+            "3": "Refraction is the bending of light rays as they pass between media of different densities."
+          }
         },
         {
           "id": "l03_q7",
@@ -1079,7 +1474,12 @@ window.SUBJECT_PHY101 = {
             "Specimen thickness and stain concentration"
           ],
           "answer": 1,
-          "explanation": "From d = 0.61λ / NA, smaller wavelength (λ) and larger numerical aperture (NA) yield better resolution (smaller d)."
+          "explanation": "In Abbe's formula (d = 0.61λ / NA), the minimum resolvable distance (d) depends directly on the wavelength of illumination (λ) and inversely on the lens's numerical aperture (NA).",
+          "wrongReasons": {
+            "0": "Light intensity and condenser position affect brightness and contrast, not the theoretical diffraction limit formula.",
+            "2": "Ocular and objective magnification calculate total magnification, not the resolving power formula.",
+            "3": "Specimen thickness and stain concentration affect contrast and light transmission rather than λ and NA in Abbe's equation."
+          }
         },
         {
           "id": "l03_q8",
@@ -1092,7 +1492,12 @@ window.SUBJECT_PHY101 = {
             "The minimum resolvable distance between two points"
           ],
           "answer": 0,
-          "explanation": "Contrast is the visual difference in brightness or color between the specimen and its surrounding background."
+          "explanation": "Contrast is the perceptual difference in light intensity, shading, or color between the specimen and its surrounding background.",
+          "wrongReasons": {
+            "1": "The physical gap between the objective lens and the slide is the working distance, not contrast.",
+            "2": "Maximum enlargement describes magnification, not contrast.",
+            "3": "Minimum resolvable distance between two points defines resolution (d), not contrast."
+          }
         },
         {
           "id": "l03_q9",
@@ -1105,7 +1510,12 @@ window.SUBJECT_PHY101 = {
             "By removing the condenser"
           ],
           "answer": 2,
-          "explanation": "Because most biological specimens are nearly transparent, brightfield microscopy uses stains and dyes to boost contrast."
+          "explanation": "Because unstained cells are mostly water and nearly transparent under brightfield light, stains and dyes are routinely applied to absorb light and create sharp visual contrast.",
+          "wrongReasons": {
+            "0": "A vacuum chamber is required for electron microscopes (so air doesn't scatter electrons), not brightfield light microscopy.",
+            "1": "Using an electron beam defines electron microscopy, not standard brightfield light microscopy.",
+            "3": "Removing the condenser degrades illumination focus rather than properly enhancing brightfield contrast."
+          }
         },
         {
           "id": "l03_q10",
@@ -1118,7 +1528,12 @@ window.SUBJECT_PHY101 = {
             "Scanning electron microscopy"
           ],
           "answer": 1,
-          "explanation": "Dark-field microscopy illuminates specimens obliquely against a dark background, dramatically improving contrast for unstained samples."
+          "explanation": "Dark-field microscopy directs oblique light so only light scattered by the specimen enters the objective, making unstained microbes glow brightly against a dark background.",
+          "wrongReasons": {
+            "0": "Brightfield microscopy transmits light straight through the sample, giving poor contrast on unstained transparent specimens.",
+            "2": "Fluorescence microscopy requires labeling the sample with fluorescent dyes or tagged antibodies rather than viewing plain unstained samples.",
+            "3": "Scanning electron microscopy (SEM) uses an electron beam on dried, metal-coated samples—it is not a light microscopy technique."
+          }
         },
         {
           "id": "l03_q11",
@@ -1131,7 +1546,12 @@ window.SUBJECT_PHY101 = {
             "Atomic force microscopy"
           ],
           "answer": 1,
-          "explanation": "Phase-contrast microscopy converts slight refractive index differences into brightness differences, letting you view live transparent cells unstained."
+          "explanation": "Phase-contrast microscopy amplifies tiny phase shifts caused by differences in refractive index inside living, transparent cells, letting you observe them alive without toxic staining.",
+          "wrongReasons": {
+            "0": "Standard brightfield microscopy renders live, unstained transparent cells nearly invisible.",
+            "2": "Transmission electron microscopy (TEM) requires fixation, ultra-thin slicing, and vacuum—killing all living cells.",
+            "3": "Atomic force microscopy scans surfaces with a physical probe rather than being the standard light technique for live transparent cells."
+          }
         },
         {
           "id": "l03_q12",
@@ -1144,7 +1564,12 @@ window.SUBJECT_PHY101 = {
             "A beam of electrons"
           ],
           "answer": 2,
-          "explanation": "Fluorescence microscopy excites fluorescent dyes (fluorophores) or tagged antibodies with specific wavelengths to make targets glow."
+          "explanation": "Fluorescence microscopy excites specimen-bound fluorescent dyes (fluorophores) or fluorescently tagged antibodies with short-wavelength light so they emit bright longer-wavelength fluorescence.",
+          "wrongReasons": {
+            "0": "A vacuum chamber is required for electron microscopes, not fluorescence light microscopes.",
+            "1": "Heavy metal stains (like osmium or lead) are used to scatter electrons in electron microscopy, not fluorescence microscopy.",
+            "3": "Fluorescence microscopy uses UV or specific visible light wavelengths, not an electron beam."
+          }
         },
         {
           "id": "l03_q13",
@@ -1157,7 +1582,12 @@ window.SUBJECT_PHY101 = {
             "Diagnosing routine community-acquired infections"
           ],
           "answer": 1,
-          "explanation": "TEM passes electrons through ultra-thin sections to reveal internal cellular ultrastructure at nanometer-level resolution."
+          "explanation": "Transmission Electron Microscopy (TEM) shoots an electron beam THROUGH ultra-thin tissue slices to visualize internal cellular organelles and viruses at nanometer resolution.",
+          "wrongReasons": {
+            "0": "Viewing 3D external surface topography is the role of Scanning Electron Microscopy (SEM), not TEM.",
+            "2": "TEM requires harsh fixation, heavy-metal staining, and a vacuum, so living unstained cells cannot be viewed.",
+            "3": "TEM is expensive, complex, and specialized—routine community infections are diagnosed with light microscopy, culture, or PCR."
+          }
         },
         {
           "id": "l03_q14",
@@ -1170,7 +1600,12 @@ window.SUBJECT_PHY101 = {
             "Observing live protozoan motility"
           ],
           "answer": 1,
-          "explanation": "SEM scans an electron beam across a specimen's surface to generate detailed three-dimensional topographical images."
+          "explanation": "Scanning Electron Microscopy (SEM) scans a focused electron beam across a metal-coated specimen's exterior to produce striking 3D topographical surface images.",
+          "wrongReasons": {
+            "0": "Viewing internal organelles in ultra-thin cross-sections is the primary purpose of TEM, not SEM.",
+            "2": "Numerical aperture is an optical lens specification calculated mathematically, not a function of SEM.",
+            "3": "SEM operates under high vacuum on fixed, dried specimens, making observation of live moving protozoa impossible."
+          }
         },
         {
           "id": "l03_q15",
@@ -1183,7 +1618,12 @@ window.SUBJECT_PHY101 = {
             "Ultraviolet light"
           ],
           "answer": 2,
-          "explanation": "Electron microscopes use a high-voltage tungsten filament (electron gun) to emit a focused beam of electrons."
+          "explanation": "Electron microscopes use a high-voltage tungsten filament (electron gun) that emits a focused stream of high-energy electrons instead of photons.",
+          "wrongReasons": {
+            "0": "A standard tungsten or quartz halogen lamp emits visible light for light microscopes, not electrons.",
+            "1": "Visible light is the radiation source for compound light microscopes (limited to ~200 nm resolution).",
+            "3": "Ultraviolet light is used in fluorescence microscopy, not electron microscopy."
+          }
         },
         {
           "id": "l03_q16",
@@ -1196,7 +1636,12 @@ window.SUBJECT_PHY101 = {
             "Quartz lenses"
           ],
           "answer": 2,
-          "explanation": "Because glass cannot bend electrons, electron microscopes use electromagnetic (magnetic) lenses to focus the beam."
+          "explanation": "Because electrons cannot pass through solid glass, electron microscopes use electromagnetic (magnetic) lenses to bend and focus the electron beam.",
+          "wrongReasons": {
+            "0": "Glass lenses refract visible light in light microscopes, but they would simply block an electron beam.",
+            "1": "Plastic lenses would also block electrons and cannot focus an electron beam.",
+            "3": "Quartz lenses are used for ultraviolet light optics, not electron beams."
+          }
         },
         {
           "id": "l03_q17",
@@ -1209,7 +1654,12 @@ window.SUBJECT_PHY101 = {
             "Approximately 1 mm"
           ],
           "answer": 1,
-          "explanation": "Visible light diffraction limits a standard light microscope's maximum resolving power to roughly 200 nm (0.2 µm)."
+          "explanation": "Because visible light has wavelengths of 400–700 nm, diffraction limits a typical light microscope's maximum resolving power to roughly 200 nm (0.2 µm).",
+          "wrongReasons": {
+            "0": "0.2 nm is the maximum resolving power of an ELECTRON microscope—1,000 times finer than a light microscope.",
+            "2": "4 nm is far below the physical diffraction limit of visible light.",
+            "3": "1 mm is easily visible to the naked human eye without any microscope."
+          }
         },
         {
           "id": "l03_q18",
@@ -1222,7 +1672,12 @@ window.SUBJECT_PHY101 = {
             "Approximately 400 nm"
           ],
           "answer": 0,
-          "explanation": "The much shorter wavelength of electrons allows electron microscopes to resolve details down to about 0.2 nm."
+          "explanation": "Because accelerated electrons have wavelengths orders of magnitude shorter than visible light, electron microscopes resolve details down to approximately 0.2 nm.",
+          "wrongReasons": {
+            "1": "200 nm is the resolving limit of a standard LIGHT microscope, not an electron microscope.",
+            "2": "760 nm is near the red end of the visible light spectrum, far coarser than electron microscopy.",
+            "3": "400 nm is the violet end of visible light, still much coarser than electron microscopy."
+          }
         },
         {
           "id": "l03_q19",
@@ -1235,7 +1690,12 @@ window.SUBJECT_PHY101 = {
             "Fine focus knob"
           ],
           "answer": 2,
-          "explanation": "The illumination system consists of the light source, condenser, and diaphragm that direct light onto the specimen."
+          "explanation": "The illumination system consists of the light source, condenser, and iris diaphragm, which collect, regulate, and focus light onto the specimen.",
+          "wrongReasons": {
+            "0": "The ocular (eyepiece) lens belongs to the magnifying optical system, not the illumination system.",
+            "1": "Stage clips are mechanical components that hold the glass slide steady on the stage.",
+            "3": "The fine focus knob is part of the mechanical focusing system."
+          }
         },
         {
           "id": "l03_q20",
@@ -1248,7 +1708,12 @@ window.SUBJECT_PHY101 = {
             "It holds the slide in place"
           ],
           "answer": 0,
-          "explanation": "The condenser lens gathers light from the lamp and concentrates it into a focused cone onto the specimen."
+          "explanation": "The condenser sits beneath the stage to gather light from the lamp and concentrate it into a tight cone directly onto the specimen.",
+          "wrongReasons": {
+            "1": "Regulating the amount/aperture of light reaching the specimen is the job of the iris diaphragm.",
+            "2": "Primary magnification of the specimen is performed by the objective lens.",
+            "3": "Holding the slide in place is the mechanical job of the stage clips."
+          }
         },
         {
           "id": "l03_q21",
@@ -1261,7 +1726,12 @@ window.SUBJECT_PHY101 = {
             "The ocular lens"
           ],
           "answer": 1,
-          "explanation": "The iris diaphragm opens or closes to regulate light intensity and optimize contrast and image sharpness."
+          "explanation": "The iris diaphragm opens or narrows its aperture to control light intensity reaching the specimen, directly optimizing image contrast and sharpness.",
+          "wrongReasons": {
+            "0": "The light source generates the illumination, whereas the diaphragm regulates how much of that light passes through.",
+            "2": "The body tube holds the ocular and objective lenses at the proper optical distance.",
+            "3": "The ocular lens magnifies the intermediate image formed by the objective lens."
+          }
         },
         {
           "id": "l03_q22",
@@ -1274,7 +1744,12 @@ window.SUBJECT_PHY101 = {
             "Stage adjustment knob"
           ],
           "answer": 1,
-          "explanation": "The coarse adjustment knob moves the stage rapidly over larger distances for initial rough focusing under low power."
+          "explanation": "The coarse adjustment knob moves the stage rapidly across larger vertical distances to bring a specimen into rough initial focus under low power.",
+          "wrongReasons": {
+            "0": "The fine adjustment knob moves the stage by tiny increments for precise final sharpening (especially at 40x and 100x).",
+            "2": "The diaphragm control adjusts illumination brightness and contrast, not focus.",
+            "3": "Stage adjustment knobs move the slide horizontally (left/right, forward/back), not vertically for focusing."
+          }
         },
         {
           "id": "l03_q23",
@@ -1287,7 +1762,12 @@ window.SUBJECT_PHY101 = {
             "To mount the specimen onto a metal grid"
           ],
           "answer": 2,
-          "explanation": "Chemical fixation (such as 10% formalin) kills cells rapidly, locks structures in place, and halts self-digestion (autolysis)."
+          "explanation": "Fixation (commonly with 10% formalin) rapidly kills cells, cross-links proteins to lock cellular structures in place, and halts self-digestion (autolysis).",
+          "wrongReasons": {
+            "0": "Increasing visual contrast is the purpose of staining/dyes applied later, not fixation.",
+            "1": "Slicing the hardened block into thin layers is microtomy (sectioning), not fixation.",
+            "3": "Mounting ultra-thin slices onto a metal grid is a final preparation step for TEM, not fixation."
+          }
         },
         {
           "id": "l03_q24",
@@ -1300,7 +1780,12 @@ window.SUBJECT_PHY101 = {
             "10-20 centimeters"
           ],
           "answer": 1,
-          "explanation": "Electrons have low penetrating power, so TEM specimens must be sliced into ultra-thin 50–100 nm sections."
+          "explanation": "Because electrons are easily absorbed or scattered by thick matter, TEM requires ultra-thin resin sections sliced to just 50–100 nanometers.",
+          "wrongReasons": {
+            "0": "3–5 micrometers (µm) is the standard thickness for LIGHT microscopy paraffin sections—far too thick for electrons to penetrate.",
+            "2": "1–2 millimeters is macroscopic thickness completely opaque to both light and electron beams.",
+            "3": "10–20 centimeters is the size of an entire organ, not a microscopic slice."
+          }
         },
         {
           "id": "l03_q25",
@@ -1313,7 +1798,12 @@ window.SUBJECT_PHY101 = {
             "Coverslips"
           ],
           "answer": 1,
-          "explanation": "Because glass blocks electrons, TEM sections are supported on tiny metal (usually copper) mesh grids."
+          "explanation": "Because glass slides would completely block the electron beam, TEM ultra-thin sections are mounted onto tiny mesh metal grids (commonly copper grids).",
+          "wrongReasons": {
+            "0": "Solid plastic slides would absorb and block transmitted electrons just like glass.",
+            "2": "Petri dishes are used for growing microbial cultures, not mounting TEM specimens.",
+            "3": "Coverslips are thin glass squares placed over light-microscopy slides."
+          }
         },
         {
           "id": "l03_q26",
@@ -1326,7 +1816,12 @@ window.SUBJECT_PHY101 = {
             "It uses a standard halogen lamp which is hard to replace"
           ],
           "answer": 2,
-          "explanation": "Electron microscopy requires high vacuum conditions, expensive equipment, and complex preparation—so living cells cannot be viewed."
+          "explanation": "Despite superior resolution, electron microscopy requires a high-vacuum column, expensive equipment, and complex multi-step preparation—so living specimens cannot be observed.",
+          "wrongReasons": {
+            "0": "Electron microscopes achieve MUCH HIGHER magnification (hundreds of thousands of times) than light microscopes.",
+            "1": "200 nm is the light microscope's limit—electron microscopes resolve all the way down to ~0.2 nm.",
+            "3": "Electron microscopes use high-voltage electron guns, not standard halogen lamps."
+          }
         }
       ]
     },
@@ -1350,7 +1845,12 @@ window.SUBJECT_PHY101 = {
             "The technique of staining bacteria for contrast"
           ],
           "answer": 1,
-          "explanation": "Classification systematically organizes microorganisms into hierarchical groups based on shared structural, biochemical, or genetic traits."
+          "explanation": "Microorganism classification (taxonomy) systematically arranges microbes into hierarchical groups based on shared morphological, biochemical, physiological, or genetic features.",
+          "wrongReasons": {
+            "0": "Assigning a scientific name to an organism is nomenclature (one part of taxonomy), not the full definition of classification.",
+            "2": "Observing microbes under a microscope is microscopy, a visualization tool rather than classification.",
+            "3": "Applying dyes to improve visibility is staining, a lab preparation method."
+          }
         },
         {
           "id": "l04_q2",
@@ -1363,7 +1863,12 @@ window.SUBJECT_PHY101 = {
             "To understand relationships and medical importance"
           ],
           "answer": 2,
-          "explanation": "Taxonomy helps organize diversity, diagnose pathogens, and track evolutionary relationships—never to increase antimicrobial resistance."
+          "explanation": "Microbial classification helps organize diversity, accurately identify pathogens, and map evolutionary/medical relationships—it is NEVER done to increase antimicrobial resistance (AMR).",
+          "wrongReasons": {
+            "0": "Organizing the immense diversity of microbes into logical groups IS a primary goal of classification.",
+            "1": "Identifying disease-causing pathogens quickly for targeted therapy IS a central medical goal of classification.",
+            "3": "Understanding evolutionary relationships and medical significance IS a core objective of taxonomy."
+          }
         },
         {
           "id": "l04_q3",
@@ -1376,7 +1881,12 @@ window.SUBJECT_PHY101 = {
             "Phylum, Kingdom, Family, Order, Class, Genus, Species"
           ],
           "answer": 1,
-          "explanation": "The standard Linnaean hierarchy descends from broadest to most specific: Kingdom, Phylum, Class, Order, Family, Genus, Species."
+          "explanation": "From broadest to most specific, the Linnaean taxonomic hierarchy descends: Kingdom → Phylum → Class → Order → Family → Genus → Species ('King Philip Came Over For Good Soup').",
+          "wrongReasons": {
+            "0": "This misplaces Phylum after Class and Order—Phylum sits directly beneath Kingdom.",
+            "2": "This puts Species and Genus right after Domain, inverting the descending order.",
+            "3": "This places Phylum above Kingdom and Family above Order, scrambling the hierarchy."
+          }
         },
         {
           "id": "l04_q4",
@@ -1389,7 +1899,12 @@ window.SUBJECT_PHY101 = {
             "Fungi and Monera"
           ],
           "answer": 2,
-          "explanation": "Carl Linnaeus originally divided all living organisms into just two kingdoms: Animalia and Plantae."
+          "explanation": "Carl Linnaeus' original 18th-century classification divided all living things into just two kingdoms: Animalia (animals) and Plantae (plants).",
+          "wrongReasons": {
+            "0": "Monera and Protista were added centuries later (culminating in Whittaker's 1969 five-kingdom system) after microscopy revealed microbes.",
+            "1": "Bacteria and Archaea are two of Woese's Three Domains (1977), not Linnaeus' original kingdoms.",
+            "3": "Fungi and Monera were later additions in Whittaker's five-kingdom model, not Linnaeus' original two."
+          }
         },
         {
           "id": "l04_q5",
@@ -1402,7 +1917,12 @@ window.SUBJECT_PHY101 = {
             "Monera"
           ],
           "answer": 3,
-          "explanation": "Robert Whittaker's 1969 five-kingdom model placed all unicellular prokaryotes into Kingdom Monera."
+          "explanation": "Robert Whittaker's 1969 five-kingdom system (Monera, Protista, Fungi, Plantae, Animalia) grouped all unicellular prokaryotic organisms into Kingdom Monera.",
+          "wrongReasons": {
+            "0": "Kingdom Protista contains unicellular EUKARYOTES (protozoa and microscopic algae), not prokaryotes.",
+            "1": "Kingdom Fungi consists of eukaryotic yeasts, molds, and mushrooms.",
+            "2": "Kingdom Plantae consists of multicellular photosynthetic eukaryotes."
+          }
         },
         {
           "id": "l04_q6",
@@ -1415,7 +1935,12 @@ window.SUBJECT_PHY101 = {
             "Prokaryotes, Eukaryotes, Viruses"
           ],
           "answer": 1,
-          "explanation": "Carl Woese's ribosomal RNA analysis established three domains of life: Bacteria, Archaea, and Eukarya."
+          "explanation": "Based on ribosomal RNA (rRNA) gene comparisons, Carl Woese (1977) proposed the Three-Domain system: Bacteria, Archaea, and Eukarya.",
+          "wrongReasons": {
+            "0": "Monera, Protista, and Fungi are three of Whittaker's five kingdoms, not Woese's domains.",
+            "2": "Plantae, Animalia, and Fungi are eukaryotic kingdoms nested inside Domain Eukarya.",
+            "3": "Viruses are acellular and excluded from Woese's three cellular domains, and 'Prokaryotes' was split into Bacteria and Archaea."
+          }
         },
         {
           "id": "l04_q7",
@@ -1428,7 +1953,12 @@ window.SUBJECT_PHY101 = {
             "They lack a cell membrane"
           ],
           "answer": 2,
-          "explanation": "Members of Domain Bacteria are prokaryotes whose cell walls typically contain peptidoglycan."
+          "explanation": "Members of Domain Bacteria are unicellular prokaryotes whose rigid cell walls characteristically contain peptidoglycan.",
+          "wrongReasons": {
+            "0": "Bacteria are unicellular prokaryotes, never multicellular eukaryotes.",
+            "1": "Bacteria divide asexually by binary fission—mitosis occurs only in eukaryotes.",
+            "3": "Every living bacterial cell has a phospholipid plasma membrane enclosing its cytoplasm."
+          }
         },
         {
           "id": "l04_q8",
@@ -1441,9 +1971,14 @@ window.SUBJECT_PHY101 = {
             "Euryarchaeota"
           ],
           "answer": 2,
-          "explanation": "Escherichia coli is a Gram-negative rod classified in the Phylum Proteobacteria.",
+          "explanation": "Escherichia coli is a Gram-negative enteric bacillus classified under Phylum Proteobacteria (note: lecture prioritizes genus/species/domain over phylum memorization).",
           "note": "Optional (PDF Note): Ignore phylum details — focus on genus, species, and domain/kingdom (like Q38–42).",
-          "optional": true
+          "optional": true,
+          "wrongReasons": {
+            "0": "Firmicutes contains Gram-positive low-G+C bacteria like Staphylococcus and Bacillus, not E. coli.",
+            "1": "Actinobacteria contains high-G+C Gram-positive/acid-fast bacteria like Mycobacterium and Streptomyces.",
+            "3": "Euryarchaeota is a phylum within Domain Archaea (e.g., Halobacterium), not Domain Bacteria."
+          }
         },
         {
           "id": "l04_q9",
@@ -1456,9 +1991,14 @@ window.SUBJECT_PHY101 = {
             "Halobacterium salinarum"
           ],
           "answer": 1,
-          "explanation": "Staphylococcus aureus is a Gram-positive coccus placed in the Phylum Firmicutes and Class Bacilli.",
+          "explanation": "Staphylococcus aureus is a Gram-positive coccus placed in Phylum Firmicutes and Class Bacilli.",
           "note": "Optional (PDF Note): Ignore phylum/class details — focus on genus, species, and domain/kingdom (like Q38–42).",
-          "optional": true
+          "optional": true,
+          "wrongReasons": {
+            "0": "Escherichia coli is a Gram-negative rod in Phylum Proteobacteria.",
+            "2": "Mycobacterium tuberculosis belongs to Phylum Actinobacteria.",
+            "3": "Halobacterium salinarum is an extremophile in Domain Archaea (Phylum Euryarchaeota)."
+          }
         },
         {
           "id": "l04_q10",
@@ -1471,9 +2011,14 @@ window.SUBJECT_PHY101 = {
             "Apicomplexa"
           ],
           "answer": 2,
-          "explanation": "Mycobacterium tuberculosis is a high-G+C bacterium belonging to the Phylum Actinobacteria.",
+          "explanation": "Mycobacterium tuberculosis (the acid-fast causative agent of tuberculosis) belongs to Phylum Actinobacteria.",
           "note": "Optional (PDF Note): Ignore phylum details — focus on genus, species, and domain/kingdom (like Q38–42).",
-          "optional": true
+          "optional": true,
+          "wrongReasons": {
+            "0": "Proteobacteria includes Gram-negative rods like E. coli, not Mycobacterium.",
+            "1": "Firmicutes includes Gram-positive bacteria like Staphylococcus and Clostridium.",
+            "3": "Apicomplexa is a eukaryotic protozoan phylum containing Plasmodium (malaria), not bacteria."
+          }
         },
         {
           "id": "l04_q11",
@@ -1486,7 +2031,12 @@ window.SUBJECT_PHY101 = {
             "They are obligate intracellular viruses"
           ],
           "answer": 1,
-          "explanation": "Archaea are non-pathogenic prokaryotes lacking peptidoglycan that frequently inhabit extreme environments."
+          "explanation": "Domain Archaea consists of prokaryotes that lack peptidoglycan in their cell walls, often thrive as extremophiles, and are non-pathogenic to humans.",
+          "wrongReasons": {
+            "0": "Having peptidoglycan and causing common human infections describes Domain Bacteria, not Archaea.",
+            "2": "Multicellular fungi belong to Domain Eukarya (Kingdom Fungi).",
+            "3": "Obligate intracellular viruses are acellular agents outside the three cellular domains."
+          }
         },
         {
           "id": "l04_q12",
@@ -1499,7 +2049,12 @@ window.SUBJECT_PHY101 = {
             "Viruses"
           ],
           "answer": 2,
-          "explanation": "Halobacterium salinarum is an extreme halophile (salt-loving microbe) belonging to Domain Archaea."
+          "explanation": "Halobacterium salinarum is a classic salt-loving extremophile (halophile) belonging to Domain Archaea.",
+          "wrongReasons": {
+            "0": "Despite having 'bacterium' in its historic name, Halobacterium salinarum is actually an Archaeon, not Domain Bacteria.",
+            "1": "It is a prokaryote lacking a nucleus, so it does not belong to Domain Eukarya.",
+            "3": "It is a living prokaryotic cell, not an acellular virus."
+          }
         },
         {
           "id": "l04_q13",
@@ -1512,7 +2067,12 @@ window.SUBJECT_PHY101 = {
             "Acellular viruses"
           ],
           "answer": 1,
-          "explanation": "Kingdom Protista encompasses mostly unicellular eukaryotic organisms, including protozoa and microscopic algae."
+          "explanation": "Kingdom Protista groups mostly unicellular eukaryotic microorganisms, including animal-like protozoa and plant-like microscopic algae.",
+          "wrongReasons": {
+            "0": "Multicellular plants and animals occupy their own kingdoms (Plantae and Animalia).",
+            "2": "Unicellular prokaryotes were placed in Kingdom Monera (now Domains Bacteria and Archaea).",
+            "3": "Acellular viruses are not placed in Kingdom Protista."
+          }
         },
         {
           "id": "l04_q14",
@@ -1525,7 +2085,12 @@ window.SUBJECT_PHY101 = {
             "Bacteria"
           ],
           "answer": 1,
-          "explanation": "Plasmodium falciparum, the protozoan parasite causing severe malaria, belongs to Kingdom Protista."
+          "explanation": "Plasmodium falciparum is a unicellular eukaryotic protozoan parasite causing severe malaria, classified in Kingdom Protista.",
+          "wrongReasons": {
+            "0": "Kingdom Monera contains prokaryotic bacteria, whereas Plasmodium has a true eukaryotic nucleus.",
+            "2": "Kingdom Fungi comprises yeasts and molds with chitin cell walls, not blood-borne protozoa.",
+            "3": "Bacteria are prokaryotes; Plasmodium is a eukaryotic protist."
+          }
         },
         {
           "id": "l04_q15",
@@ -1538,7 +2103,12 @@ window.SUBJECT_PHY101 = {
             "Lipopolysaccharide"
           ],
           "answer": 2,
-          "explanation": "Fungal cell walls derive their structural strength from chitin (unlike bacterial peptidoglycan or plant cellulose)."
+          "explanation": "Fungal cell walls are reinforced with chitin—a tough nitrogen-containing polysaccharide distinct from bacterial and plant walls.",
+          "wrongReasons": {
+            "0": "Peptidoglycan is the structural polymer of BACTERIAL cell walls, not fungi.",
+            "1": "Cellulose forms PLANT and algal cell walls, not fungal walls.",
+            "3": "Lipopolysaccharide (LPS) is an outer-membrane component of Gram-negative bacteria."
+          }
         },
         {
           "id": "l04_q16",
@@ -1551,7 +2121,12 @@ window.SUBJECT_PHY101 = {
             "Archaea"
           ],
           "answer": 2,
-          "explanation": "Candida albicans (a yeast) and Aspergillus fumigatus (a mold) are clinically important pathogens in Kingdom Fungi."
+          "explanation": "Candida albicans (a yeast causing thrush/candidiasis) and Aspergillus fumigatus (a mold causing aspergillosis) are medically important pathogens in Kingdom Fungi.",
+          "wrongReasons": {
+            "0": "Kingdom Protista includes protozoa like Plasmodium, not yeasts and molds.",
+            "1": "Bacteria are prokaryotes, whereas Candida and Aspergillus are eukaryotic fungi.",
+            "3": "Archaea are non-pathogenic prokaryotic extremophiles."
+          }
         },
         {
           "id": "l04_q17",
@@ -1564,7 +2139,12 @@ window.SUBJECT_PHY101 = {
             "They reproduce via binary fission"
           ],
           "answer": 1,
-          "explanation": "Viruses are acellular obligate intracellular parasites that contain either DNA or RNA (never both) and hijack host cells to replicate."
+          "explanation": "Viruses are acellular, obligate intracellular parasites composed of a nucleic acid core (DNA OR RNA) inside a protein capsid that must hijack host cells to replicate.",
+          "wrongReasons": {
+            "0": "A virus contains EITHER DNA or RNA—never both simultaneously.",
+            "2": "Viruses are acellular and do not belong to Domain Bacteria (or any cellular domain).",
+            "3": "Binary fission is bacterial cell division; viruses replicate by assembling new particles inside a host cell."
+          }
         },
         {
           "id": "l04_q18",
@@ -1577,7 +2157,12 @@ window.SUBJECT_PHY101 = {
             "Betacoronavirus"
           ],
           "answer": 2,
-          "explanation": "SARS-CoV-2 belongs to the family Coronaviridae (within the genus Betacoronavirus)."
+          "explanation": "In viral taxonomy (families end in '-viridae'), SARS-CoV-2 belongs to the family Coronaviridae.",
+          "wrongReasons": {
+            "0": "Orthornavirae is the higher viral kingdom, not the family.",
+            "1": "Pisoniviricetes is the viral class, not the family.",
+            "3": "Betacoronavirus is the genus within Coronaviridae, not the family."
+          }
         },
         {
           "id": "l04_q19",
@@ -1590,7 +2175,12 @@ window.SUBJECT_PHY101 = {
             "Microaerophiles"
           ],
           "answer": 2,
-          "explanation": "Obligate aerobes depend strictly on molecular oxygen for aerobic respiration and cannot grow without it."
+          "explanation": "Obligate aerobes strictly require molecular oxygen (O2) as the final electron acceptor for aerobic respiration and cannot survive without it.",
+          "wrongReasons": {
+            "0": "Obligate anaerobes are the exact opposite—oxygen is toxic to them and they die in its presence.",
+            "1": "Facultative anaerobes grow best with oxygen but can switch to fermentation/anaerobic respiration without it.",
+            "3": "Microaerophiles require oxygen only at LOW concentrations (lower than atmospheric air)."
+          }
         },
         {
           "id": "l04_q20",
@@ -1603,9 +2193,14 @@ window.SUBJECT_PHY101 = {
             "Staphylococcus aureus"
           ],
           "answer": 1,
-          "explanation": "Clostridium botulinum is a classic obligate anaerobe that cannot tolerate oxygen.",
+          "explanation": "Clostridium botulinum is a classic obligate anaerobe that thrives only in oxygen-free environments (such as improperly canned food or deep wounds).",
           "note": "Optional (PDF Note): No need to memorize specific bacterial examples here.",
-          "optional": true
+          "optional": true,
+          "wrongReasons": {
+            "0": "Mycobacterium tuberculosis is a classic obligate AEROBE that requires oxygen (favoring well-oxygenated lung apices).",
+            "2": "Escherichia coli is a facultative anaerobe that grows both with and without oxygen.",
+            "3": "Staphylococcus aureus is also a facultative anaerobe, not an obligate anaerobe."
+          }
         },
         {
           "id": "l04_q21",
@@ -1618,7 +2213,12 @@ window.SUBJECT_PHY101 = {
             "Photoheterotrophs"
           ],
           "answer": 1,
-          "explanation": "Photoautotrophs capture light energy ('photo-') and fix inorganic CO2 ('-autotroph') to synthesize their own organic food."
+          "explanation": "Photoautotrophs derive energy from sunlight ('photo-') and fix inorganic carbon dioxide CO2 ('-autotroph') to manufacture their own organic food.",
+          "wrongReasons": {
+            "0": "Chemoheterotrophs obtain both energy and carbon from pre-formed organic chemicals rather than light and CO2.",
+            "2": "Chemoautotrophs fix CO2 using energy from inorganic chemical reactions rather than sunlight.",
+            "3": "Photoheterotrophs use light for energy but still require organic carbon compounds instead of CO2."
+          }
         },
         {
           "id": "l04_q22",
@@ -1631,7 +2231,12 @@ window.SUBJECT_PHY101 = {
             "They survive entirely on inorganic rock and water"
           ],
           "answer": 1,
-          "explanation": "Chemoheterotrophs obtain energy from chemical compounds ('chemo-') and carbon from pre-formed organic matter ('-heterotroph')."
+          "explanation": "Chemoheterotrophs (including humans and almost all human pathogens) extract energy from chemical bonds ('chemo-') and obtain carbon by consuming pre-formed organic compounds ('-heterotroph').",
+          "wrongReasons": {
+            "0": "Making organic food from CO2 using sunlight describes photoautotrophs (like plants and cyanobacteria).",
+            "2": "Extracting energy from sunlight without organic carbon describes phototrophs/photoautotrophs, not chemoheterotrophs.",
+            "3": "Living solely on inorganic minerals/rocks describes lithoautotrophs/chemoautotrophs, not chemoheterotrophs."
+          }
         },
         {
           "id": "l04_q23",
@@ -1644,7 +2249,12 @@ window.SUBJECT_PHY101 = {
             "Negative Stain"
           ],
           "answer": 1,
-          "explanation": "The Gram stain is a differential stain because it separates bacteria into two major groups (Gram-positive vs. Gram-negative) based on wall structure."
+          "explanation": "The Gram stain is a differential stain because it uses multiple dyes to divide bacteria into two distinct groups—Gram-positive (purple) and Gram-negative (pink)—based on cell wall structure.",
+          "wrongReasons": {
+            "0": "Special stains highlight specific single structures like capsules, flagella, or endospores rather than broadly dividing bacterial groups.",
+            "2": "A simple stain uses only ONE dye and colors all cells identically without distinguishing types.",
+            "3": "Negative stains color the background dark while leaving cells unstained (e.g., India ink for capsules)."
+          }
         },
         {
           "id": "l04_q24",
@@ -1657,8 +2267,13 @@ window.SUBJECT_PHY101 = {
             "Capsule Stain"
           ],
           "answer": 1,
-          "explanation": "Acid-fast staining detects mycolic-acid-rich cell walls characteristic of Mycobacterium and Nocardia species.",
-          "note": "Study Note: Specific bacteria highlighted in lecture."
+          "explanation": "The Acid-Fast (Ziehl-Neelsen) differential stain penetrates the waxy mycolic-acid–rich cell walls of Mycobacterium and Nocardia species, resisting acid-alcohol decolorization.",
+          "note": "Study Note: Specific bacteria highlighted in lecture.",
+          "wrongReasons": {
+            "0": "Waxy mycolic acids in Mycobacterium repel standard Gram stain dyes, making Gram staining unreliable for them.",
+            "2": "Endospore staining targets dormant spores in Bacillus and Clostridium, not Mycobacterium.",
+            "3": "Capsule staining visualizes outer polysaccharide halos (e.g., Cryptococcus or Klebsiella), not acid-fast waxy walls."
+          }
         },
         {
           "id": "l04_q25",
@@ -1671,7 +2286,12 @@ window.SUBJECT_PHY101 = {
             "Capsule Stain"
           ],
           "answer": 3,
-          "explanation": "India ink creates a dark negative background around unstained halos, making it ideal for visualizing bacterial and fungal capsules."
+          "explanation": "India ink is a negative stain whose dark carbon particles cannot penetrate sticky polysaccharide capsules, revealing a clear bright halo around encapsulated microbes.",
+          "wrongReasons": {
+            "0": "Gram staining uses crystal violet, iodine, alcohol, and safranin—not India ink.",
+            "1": "Acid-fast staining uses carbolfuchsin, acid-alcohol, and methylene blue.",
+            "2": "Endospore staining (Schaeffer-Fulton) uses malachite green with steam and safranin."
+          }
         },
         {
           "id": "l04_q26",
@@ -1684,7 +2304,12 @@ window.SUBJECT_PHY101 = {
             "Cell walls"
           ],
           "answer": 2,
-          "explanation": "The Schaeffer-Fulton stain uses malachite green with heat and safranin counterstain to highlight heat-resistant bacterial endospores."
+          "explanation": "The Schaeffer-Fulton method drives malachite green into tough, heat-resistant bacterial endospores using heat, then counterstains vegetative cells pink with safranin.",
+          "wrongReasons": {
+            "0": "Capsules are visualized using negative staining such as India ink.",
+            "1": "Flagella require specialized mordant/thickening flagella stains (e.g., Leifson stain), not Schaeffer-Fulton.",
+            "3": "Cell walls are differentiated primarily by Gram or Acid-Fast staining."
+          }
         },
         {
           "id": "l04_q27",
@@ -1697,7 +2322,12 @@ window.SUBJECT_PHY101 = {
             "Gram Stain"
           ],
           "answer": 2,
-          "explanation": "Silver stains deposit metallic silver on thin or hard-to-stain structures, making spirochetes and fungi clearly visible."
+          "explanation": "Silver stains deposit dark metallic silver onto ultra-thin spirochetes and fungal walls, thickening them so they stand out clearly under light microscopy.",
+          "wrongReasons": {
+            "0": "Giemsa stain is classically used for blood parasites (like Plasmodium malaria) and intracellular organisms.",
+            "1": "PAS stain highlights glycogen and fungal polysaccharides magenta, but silver stain is specifically highlighted for BOTH fungi and thin spirochetes.",
+            "3": "Spirochetes are too thin to resolve well with a standard Gram stain."
+          }
         },
         {
           "id": "l04_q28",
@@ -1710,7 +2340,12 @@ window.SUBJECT_PHY101 = {
             "It is a beneficial part of the normal flora"
           ],
           "answer": 1,
-          "explanation": "Extensively Drug-Resistant (XDR) pathogens resist multiple classes of standard antibiotics, leaving very few treatment options."
+          "explanation": "Extensively Drug-Resistant (XDR) pathogens resist nearly all standard antimicrobial classes, leaving clinicians with very limited last-resort treatment options.",
+          "wrongReasons": {
+            "0": "Being sensitive to all first-line antibiotics describes a pan-susceptible organism, the exact opposite of XDR.",
+            "2": "XDR pathogens are especially prevalent inside hospitals and healthcare settings (though not limited by acquisition site alone).",
+            "3": "XDR specifically describes dangerous resistant pathogens, not harmless normal flora."
+          }
         },
         {
           "id": "l04_q29",
@@ -1723,7 +2358,12 @@ window.SUBJECT_PHY101 = {
             "An infection that is pandrug-resistant"
           ],
           "answer": 2,
-          "explanation": "Community-Acquired Infections (CAIs) are contracted in everyday life outside hospitals or healthcare facilities."
+          "explanation": "A Community-Acquired Infection (CAI) is contracted in everyday community life outside hospitals or healthcare facilities.",
+          "wrongReasons": {
+            "0": "An infection developing >48 hours after hospital admission is a Hospital-Acquired (Nosocomial) Infection, not a CAI.",
+            "1": "An infection acquired inside a lab is a laboratory-acquired infection, not a general CAI.",
+            "3": "Pandrug-resistant describes extreme antibiotic resistance (typically hospital-associated), not the definition of CAI."
+          }
         },
         {
           "id": "l04_q30",
@@ -1736,7 +2376,12 @@ window.SUBJECT_PHY101 = {
             "After 2 weeks post-discharge"
           ],
           "answer": 1,
-          "explanation": "Nosocomial (Hospital-Acquired) infections are defined clinically as infections developing more than 48 hours after hospital admission."
+          "explanation": "Clinically, an infection is classified as a Hospital-Acquired (Nosocomial) Infection if symptoms appear more than 48 hours after admission (ruling out community incubation).",
+          "wrongReasons": {
+            "0": "An infection appearing within 12 hours of admission was almost certainly already incubating before entering the hospital (community-acquired).",
+            "2": "An infection already present upon admission is community-acquired, not nosocomial.",
+            "3": "While some surgical-site infections appear post-discharge, the standard diagnostic cutoff for hospital acquisition is >48 hours after admission."
+          }
         },
         {
           "id": "l04_q31",
@@ -1749,7 +2394,12 @@ window.SUBJECT_PHY101 = {
             "They only affect extremophile archaea"
           ],
           "answer": 2,
-          "explanation": "Heavy antibiotic exposure in hospitals selects for multidrug-resistant organisms (such as MRSA), making HAIs much harder to treat."
+          "explanation": "Intense antibiotic use in hospitals creates strong selective pressure, enriching multidrug-resistant pathogens like MRSA that fail to respond to routine drugs.",
+          "wrongReasons": {
+            "0": "MRSA (Methicillin-Resistant Staphylococcus aureus) and most classic HAIs are bacterial, not viral.",
+            "1": "Hospital-acquired microbes are MORE resistant to antibiotics than community strains, not less resistant.",
+            "3": "Extremophile archaea do not cause human hospital-acquired infections."
+          }
         }
       ]
     },
@@ -1773,7 +2423,12 @@ window.SUBJECT_PHY101 = {
             "The molecule"
           ],
           "answer": 2,
-          "explanation": "The cell is the smallest structural and functional unit of life capable of independent biological activity."
+          "explanation": "The cell is the smallest structural and functional unit of life capable of independent metabolism, growth, and reproduction.",
+          "wrongReasons": {
+            "0": "An organ is a macroscopic assembly of multiple tissues working together—far larger than the smallest unit of life.",
+            "1": "A tissue is a group of similar cells acting together, built from many individual cells.",
+            "3": "A molecule is a non-living chemical combination of atoms."
+          }
         },
         {
           "id": "l05_q2",
@@ -1786,7 +2441,12 @@ window.SUBJECT_PHY101 = {
             "Oxygen, sodium, chloride, and iron"
           ],
           "answer": 0,
-          "explanation": "Over 95% of human cellular mass is made of four elements: carbon, hydrogen, nitrogen, and oxygen (CHNO)."
+          "explanation": "More than 95% of human cellular mass consists of four foundational organic elements: carbon (C), hydrogen (H), nitrogen (N), and oxygen (O).",
+          "wrongReasons": {
+            "1": "Calcium, phosphorus, sodium, and potassium are essential minerals/electrolytes, but they make up a much smaller fraction than CHNO.",
+            "2": "Helium is an inert noble gas that plays no biological role in human cells.",
+            "3": "Sodium, chloride, and iron are vital ions/trace elements, not the four primary bulk elements of cellular macromolecules."
+          }
         },
         {
           "id": "l05_q3",
@@ -1799,7 +2459,12 @@ window.SUBJECT_PHY101 = {
             "Capsule, nucleus, and mitochondria"
           ],
           "answer": 1,
-          "explanation": "A typical human (eukaryotic) cell has three main parts: the plasma membrane, the cytoplasm, and the nucleus."
+          "explanation": "Every typical human (eukaryotic) cell is organized into three main structural regions: the outer plasma membrane, the cytoplasm, and the central nucleus.",
+          "wrongReasons": {
+            "0": "Human (animal) cells do NOT have a cell wall (cell walls belong to plants, fungi, and bacteria).",
+            "2": "Listing cytosol and ribosomes omits the nucleus, one of the three primary structural components.",
+            "3": "Capsules are outer polysaccharide coats found on certain bacteria, not human cells."
+          }
         },
         {
           "id": "l05_q4",
@@ -1812,7 +2477,12 @@ window.SUBJECT_PHY101 = {
             "The Golgi body"
           ],
           "answer": 2,
-          "explanation": "The cytoplasm is the intracellular fluid (cytosol) packed with functional organelles between the plasma membrane and nucleus."
+          "explanation": "The cytoplasm is the intracellular region between the plasma membrane and nucleus, consisting of cytosol packed with suspended functional organelles.",
+          "wrongReasons": {
+            "0": "The plasma membrane is the thin outer lipid boundary surrounding the cell, not the fluid packed with organelles.",
+            "1": "The nucleus is the membrane-bound genetic control center, separate from the surrounding cytoplasm.",
+            "3": "The Golgi body is just one individual organelle suspended inside the cytoplasm."
+          }
         },
         {
           "id": "l05_q5",
@@ -1825,7 +2495,12 @@ window.SUBJECT_PHY101 = {
             "It only controls the movement of water"
           ],
           "answer": 2,
-          "explanation": "The plasma membrane is selectively semi-permeable, regulating traffic via specialized channels, carriers, and pumps."
+          "explanation": "The plasma membrane is highly selective and semi-permeable, relying on specialized protein channels, carriers, and active pumps to regulate solute traffic.",
+          "wrongReasons": {
+            "0": "A completely impermeable membrane would starve the cell of oxygen and nutrients and trap lethal wastes inside.",
+            "1": "Free unregulated flow of all ions and proteins would destroy cellular homeostasis and resting ion gradients.",
+            "3": "Beyond water, the membrane strictly regulates ions, glucose, amino acids, gases, and signaling molecules."
+          }
         },
         {
           "id": "l05_q6",
@@ -1838,7 +2513,12 @@ window.SUBJECT_PHY101 = {
             "Solid cholesterol matrix"
           ],
           "answer": 1,
-          "explanation": "Biological membranes are built on a fluid lipid bilayer embedded with transmembrane/peripheral proteins and surface carbohydrates."
+          "explanation": "The foundational architecture of the cell membrane is a flexible phospholipid bilayer studded with integral/peripheral proteins and outer surface carbohydrates.",
+          "wrongReasons": {
+            "0": "Human cell membranes are fluid lipid bilayers, never rigid protein capsules.",
+            "2": "Because both ICF and ECF are watery, phospholipids must form a DOUBLE layer (bilayer)—not a single monolayer—to shield hydrophobic tails.",
+            "3": "Cholesterol is interspersed among phospholipids to tune fluidity rather than forming a solid cholesterol matrix."
+          }
         },
         {
           "id": "l05_q7",
@@ -1851,7 +2531,12 @@ window.SUBJECT_PHY101 = {
             "Phospholipids, triglycerides, and glycolipids"
           ],
           "answer": 1,
-          "explanation": "The three major lipid classes of human cell membranes are phospholipids, cholesterol, and glycolipids."
+          "explanation": "Human plasma membranes contain three main lipid classes: phospholipids (the bilayer backbone), cholesterol (fluidity stabilizer), and glycolipids (cell recognition).",
+          "wrongReasons": {
+            "0": "Triglycerides are energy-storage fats in adipocytes and waxes are protective coatings—not the three structural lipids of human cell membranes.",
+            "2": "Prostaglandins are local signaling eicosanoids, not one of the three core structural membrane lipid classes.",
+            "3": "Triglycerides are neutral storage fats, not one of the three main structural lipids of the plasma membrane."
+          }
         },
         {
           "id": "l05_q8",
@@ -1864,7 +2549,12 @@ window.SUBJECT_PHY101 = {
             "Outward, exposed to the cell surface"
           ],
           "answer": 2,
-          "explanation": "Hydrophobic fatty acid tails avoid water by pointing inward toward one another, creating the nonpolar core of the bilayer."
+          "explanation": "Because fatty acid tails are hydrophobic (water-fearing), they orient inward facing each other to form the nonpolar core of the phospholipid bilayer.",
+          "wrongReasons": {
+            "0": "The hydrophilic phosphate heads—not the hydrophobic tails—face outward toward watery extracellular fluid (ECF).",
+            "1": "The hydrophilic phosphate heads face inward toward watery intracellular fluid (ICF).",
+            "3": "Exposing hydrophobic tails to the aqueous cell surface is thermodynamically unfavorable and never happens in a stable bilayer."
+          }
         },
         {
           "id": "l05_q9",
@@ -1877,7 +2567,12 @@ window.SUBJECT_PHY101 = {
             "The presence of sphingosine"
           ],
           "answer": 1,
-          "explanation": "Unsaturated double bonds introduce kinks in fatty acid tails, preventing tight packing and increasing membrane fluidity."
+          "explanation": "A cis double bond in an unsaturated fatty acid tail creates a rigid bend ('kink') that prevents neighboring phospholipids from packing tightly, increasing membrane fluidity.",
+          "wrongReasons": {
+            "0": "The polar phosphate head interacts with water at the surface rather than introducing kinks between hydrophobic tails.",
+            "2": "Surface carbohydrate chains form glycolipids/glycoproteins for cell recognition rather than kinking fatty acid tails.",
+            "3": "Sphingosine is an amino alcohol backbone of sphingolipids, not the double-bond kink feature increasing fluidity."
+          }
         },
         {
           "id": "l05_q10",
@@ -1890,7 +2585,12 @@ window.SUBJECT_PHY101 = {
             "To synthesize glycoproteins"
           ],
           "answer": 2,
-          "explanation": "Cholesterol buffers membrane fluidity—preventing tails from overpacking in the cold while stabilizing the membrane at body temperature."
+          "explanation": "Cholesterol wedges between phospholipid tails to buffer membrane fluidity—preventing rigid overpacking at lower temperatures while stabilizing excessive fluidity at body temperature.",
+          "wrongReasons": {
+            "0": "Hormone receptors are specialized membrane or intracellular proteins, not structural cholesterol molecules.",
+            "1": "Energy for active transport is supplied by ATP hydrolysis (or ion gradients), not membrane cholesterol.",
+            "3": "Glycoproteins are synthesized and modified in the rough ER and Golgi apparatus."
+          }
         },
         {
           "id": "l05_q11",
@@ -1903,7 +2603,12 @@ window.SUBJECT_PHY101 = {
             "Carbohydrate chains"
           ],
           "answer": 2,
-          "explanation": "Small nonpolar (lipid-soluble) molecules cross the hydrophobic core of the phospholipid bilayer far more readily than polar or large molecules."
+          "explanation": "Because the membrane interior is hydrophobic (nonpolar), small nonpolar lipid-soluble molecules (like O2, CO2, and steroid hormones) diffuse across far more easily.",
+          "wrongReasons": {
+            "0": "Large proteins are far too bulky and hydrophilic to cross the lipid bilayer directly without vesicular transport.",
+            "1": "Polar (water-soluble) molecules are repelled by the hydrophobic fatty acid core and typically need channels or carriers.",
+            "3": "Carbohydrate chains are large and polar, unable to diffuse freely across the hydrophobic membrane core."
+          }
         },
         {
           "id": "l05_q12",
@@ -1916,7 +2621,12 @@ window.SUBJECT_PHY101 = {
             "Surface enzymes"
           ],
           "answer": 1,
-          "explanation": "Integral transmembrane proteins extend all the way across the lipid bilayer, serving as channels, transporters, and receptors."
+          "explanation": "Integral transmembrane proteins span completely across both leaflets of the lipid bilayer, serving as ion channels, transporters, and signal receptors.",
+          "wrongReasons": {
+            "0": "Peripheral proteins attach loosely to just one surface (inner or outer) of the membrane and do not span the bilayer.",
+            "2": "Glycoproteins are proteins carrying surface carbohydrate tags; not all membrane proteins spanning the bilayer are named solely 'glycoproteins'.",
+            "3": "Surface enzymes are typically peripheral proteins bound to one face rather than full transmembrane proteins."
+          }
         },
         {
           "id": "l05_q13",
@@ -1929,7 +2639,12 @@ window.SUBJECT_PHY101 = {
             "Primary sources of ATP"
           ],
           "answer": 1,
-          "explanation": "Peripheral proteins attach loosely to the inner or outer membrane surface and commonly act as enzymes, antigens, or adhesion molecules."
+          "explanation": "Peripheral proteins sit loosely on the inner or outer surface of the membrane, commonly functioning as enzymes, surface antigens, cytoskeletal anchors, and adhesion molecules.",
+          "wrongReasons": {
+            "0": "Ion channels must span completely across the hydrophobic bilayer, so they are INTEGRAL transmembrane proteins.",
+            "2": "Structural core lipids are phospholipids and cholesterol, not peripheral proteins.",
+            "3": "Mitochondria and glycolysis generate cellular ATP, not peripheral membrane proteins."
+          }
         },
         {
           "id": "l05_q14",
@@ -1942,7 +2657,12 @@ window.SUBJECT_PHY101 = {
             "Exocytosis"
           ],
           "answer": 2,
-          "explanation": "Pinocytosis ('cell drinking') is the non-specific uptake of extracellular fluid and dissolved solutes into small vesicles."
+          "explanation": "Pinocytosis ('cell drinking') is a form of endocytosis in which the plasma membrane invaginates to engulf droplets of extracellular fluid and dissolved solutes.",
+          "wrongReasons": {
+            "0": "Phagocytosis ('cell eating') engulfs large solid particles like bacteria or cell debris, not dissolved fluid droplets.",
+            "1": "Receptor-mediated endocytosis selectively imports specific target ligands bound to surface receptors (like LDL), rather than bulk non-specific fluid.",
+            "3": "Exocytosis is the opposite direction—expelling vesicular contents OUT of the cell."
+          }
         },
         {
           "id": "l05_q15",
@@ -1955,7 +2675,12 @@ window.SUBJECT_PHY101 = {
             "Simple diffusion"
           ],
           "answer": 1,
-          "explanation": "Phagocytosis ('cell eating') occurs when specialized immune cells like neutrophils engulf large particles such as bacteria."
+          "explanation": "Phagocytosis ('cell eating') occurs when immune phagocytes like neutrophils and macrophages extend pseudopods to engulf large solid targets such as bacteria.",
+          "wrongReasons": {
+            "0": "Pinocytosis takes in tiny droplets of extracellular fluid and dissolved solutes, not whole bacteria.",
+            "2": "Exocytosis secretes materials OUT of a cell rather than engulfing external bacteria.",
+            "3": "Simple diffusion moves tiny molecules (like O2/CO2) across the bilayer—whole bacteria are thousands of times too large."
+          }
         },
         {
           "id": "l05_q16",
@@ -1968,7 +2693,12 @@ window.SUBJECT_PHY101 = {
             "Phagocytosis"
           ],
           "answer": 1,
-          "explanation": "Exocytosis fuses intracellular secretory vesicles with the plasma membrane to release enzymes, hormones (insulin), or neurotransmitters."
+          "explanation": "Exocytosis fuses intracellular secretory vesicles with the plasma membrane to release digestive enzymes, neurotransmitters, and hormones (like insulin) into the extracellular space.",
+          "wrongReasons": {
+            "0": "Endocytosis brings external substances INTO the cell—the exact opposite of secretion.",
+            "2": "Osmosis is passive diffusion of water across a semi-permeable membrane, not vesicular protein/hormone secretion.",
+            "3": "Phagocytosis is the engulfment of large external particles like bacteria into the cell."
+          }
         },
         {
           "id": "l05_q17",
@@ -1981,7 +2711,12 @@ window.SUBJECT_PHY101 = {
             "The movement of non-penetrating solutes across a lipid bilayer"
           ],
           "answer": 2,
-          "explanation": "Osmosis is the passive net diffusion of water from higher water concentration (lower solute) to lower water concentration across a semi-permeable membrane."
+          "explanation": "Osmosis is the passive net diffusion of water molecules from a region of higher free-water concentration (lower solute) to lower free-water concentration (higher solute) across a partially permeable membrane.",
+          "wrongReasons": {
+            "0": "Osmosis is strictly PASSIVE movement of water—not ATP-driven active transport of solutes against a gradient.",
+            "1": "Water diffuses DOWN its concentration gradient (high to low water concentration), never from low to high.",
+            "3": "Non-penetrating solutes cannot cross the membrane—it is WATER that moves to balance their osmotic pull."
+          }
         },
         {
           "id": "l05_q18",
@@ -1994,7 +2729,12 @@ window.SUBJECT_PHY101 = {
             "There is no net movement of water"
           ],
           "answer": 1,
-          "explanation": "When extracellular fluid has higher free-water concentration (hypotonic), water enters the cell by osmosis and causes it to swell."
+          "explanation": "When extracellular fluid has a higher free-water concentration (lower solute, hypotonic) than the inside of the cell, water flows into the cell by osmosis and causes it to swell.",
+          "wrongReasons": {
+            "0": "Water leaving and shrinking the cell happens when extracellular fluid has LOWER free-water concentration (hypertonic).",
+            "2": "Osmotic volume changes are driven by water moving across the semi-permeable membrane, not non-penetrating solutes rushing in.",
+            "3": "Zero net water movement occurs only when intracellular and extracellular fluids are isotonic (equal water concentrations)."
+          }
         },
         {
           "id": "l05_q19",
@@ -2007,7 +2747,12 @@ window.SUBJECT_PHY101 = {
             "It shrinks the cells to make organelles more visible"
           ],
           "answer": 1,
-          "explanation": "Ringer's solution is formulated to be isotonic to animal tissues, preventing osmotic swelling or shrinking during experiments."
+          "explanation": "Ringer's solution is formulated to be approximately isotonic to animal cells, preventing osmotic water shifts so tissue volume and physiological function stay normal during experiments.",
+          "wrongReasons": {
+            "0": "A hypotonic bath would make animal cells swell and burst (lyse), ruining the tissue.",
+            "2": "Ringer's maintains normal resting physiology rather than artificially hyperpolarizing membranes for viewing.",
+            "3": "Shrinking cells (hypertonic crenation) distorts normal cellular anatomy and physiology."
+          }
         },
         {
           "id": "l05_q20",
@@ -2020,7 +2765,12 @@ window.SUBJECT_PHY101 = {
             "Water moves into the nucleus only"
           ],
           "answer": 1,
-          "explanation": "In a hypertonic solution (higher solute outside), water moves out of the cell by osmosis, causing the cell to shrink (crenate)."
+          "explanation": "In a hypertonic solution (higher solute / lower free-water outside), water moves OUT of the cell down its concentration gradient, causing the cell to lose volume and shrink (crenate).",
+          "wrongReasons": {
+            "0": "Water moves INTO the cell only in a HYPOTONIC solution.",
+            "2": "No net water movement occurs only in an ISOTONIC solution.",
+            "3": "Osmotic water loss draws water out of the cytoplasm across the plasma membrane into the hypertonic surroundings, not into the nucleus."
+          }
         }
       ]
     },
@@ -13362,7 +14112,12 @@ window.SUBJECT_PHY101 = {
             "To prevent all bacteria from colonizing the gastrointestinal tract"
           ],
           "answer": 1,
-          "explanation": "The immune system's core job is distinguishing healthy self from genuine danger—defending against pathogens while preserving tissue health and tolerating harmless substances."
+          "explanation": "The immune system's central mission is distinguishing healthy self from genuine danger—eliminating harmful pathogens and abnormal cells while maintaining tissue health and tolerating harmless substances.",
+          "wrongReasons": {
+            "0": "Attacking every foreign molecule regardless of harm would destroy food proteins, beneficial gut flora, and even a developing fetus.",
+            "2": "Red blood cells and platelets are produced in the bone marrow (haematopoiesis), not exclusively in the spleen.",
+            "3": "Healthy gut microbiota play essential digestive and protective roles; the immune system tolerates them rather than sterilizing the GI tract."
+          }
         },
         {
           "id": "l41_q2",
@@ -13375,7 +14130,12 @@ window.SUBJECT_PHY101 = {
             "Red blood cells, platelets, plasma proteins, fibrin, and hemoglobin"
           ],
           "answer": 0,
-          "explanation": "The immune network integrates five layers: physical barriers, immune cells (leukocytes), effector/signaling molecules, lymphoid organs, and mucosal lymphoid tissues."
+          "explanation": "The immune network integrates five coordinated levels: physical barriers (skin, mucus, cilia, acid, tears), cells (WBCs), molecules (antibodies, cytokines, complement), primary/secondary lymphoid organs, and mucosal lymphoid tissues.",
+          "wrongReasons": {
+            "1": "Heart, lungs, kidneys, liver, and pancreas are cardiovascular, respiratory, renal, and digestive/metabolic organs—not the five structural components of the immune network.",
+            "2": "Dendrites, axons, synapses, myelin, and ganglia are components of the nervous system, not the immune system.",
+            "3": "RBCs, platelets, fibrin, and hemoglobin mediate oxygen transport and blood clotting rather than the five immune components."
+          }
         },
         {
           "id": "l41_q3",
@@ -13388,7 +14148,12 @@ window.SUBJECT_PHY101 = {
             "It ignores all foreign microbes until they enter the bone marrow"
           ],
           "answer": 1,
-          "explanation": "Immunity responds to danger signals rather than mere foreignness—tolerating self, food, microbiota, and a fetus while attacking dangerous pathogens."
+          "explanation": "Immunity is guided by danger signals alongside self-tolerance: healthy self, food proteins, helpful gut bacteria, and a half-foreign fetus are tolerated; harmless pollen is ignored (over-reaction = allergy); and dangerous pathogens are attacked.",
+          "wrongReasons": {
+            "0": "Attacking food proteins, gut microbiota, or a fetus would be harmful—the immune system actively tolerates harmless non-self entities.",
+            "2": "Tolerating pathogenic bacteria while attacking self cells is the exact opposite of healthy immunity (that describes immunodeficiency plus autoimmunity).",
+            "3": "Immune defenses engage pathogens immediately at external barriers and local tissues, long before microbes could ever reach bone marrow."
+          }
         },
         {
           "id": "l41_q4",
@@ -13401,7 +14166,12 @@ window.SUBJECT_PHY101 = {
             "Attacking self = vaccination; over-reacting to pollen = cancer surveillance"
           ],
           "answer": 1,
-          "explanation": "Loss of self-tolerance causes autoimmune disease (such as type 1 diabetes or rheumatoid arthritis), whereas exaggerated reactions to harmless environmental antigens cause allergy."
+          "explanation": "Mistakenly attacking the body's own healthy cells breaks self-tolerance and causes autoimmune disease (e.g., type 1 diabetes, rheumatoid arthritis); over-reacting to harmless environmental antigens like pollen causes allergy (e.g., hay fever, asthma, anaphylaxis).",
+          "wrongReasons": {
+            "0": "This swaps/mislabels both terms: attacking self is autoimmunity (not allergy), and over-reacting to pollen is allergy (not immunodeficiency).",
+            "2": "Neither condition is normal tolerance—both represent harmful immune dysregulation.",
+            "3": "Vaccination safely trains adaptive memory against pathogens, and cancer surveillance eliminates abnormal tumor cells—neither describes attacking healthy self or pollen."
+          }
         },
         {
           "id": "l41_q5",
@@ -13414,7 +14184,12 @@ window.SUBJECT_PHY101 = {
             "Innate immunity is mediated only by B and T lymphocytes, whereas adaptive immunity is mediated only by neutrophils"
           ],
           "answer": 1,
-          "explanation": "Innate immunity provides rapid, broad, fixed-receptor defense with no classical memory; adaptive immunity starts slower on first exposure but offers clonal antigen specificity and lasting memory."
+          "explanation": "Innate immunity is rapid (minutes–hours), recognizes broad shared microbial patterns via fixed inherited receptors, and lacks classical memory; adaptive immunity takes days on first exposure, recognizes one precise antigen via unique clonal receptors, and generates memory B/T cells.",
+          "wrongReasons": {
+            "0": "This reverses the two arms completely—innate is fast/broad/fixed/no classical memory, while adaptive is slower initially/precise/clonal/forms memory.",
+            "2": "Antibodies are produced exclusively by the adaptive arm (plasma cells from B cells), and innate immunity acts within minutes, not 2 weeks.",
+            "3": "This swaps the key cell types—B and T lymphocytes mediate adaptive immunity, whereas neutrophils are core innate phagocytes."
+          }
         },
         {
           "id": "l41_q6",
@@ -13427,7 +14202,12 @@ window.SUBJECT_PHY101 = {
             "Platelet"
           ],
           "answer": 1,
-          "explanation": "Dendritic cells bridge innate and adaptive immunity by capturing antigens at barrier sites, migrating to lymph nodes, and presenting them with danger signals to naive T cells."
+          "explanation": "Dendritic cells bridge innate and adaptive immunity: they capture pathogens at barrier borders, migrate via lymph to lymph nodes, and present antigen plus danger signals to activate naive T cells.",
+          "wrongReasons": {
+            "0": "Red blood cells transport oxygen and carbon dioxide; they do not present antigens to T cells.",
+            "2": "Eosinophils defend mainly against parasites and release granule toxins, rather than serving as the primary innate-to-adaptive bridge.",
+            "3": "Platelets mediate haemostasis (blood clotting), not antigen presentation to naive T cells."
+          }
         },
         {
           "id": "l41_q7",
@@ -13440,7 +14220,12 @@ window.SUBJECT_PHY101 = {
             "Because adaptive immunity acts within seconds while innate immunity takes weeks"
           ],
           "answer": 1,
-          "explanation": "Innate and adaptive immunity are interdependent: innate buys time and activates adaptive via dendritic cells, while adaptive delivers precision, memory, and opsonizing antibodies that enhance innate killing."
+          "explanation": "Both arms are indispensable: innate holds infection back for days and instructs adaptive via dendritic cells; adaptive provides precision clearance and lasting memory; and both amplify each other (e.g., antibodies opsonize microbes for phagocytes and complement).",
+          "wrongReasons": {
+            "0": "Both innate and adaptive immunity defend against viruses, bacteria, fungi, and parasites—neither is restricted to a single microbe class.",
+            "2": "Innate immunity (barriers, neutrophils, macrophages, NK cells) remains active throughout your entire life.",
+            "3": "This reverses their timelines—innate acts within minutes to hours, while primary adaptive immunity takes days."
+          }
         },
         {
           "id": "l41_q8",
@@ -13453,7 +14238,12 @@ window.SUBJECT_PHY101 = {
             "Both B cells and Neutrophils arise from the lymphoid progenitor"
           ],
           "answer": 1,
-          "explanation": "Myeloid progenitors give rise to neutrophils, monocytes/macrophages, dendritic cells, eosinophils, basophils, and mast cells; lymphoid progenitors give rise to B, T, and NK cells."
+          "explanation": "Haematopoietic stem cells split into Myeloid progenitors (neutrophils, monocytes/macrophages, dendritic cells, eosinophils, basophils, mast cells) and Lymphoid progenitors (B cells, T cells, and NK cells).",
+          "wrongReasons": {
+            "0": "This swaps the two lineages completely—B, T, and NK cells are lymphoid, while neutrophils, macrophages, and dendritic cells are myeloid.",
+            "2": "T and NK cells are lymphoid (not myeloid), and this omits B cells and dendritic cells.",
+            "3": "B cells arise from the lymphoid progenitor, whereas neutrophils arise from the myeloid progenitor."
+          }
         },
         {
           "id": "l41_q9",
@@ -13466,7 +14256,12 @@ window.SUBJECT_PHY101 = {
             "B lymphocyte"
           ],
           "answer": 2,
-          "explanation": "Neutrophils are the most abundant circulating leukocytes, recognized by their multi-lobed (3–5 lobes) nucleus; they flood acute infection sites within hours and make up pus."
+          "explanation": "Neutrophils are the most abundant circulating WBCs, distinguished by a 3–5 lobed nucleus and granules; they are the first responders to acute tissue infection within hours and dead neutrophils form pus.",
+          "wrongReasons": {
+            "0": "Macrophages are long-lived tissue residents with a single kidney-shaped nucleus (not a 3–5 lobed nucleus) and are not the most abundant circulating WBC.",
+            "1": "Dendritic cells have long branching projections at barrier borders and migrate to lymph nodes rather than forming pus.",
+            "3": "B lymphocytes are adaptive cells with a large round nucleus that differentiate into antibody-secreting plasma cells."
+          }
         },
         {
           "id": "l41_q10",
@@ -13479,7 +14274,12 @@ window.SUBJECT_PHY101 = {
             "They are found only in the bone marrow and store red blood cells"
           ],
           "answer": 1,
-          "explanation": "Tissue-resident macrophages (from blood monocytes) phagocytose microbes and debris, present antigen to T cells, and secrete alarm cytokines that trigger inflammation, fever, and neutrophil recruitment."
+          "explanation": "Macrophages differentiate from blood monocytes into large, long-lived tissue sentinels (kidney-shaped nucleus, abundant vacuoles) that phagocytose microbes/debris, talk to T cells, and release cytokines driving inflammation, fever, and neutrophil recruitment.",
+          "wrongReasons": {
+            "0": "Monocytes circulate in blood, but macrophages reside in tissues—and B-cell plasma cells (not macrophages) produce antibodies.",
+            "2": "Maturing in the thymus and using unique clonal receptors describes T lymphocytes, not macrophages.",
+            "3": "Macrophages reside across tissues throughout the body (lungs, liver, skin, spleen), not solely in bone marrow, and they do not store RBCs."
+          }
         },
         {
           "id": "l41_q11",
@@ -13492,7 +14292,12 @@ window.SUBJECT_PHY101 = {
             "They mature in the thymus and release histamine during allergic reactions"
           ],
           "answer": 1,
-          "explanation": "Stationed at barrier surfaces, dendritic cells sample microbes with their dendrites, migrate through lymphatic vessels to lymph nodes, and activate naive T cells."
+          "explanation": "Stationed at mucosal and skin borders, dendritic cells capture antigens using long branching projections (dendrites), travel through lymphatic vessels to a lymph node, and present antigen to naive T cells.",
+          "wrongReasons": {
+            "0": "Filtering old red blood cells is a function of the spleen (splenic macrophages), not dendritic cells staying permanently inside the spleen.",
+            "2": "Plasma cells (derived from B cells) secrete antibodies—dendritic cells present antigen rather than secreting antibodies.",
+            "3": "T cells mature in the thymus, and mast cells/basophils release histamine during allergies."
+          }
         },
         {
           "id": "l41_q12",
@@ -13505,7 +14310,12 @@ window.SUBJECT_PHY101 = {
             "B cells mature in the thymus and kill virus-infected cells directly without antibodies"
           ],
           "answer": 1,
-          "explanation": "All three come from lymphoid progenitors, but B cells (bone marrow -> antibodies) and T cells (thymus -> helper/cytotoxic) are adaptive, whereas NK cells belong to innate immunity and kill virus-infected/tumor cells immediately."
+          "explanation": "All three come from lymphoid progenitors, yet differ in arm and role: B cells (adaptive, bone marrow → plasma cells/antibodies), T cells (adaptive, thymus → helper & cytotoxic), and NK cells (INNATE arm, kill virus-infected/tumor cells with no prior exposure).",
+          "wrongReasons": {
+            "0": "Only T cells mature in the thymus (B cells mature in bone marrow), and NK cells belong to the innate arm rather than adaptive immunity.",
+            "2": "NK cells are innate lymphocytes that kill immediately without weeks of prior exposure, and they do not make antibodies.",
+            "3": "B cells mature in the bone marrow (not thymus) and defend primarily by secreting antibodies via plasma cells."
+          }
         },
         {
           "id": "l41_q13",
@@ -13518,7 +14328,12 @@ window.SUBJECT_PHY101 = {
             "B cells do not cooperate with helper T cells during antibody responses"
           ],
           "answer": 1,
-          "explanation": "B cells mature in bone marrow and mediate humoral (antibody) immunity against extracellular microbes/toxins; T cells mature in the thymus and mediate cell-mediated immunity against intracellular pathogens."
+          "explanation": "B cells mature in bone marrow, recognize intact antigens, differentiate into antibody-secreting plasma cells, target extracellular microbes/toxins, and mediate humoral immunity; T cells mature in the thymus, recognize presented antigen fragments, act as helper/cytotoxic cells against intracellular microbes, and mediate cell-mediated immunity.",
+          "wrongReasons": {
+            "0": "This reverses every single feature between B cells and T cells (maturation site, antigen form, and humoral vs. cell-mediated arm).",
+            "2": "Both B cells and T cells generate long-lived memory cells for faster, stronger secondary responses.",
+            "3": "Helper T cells actively cooperate with B cells via cytokines to boost antibody production and class switching."
+          }
         },
         {
           "id": "l41_q14",
@@ -13531,7 +14346,12 @@ window.SUBJECT_PHY101 = {
             "1-NK cell, 2-Macrophage, 3-Neutrophil, 4-B cell, 5-Dendritic cell"
           ],
           "answer": 0,
-          "explanation": "Neutrophils arrive first/form pus (1); dendritic cells migrate to lymph nodes for T cells (2); B cells become plasma cells (3); NK cells kill virus-infected cells innately (4); macrophages clear debris and trigger fever (5)."
+          "explanation": "Clue 1 = Neutrophil (first to flood wound, main component of pus); Clue 2 = Dendritic cell (carries pathogen pieces to lymph node for T cells); Clue 3 = B cell (becomes plasma cell); Clue 4 = NK cell (kills virus-infected cell with no prior exposure); Clue 5 = Macrophage (clears debris, triggers fever).",
+          "wrongReasons": {
+            "1": "Macrophages are tissue residents (not the main component of pus), and B cells do not carry pathogen pieces to lymph nodes to activate T cells.",
+            "2": "Dendritic cells capture antigen for T cells rather than forming pus, and NK cells do not turn into antibody-secreting plasma cells.",
+            "3": "NK cells kill virus-infected cells (clue 4, not clue 1), and neutrophils do not turn into plasma cells."
+          }
         },
         {
           "id": "l41_q15",
@@ -13544,7 +14364,12 @@ window.SUBJECT_PHY101 = {
             "Thymus and lymph nodes are both secondary lymphoid organs"
           ],
           "answer": 1,
-          "explanation": "Primary lymphoid organs (bone marrow, thymus) produce and mature lymphocytes; secondary lymphoid organs (lymph nodes, spleen, MALT) are the activation hubs where lymphocytes encounter antigens."
+          "explanation": "Primary lymphoid organs (bone marrow and thymus) are where lymphocytes are produced and mature ('factory and school'); secondary lymphoid organs (lymph nodes, spleen, and MALT) are where mature lymphocytes meet antigen and get activated.",
+          "wrongReasons": {
+            "0": "This swaps the definitions and organ lists of primary vs. secondary lymphoid organs.",
+            "2": "The spleen is a secondary lymphoid organ (blood filter/activation site), not a primary lymphoid organ.",
+            "3": "The thymus is a primary lymphoid organ (T-cell maturation site), not a secondary lymphoid organ."
+          }
         },
         {
           "id": "l41_q16",
@@ -13557,7 +14382,12 @@ window.SUBJECT_PHY101 = {
             "Lymph node: removes old red blood cells; Bone marrow: shrinks completely at puberty"
           ],
           "answer": 0,
-          "explanation": "Bone marrow is the cell factory (plus B-cell maturation), thymus is the T-cell school, lymph nodes are lymph checkpoints, and the spleen filters blood-borne microbes and aging RBCs."
+          "explanation": "Bone marrow ('factory') produces all blood cells and matures B cells; Thymus ('T for Thymus: school') educates T cells and shrinks with age; Lymph nodes ('checkpoints') filter lymph for antigen encounters; Spleen ('blood's filter') clears blood-borne microbes and old RBCs.",
+          "wrongReasons": {
+            "1": "This scrambles all four organ roles—the spleen filters blood, lymph nodes filter lymph, bone marrow makes blood cells, and thymus matures T cells.",
+            "2": "B cells mature in bone marrow (not thymus), and T cells mature in the thymus (not spleen).",
+            "3": "The spleen (not lymph nodes) removes old RBCs, and the thymus (not bone marrow) shrinks with age—bone marrow stays active throughout life."
+          }
         },
         {
           "id": "l41_q17",
@@ -13570,7 +14400,12 @@ window.SUBJECT_PHY101 = {
             "Lactobacillus, Bifidobacterium, and Staphylococcus epidermidis"
           ],
           "answer": 1,
-          "explanation": "The spleen is crucial for clearing encapsulated blood-borne bacteria, so asplenic patients require vaccination against S. pneumoniae, N. meningitidis, and H. influenzae type b (Hib)."
+          "explanation": "Because the spleen is essential for clearing encapsulated bacteria from the bloodstream, splenectomized patients face high risk of overwhelming sepsis and require vaccines against S. pneumoniae, N. meningitidis, and H. influenzae type b (Hib).",
+          "wrongReasons": {
+            "0": "Influenza, measles, and varicella-zoster are viruses, not the encapsulated blood-borne bacteria that pose the classic post-splenectomy danger.",
+            "2": "Candida (fungus), Plasmodium (protozoan), and Ascaris (helminth) are not the three encapsulated bacteria targeted by post-splenectomy vaccination.",
+            "3": "Lactobacillus, Bifidobacterium, and S. epidermidis are generally harmless normal microbiota, not encapsulated sepsis pathogens."
+          }
         },
         {
           "id": "l41_q18",
@@ -13583,7 +14418,12 @@ window.SUBJECT_PHY101 = {
             "Lymph node"
           ],
           "answer": 1,
-          "explanation": "The thymus is the dedicated primary lymphoid organ for T-cell maturation; its absence in DiGeorge syndrome causes severe T-cell deficiency and susceptibility to viral and fungal infections."
+          "explanation": "The thymus is the dedicated primary lymphoid organ where T cells mature ('T for Thymus'); congenital failure of thymus development (DiGeorge syndrome) causes severe T-cell deficiency and vulnerability to viral and fungal infections.",
+          "wrongReasons": {
+            "0": "Bone marrow generates stem cells and matures B cells, but T-cell maturation occurs in the thymus.",
+            "2": "The spleen is a secondary lymphoid organ filtering blood-borne pathogens; its absence predisposes to encapsulated bacterial sepsis rather than failure of T-cell maturation.",
+            "3": "Lymph nodes are secondary activation checkpoints along lymphatics, not the primary site where T cells mature."
+          }
         },
         {
           "id": "l41_q19",
@@ -13596,7 +14436,12 @@ window.SUBJECT_PHY101 = {
             "(1) Thymus cells; (2) dendritic cell dendrites; (3) weaker innate response"
           ],
           "answer": 1,
-          "explanation": "Resident macrophages detect the splinter bacteria within hours and trigger inflammation, dead neutrophils form the yellow pus, and adaptive memory B/T cells speed up clearance on future re-exposure."
+          "explanation": "In Sara's splinter: (1) resident tissue macrophages spot the bacteria within hours and release inflammatory cytokines (redness, warmth, swelling); (2) recruited dead neutrophils make up the yellow pus; (3) adaptive memory cells respond faster and stronger if the same bacteria return next year.",
+          "wrongReasons": {
+            "0": "B cells take days (not 2 weeks to notice), pus is mainly dead neutrophils (not RBCs), and adaptive memory makes future responses faster—not equally slow.",
+            "2": "NK cells target virus-infected/tumor cells rather than being the first splinter-bacteria sensors, pus is dead neutrophils (not pure capsules), and re-exposure triggers a stronger memory response.",
+            "3": "Thymus cells do not patrol fingertip skin, pus is dead neutrophils (not dendritic projections), and memory strengthens—not weakens—re-exposure defense."
+          }
         },
         {
           "id": "l41_q20",
@@ -13609,7 +14454,12 @@ window.SUBJECT_PHY101 = {
             "Physical barriers"
           ],
           "answer": 2,
-          "explanation": "Classical immunological memory (faster, stronger secondary responses via memory B and T cells) is a hallmark exclusive to adaptive immunity."
+          "explanation": "Classical immunological memory (long-lived memory B and T cells providing faster, stronger secondary responses) is a defining hallmark unique to adaptive immunity.",
+          "wrongReasons": {
+            "0": "Phagocytosis by neutrophils and macrophages is a cornerstone of innate immunity.",
+            "1": "Responding within minutes to hours is a classic trait of innate immunity (adaptive takes days on first exposure).",
+            "3": "Physical barriers like skin and mucus belong to innate immunity's first line of defence."
+          }
         },
         {
           "id": "l41_q21",
@@ -13622,7 +14472,12 @@ window.SUBJECT_PHY101 = {
             "Immunological memory"
           ],
           "answer": 1,
-          "explanation": "Neutrophils are the primary rapid-response phagocytes against bacteria, so neutropenia directly impairs fast bacterial phagocytosis."
+          "explanation": "Neutrophils are the primary fast-acting phagocytes that engulf and kill bacteria; chemotherapy-induced neutropenia severely impairs rapid bacterial phagocytosis, making febrile neutropenia a medical emergency.",
+          "wrongReasons": {
+            "0": "Antibody production is carried out by B-cell–derived plasma cells, not neutrophils.",
+            "2": "T-cell maturation occurs in the thymus and does not depend on neutrophils.",
+            "3": "Immunological memory is maintained by memory B and T lymphocytes, not short-lived neutrophils."
+          }
         },
         {
           "id": "l41_q22",
@@ -13635,7 +14490,12 @@ window.SUBJECT_PHY101 = {
             "Her skin blocked the respiratory virus completely"
           ],
           "answer": 1,
-          "explanation": "Vaccination generates long-lived memory B and T lymphocytes that mount a rapid, potent secondary response upon re-exposure decades later."
+          "explanation": "The childhood measles vaccine safely primed adaptive immunity, leaving long-lived memory B and T cells that rapidly expand and neutralize the measles virus upon re-exposure at age 20.",
+          "wrongReasons": {
+            "0": "Neutrophils are innate cells with no classical antigen-specific memory and a very short lifespan.",
+            "2": "Innate immunity does not build specific long-term memory against measles over 19 years.",
+            "3": "Measles enters via the respiratory mucosa (not through intact skin), and vaccine protection relies on adaptive memory."
+          }
         },
         {
           "id": "l41_q23",
@@ -13648,7 +14508,12 @@ window.SUBJECT_PHY101 = {
             "Allergy (lack of spleen); Autoimmune disease (lack of stomach acid)"
           ],
           "answer": 0,
-          "explanation": "Clinical immunology spans misdirected self-attack (autoimmunity), over-reaction to harmless triggers (allergy), weak/missing defenses (immunodeficiency), and T/NK-cell elimination of abnormal cells (cancer surveillance)."
+          "explanation": "Clinical immunology covers four core dysfunction/surveillance concepts: autoimmunity (attacking self), allergy (over-reacting to harmless antigens), immunodeficiency (weak/missing immune parts), and cancer surveillance (T and NK cells eliminating abnormal cells).",
+          "wrongReasons": {
+            "1": "This scrambles all three conditions—weak viral defense is immunodeficiency, thymus failure is a primary T-cell immunodeficiency (DiGeorge), and pollen over-reaction is allergy.",
+            "2": "Cancer surveillance is mediated by T and NK cells (not skin acid/neutrophils), and vaccination prevents severe disease by building adaptive memory—not causing severe disease.",
+            "3": "Lack of a spleen causes susceptibility to encapsulated bacteria (not allergy), and lack of stomach acid impairs a chemical GI barrier (not autoimmunity)."
+          }
         }
       ]
     },
@@ -13672,7 +14537,12 @@ window.SUBJECT_PHY101 = {
             "Normal microbiota"
           ],
           "answer": 2,
-          "explanation": "Adaptive immunological memory retains antigen-specific memory B and T cells after the initial chickenpox infection, preventing repeat disease."
+          "explanation": "Adaptive immunological memory preserves antigen-specific memory B and T lymphocytes after the first chickenpox infection, neutralizing the virus rapidly on any later exposure so disease doesn't recur.",
+          "wrongReasons": {
+            "0": "Innate immunity responds the same way every time without classical memory, so innate speed alone does not confer lifelong chickenpox immunity.",
+            "1": "Chickenpox (varicella) is transmitted via respiratory droplets/aerosols, so intact skin does not explain lifelong immunity after one infection.",
+            "3": "Normal microbiota compete with surface bacteria/fungi, not provide lifelong virus-specific immunity to chickenpox."
+          }
         },
         {
           "id": "l42_q2",
@@ -13685,7 +14555,12 @@ window.SUBJECT_PHY101 = {
             "Because neutrophils develop antigen-specific antibodies after the first infection"
           ],
           "answer": 1,
-          "explanation": "First exposure takes days to locate and expand naive clones, whereas re-exposure activates pre-formed memory B and T cells immediately."
+          "explanation": "On first exposure, the immune system must locate rare naive B/T clones and expand them over several days; on second exposure, pre-formed memory B and T cells are already expanded and primed, responding faster, stronger, and longer.",
+          "wrongReasons": {
+            "0": "Activating naive lymphocytes from scratch happens during the PRIMARY response, whereas the secondary response bypasses that delay using memory cells.",
+            "2": "Physical barriers like skin do not permanently thicken to block specific microbes after an infection.",
+            "3": "Neutrophils are innate phagocytes—they never produce antigen-specific antibodies (only B-cell plasma cells do)."
+          }
         },
         {
           "id": "l42_q3",
@@ -13698,7 +14573,12 @@ window.SUBJECT_PHY101 = {
             "All three lines act exclusively on the outside of the skin before microbial entry"
           ],
           "answer": 0,
-          "explanation": "Host defence operates in three layered stages: external barriers first (1st line), rapid internal innate cells/phagocytosis/inflammation second (2nd line), and specific adaptive immunity days later (3rd line)."
+          "explanation": "Host defence operates in three sequential tiers: 1st line outside (mechanical, chemical, and normal microbiota barriers), 2nd line inside within minutes (innate cells, PAMPs–PRRs, phagocytosis, inflammation), and 3rd line days later (adaptive B/T cells, antibodies, memory).",
+          "wrongReasons": {
+            "1": "This puts adaptive lymphocytes (3rd line) first and external barriers (1st line) second, reversing the chronological sequence.",
+            "2": "Phagocytosis is 2nd line, immunological memory is 3rd line, and the mucociliary escalator is 1st line—all three are out of order.",
+            "3": "Only the 1st line acts on external surfaces; the 2nd and 3rd lines operate internally once a barrier is breached."
+          }
         },
         {
           "id": "l42_q4",
@@ -13711,7 +14591,12 @@ window.SUBJECT_PHY101 = {
             "Toll-like receptors (TLRs), complement proteins, and cytokines"
           ],
           "answer": 1,
-          "explanation": "Mechanical barriers physically block, trap, or flush out microbes via intact keratinised skin, mucus, airway cilia, coughing/sneezing, tears, saliva, and urine flow."
+          "explanation": "Mechanical barriers physically block, trap, or flush microbes away: intact keratinised skin with shedding, mucous membranes, sticky mucus, the mucociliary escalator, and flushing (coughing, sneezing, tears, saliva, urine flow).",
+          "wrongReasons": {
+            "0": "Lysozyme, stomach HCl, sebum fatty acids, and defensins are CHEMICAL barriers, not mechanical barriers.",
+            "2": "Gut bacteria, skin flora, and vaginal lactobacilli form the NORMAL MICROBIOTA (biological) barrier, not mechanical barriers.",
+            "3": "TLRs, complement, and cytokines operate in the 2nd line (internal innate recognition and signaling), not as 1st-line mechanical barriers."
+          }
         },
         {
           "id": "l42_q5",
@@ -13724,7 +14609,12 @@ window.SUBJECT_PHY101 = {
             "The mucociliary escalator is a chemical barrier made of lactobacilli; smoking causes C. difficile diarrhea"
           ],
           "answer": 1,
-          "explanation": "Airway cilia sweep microbe-trapping mucus upward to the throat; smoking paralyzes/destroys these cilia, leading to mucus accumulation, smoker's cough, and recurrent respiratory infections."
+          "explanation": "In the respiratory tract, sticky mucus traps inhaled dust/microbes while epithelial cilia beat upward in one direction to sweep mucus to the throat to be swallowed or coughed out; smoking damages cilia, causing mucus stasis, 'smoker's cough', and frequent chest infections.",
+          "wrongReasons": {
+            "0": "Cilia beat UPWARD toward the throat (not down into alveoli), and smoking damages/slows clearance rather than speeding it up.",
+            "2": "Cilia sweep mucus mechanically—they do not secrete hydrochloric acid (that's the stomach's chemical barrier).",
+            "3": "The mucociliary escalator is a mechanical barrier (not lactobacilli), and C. difficile diarrhea is caused by antibiotic disruption of gut microbiota."
+          }
         },
         {
           "id": "l42_q6",
@@ -13737,7 +14627,12 @@ window.SUBJECT_PHY101 = {
             "Defensins are large carbohydrates that nourish swallowed bacteria"
           ],
           "answer": 0,
-          "explanation": "Chemical defenses neutralize microbes via lysozyme in tears/saliva, acidic sebum/sweat on skin (pH ~5.5), harsh gastric HCl (pH ~2), and membrane-disrupting defensins."
+          "explanation": "Chemical barriers kill or inhibit microbes via tears/saliva lysozyme (digests bacterial peptidoglycan), acidic skin (pH ~5.5 from sebum fatty acids and sweat salt/lactic acid), stomach HCl (pH ~2), and antimicrobial peptides like defensins.",
+          "wrongReasons": {
+            "1": "This scrambles every substance and pH—tears contain lysozyme (not HCl), stomach has HCl at pH ~2 (not neutral lysozyme), and skin is acidic (~5.5, not pH 9).",
+            "2": "Antibodies and T-cell cytokines belong to the 3rd-line adaptive immune system, not 1st-line chemical barriers.",
+            "3": "Defensins are antimicrobial PEPTIDES that disrupt microbial membranes—not carbohydrates that feed bacteria."
+          }
         },
         {
           "id": "l42_q7",
@@ -13750,7 +14645,12 @@ window.SUBJECT_PHY101 = {
             "Lower stomach acidity causes skin keratinocytes to stop shedding"
           ],
           "answer": 1,
-          "explanation": "Strong acid-suppressing drugs raise gastric pH above its normal ~2, weakening the acid barrier so more ingested pathogens survive into the intestines."
+          "explanation": "Strong acid-suppressing drugs raise gastric pH above its normally lethal ~2, weakening the stomach's hydrochloric acid chemical barrier so more ingested pathogens survive into the intestines.",
+          "wrongReasons": {
+            "0": "Acid-reducing medications reduce gastric acid secretion; they do not destroy intestinal cilia (and the small intestine uses microvilli, not respiratory cilia).",
+            "2": "Acid reducers act on stomach parietal cells, not on B-cell production in the bone marrow.",
+            "3": "Changing gastric pH does not affect keratinocyte shedding on the skin."
+          }
         },
         {
           "id": "l42_q8",
@@ -13763,7 +14663,12 @@ window.SUBJECT_PHY101 = {
             "They act only inside the thymus; antibiotics cause DiGeorge syndrome"
           ],
           "answer": 1,
-          "explanation": "Normal flora blocks pathogens by competitive exclusion and acid/antimicrobial production; wiping them out with broad-spectrum antibiotics invites opportunistic C. difficile or Candida overgrowth."
+          "explanation": "Normal microbiota protect via competitive exclusion (nutrients and binding sites) and inhibitory products (like vaginal lactobacilli producing lactic acid for pH ~4); broad-spectrum antibiotics wipe out normal flora, allowing opportunistic C. difficile diarrhea or Candida thrush to overgrow.",
+          "wrongReasons": {
+            "0": "Normal microbiota coexist harmlessly with host epithelium, and broad-spectrum antibiotics disrupt (rather than strengthen) normal flora.",
+            "2": "Microbiota do not produce antibodies in blood, and antibiotics kill beneficial lactobacilli rather than stimulating them.",
+            "3": "Normal flora colonize skin, gut, and mucosal surfaces (not the thymus), and DiGeorge syndrome is congenital thymic aplasia."
+          }
         },
         {
           "id": "l42_q9",
@@ -13776,7 +14681,12 @@ window.SUBJECT_PHY101 = {
             "Natural killer cell"
           ],
           "answer": 1,
-          "explanation": "Basophils defend against parasites and release histamine-containing granules that drive inflammation and allergic responses."
+          "explanation": "Basophils are innate granulocytes involved in defense against parasites and allergic reactions by releasing histamine-containing granules that trigger inflammation.",
+          "wrongReasons": {
+            "0": "Neutrophils are the rapid first-responder bacterial phagocytes forming pus, not the primary histamine-releasing allergic cells.",
+            "2": "Dendritic cells capture and present antigens to T cells to bridge innate and adaptive immunity.",
+            "3": "Natural killer (NK) cells kill virus-infected and tumor cells rather than releasing histamine for allergic reactions."
+          }
         },
         {
           "id": "l42_q10",
@@ -13789,7 +14699,12 @@ window.SUBJECT_PHY101 = {
             "Plasma cell"
           ],
           "answer": 0,
-          "explanation": "Eosinophils migrate from blood into tissues and release potent granule toxins to kill parasites and bacteria, though excessive activation can also damage host tissue."
+          "explanation": "Eosinophils circulate in blood, migrate into tissues, and release toxic granule proteins that kill parasites and bacteria (though excessive release can also injure host tissues).",
+          "wrongReasons": {
+            "1": "Monocytes circulate in blood and differentiate into macrophages and dendritic cells in tissues rather than acting primarily as parasite-toxin granulocytes.",
+            "2": "B lymphocytes are adaptive cells that recognize antigens and differentiate into antibody-secreting plasma cells.",
+            "3": "Plasma cells are adaptive effectors that secrete antibodies, not innate toxin-releasing granulocytes."
+          }
         },
         {
           "id": "l42_q11",
@@ -13802,7 +14717,12 @@ window.SUBJECT_PHY101 = {
             "They secrete hydrochloric acid in the stomach"
           ],
           "answer": 1,
-          "explanation": "Circulating blood monocytes enter inflamed tissues and differentiate into phagocytic macrophages and antigen-presenting dendritic cells."
+          "explanation": "Monocytes circulate in the bloodstream and, upon encountering inflammatory signals, migrate into affected tissues where they differentiate into phagocytic macrophages and antigen-presenting dendritic cells.",
+          "wrongReasons": {
+            "0": "B cells (not monocytes) differentiate into antibody-secreting plasma cells in lymph nodes.",
+            "2": "Beating cilia are structures on respiratory epithelial cells, not monocytes.",
+            "3": "Parietal cells in the stomach lining secrete hydrochloric acid, not blood monocytes."
+          }
         },
         {
           "id": "l42_q12",
@@ -13815,7 +14735,12 @@ window.SUBJECT_PHY101 = {
             "NK cells engulf the bacteria; neutrophil dysfunction causes allergic asthma"
           ],
           "answer": 1,
-          "explanation": "Resident macrophages sound the alarm and recruit neutrophils within hours; impaired neutrophil function compromises acute bacterial/fungal clearance, causing frequent or severe infections."
+          "explanation": "Resident tissue macrophages immediately detect the breach, start engulfing, and sound the cytokine alarm to recruit blood neutrophils within hours; if neutrophils fail to function, rapid bacterial/fungal killing is impaired, causing frequent, severe, or slow-healing infections.",
+          "wrongReasons": {
+            "0": "B cells are slow adaptive responders (days, not minutes), and neutrophil dysfunction impairs phagocytosis—not thymic T-cell maturation.",
+            "2": "Eosinophils do not make antibodies, and neutrophil dysfunction does not stop mechanical skin shedding.",
+            "3": "NK cells kill virus-infected host cells rather than phagocytosing wound bacteria, and neutrophil defects cause bacterial/fungal infections—not allergic asthma."
+          }
         },
         {
           "id": "l42_q13",
@@ -13828,7 +14753,12 @@ window.SUBJECT_PHY101 = {
             "Recognition -> Phagolysosome formation -> Chemotaxis -> Engulfment -> Removal -> Killing"
           ],
           "answer": 1,
-          "explanation": "Phagocytosis follows six ordered steps: chemotaxis (migration), recognition & attachment, engulfment (phagosome), phagolysosome fusion, killing & digestion, and residue removal."
+          "explanation": "Phagocytosis proceeds in six logical steps: (1) Chemotaxis (migration to the microbe) → (2) Recognition & attachment → (3) Engulfment (forming a phagosome) → (4) Phagolysosome formation → (5) Killing & digestion → (6) Removal of residue.",
+          "wrongReasons": {
+            "0": "Attachment cannot happen before chemotaxis brings the phagocyte there, and phagolysosome formation requires engulfment first.",
+            "2": "A phagocyte cannot engulf a microbe before migrating (chemotaxis) and attaching, nor kill it inside a phagolysosome before fusion occurs.",
+            "3": "Phagolysosome formation happens AFTER engulfment (step 4), not before chemotaxis and engulfment."
+          }
         },
         {
           "id": "l42_q14",
@@ -13841,7 +14771,12 @@ window.SUBJECT_PHY101 = {
             "Lysosomes are found only in bacteria, whereas phagosomes are found only in viruses"
           ],
           "answer": 1,
-          "explanation": "Engulfment traps the microbe inside a membrane phagosome, which fuses with an enzyme-rich lysosome to create the killing chamber called a phagolysosome."
+          "explanation": "During engulfment, cell membrane wraps the microbe into a phagosome; a lysosome is a small enzyme-filled sac; when the two fuse, they form the phagolysosome where killing and digestion occur.",
+          "wrongReasons": {
+            "0": "This swaps phagosome and lysosome, and a phagolysosome only forms AFTER engulfment (not before).",
+            "2": "Phagolysosomes form internally inside the phagocyte after engulfment—not released outside before attachment.",
+            "3": "Both lysosomes and phagosomes are eukaryotic host-cell vesicles inside human phagocytes, not bacterial or viral structures."
+          }
         },
         {
           "id": "l42_q15",
@@ -13854,7 +14789,12 @@ window.SUBJECT_PHY101 = {
             "Both mechanisms rely exclusively on lowering temperature inside the cell"
           ],
           "answer": 0,
-          "explanation": "Oxygen-dependent killing generates reactive oxygen species via the respiratory burst, while oxygen-independent killing deploys lysozyme, hydrolases, defensins, and iron-sequestering lactoferrin."
+          "explanation": "Inside the phagolysosome, oxygen-dependent killing uses the respiratory burst (spike in O₂ uptake) to produce toxic reactive oxygen species, while oxygen-independent killing deploys lysozyme, digestive enzymes, defensins, and iron-starving lactoferrin.",
+          "wrongReasons": {
+            "1": "This reverses the two mechanisms—the respiratory burst is oxygen-dependent, whereas lysozyme and lactoferrin are oxygen-independent.",
+            "2": "Antibodies opsonize microbes externally and stomach acid is an external GI barrier—neither is the two intracellular phagolysosome killing pathways.",
+            "3": "Phagocytes kill via reactive oxygen species, acid pH, enzymes, and peptides—not by lowering cellular temperature."
+          }
         },
         {
           "id": "l42_q16",
@@ -13867,7 +14807,12 @@ window.SUBJECT_PHY101 = {
             "The bacteria are immediately expelled harmlessly by cilia; Vibrio cholerae uses this strategy"
           ],
           "answer": 1,
-          "explanation": "When intracellular killing fails, engulfed bacteria persist and replicate inside phagocytes—a classic survival strategy exploited by Mycobacterium tuberculosis inside macrophages."
+          "explanation": "If intracellular killing fails, engulfed bacteria survive and replicate inside the very phagocytes meant to destroy them, causing persistent, hard-to-clear infections—Mycobacterium tuberculosis famously survives inside macrophages.",
+          "wrongReasons": {
+            "0": "Engulfment alone does not kill hardy bacteria if intracellular killing fails, and M. tuberculosis (not S. pyogenes) is the classic macrophage-surviving pathogen highlighted.",
+            "2": "Phagocytes never transform into B cells, and Influenza is a virus rather than a bacterium surviving inside phagosomes.",
+            "3": "Cilia clear surface airway mucus—not bacteria already engulfed inside tissue phagocytes—and V. cholerae acts in the gut lumen."
+          }
         },
         {
           "id": "l42_q17",
@@ -13880,7 +14825,12 @@ window.SUBJECT_PHY101 = {
             "PAMPs are found only on healthy human self cells, whereas PRRs are found only on bacteria"
           ],
           "answer": 1,
-          "explanation": "Innate immune cells carry germ-line PRRs (like TLRs) that detect conserved microbial PAMPs (like LPS) absent from human cells, immediately activating phagocytosis and inflammation."
+          "explanation": "PAMPs (Pathogen-Associated Molecular Patterns, e.g., bacterial LPS) are conserved microbial structures absent on human cells; PRRs (Pattern Recognition Receptors, e.g., Toll-like receptors/TLRs) on innate immune cells detect PAMPs and switch on phagocytosis, inflammation, and alarm signals.",
+          "wrongReasons": {
+            "0": "This swaps microbial markers vs. host receptors—PAMPs are on microbes (not T-cell receptors), and PRRs are host innate receptors (not bacterial toxins).",
+            "2": "B-cell antibodies are adaptive proteins and stomach acid is HCl—neither defines PAMPs or PRRs.",
+            "3": "This is completely backwards—PAMPs are conserved on microbes (absent from self), while PRRs are located on human innate immune cells."
+          }
         },
         {
           "id": "l42_q18",
@@ -13893,7 +14843,12 @@ window.SUBJECT_PHY101 = {
             "Opsonisation slows down phagocytosis by hiding the microbe from macrophages"
           ],
           "answer": 0,
-          "explanation": "Direct recognition binds microbial PAMPs directly via PRRs, whereas opsonisation coats the microbe with complement or antibodies so phagocytes grip and engulf it much faster."
+          "explanation": "In direct recognition, an innate cell's PRR (such as a TLR) binds the microbial PAMP directly; in indirect recognition (opsonisation), blood proteins (complement and antibodies) coat the microbe so phagocytes grab the coat for much faster engulfment.",
+          "wrongReasons": {
+            "1": "This reverses the two pathways—antibodies mediate indirect recognition (opsonisation), whereas TLRs mediate direct PAMP recognition.",
+            "2": "Both direct recognition and opsonisation occur in infected tissues and blood wherever phagocytes encounter microbes.",
+            "3": "Opsonisation dramatically SPEEDS UP (enhances) phagocytosis by giving phagocytes high-affinity handles to grab—it never hides the microbe."
+          }
         },
         {
           "id": "l42_q19",
@@ -13906,7 +14861,12 @@ window.SUBJECT_PHY101 = {
             "Because intact skin cells undergo rapid lysis when exposed to oxygen"
           ],
           "answer": 1,
-          "explanation": "Non-specific innate weapons—lysosomal enzymes, reactive oxygen species, and intense inflammation—can cause collateral damage to healthy host tissue if excessive or prolonged."
+          "explanation": "Innate killing weapons—digestive lysosomal enzymes, toxic reactive oxygen products, and inflammatory mediators—are non-specific, so if the response is excessive or prolonged, they cause collateral damage to healthy surrounding host tissue.",
+          "wrongReasons": {
+            "0": "Healthy innate inflammation at a cut finger does not involve antibodies dissolving bone tissue.",
+            "2": "Dendritic cells activate (not destroy) naive T cells in lymph nodes.",
+            "3": "Intact skin cells do not spontaneously lyse upon normal oxygen exposure."
+          }
         },
         {
           "id": "l42_q20",
@@ -13919,7 +14879,12 @@ window.SUBJECT_PHY101 = {
             "1-C, 2-B, 3-D, 4-A"
           ],
           "answer": 1,
-          "explanation": "Neutrophil = first phagocyte in acute infection (1-C); Macrophage = long-lived tissue cleaner (2-D); Dendritic cell = presents antigen to T cells (3-B); NK cell = kills virus-infected cells (4-A)."
+          "explanation": "1-C: Neutrophil = first phagocyte in acute infection; 2-D: Macrophage = long-lived tissue 'cleaner'; 3-B: Dendritic cell = presents antigen to T cells; 4-A: NK cell = kills virus-infected cells.",
+          "wrongReasons": {
+            "0": "Neutrophils phagocytose bacteria (not kill virus-infected cells like NK cells), and macrophages are tissue cleaners (not primary T-cell-activating migrants).",
+            "2": "This swaps neutrophils and macrophages (1 vs. 2) and swaps dendritic cells and NK cells (3 vs. 4).",
+            "3": "This swaps 2 and 3—macrophages are long-lived tissue cleaners (D) while dendritic cells are the specialized antigen presenters to T cells (B)."
+          }
         }
       ]
     }
