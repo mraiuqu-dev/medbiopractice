@@ -13398,7 +13398,12 @@ window.SUBJECT_PHY101 = {
             "The conversion of a bacterium into a dormant endospore"
           ],
           "answer": 1,
-          "explanation": "In microbiology, bacterial growth refers to an increase in the total number of cells in a population rather than an individual cell simply growing larger."
+          "explanation": "In microbiology, bacterial growth refers to an increase in the total number of cells in a population rather than an increase in the size of a single cell.",
+          "wrongReasons": {
+            "0": "Cell enlargement happens only briefly in preparation for division; microbiology defines growth by population numbers.",
+            "2": "Capsule formation is a protective virulence/structural adaptation, not bacterial population growth.",
+            "3": "Endospore formation (sporulation) is a dormant survival response under stress, not growth."
+          }
         },
         {
           "id": "l34_q2",
@@ -13411,7 +13416,12 @@ window.SUBJECT_PHY101 = {
             "Budding"
           ],
           "answer": 2,
-          "explanation": "Bacteria reproduce asexually via binary fission, where each cell divides into two daughter cells, causing geometric (exponential) population growth."
+          "explanation": "Bacteria multiply geometrically (1 → 2 → 4 → 8 → ...) primarily by asexual binary fission, splitting one parent cell into two identical daughter cells.",
+          "wrongReasons": {
+            "0": "Mitosis uses a mitotic spindle to segregate multiple linear chromosomes in eukaryotic somatic cells, not bacteria.",
+            "1": "Meiosis is a eukaryotic reduction division that generates haploid gametes, not bacterial division.",
+            "3": "Budding is typical of yeasts and only a few atypical bacteria—not the primary division mode of bacteria."
+          }
         },
         {
           "id": "l34_q3",
@@ -13424,7 +13434,12 @@ window.SUBJECT_PHY101 = {
             "Aerobic respiration and anaerobic fermentation"
           ],
           "answer": 1,
-          "explanation": "Bacterial growth occurs at two linked levels: an individual cell enlarges to prepare for division, and population size doubles once division completes."
+          "explanation": "Bacterial growth operates at two coordinated levels: first an individual cell enlarges and replicates its contents in preparation for division, and then division increases the total population size.",
+          "wrongReasons": {
+            "0": "Sporulation and germination are dormancy/revival cycles in spore-formers, not the two general levels of bacterial growth.",
+            "2": "Transcription and translation are steps of gene expression, not the two levels of growth.",
+            "3": "Respiration and fermentation are energy-yielding metabolic pathways, not the two levels of growth."
+          }
         },
         {
           "id": "l34_q4",
@@ -13437,7 +13452,12 @@ window.SUBJECT_PHY101 = {
             "The cell enters the death phase"
           ],
           "answer": 1,
-          "explanation": "Once the circular chromosome anchors to the plasma membrane, DNA replication begins immediately so each daughter cell inherits a full genome copy."
+          "explanation": "During binary fission, once the circular bacterial chromosome attaches to the plasma membrane, DNA replication immediately begins to copy the genome.",
+          "wrongReasons": {
+            "0": "Forming a septum before DNA replication would leave one daughter cell without a chromosome.",
+            "2": "The cell elongates and grows larger—never shrinks—before dividing.",
+            "3": "Binary fission is active proliferation, not entry into the death phase."
+          }
         },
         {
           "id": "l34_q5",
@@ -13450,7 +13470,12 @@ window.SUBJECT_PHY101 = {
             "Cell elongation → Cell separation → DNA replication → Septum formation"
           ],
           "answer": 1,
-          "explanation": "Binary fission proceeds sequentially: DNA replication → cell elongation → septum formation → completion of septum with distinct cell walls → cell separation."
+          "explanation": "Binary fission proceeds strictly in order: DNA replication → cell elongation (pulling chromosomes apart) → septum formation → completion of the septum with distinct cell walls → separation into two daughter cells.",
+          "wrongReasons": {
+            "0": "Septum formation cannot occur before DNA replication and cell elongation.",
+            "2": "Cell separation is the FINAL step of binary fission, not the first.",
+            "3": "Cell separation cannot precede DNA replication and septum formation."
+          }
         },
         {
           "id": "l34_q6",
@@ -13463,7 +13488,12 @@ window.SUBJECT_PHY101 = {
             "20 days"
           ],
           "answer": 1,
-          "explanation": "Under optimal nutrient and temperature conditions, fast-growing bacteria typically mature and complete a round of binary fission in 20 to 30 minutes."
+          "explanation": "Under favorable conditions, fast-growing bacteria mature into division-ready daughter cells in roughly 20 to 30 minutes.",
+          "wrongReasons": {
+            "0": "2 to 5 minutes is faster than bacterial DNA replication and cell division can physically complete.",
+            "2": "4 to 6 hours is much slower than fast-growing bacteria under optimal conditions.",
+            "3": "20 days is the extraordinarily slow generation time of Mycobacterium leprae, not fast-growing bacteria."
+          }
         },
         {
           "id": "l34_q7",
@@ -13476,7 +13506,12 @@ window.SUBJECT_PHY101 = {
             "The time required for bacterial spores to germinate"
           ],
           "answer": 2,
-          "explanation": "Generation time (doubling time) is the specific interval required for a bacterial population to double in cell number."
+          "explanation": "Generation time (doubling time) is the exact time required for a given bacterial species to double its population number during exponential growth.",
+          "wrongReasons": {
+            "0": "The total lifespan of a culture spans all four growth phases, not a single doubling interval.",
+            "1": "Adaptation time in a fresh medium describes the lag phase, not generation time.",
+            "3": "Spore germination time is the exit from dormancy, not population doubling time."
+          }
         },
         {
           "id": "l34_q8",
@@ -13489,7 +13524,12 @@ window.SUBJECT_PHY101 = {
             "Neisseria gonorrhoeae and Haemophilus influenzae"
           ],
           "answer": 1,
-          "explanation": "Escherichia coli and Vibrio cholerae divide rapidly (~20-minute generation time), allowing acute clinical symptoms to emerge within hours."
+          "explanation": "Escherichia coli and Vibrio cholerae have rapid generation times of about 20 minutes, allowing acute infections (such as severe cholera diarrhea) to develop within hours.",
+          "wrongReasons": {
+            "0": "Mycobacterium tuberculosis (~20 hours) and Mycobacterium leprae (~20 days) are famously slow-growing pathogens.",
+            "2": "Clostridium tetani and C. botulinum are obligate anaerobic spore-formers, not the classic 20-minute rapid-growth pair cited here.",
+            "3": "Neisseria gonorrhoeae and Haemophilus influenzae are fastidious capnophiles, not the 20-minute pair highlighted."
+          }
         },
         {
           "id": "l34_q9",
@@ -13502,7 +13542,12 @@ window.SUBJECT_PHY101 = {
             "20 days"
           ],
           "answer": 2,
-          "explanation": "Mycobacterium tuberculosis divides slowly with a ~20-hour generation time, explaining why tuberculosis develops gradually over months."
+          "explanation": "Mycobacterium tuberculosis has a slow generation time of approximately 20 hours, which explains why tuberculosis develops gradually over months and requires prolonged treatment.",
+          "wrongReasons": {
+            "0": "20 minutes is the fast generation time of E. coli and Vibrio cholerae.",
+            "1": "2 hours is much faster than M. tuberculosis's ~20-hour doubling time.",
+            "3": "20 days is the generation time of Mycobacterium leprae (leprosy), not M. tuberculosis."
+          }
         },
         {
           "id": "l34_q10",
@@ -13515,7 +13560,12 @@ window.SUBJECT_PHY101 = {
             "Pseudomonas aeruginosa"
           ],
           "answer": 2,
-          "explanation": "Mycobacterium leprae has an exceptionally slow generation time of ~20 days, causing leprosy to progress slowly over years."
+          "explanation": "Mycobacterium leprae (causative agent of leprosy) has an extraordinarily long generation time of about 20 days, so clinical disease takes years to appear.",
+          "wrongReasons": {
+            "0": "Vibrio cholerae divides rapidly in ~20 minutes and causes acute disease within hours.",
+            "1": "Staphylococcus aureus is a fast-growing bacterium (~30 minutes), not a 20-day divider.",
+            "3": "Pseudomonas aeruginosa grows relatively rapidly in hours, not 20 days per generation."
+          }
         },
         {
           "id": "l34_q11",
@@ -13528,7 +13578,12 @@ window.SUBJECT_PHY101 = {
             "8 generations"
           ],
           "answer": 2,
-          "explanation": "2 hours equals 120 minutes; dividing 120 minutes by a 20-minute generation time gives 120 / 20 = 6 generations."
+          "explanation": "Two hours equals 120 minutes; dividing 120 minutes by a 20-minute generation time gives 120 / 20 = 6 generations (4 × 2⁶ = 256 bacteria).",
+          "wrongReasons": {
+            "0": "3 generations would occur in only 1 hour (60 / 20 = 3), not 2 hours.",
+            "1": "4 generations takes 80 minutes (4 × 20), falling short of 120 minutes.",
+            "3": "8 generations would require 160 minutes (2 hours 40 minutes), not 2 hours."
+          }
         },
         {
           "id": "l34_q12",
@@ -13541,7 +13596,12 @@ window.SUBJECT_PHY101 = {
             "The rate of DNA mutation across different temperatures"
           ],
           "answer": 1,
-          "explanation": "A bacterial growth curve plots the logarithm (log) of bacterial cell numbers against time to visualize population dynamics in a closed culture."
+          "explanation": "A bacterial growth curve plots changes in the logarithm of bacterial population numbers over time in a closed batch culture.",
+          "wrongReasons": {
+            "0": "Growth curves track population cell count (log scale), not the diameter of one individual cell.",
+            "2": "Measuring oxygen consumption tracks respiration rather than defining a population growth curve.",
+            "3": "DNA mutation rates across temperatures are not what a standard bacterial growth curve plots."
+          }
         },
         {
           "id": "l34_q13",
@@ -13554,7 +13614,12 @@ window.SUBJECT_PHY101 = {
             "Lag phase, Stationary phase, Log phase, Death phase"
           ],
           "answer": 1,
-          "explanation": "A standard closed-culture growth curve progresses through four sequential phases: Lag → Log (exponential) → Stationary → Death (decline)."
+          "explanation": "A closed bacterial culture progresses through four sequential phases: Lag phase (adaptation) → Log/exponential phase (rapid division) → Stationary phase (plateau) → Death/decline phase.",
+          "wrongReasons": {
+            "0": "Bacteria must adapt during the lag phase before entering log phase, and stationary precedes death.",
+            "2": "Stationary phase occurs after nutrients run low following log phase, not at the very start.",
+            "3": "Log (exponential) growth happens BEFORE stationary phase, not after it."
+          }
         },
         {
           "id": "l34_q14",
@@ -13567,7 +13632,12 @@ window.SUBJECT_PHY101 = {
             "Death phase"
           ],
           "answer": 0,
-          "explanation": "During the lag phase, bacteria do not divide yet; they are metabolically active synthesizing RNA, enzymes, and co-enzymes to adapt to the fresh medium."
+          "explanation": "During the Lag phase, bacteria adapt to the new environment by actively synthesizing RNA, enzymes, and co-enzymes while increasing in cell size, yet cell division has not begun.",
+          "wrongReasons": {
+            "1": "In the Log phase, bacteria are dividing rapidly at their maximum constant rate.",
+            "2": "In the Stationary phase, nutrients are depleted and division equals cell death rather than adapting to a fresh medium.",
+            "3": "In the Death phase, cell death and autolysis exceed new cell division."
+          }
         },
         {
           "id": "l34_q15",
@@ -13580,7 +13650,12 @@ window.SUBJECT_PHY101 = {
             "Survival phase"
           ],
           "answer": 1,
-          "explanation": "Generation time is calculated during the log (exponential) phase because cells are dividing at a steady, maximum constant rate."
+          "explanation": "Generation time is accurately calculated during the Log (exponential) phase because cells divide at a steady, maximum constant rate.",
+          "wrongReasons": {
+            "0": "No cell division occurs during the Lag phase, so generation time cannot be measured there.",
+            "2": "In the Stationary phase, net population size plateaus (division = death), masking true doubling rate.",
+            "3": "In the Survival phase, only resilient dormant/persister cells remain rather than dividing exponentially."
+          }
         },
         {
           "id": "l34_q16",
@@ -13593,7 +13668,12 @@ window.SUBJECT_PHY101 = {
             "Cells undergo rapid lysis due to autolytic enzymes"
           ],
           "answer": 1,
-          "explanation": "In the log phase, metabolic activity peaks and cells divide at a constant maximum rate where new cells greatly outnumber dying cells."
+          "explanation": "The Log (exponential) phase features maximal metabolic activity and a constant, maximum rate of binary fission where new cells vastly outnumber dying cells.",
+          "wrongReasons": {
+            "0": "Cell size increasing while cell number stays flat describes the LAG phase, not the log phase.",
+            "2": "Equal rates of cell production and cell death describe the STATIONARY phase.",
+            "3": "Rapid autolytic cell lysis describes the DEATH phase."
+          }
         },
         {
           "id": "l34_q17",
@@ -13606,7 +13686,12 @@ window.SUBJECT_PHY101 = {
             "Bacteria have not yet begun synthesizing enzymes"
           ],
           "answer": 1,
-          "explanation": "During the stationary (idio) phase, the rate of new cell division roughly equals the rate of cell death, creating a flat population plateau."
+          "explanation": "In the Stationary phase (idiophase), growth slows so the rate of new cell production roughly equals the rate of cell death, keeping the viable population count flat.",
+          "wrongReasons": {
+            "0": "Maximum doubling rate happens during the LOG phase, not the stationary phase.",
+            "2": "Cells do not all die immediately—viable counts plateau before gradually declining in the death phase.",
+            "3": "Preparing enzymes before division happens in the initial LAG phase."
+          }
         },
         {
           "id": "l34_q18",
@@ -13619,7 +13704,12 @@ window.SUBJECT_PHY101 = {
             "Absence of plasmids and loss of flagella"
           ],
           "answer": 1,
-          "explanation": "Nutrient exhaustion and the buildup of toxic metabolic waste products halt exponential growth and push the culture into the stationary phase."
+          "explanation": "Bacteria transition from Log to Stationary phase primarily because essential nutrients become depleted and toxic metabolic waste products accumulate in the closed medium.",
+          "wrongReasons": {
+            "0": "Excess water and low temperature are not the two classic closed-culture triggers for stationary phase.",
+            "2": "Adequate oxygen and neutral pH support active growth rather than halting log phase.",
+            "3": "Plasmids and flagella are non-essential structures whose absence does not trigger stationary phase."
+          }
         },
         {
           "id": "l34_q19",
@@ -13632,7 +13722,12 @@ window.SUBJECT_PHY101 = {
             "Death phase"
           ],
           "answer": 2,
-          "explanation": "Most bacteria in natural habitats live under nutrient limitation akin to the stationary phase, expressing stress proteins and secondary metabolites."
+          "explanation": "In nature, nutrients are usually scarce, so most wild bacteria exist in a Stationary-phase–like state where they synthesize protective stress proteins and secondary metabolites (like antibiotics).",
+          "wrongReasons": {
+            "0": "Lag phase is a brief transitional period when cells first enter a new nutrient-rich environment.",
+            "1": "Continuous Log-phase growth requires abundant fresh nutrients rarely sustained in natural habitats.",
+            "3": "Death phase is net population collapse via autolysis rather than the stable natural stress-adapted state."
+          }
         },
         {
           "id": "l34_q20",
@@ -13645,7 +13740,12 @@ window.SUBJECT_PHY101 = {
             "DNA replication reaches its maximum velocity"
           ],
           "answer": 0,
-          "explanation": "In the death (decline) phase, dying cells outnumber dividing cells and autolytic enzymes break down aging bacteria."
+          "explanation": "During the Death (decline) phase, dying cells outnumber newly dividing cells as severe nutrient exhaustion and waste buildup trigger autolytic enzyme-mediated cell lysis.",
+          "wrongReasons": {
+            "1": "Adapting to fresh nutrients to prepare for division is the LAG phase.",
+            "2": "Growth rate equaling death rate is the STATIONARY phase.",
+            "3": "Maximum DNA replication velocity occurs in the LOG phase."
+          }
         },
         {
           "id": "l34_q21",
@@ -13658,7 +13758,12 @@ window.SUBJECT_PHY101 = {
             "They fuse together into multicellular organisms"
           ],
           "answer": 1,
-          "explanation": "Spore-forming bacteria survive extreme depletion by forming dormant endospores that can later germinate back into vegetative cells when conditions improve."
+          "explanation": "Spore-forming bacteria survive the post-death long-term survival phase as dormant endospores that withstand extreme stress and germinate back into vegetative cells once favorable conditions return.",
+          "wrongReasons": {
+            "0": "Endospores are metabolically dormant and do not divide at all during harsh survival phases.",
+            "2": "Spore-formers survive via dormancy rather than switching to photosynthetic metabolism.",
+            "3": "Bacteria remain unicellular prokaryotes and do not fuse into multicellular organisms."
+          }
         },
         {
           "id": "l34_q22",
@@ -13671,7 +13776,12 @@ window.SUBJECT_PHY101 = {
             "Lag time, log rate, and death rate"
           ],
           "answer": 1,
-          "explanation": "Bacterial growth is quantified using three main approaches: cell count (number), cell mass (weight/turbidity), and cell activity (metabolic output)."
+          "explanation": "Quantitative bacterial growth measurements fall into three primary categories: cell count (number of cells), cell mass (weight/turbidity), and cell activity (metabolic/chemical output).",
+          "wrongReasons": {
+            "0": "Shape, color, and motility are qualitative morphological/phenotypic traits, not quantitative growth categories.",
+            "2": "Temperature, pH, and osmotic pressure are environmental factors affecting growth rather than growth measurement methods.",
+            "3": "Lag time, log rate, and death rate are parameters of a growth curve rather than the three measurement categories."
+          }
         },
         {
           "id": "l34_q23",
@@ -13684,7 +13794,12 @@ window.SUBJECT_PHY101 = {
             "Colony counter"
           ],
           "answer": 2,
-          "explanation": "A Petroff-Hausser counting chamber is a specialized gridded microscope slide used to perform direct total bacterial cell counts."
+          "explanation": "A Petroff-Hausser counting chamber is a specialized ruled microscope slide used to perform direct total bacterial cell counts.",
+          "wrongReasons": {
+            "0": "A spectrophotometer measures optical density/turbidity (indirect cell mass), not direct microscopic cell counts.",
+            "1": "An autoclave uses pressurized steam to sterilize equipment and media, not count bacteria.",
+            "3": "A colony counter counts macroscopic colonies on agar plates (viable count), not individual cells under a microscope."
+          }
         },
         {
           "id": "l34_q24",
@@ -13697,7 +13812,12 @@ window.SUBJECT_PHY101 = {
             "It can only be used for obligate anaerobes"
           ],
           "answer": 1,
-          "explanation": "Direct microscopic counting with a Petroff-Hausser chamber cannot tell live from dead cells and is inaccurate when bacterial concentrations are too low."
+          "explanation": "Direct microscopic counting in a Petroff-Hausser chamber counts ALL visible cells (live and dead alike) and is inaccurate for very dilute (low-density) bacterial suspensions.",
+          "wrongReasons": {
+            "0": "Counting only living cells is a feature of VIABLE plate counts, whereas Petroff-Hausser counts dead and live cells together.",
+            "2": "Petroff-Hausser counting is immediate with no 48-hour incubation delay (plate counts require incubation).",
+            "3": "It works for both aerobes and anaerobes—it is not restricted to obligate anaerobes."
+          }
         },
         {
           "id": "l34_q25",
@@ -13710,7 +13830,12 @@ window.SUBJECT_PHY101 = {
             "To detect the presence of organic acids in the medium"
           ],
           "answer": 1,
-          "explanation": "Viable plate counting using serial dilutions quantifies living, reproducing bacteria expressed as colony-forming units per milliliter (CFU/ml)."
+          "explanation": "A viable plate count dilutes a sample serially and plates aliquots on agar so each living bacterium grows into a visible colony, quantifying living bacteria as CFU/ml.",
+          "wrongReasons": {
+            "0": "Measuring dry weight of a centrifuged pellet is a cell-mass method that includes dead cells.",
+            "2": "Measuring light transmission through broth is spectrophotometric turbidity (OD), not a plate count.",
+            "3": "Measuring organic acid production is an indirect cell-activity assay, not a viable plate count."
+          }
         },
         {
           "id": "l34_q26",
@@ -13723,7 +13848,12 @@ window.SUBJECT_PHY101 = {
             "3,200,000 bacteria/ml"
           ],
           "answer": 2,
-          "explanation": "Multiply colonies counted by the dilution factor: 32 colonies × 10,000 = 320,000 viable bacteria/ml (CFU/ml)."
+          "explanation": "Multiply the colony count by the dilution factor: 32 colonies × 10,000 = 320,000 viable bacteria/ml (3.2 × 10⁵ CFU/ml).",
+          "wrongReasons": {
+            "0": "3,200 bacteria/ml multiplies by only 100 instead of 10,000.",
+            "1": "32,000 bacteria/ml multiplies by 1,000 (missing one zero).",
+            "3": "3,200,000 bacteria/ml multiplies by 100,000 (one extra zero)."
+          }
         },
         {
           "id": "l34_q27",
@@ -13736,7 +13866,12 @@ window.SUBJECT_PHY101 = {
             "It requires a spectrophotometer to read the colonies"
           ],
           "answer": 1,
-          "explanation": "Because a clump or chain of multiple bacteria grows into a single visible colony, viable plate counts underestimate true cell numbers in clumped cultures."
+          "explanation": "Because an entire clump or chain of bacteria produces only a SINGLE visible colony (1 CFU), viable plate counts underestimate the true cell number for clumping/chaining species.",
+          "wrongReasons": {
+            "0": "Dead cells cannot divide to form colonies, so plate counts exclude dead cells (unlike Petroff-Hausser total counts).",
+            "2": "Viable plate counts work routinely for heterotrophic bacteria on nutrient agar.",
+            "3": "Colonies on agar plates are counted visually or with a colony counter—never inside a spectrophotometer."
+          }
         },
         {
           "id": "l34_q28",
@@ -13749,7 +13884,12 @@ window.SUBJECT_PHY101 = {
             "By counting individual cells passing through an electrical aperture"
           ],
           "answer": 1,
-          "explanation": "Following Beer-Lambert's law, a spectrophotometer passes light through broth—denser bacterial suspensions scatter more light and transmit less."
+          "explanation": "A spectrophotometer shines light through a broth culture; per Beer-Lambert's law, higher bacterial density scatters/absorbs more light so less light is transmitted.",
+          "wrongReasons": {
+            "0": "Weighing a dried pellet is direct dry-weight measurement, not spectrophotometric turbidity.",
+            "2": "Measuring cellular nitrogen is a chemical cell-mass assay, not optical spectrophotometry.",
+            "3": "Counting cells passing through an electrical aperture describes a Coulter counter, not a spectrophotometer."
+          }
         },
         {
           "id": "l34_q29",
@@ -13762,7 +13902,12 @@ window.SUBJECT_PHY101 = {
             "Expressed as generation time; only works during the lag phase"
           ],
           "answer": 1,
-          "explanation": "Turbidity is reported as optical density (OD), which tracks biomass rapidly but loses linear accuracy when cell density becomes very high."
+          "explanation": "Spectrophotometric turbidity is recorded as Optical Density (OD, absorbance), which loses linearity and accuracy when bacterial density becomes too high (requiring dilution).",
+          "wrongReasons": {
+            "0": "CFU/ml is the unit of viable plate counts, not spectrophotometric turbidity.",
+            "2": "pH units measure acidity/alkalinity, not optical turbidity.",
+            "3": "Generation time is a time interval (minutes/hours), not a direct spectrophotometer readout."
+          }
         },
         {
           "id": "l34_q30",
@@ -13775,7 +13920,12 @@ window.SUBJECT_PHY101 = {
             "By weighing the total dry biomass of the culture"
           ],
           "answer": 1,
-          "explanation": "Cell activity methods estimate population size indirectly by measuring chemical changes in the medium, such as organic acid generated during glucose fermentation."
+          "explanation": "Cell activity methods estimate population size indirectly by measuring the rate or quantity of a biochemical product or substrate change—such as organic acid produced from glucose fermentation.",
+          "wrongReasons": {
+            "0": "Flagellar swimming speed measures motility, not total bacterial population growth.",
+            "2": "Counting colonies is a viable cell count, not a chemical activity assay.",
+            "3": "Weighing total dry biomass is a direct cell-mass measurement, not a cell-activity assay."
+          }
         },
         {
           "id": "l34_q31",
@@ -13788,7 +13938,12 @@ window.SUBJECT_PHY101 = {
             "Phototrophs use CO2 as a carbon source, while chemotrophs only use nitrogen"
           ],
           "answer": 1,
-          "explanation": "Phototrophs harvest energy from sunlight (e.g., Rhodospirillum rubrum), whereas chemotrophs derive energy from chemical reactions (e.g., E. coli)."
+          "explanation": "Phototrophs harvest energy from sunlight (e.g., Rhodospirillum rubrum), whereas chemotrophs derive energy from chemical oxidation-reduction reactions (e.g., E. coli).",
+          "wrongReasons": {
+            "0": "This reverses the two definitions—'photo-' means light and 'chemo-' means chemical.",
+            "2": "Oxygen requirement classifies aerobes vs. anaerobes, not phototrophs vs. chemotrophs.",
+            "3": "Carbon source (CO2 vs. organic carbon) distinguishes autotrophs from heterotrophs, not phototrophs from chemotrophs."
+          }
         },
         {
           "id": "l34_q32",
@@ -13801,7 +13956,12 @@ window.SUBJECT_PHY101 = {
             "They never enter the stationary phase"
           ],
           "answer": 1,
-          "explanation": "Aerobic respiration using molecular oxygen extracts far more ATP energy per nutrient molecule than anaerobic fermentation or respiration."
+          "explanation": "Using molecular O2 as the final electron acceptor in aerobic respiration yields far more ATP energy per nutrient molecule than anaerobic respiration or fermentation.",
+          "wrongReasons": {
+            "0": "All active bacteria—aerobic and anaerobic alike—require liquid water for metabolism and growth.",
+            "2": "Surviving >110°C is a trait of hyperthermophilic archaea/extremophiles, not aerobic respiration.",
+            "3": "Aerobic bacteria still deplete nutrients and enter the stationary phase in closed cultures."
+          }
         },
         {
           "id": "l34_q33",
@@ -13814,7 +13974,12 @@ window.SUBJECT_PHY101 = {
             "Microaerophiles (e.g., Campylobacter jejuni)"
           ],
           "answer": 1,
-          "explanation": "Obligate aerobes (e.g., Pseudomonas aeruginosa, M. tuberculosis) strictly require O2 and carry catalase and SOD to detoxify reactive oxygen byproducts."
+          "explanation": "Obligate aerobes (like Pseudomonas aeruginosa and Mycobacterium tuberculosis) strictly require atmospheric O2 and express catalase and superoxide dismutase (SOD) to neutralize toxic oxygen radicals.",
+          "wrongReasons": {
+            "0": "Obligate anaerobes (like Clostridium tetani) lack catalase/SOD and are killed by atmospheric oxygen.",
+            "2": "Aerotolerant anaerobes do not use oxygen for respiration—they ferment exclusively.",
+            "3": "Microaerophiles require reduced oxygen (2–10%) and are harmed by full 20% atmospheric oxygen."
+          }
         },
         {
           "id": "l34_q34",
@@ -13827,7 +13992,12 @@ window.SUBJECT_PHY101 = {
             "They can only grow in high-salt environments"
           ],
           "answer": 1,
-          "explanation": "Obligate anaerobes (e.g., Clostridium tetani, C. botulinum) lack catalase and superoxide dismutase (SOD), so toxic oxygen radicals damage or kill them."
+          "explanation": "Obligate anaerobes lack protective enzymes such as catalase and superoxide dismutase (SOD), so reactive oxygen species (superoxide, H2O2) damage their macromolecules and kill them.",
+          "wrongReasons": {
+            "0": "Clostridium species have thick Gram-positive peptidoglycan cell walls—oxygen toxicity is enzymatic/chemical, not air pressure.",
+            "2": "Oxygen causes oxidative damage via reactive radicals rather than physically fusing ribosomes together.",
+            "3": "Salt requirements define halophiles, unrelated to obligate anaerobes' oxygen sensitivity."
+          }
         },
         {
           "id": "l34_q35",
@@ -13840,7 +14010,12 @@ window.SUBJECT_PHY101 = {
             "Microaerophiles"
           ],
           "answer": 2,
-          "explanation": "Facultative anaerobes (e.g., E. coli, S. aureus) can perform aerobic respiration when O2 is present and switch to anaerobic pathways when O2 is absent."
+          "explanation": "Facultative anaerobes (such as E. coli and Staphylococcus aureus) grow best using aerobic respiration when O2 is present, but switch seamlessly to anaerobic respiration or fermentation when O2 is absent.",
+          "wrongReasons": {
+            "0": "Obligate aerobes cannot grow in the absence of oxygen.",
+            "1": "Obligate anaerobes cannot tolerate or grow in the presence of oxygen.",
+            "3": "Microaerophiles require a narrow 2–10% oxygen range and cannot thrive across both 0% and 20% O2."
+          }
         },
         {
           "id": "l34_q36",
@@ -13853,7 +14028,12 @@ window.SUBJECT_PHY101 = {
             "Aerotolerant anaerobes require elevated carbon dioxide levels"
           ],
           "answer": 1,
-          "explanation": "Aerotolerant anaerobes (e.g., Lactobacillus, Streptococcus) rely strictly on fermentation without using O2, yet tolerate oxygen without being harmed."
+          "explanation": "Aerotolerant anaerobes (like Lactobacillus and Streptococcus) never use oxygen—relying purely on fermentation—yet possess protective enzymes allowing them to grow equally well whether O2 is present or absent.",
+          "wrongReasons": {
+            "0": "Being killed by trace oxygen describes OBLIGATE anaerobes, not aerotolerant anaerobes.",
+            "2": "Requiring 20% atmospheric oxygen describes OBLIGATE aerobes.",
+            "3": "Requiring elevated CO2 describes CAPNOPHILES (like Neisseria and Haemophilus)."
+          }
         },
         {
           "id": "l34_q37",
@@ -13866,7 +14046,12 @@ window.SUBJECT_PHY101 = {
             "50% to 75% oxygen"
           ],
           "answer": 1,
-          "explanation": "Microaerophiles like Campylobacter jejuni and Helicobacter pylori grow best at low O2 levels (2%–10%) and are inhibited by normal 20% atmospheric oxygen."
+          "explanation": "Microaerophiles (e.g., Campylobacter jejuni, Helicobacter pylori) need low oxygen levels of 2% to 10% for respiration and are damaged by normal 20% atmospheric O2.",
+          "wrongReasons": {
+            "0": "0% oxygen suits obligate anaerobes—microaerophiles still require small amounts (2–10%) of oxygen.",
+            "2": "20% atmospheric oxygen is too high and inhibits/damages microaerophiles.",
+            "3": "50–75% hyperbaric/enriched oxygen would be even more toxic to microaerophiles."
+          }
         },
         {
           "id": "l34_q38",
@@ -13879,7 +14064,12 @@ window.SUBJECT_PHY101 = {
             "Organisms that obtain energy strictly from sunlight"
           ],
           "answer": 1,
-          "explanation": "Capnophiles (e.g., Neisseria gonorrhoeae, Haemophilus influenzae) require elevated carbon dioxide (CO2) concentrations for optimal growth."
+          "explanation": "Capnophiles ('CO2-lovers', such as Neisseria gonorrhoeae and Haemophilus influenzae) grow best in an atmosphere enriched with elevated carbon dioxide (CO2).",
+          "wrongReasons": {
+            "0": "Cold-loving bacteria thriving near freezing are psychrophiles, not capnophiles.",
+            "2": "Bacteria requiring 20–30% salt are obligate halophiles, not capnophiles.",
+            "3": "Organisms harvesting sunlight energy are phototrophs, not capnophiles."
+          }
         },
         {
           "id": "l34_q39",
@@ -13892,7 +14082,12 @@ window.SUBJECT_PHY101 = {
             "Because water cannot enter the cell above 37 degrees Celsius"
           ],
           "answer": 1,
-          "explanation": "Temperature strongly governs microbial survival and growth rate because enzyme-catalyzed biochemical reactions are highly temperature-sensitive."
+          "explanation": "Temperature profoundly governs bacterial growth because enzyme-catalyzed biochemical reactions slow down at low temperatures and enzymes denature above maximum temperatures.",
+          "wrongReasons": {
+            "0": "Bacterial DNA melts near ~90–95°C (as in PCR denaturation), nowhere near 20°C.",
+            "2": "Temperature alters reaction kinetics and protein stability, not chromosome count.",
+            "3": "Water crosses cell membranes freely at temperatures well above 37°C (thermophiles thrive at 55–75°C)."
+          }
         },
         {
           "id": "l34_q40",
@@ -13905,7 +14100,12 @@ window.SUBJECT_PHY101 = {
             "Hyperthermophiles (optimal at 80 degrees Celsius or higher)"
           ],
           "answer": 1,
-          "explanation": "Mesophiles grow optimally between 20°C and 40°C—matching human body temperature (37°C)—and therefore include most human pathogens."
+          "explanation": "Mesophiles grow optimally at moderate temperatures (20–40°C)—matching the 37°C human body temperature—and therefore include nearly all human pathogens.",
+          "wrongReasons": {
+            "0": "Psychrophiles are cold-loving microbes optimal at ≤15°C (refrigeration/polar waters), not typical human pathogens.",
+            "2": "Thermophiles thrive in hot springs/compost at 55–75°C, far above human body temperature.",
+            "3": "Hyperthermophiles live in hydrothermal vents at ≥80°C and cannot colonize human tissues."
+          }
         },
         {
           "id": "l34_q41",
@@ -13918,7 +14118,12 @@ window.SUBJECT_PHY101 = {
             "Highly acidic (pH 0 to 2); Halophilic"
           ],
           "answer": 1,
-          "explanation": "Most bacteria prefer a neutral pH around 6.5–7.5; organisms thriving across pH 5.5–8.0 are classified as neutrophiles."
+          "explanation": "Most medically important bacteria are neutrophiles (growing optimally between pH 5.5 and 8.0), preferring near-neutral pH around 6.5–7.5.",
+          "wrongReasons": {
+            "0": "Acidophiles prefer harsh acidic habitats (pH 1–3), not the neutral range preferred by most bacteria.",
+            "2": "Alkalophiles/basophiles prefer alkaline environments (pH 9–11), not neutral pH.",
+            "3": "Halophiles are salt-loving organisms, not acid-loving pH specialists."
+          }
         },
         {
           "id": "l34_q42",
@@ -13931,7 +14136,12 @@ window.SUBJECT_PHY101 = {
             "pH 9 to 10.5"
           ],
           "answer": 1,
-          "explanation": "Fungi (molds and yeasts) tolerate broader pH ranges than most bacteria and generally prefer slightly acidic conditions around pH 5 to 6."
+          "explanation": "While molds and yeasts tolerate wider pH fluctuations than bacteria, they generally grow best in mildly acidic environments around pH 5 to 6.",
+          "wrongReasons": {
+            "0": "pH 1 to 2 is extreme gastric-acid acidity, far lower than the preferred pH 5–6 for most fungi.",
+            "2": "pH 7.5 to 8.5 is slightly alkaline and favors neutral/alkaline bacteria over most molds and yeasts.",
+            "3": "pH 9 to 10.5 is strongly alkaline (alkalophilic range), not the typical fungal optimum."
+          }
         },
         {
           "id": "l34_q43",
@@ -13944,7 +14154,12 @@ window.SUBJECT_PHY101 = {
             "They only require 3.5% salt like standard ocean water"
           ],
           "answer": 2,
-          "explanation": "Obligate halophiles (such as microbes inhabiting the Dead Sea) strictly require extreme salt concentrations of 20% to 30% NaCl to survive."
+          "explanation": "Obligate (extreme) halophiles—such as microbes in the Dead Sea—strictly require very high salt concentrations of 20% to 30% NaCl to maintain structural stability and grow.",
+          "wrongReasons": {
+            "0": "Being killed above 0.5% salt describes non-halophilic salt-sensitive bacteria, the opposite of obligate halophiles.",
+            "1": "Tolerating ≥2% salt without requiring it describes FACULTATIVE halophiles (halotolerant, like Staphylococcus).",
+            "3": "3.5% NaCl is marine salinity suited to moderate marine halophiles, not extreme 20–30% obligate Dead Sea halophiles."
+          }
         },
         {
           "id": "l34_q44",
@@ -13957,7 +14172,12 @@ window.SUBJECT_PHY101 = {
             "It contains antibiotics that kill Gram-positive bacteria while turning Gram-negative bacteria pink"
           ],
           "answer": 1,
-          "explanation": "MSA's 7.5% NaCl selects for salt-tolerant Staphylococcus while inhibiting E. coli, and mannitol fermentation turns S. aureus yellow while S. epidermidis stays pink/red."
+          "explanation": "Mannitol Salt Agar's 7.5% NaCl selects for salt-tolerant Staphylococcus while inhibiting non-halotolerant bacteria like E. coli, and phenol red differentiates mannitol-fermenting S. aureus (acid → yellow) from non-fermenting S. epidermidis (pink/red).",
+          "wrongReasons": {
+            "0": "This reverses selectivity—7.5% NaCl inhibits E. coli and selects FOR Staphylococcus, and S. aureus (not E. coli) turns yellow.",
+            "2": "7.5% NaCl is HIGH (not low) salt for standard media, and MSA tests mannitol (yellow/pink), not glucose turning blue.",
+            "3": "MSA selects via high osmotic salt concentration rather than antibiotics killing Gram-positives (Staphylococcus IS Gram-positive)."
+          }
         },
         {
           "id": "l34_q45",
@@ -13970,7 +14190,12 @@ window.SUBJECT_PHY101 = {
             "Autotrophs do not require carbon, while heterotrophs require carbon only during the stationary phase"
           ],
           "answer": 1,
-          "explanation": "Autotrophs fix inorganic CO2 (e.g., Cyanobacteria), whereas heterotrophs consume organic carbon—and most medically important pathogens (E. coli, S. aureus) are heterotrophs."
+          "explanation": "Autotrophs fix inorganic CO2 as their carbon source (e.g., Cyanobacteria), whereas heterotrophs rely on organic carbon compounds made by other organisms—including almost all medically important human pathogens (E. coli, S. aureus).",
+          "wrongReasons": {
+            "0": "This reverses autotrophs and heterotrophs—human pathogens are HETEROTROPHS using organic compounds from host tissues.",
+            "2": "Heterotrophic pathogens require organic carbon compounds, not purely inorganic minerals.",
+            "3": "Carbon is the structural backbone of all cellular macromolecules, required continuously by every living bacterium."
+          }
         }
       ]
     },
@@ -14347,7 +14572,12 @@ window.SUBJECT_PHY101 = {
             "Microorganisms found solely on the outer surface of the skin"
           ],
           "answer": 1,
-          "explanation": "Normal microbiota refers to the diverse community of bacteria, fungi, viruses, and archaea living naturally on and inside the human body without causing disease under normal conditions."
+          "explanation": "Normal microbiota is the diverse community of microorganisms—bacteria, fungi, viruses, and archaea—that naturally inhabit human body surfaces and cavities without causing disease under normal conditions.",
+          "wrongReasons": {
+            "0": "Normal microbiota consists of harmless/beneficial residents across many sites, not exclusively temporary gut pathogens.",
+            "2": "Normal microbiota is acquired naturally from birth onward, not solely from adult probiotic supplements.",
+            "3": "Normal microbiota colonizes the gut, mouth, upper airways, and genital tract—not just the outer skin."
+          }
         },
         {
           "id": "l36_q2",
@@ -14360,7 +14590,12 @@ window.SUBJECT_PHY101 = {
             "Viruses and parasites only"
           ],
           "answer": 2,
-          "explanation": "The human normal microbiota spans all four major microbial groups—bacteria, fungi, viruses, and archaea—not just bacteria alone."
+          "explanation": "The human normal microbiota spans multiple microbial groups: bacteria, fungi, viruses (virome/bacteriophages), and archaea.",
+          "wrongReasons": {
+            "0": "Bacteria are most numerous, but fungi, viruses, and archaea are also normal residents.",
+            "1": "Limiting it to bacteria and fungi omits resident viruses and archaea (like Methanobrevibacter smithii).",
+            "3": "Bacteria form the largest share of normal flora, so omitting bacteria and fungi is incorrect."
+          }
         },
         {
           "id": "l36_q3",
@@ -14373,7 +14608,12 @@ window.SUBJECT_PHY101 = {
             "Toxin synthesis, tissue invasion, immune evasion, and antibiotic resistance"
           ],
           "answer": 0,
-          "explanation": "Normal microbiota supports host health across four core pillars: pathogen defense, immune system development/regulation, metabolic functions, and physiological homeostasis."
+          "explanation": "Normal microbiota provides four overarching benefits: protecting against pathogens, training/regulating the immune system, performing metabolic/nutritional functions, and maintaining physiological balance.",
+          "wrongReasons": {
+            "1": "RBC production, clotting, nerve conduction, and muscle contraction are host organ-system functions rather than the four microbiome roles.",
+            "2": "DNA replication, mitosis, bone mineralization, and gas exchange are host cellular/physiological processes.",
+            "3": "Toxin synthesis, invasion, immune evasion, and AMR are mechanisms of PATHOGENESIS, not beneficial normal flora significance."
+          }
         },
         {
           "id": "l36_q4",
@@ -14386,7 +14626,12 @@ window.SUBJECT_PHY101 = {
             "High dietary fiber intake and narrow-spectrum antibiotics"
           ],
           "answer": 1,
-          "explanation": "Pathologic flora can overcome mucosal defenses when there is a large infectious inoculum, antibiotic disruption, altered host immunity/factors, or physical barrier breakdown."
+          "explanation": "Mucosal balance breaks down and allows pathologic flora to cause disease when there is a large pathogen inoculum, antimicrobial drug disruption, altered host factors, or physical barrier destruction.",
+          "wrongReasons": {
+            "0": "Normal layer formation and immune stimulation by resident flora PROTECT against disease rather than causing it.",
+            "2": "Producing vitamin K and SCFAs are beneficial metabolic roles that support mucosal health.",
+            "3": "High dietary fiber and narrow-spectrum antibiotics preserve healthy microbiota rather than promoting disease."
+          }
         },
         {
           "id": "l36_q5",
@@ -14399,7 +14644,12 @@ window.SUBJECT_PHY101 = {
             "Lactobacillus species and Gardnerella vaginalis"
           ],
           "answer": 1,
-          "explanation": "Healthy skin flora is dominated by Staphylococcus epidermidis, Cutibacterium acnes, Corynebacterium species, and the commensal yeast Malassezia."
+          "explanation": "Normal skin microbiota characteristically includes Staphylococcus epidermidis, Cutibacterium acnes, Corynebacterium species, and the fungal genus Malassezia.",
+          "wrongReasons": {
+            "0": "Bacteroides, E. coli, and Methanobrevibacter smithii are normal residents of the GASTROINTESTINAL tract, not skin.",
+            "2": "S. mutans, Veillonella, Prevotella, and Fusobacterium are characteristic of the ORAL cavity.",
+            "3": "Lactobacillus and Gardnerella vaginalis belong to the FEMALE GENITAL tract."
+          }
         },
         {
           "id": "l36_q6",
@@ -14412,7 +14662,12 @@ window.SUBJECT_PHY101 = {
             "Penicillium"
           ],
           "answer": 2,
-          "explanation": "Malassezia is a lipid-dependent fungal (yeast) genus that normally resides harmlessly on human skin."
+          "explanation": "Malassezia is a lipid-dependent yeast/fungal genus specifically identified as a normal commensal of human skin.",
+          "wrongReasons": {
+            "0": "Candida is noted in the lecture as an opportunistic fungus of the female genital tract/mucosa rather than the signature normal skin fungus.",
+            "1": "Aspergillus is an environmental mold that causes opportunistic lung infections, not normal skin flora.",
+            "3": "Penicillium is an environmental mold famous for penicillin production, not normal human skin flora."
+          }
         },
         {
           "id": "l36_q7",
@@ -14425,7 +14680,12 @@ window.SUBJECT_PHY101 = {
             "Staphylococcus aureus and Salmonella species"
           ],
           "answer": 0,
-          "explanation": "The oral cavity houses streptococci (S. mutans, S. salivarius), Actinomyces, and anaerobic genera including Veillonella, Prevotella, and Fusobacterium."
+          "explanation": "The normal oral cavity microbiota is rich in Streptococcus species (S. mutans, S. salivarius), Actinomyces, and oral anaerobes like Veillonella, Prevotella, and Fusobacterium.",
+          "wrongReasons": {
+            "1": "Cutibacterium acnes and Malassezia species are normal residents of the SKIN, not the mouth.",
+            "2": "Methanobrevibacter smithii and Bifidobacterium reside in the GASTROINTESTINAL tract.",
+            "3": "Staphylococcus aureus and Salmonella are classic pathogens rather than the characteristic normal oral flora list."
+          }
         },
         {
           "id": "l36_q8",
@@ -14438,7 +14698,12 @@ window.SUBJECT_PHY101 = {
             "Gardnerella vaginalis and Candida albicans"
           ],
           "answer": 0,
-          "explanation": "The gut microbiome is rich in Bacteroides, Firmicutes (Clostridium, Lactobacillus), Bifidobacterium, minor populations of E. coli, and the archaeon Methanobrevibacter smithii."
+          "explanation": "Major normal GI tract residents include Bacteroides, Firmicutes (Clostridium, Lactobacillus), Bifidobacterium, E. coli (a minor component), and the archaeon Methanobrevibacter smithii.",
+          "wrongReasons": {
+            "1": "Cutibacterium acnes and Malassezia are normal residents of the SKIN.",
+            "2": "Neisseria and Haemophilus species are normal residents of the UPPER RESPIRATORY tract.",
+            "3": "Gardnerella vaginalis and Candida albicans are associated with the FEMALE GENITAL tract."
+          }
         },
         {
           "id": "l36_q9",
@@ -14451,7 +14716,12 @@ window.SUBJECT_PHY101 = {
             "Staphylococcus epidermidis"
           ],
           "answer": 1,
-          "explanation": "Methanobrevibacter smithii is the primary methane-producing archaeon inhabiting the human gastrointestinal tract."
+          "explanation": "Methanobrevibacter smithii is a methane-producing archaeon specifically noted as a resident of the human gastrointestinal tract.",
+          "wrongReasons": {
+            "0": "Clostridium difficile is a Gram-positive anaerobic bacterium (opportunistic pathogen), not an archaeon.",
+            "2": "Malassezia furfur is a eukaryotic skin fungus (yeast), not a gut archaeon.",
+            "3": "Staphylococcus epidermidis is a Gram-positive skin bacterium, not an archaeon."
+          }
         },
         {
           "id": "l36_q10",
@@ -14464,7 +14734,12 @@ window.SUBJECT_PHY101 = {
             "As the dominant organism in the female genital tract"
           ],
           "answer": 1,
-          "explanation": "Despite being widely studied, Escherichia coli makes up only a minor fraction of the overall gastrointestinal tract microbiota."
+          "explanation": "Despite being famous in labs, Escherichia coli actually makes up only a MINOR component of the normal gut microbiota (which is dominated by strict anaerobes like Bacteroides and Firmicutes).",
+          "wrongReasons": {
+            "0": "The colon hosts hundreds of anaerobic and facultative species—E. coli is far from the sole resident.",
+            "2": "E. coli is a Gram-negative bacterium, not a fungal pathogen.",
+            "3": "Lactobacillus (not E. coli) dominates the healthy female genital tract."
+          }
         },
         {
           "id": "l36_q11",
@@ -14477,7 +14752,12 @@ window.SUBJECT_PHY101 = {
             "Clostridium difficile and Salmonella"
           ],
           "answer": 0,
-          "explanation": "Upper respiratory mucosa commonly harbors Streptococcus pneumoniae, Corynebacterium, Neisseria, and Haemophilus species as commensal colonizers."
+          "explanation": "The upper respiratory tract normally carries Streptococcus pneumoniae, Corynebacterium species, Neisseria species, and Haemophilus species.",
+          "wrongReasons": {
+            "1": "Bacteroides and Methanobrevibacter smithii are gastrointestinal tract residents.",
+            "2": "Gardnerella vaginalis and Lactobacillus species reside in the female genital tract.",
+            "3": "Clostridium difficile and Salmonella are intestinal pathogens, not normal upper airway flora."
+          }
         },
         {
           "id": "l36_q12",
@@ -14490,7 +14770,12 @@ window.SUBJECT_PHY101 = {
             "Escherichia"
           ],
           "answer": 2,
-          "explanation": "Lactobacillus species dominate the healthy female genital tract, producing lactic acid to keep vaginal pH acidic and protective."
+          "explanation": "Lactobacillus species dominate the healthy female genital tract, producing lactic acid that keeps vaginal pH acidic and deters pathogens.",
+          "wrongReasons": {
+            "0": "Gardnerella vaginalis is present only in small amounts normally (overgrowth is associated with bacterial vaginosis).",
+            "1": "Candida albicans is an opportunistic yeast held in check by Lactobacillus, not the dominant pH-lowering genus.",
+            "3": "Escherichia coli is an intestinal bacterium whose migration to the urogenital area can cause UTIs."
+          }
         },
         {
           "id": "l36_q13",
@@ -14503,7 +14788,12 @@ window.SUBJECT_PHY101 = {
             "Streptococcus pneumoniae and Haemophilus"
           ],
           "answer": 1,
-          "explanation": "Alongside dominant Lactobacillus, healthy vaginal flora may carry small amounts of Gardnerella vaginalis and opportunistic Candida albicans kept in check."
+          "explanation": "Alongside dominant Lactobacillus, the healthy female genital tract may harbor small amounts of Gardnerella vaginalis and opportunistic Candida albicans kept in check by acidic pH.",
+          "wrongReasons": {
+            "0": "Cutibacterium acnes and Malassezia are normal residents of the SKIN.",
+            "2": "Actinomyces and Fusobacterium are characteristic of the ORAL cavity.",
+            "3": "Streptococcus pneumoniae and Haemophilus are carried in the UPPER RESPIRATORY tract."
+          }
         },
         {
           "id": "l36_q14",
@@ -14516,7 +14806,12 @@ window.SUBJECT_PHY101 = {
             "Antibiotics selectively removing only fungal organisms"
           ],
           "answer": 1,
-          "explanation": "Competitive exclusion protects the host as resident microbiota occupy mucosal niches and consume available nutrients and binding sites, blocking pathogen colonization."
+          "explanation": "Competitive exclusion occurs when resident normal microbiota occupy mucosal attachment sites and consume available nutrients so invading pathogens cannot establish a foothold.",
+          "wrongReasons": {
+            "0": "The immune system tolerates normal resident flora rather than destroying all gut bacteria.",
+            "2": "Competitive exclusion is a DEFENSE by normal flora against pathogens, not pathogens killing commensals.",
+            "3": "Antibiotics target bacteria (not fungi) and disrupt competitive exclusion rather than defining it."
+          }
         },
         {
           "id": "l36_q15",
@@ -14529,7 +14824,12 @@ window.SUBJECT_PHY101 = {
             "By directly phagocytizing invading viruses"
           ],
           "answer": 1,
-          "explanation": "Vaginal Lactobacillus chemically inhibits pathogens by secreting lactic acid (lowering pH), hydrogen peroxide, bacteriocins, and biosurfactants."
+          "explanation": "Vaginal Lactobacillus species secrete lactic acid (lowering pH), hydrogen peroxide, bacteriocins, and biosurfactants that chemically inhibit invading pathogens and yeast overgrowth.",
+          "wrongReasons": {
+            "0": "Lactobacillus LOWERS vaginal pH to keep it acidic—an alkaline shift favors pathogens.",
+            "2": "Healthy microbiota supports protective mucosal moisture rather than drying out the epithelium.",
+            "3": "Lactobacillus are bacteria that secrete antimicrobial compounds—they do not phagocytize viruses like human macrophages."
+          }
         },
         {
           "id": "l36_q16",
@@ -14542,7 +14842,12 @@ window.SUBJECT_PHY101 = {
             "Prolactin and oxytocin"
           ],
           "answer": 1,
-          "explanation": "Commensal skin bacteria secrete antimicrobial peptides (bacteriocins) and free fatty acids that inhibit invading pathogens."
+          "explanation": "Resident skin microbiota inhibit invading pathogens by producing antimicrobial peptides (bacteriocins) and inhibitory fatty acids.",
+          "wrongReasons": {
+            "0": "Hydrochloric acid and pepsin are gastric digestive secretions from the stomach, not skin flora products.",
+            "2": "Bile salts (liver) and pancreatic enzymes act inside the small intestine, not on the skin.",
+            "3": "Prolactin and oxytocin are human pituitary hormones regulating lactation, not microbial skin compounds."
+          }
         },
         {
           "id": "l36_q17",
@@ -14555,7 +14860,12 @@ window.SUBJECT_PHY101 = {
             "By inducing continuous, uncontrolled autoimmune activation"
           ],
           "answer": 1,
-          "explanation": "Resident microbes train the host immune system to tolerate harmless commensals while maintaining immune surveillance and balanced inflammatory regulation."
+          "explanation": "Normal microbiota educates the host immune system to distinguish harmless commensals from dangerous pathogens, maintains baseline immune readiness, and regulates balanced inflammation.",
+          "wrongReasons": {
+            "0": "Normal flora STIMULATES and trains immune development rather than shutting it down completely.",
+            "2": "Microbiota reside on mucosal/external surfaces and never replace circulating human white blood cells.",
+            "3": "Healthy microbiota prevents excessive inflammation rather than causing uncontrolled autoimmunity."
+          }
         },
         {
           "id": "l36_q18",
@@ -14568,7 +14878,12 @@ window.SUBJECT_PHY101 = {
             "Vitamin C and Vitamin D"
           ],
           "answer": 2,
-          "explanation": "Gut bacteria synthesize essential micronutrients for the host, notably Vitamin K and B-complex vitamins (including B12, biotin, and folate)."
+          "explanation": "Gut bacteria synthesize essential vitamins for the host, notably Vitamin K (vital for blood clotting) and B-complex vitamins (including B12, biotin, and folate).",
+          "wrongReasons": {
+            "0": "Vitamin A and Vitamin C are obtained from diet rather than synthesized by human gut bacteria.",
+            "1": "Vitamin D is synthesized in skin via UVB light (or diet) and Vitamin E is dietary—not the gut flora vitamins highlighted.",
+            "3": "Neither Vitamin C nor Vitamin D is synthesized by intestinal microbiota."
+          }
         },
         {
           "id": "l36_q19",
@@ -14581,7 +14896,12 @@ window.SUBJECT_PHY101 = {
             "Simple bile acids"
           ],
           "answer": 1,
-          "explanation": "Colonic microbiota ferment indigestible dietary fibers into beneficial short-chain fatty acids (SCFAs) that nourish intestinal epithelial cells."
+          "explanation": "Gut bacteria ferment indigestible dietary fibers into beneficial short-chain fatty acids (SCFAs), which nourish colonic epithelial cells and regulate inflammation.",
+          "wrongReasons": {
+            "0": "Dietary fiber consists of complex carbohydrates (polysaccharides), so its fermentation yields SCFAs—not amino acids.",
+            "2": "Lipopolysaccharide (LPS) is a pro-inflammatory Gram-negative outer-membrane endotoxin, not a beneficial fiber fermentation product.",
+            "3": "Bile acids are synthesized from cholesterol by the human liver, not fermented from dietary fiber."
+          }
         },
         {
           "id": "l36_q20",
@@ -14594,7 +14914,12 @@ window.SUBJECT_PHY101 = {
             "Blocking all mucus production in the gut"
           ],
           "answer": 0,
-          "explanation": "Gut flora also boosts nutrient absorption, detoxifies xenobiotics, strengthens tight junctions and mucus layers, and helps regulate host energy balance."
+          "explanation": "Gut microbiota supports host homeostasis by boosting nutrient absorption, detoxifying xenobiotics/harmful compounds, reinforcing tight epithelial barriers, stimulating mucus production, and modulating energy/fat balance.",
+          "wrongReasons": {
+            "1": "Insulin is secreted by pancreatic islet beta cells, not by the intestinal wall or gut bacteria.",
+            "2": "Red blood cells are produced in red bone marrow, not in the colon.",
+            "3": "Healthy gut microbiota PROMOTES protective mucus production rather than blocking it."
+          }
         },
         {
           "id": "l36_q21",
@@ -14607,7 +14932,12 @@ window.SUBJECT_PHY101 = {
             "The mucociliary escalator"
           ],
           "answer": 1,
-          "explanation": "The gut-brain axis links intestinal microbes to host neural and hormonal signaling via neurotransmitters, immune mediators, and vagal pathways."
+          "explanation": "Normal gut microbiota communicates bidirectionally with the central nervous system and endocrine signals via the gut-brain axis.",
+          "wrongReasons": {
+            "0": "The HPT axis controls thyroid hormone production rather than microbiota-to-brain communication.",
+            "2": "The RAAS regulates blood pressure and renal sodium/water balance.",
+            "3": "The mucociliary escalator clears mucus mechanically from the respiratory tract."
+          }
         },
         {
           "id": "l36_q22",
@@ -14620,7 +14950,12 @@ window.SUBJECT_PHY101 = {
             "By increasing mucosal pH to neutralize fungal enzymes"
           ],
           "answer": 1,
-          "explanation": "Commensals like Lactobacillus keep opportunistic Candida albicans suppressed through competition; antibiotic disruption removes that barrier, permitting candidiasis overgrowth."
+          "explanation": "Healthy microbiota suppresses opportunists like Candida albicans through space/nutrient competition and low pH; when antibiotics wipe out competing Lactobacillus, Candida overgrows (e.g., vulvovaginal candidiasis).",
+          "wrongReasons": {
+            "0": "Candida albicans is a eukaryotic yeast and cannot be converted into a virus.",
+            "2": "Commensal fungi (like Malassezia and low-level Candida) coexist naturally rather than being eradicated at birth.",
+            "3": "Lactobacillus LOWERS (acidifies) mucosal pH rather than raising it."
+          }
         },
         {
           "id": "l36_q23",
@@ -14633,7 +14968,12 @@ window.SUBJECT_PHY101 = {
             "Elderly individuals develop the highest microbial diversity and lowest infection risk"
           ],
           "answer": 1,
-          "explanation": "Microbiota evolves across life: acquired at birth, shaped toward Bifidobacterium by breastfeeding, stable and diverse in adulthood, and less diverse in older age."
+          "explanation": "Microbiota evolves across life: acquired at birth → Bifidobacterium enriched by breastfeeding → diverse, stable ecosystem in adulthood → declining diversity and increased infection risk in older age.",
+          "wrongReasons": {
+            "0": "This is completely backwards—newborns start with low diversity and healthy adults have the most diverse, non-sterile guts.",
+            "2": "The fetal gut is largely sterile and microbiota shifts substantially across infancy, adulthood, and old age.",
+            "3": "Elderly individuals actually show REDUCED microbial diversity and HIGHER susceptibility to infection."
+          }
         },
         {
           "id": "l36_q24",
@@ -14646,7 +14986,12 @@ window.SUBJECT_PHY101 = {
             "Fusobacterium"
           ],
           "answer": 1,
-          "explanation": "Human milk oligosaccharides selectively nourish beneficial Bifidobacterium species in the breastfed infant gut."
+          "explanation": "Breast milk oligosaccharides specifically nourish and promote beneficial Bifidobacterium populations in the infant gut.",
+          "wrongReasons": {
+            "0": "Clostridium species are not the hallmark breastfeeding-promoted infant probiotic genus.",
+            "2": "Gardnerella is associated with the adult female genital tract, not breastfeeding infant gut colonization.",
+            "3": "Fusobacterium is an oral/anaerobic genus, not the signature breast-milk–promoted gut genus."
+          }
         },
         {
           "id": "l36_q25",
@@ -14659,7 +15004,12 @@ window.SUBJECT_PHY101 = {
             "High-fiber diets reduce SCFA production and destroy mucosal barriers"
           ],
           "answer": 0,
-          "explanation": "High-fiber diets foster SCFA-producing bacteria and fermented foods boost Lactobacillus/Bifidobacterium, whereas high-fat/high-sugar diets lower diversity and favor pro-inflammatory species."
+          "explanation": "High-fiber diets boost beneficial SCFA-producing microbes, fermented foods add Lactobacillus and Bifidobacterium, whereas high-fat/high-sugar diets shrink diversity and favor pro-inflammatory bacteria.",
+          "wrongReasons": {
+            "1": "High-fat/high-sugar diets REDUCE microbial diversity and promote inflammation.",
+            "2": "Fermented foods (like yogurt and kefir) SUPPLY and increase Lactobacillus and Bifidobacterium rather than eliminating them.",
+            "3": "High-fiber diets INCREASE SCFA production and strengthen—not destroy—mucosal barriers."
+          }
         },
         {
           "id": "l36_q26",
@@ -14672,7 +15022,12 @@ window.SUBJECT_PHY101 = {
             "Exposure to animals causes complete sterilization of the skin microbiota"
           ],
           "answer": 1,
-          "explanation": "Contact with soil, animals, and natural settings enriches microbial diversity, while overly sanitized urban living reduces beneficial microbial exposure."
+          "explanation": "Contact with soil, animals, and natural environments broadens microbial exposure and diversity, while urban lifestyles and overly sanitized settings reduce microbial exposure.",
+          "wrongReasons": {
+            "0": "Urban, overly sanitized environments REDUCE microbial diversity rather than maximizing it.",
+            "2": "Environmental exposures strongly shape human microbiome richness and immune training.",
+            "3": "Contact with animals diversifies—never sterilizes—the human skin microbiota."
+          }
         },
         {
           "id": "l36_q27",
@@ -14685,7 +15040,12 @@ window.SUBJECT_PHY101 = {
             "They only affect skin fungi and spare intestinal bacteria"
           ],
           "answer": 1,
-          "explanation": "Broad-spectrum antibiotics wipe out protective commensals, causing dysbiosis that lets opportunistic pathogens like Clostridioides (Clostridium) difficile overgrow."
+          "explanation": "Broad-spectrum antibiotics kill wide swathes of beneficial flora alongside pathogens, causing severe dysbiosis that lets resistant opportunists like Clostridioides (Clostridium) difficile overgrow.",
+          "wrongReasons": {
+            "0": "Broad-spectrum antibiotics indiscriminately wipe out beneficial commensals, drastically lowering diversity.",
+            "2": "Antibiotics kill susceptible cells or select for resistant strains—they do not turn pathogens into friendly commensals.",
+            "3": "Antibiotics target bacteria (not fungi) and heavily disrupt intestinal bacterial communities."
+          }
         },
         {
           "id": "l36_q28",
@@ -14698,7 +15058,12 @@ window.SUBJECT_PHY101 = {
             "Host genetics only affect the respiratory tract microbiota"
           ],
           "answer": 1,
-          "explanation": "Host genetic makeup shapes mucosal secretions, immune responses, and cell-surface receptors, creating familial patterns in microbiota composition."
+          "explanation": "Host genetics shapes mucosal immune responses, epithelial secretions, and cell-surface binding receptors, explaining why certain microbiome patterns run in families.",
+          "wrongReasons": {
+            "0": "Twin and family studies confirm host genetics measurably influences which microbes colonize effectively.",
+            "2": "Bacterial plasmids are bacterial DNA—human host genes never synthesize bacterial plasmids.",
+            "3": "Host genetics influences microbiota across the gut, skin, oral cavity, and other mucosal niches, not only the airways."
+          }
         },
         {
           "id": "l36_q29",
@@ -14711,7 +15076,12 @@ window.SUBJECT_PHY101 = {
             "Testosterone converting gut bacteria into archaea"
           ],
           "answer": 1,
-          "explanation": "Estrogen increases vaginal epithelial glycogen, promoting protective Lactobacillus growth across puberty, the menstrual cycle, and pregnancy."
+          "explanation": "Estrogen promotes glycogen accumulation in vaginal epithelium, fueling protective Lactobacillus populations—which naturally shift during puberty, menstrual cycles, and pregnancy.",
+          "wrongReasons": {
+            "0": "Estrogen's effect on vaginal Lactobacillus (not insulin on Malassezia) is the classic hormonal microbiota example.",
+            "2": "Melatonin regulates sleep-wake circadian rhythms and does not eliminate oral Streptococcus.",
+            "3": "Hormones cannot transform bacterial species into archaea."
+          }
         },
         {
           "id": "l36_q30",
@@ -14724,7 +15094,12 @@ window.SUBJECT_PHY101 = {
             "Excess hygiene always improves skin and gut microbial diversity"
           ],
           "answer": 0,
-          "explanation": "Psychological stress shifts gut flora via the gut-brain axis, smoking disrupts oral/respiratory flora, and hygiene habits directly shape skin communities."
+          "explanation": "Lifestyle directly reshapes flora: chronic stress alters gut microbiota via the gut-brain axis, smoking disrupts oral and respiratory microbiota, and hygiene habits reshape skin microbes.",
+          "wrongReasons": {
+            "1": "Smoking harms respiratory mucosa and disrupts (rather than improves) healthy respiratory flora.",
+            "2": "Stress strongly impacts the GUT microbiota through neuroendocrine signaling along the gut-brain axis.",
+            "3": "Excessive hygiene/sanitization can actually reduce beneficial microbial diversity."
+          }
         },
         {
           "id": "l36_q31",
@@ -14737,7 +15112,12 @@ window.SUBJECT_PHY101 = {
             "Antihistamines exclusively"
           ],
           "answer": 0,
-          "explanation": "Non-antibiotic drugs such as proton pump inhibitors (raising gastric pH), corticosteroids, and immunosuppressants significantly alter microbial balance."
+          "explanation": "Non-antibiotic drugs such as proton pump inhibitors (raising gastric pH), steroids, and immunosuppressants can significantly alter normal microbiota composition.",
+          "wrongReasons": {
+            "1": "Vitamin K is a nutrient/coagulation vitamin, not a microbiota-disrupting medication class.",
+            "2": "Isotonic oral saline does not disrupt systemic host immunity or stomach acidity.",
+            "3": "PPIs, steroids, and immunosuppressants—not antihistamines alone—are the key non-antibiotic drugs highlighted."
+          }
         },
         {
           "id": "l36_q32",
@@ -14750,7 +15130,12 @@ window.SUBJECT_PHY101 = {
             "Infants remain completely sterile until age two regardless of birth mode"
           ],
           "answer": 1,
-          "explanation": "Vaginal delivery seeds newborns with maternal vaginal and gut flora, whereas C-section newborns are initially colonized mainly by skin microbes."
+          "explanation": "Vaginally delivered newborns receive their initial inoculum from maternal vaginal and gut flora, whereas C-section newborns are colonized initially by maternal/environmental skin microbes.",
+          "wrongReasons": {
+            "0": "C-section infants bypass the birth canal and therefore initially acquire skin-dominated flora rather than maternal vaginal flora.",
+            "2": "This swaps the two delivery modes completely.",
+            "3": "Microbial colonization begins immediately at birth, not at age two."
+          }
         },
         {
           "id": "l36_q33",
@@ -14763,7 +15148,12 @@ window.SUBJECT_PHY101 = {
             "The process by which bacteria divide via binary fission"
           ],
           "answer": 1,
-          "explanation": "Dysbiosis is an abnormal disruption or imbalance in the composition and function of normal microbiota—most notably in the gut, but also on skin or mucosa."
+          "explanation": "Dysbiosis is an abnormal imbalance or disruption in the composition and function of the normal human microbiota (most studied in the gut, but also occurring in skin, mouth, or vagina).",
+          "wrongReasons": {
+            "0": "A stable, mutually beneficial host-microbiota relationship is SYMBIOSIS/eubiosis, the opposite of dysbiosis.",
+            "2": "Transferring healthy donor stool to restore gut flora is Fecal Microbiota Transplantation (FMT)—a treatment FOR dysbiosis.",
+            "3": "Bacterial cell division is binary fission, unrelated to dysbiosis."
+          }
         },
         {
           "id": "l36_q34",
@@ -14776,7 +15166,12 @@ window.SUBJECT_PHY101 = {
             "Both states maintain identical tight-junction integrity"
           ],
           "answer": 1,
-          "explanation": "Healthy symbiosis preserves epithelial barrier integrity and normoxia, whereas dysbiosis disrupts tight junctions, allowing bacterial translocation, tissue injury, and inflammatory cytokine release."
+          "explanation": "Healthy symbiosis preserves intact gut tight junctions, restricts microbes to the lumen, and maintains normal oxygenation; dysbiosis breaks down the barrier, permitting bacterial translocation, tissue injury, and inflammatory cytokine release.",
+          "wrongReasons": {
+            "0": "This reverses symbiosis and dysbiosis—symbiosis maintains barrier integrity while dysbiosis causes barrier breach and inflammation.",
+            "2": "Dysbiosis TRIGGERS excessive inflammatory cytokine release rather than stopping it.",
+            "3": "Dysbiosis degrades epithelial tight-junction integrity, leading to leaky barrier and translocation."
+          }
         },
         {
           "id": "l36_q35",
@@ -14789,7 +15184,12 @@ window.SUBJECT_PHY101 = {
             "High-fiber, diverse plant-based diets"
           ],
           "answer": 3,
-          "explanation": "High-fiber, diverse plant-based diets actively support healthy microbiota rather than causing dysbiosis."
+          "explanation": "High-fiber, diverse plant-based diets PROMOTE healthy SCFA-producing microbiota and prevent dysbiosis—they are NOT a cause of dysbiosis.",
+          "wrongReasons": {
+            "0": "Broad-spectrum antibiotic use IS one of the strongest triggers of dysbiosis.",
+            "1": "Low-fiber/high-sugar processed diets and chronic stress/sleep loss ARE common causes of dysbiosis.",
+            "2": "Environmental pollutants, infections, and excessive hygiene ARE recognized causes of dysbiosis."
+          }
         },
         {
           "id": "l36_q36",
@@ -14802,7 +15202,12 @@ window.SUBJECT_PHY101 = {
             "Celiac disease exclusively"
           ],
           "answer": 0,
-          "explanation": "Intestinal dysbiosis is closely linked to inflammatory bowel disease (IBD), irritable bowel syndrome (IBS), and Clostridioides difficile infection."
+          "explanation": "Gut dysbiosis is closely linked to gastrointestinal diseases including Inflammatory Bowel Disease (IBD), Irritable Bowel Syndrome (IBS), and Clostridioides difficile infection.",
+          "wrongReasons": {
+            "1": "High dietary fiber protects the gut; peptic ulcers are linked primarily to Helicobacter pylori and NSAIDs.",
+            "2": "Gallstones and acute appendicitis are not the signature dysbiosis GI triad highlighted in the lecture.",
+            "3": "Celiac disease is an immune reaction to dietary gluten, not the sole GI consequence of dysbiosis."
+          }
         },
         {
           "id": "l36_q37",
@@ -14815,7 +15220,12 @@ window.SUBJECT_PHY101 = {
             "By blocking red blood cell formation in bone marrow"
           ],
           "answer": 1,
-          "explanation": "Disrupted microbial immune training contributes to allergic diseases (asthma, allergies) and autoimmune disorders such as type 1 diabetes and multiple sclerosis."
+          "explanation": "Dysbiosis disrupts early immune 'training' and tolerance, contributing to allergic diseases (allergies, asthma) and autoimmune disorders such as type 1 diabetes and multiple sclerosis.",
+          "wrongReasons": {
+            "0": "Dysbiosis weakens (not over-strengthens) mucosal barriers and promotes inappropriate inflammation rather than blocking antibodies.",
+            "2": "Dysbiosis dysregulates immune balance rather than eliminating all thymic T lymphocytes.",
+            "3": "Dysbiosis does not block red blood cell hematopoiesis in bone marrow."
+          }
         },
         {
           "id": "l36_q38",
@@ -14828,7 +15238,12 @@ window.SUBJECT_PHY101 = {
             "Hyperthyroidism and goiter"
           ],
           "answer": 1,
-          "explanation": "Dysbiosis alters energy harvest, inflammation, and nutrient metabolism, contributing to obesity, insulin resistance, and type 2 diabetes."
+          "explanation": "By altering energy harvesting, SCFA signaling, and low-grade metabolic inflammation, gut dysbiosis is linked to obesity, insulin resistance, and type 2 diabetes.",
+          "wrongReasons": {
+            "0": "Rickets (Vitamin D deficiency) and scurvy (Vitamin C deficiency) are nutritional vitamin deficiencies rather than the metabolic dysbiosis triad.",
+            "2": "Pernicious anemia stems from autoimmune loss of gastric intrinsic factor (B12 malabsorption).",
+            "3": "Hyperthyroidism and goiter are thyroid endocrine disorders rather than the classic dysbiosis metabolic consequences."
+          }
         },
         {
           "id": "l36_q39",
@@ -14841,7 +15256,12 @@ window.SUBJECT_PHY101 = {
             "Spinal cord compression"
           ],
           "answer": 0,
-          "explanation": "Via the gut-brain axis, dysbiosis-driven inflammation and altered neurotransmitter signaling are linked to anxiety, depression, and cognitive changes."
+          "explanation": "Via the gut-brain axis, dysbiosis-driven shifts in microbial neurotransmitters and systemic inflammation are linked to anxiety, depression, and cognitive changes.",
+          "wrongReasons": {
+            "1": "Color blindness is typically X-linked genetic and hearing loss is auditory/cochlear—not classic gut-brain dysbiosis outcomes.",
+            "2": "Muscular dystrophy (genetic) and myasthenia gravis (neuromuscular autoimmunity) are not the neuropsychiatric gut-brain impacts listed.",
+            "3": "Spinal cord compression is a mechanical/orthopedic injury unrelated to gut microbiota."
+          }
         },
         {
           "id": "l36_q40",
@@ -14854,7 +15274,12 @@ window.SUBJECT_PHY101 = {
             "Synthetic vaccines designed to eliminate commensal bacteria"
           ],
           "answer": 1,
-          "explanation": "Probiotics are live beneficial microbes (like Lactobacillus and Bifidobacterium) consumed in adequate amounts to strengthen gut barriers, block pathogens, and modulate immunity."
+          "explanation": "Probiotics are live beneficial microorganisms (such as Lactobacillus and Bifidobacterium strains) taken via fermented foods or supplements to support immune modulation, pathogen inhibition, and gut barrier strength.",
+          "wrongReasons": {
+            "0": "Broad-spectrum antibiotics kill gut flora and cause dysbiosis—the opposite of probiotics.",
+            "2": "Probiotics are LIVE microorganisms, not chemical preservatives that stop fermentation.",
+            "3": "Vaccines train adaptive immunity against pathogens; probiotics deliver live beneficial microbes to support commensal health."
+          }
         },
         {
           "id": "l36_q41",
@@ -14867,7 +15292,12 @@ window.SUBJECT_PHY101 = {
             "A dietary supplement containing only vitamin K and biotin"
           ],
           "answer": 1,
-          "explanation": "Fecal Microbiota Transplantation (FMT) transfers healthy donor stool microbiota to restore balance, particularly as a highly effective therapy for recurrent C. difficile infection."
+          "explanation": "Fecal Microbiota Transplantation (FMT) transfers healthy donor gut microbiota into a patient to restore balanced flora, most notably curing recurrent C. difficile infections.",
+          "wrongReasons": {
+            "0": "FMT is a non-surgical microbiota transfer therapy, not surgical removal of the colon.",
+            "2": "FMT is a gut therapeutic intervention, not a fungal skin stain.",
+            "3": "FMT transfers whole live microbial communities from healthy stool, not just vitamin K and biotin pills."
+          }
         },
         {
           "id": "l36_q42",
@@ -14880,7 +15310,12 @@ window.SUBJECT_PHY101 = {
             "Neither normal microbiota nor pathogens interact with the host immune system"
           ],
           "answer": 1,
-          "explanation": "Normal microbiota lives in a commensal or mutualistic partnership with the host, whereas pathogens act parasitically and harm host tissues to survive or replicate."
+          "explanation": "Normal microbiota maintains commensal or mutualistic relationships with the host, whereas pathogens are parasitic—harming the host to survive or replicate.",
+          "wrongReasons": {
+            "0": "This reverses the two relationships—normal flora is commensal/mutualistic and pathogens are parasitic.",
+            "2": "Pathogens harm the host (parasitic), never strictly mutualistic.",
+            "3": "Both normal flora (immune training/tolerance) and pathogens (immune activation/evasion) actively interact with the host immune system."
+          }
         },
         {
           "id": "l36_q43",
@@ -14893,7 +15328,12 @@ window.SUBJECT_PHY101 = {
             "Pathogens can only cause disease in immunocompromised hosts"
           ],
           "answer": 1,
-          "explanation": "Commensals have minimal virulence factors (becoming opportunistic only if displaced or immunity drops), whereas true pathogens carry toxins, capsules, and adhesins that cause disease even in healthy hosts."
+          "explanation": "Normal microbiota carries minimal or no virulence factors (causing disease only opportunistically if displaced or if immunity falls), whereas true pathogens wield toxins, capsules, adhesins, and enzymes to cause disease even in healthy hosts.",
+          "wrongReasons": {
+            "0": "This swaps the two—true pathogens possess potent virulence factors like exotoxins and capsules, not harmless commensals.",
+            "2": "Normal flora CAN cause opportunistic infections if moved to sterile sites (e.g., gut E. coli into urinary tract) or in immunocompromised patients.",
+            "3": "True primary pathogens can infect and cause disease even in healthy, immunocompetent individuals."
+          }
         },
         {
           "id": "l36_q44",
@@ -14906,7 +15346,12 @@ window.SUBJECT_PHY101 = {
             "Normal: Viruses and parasites; Pathogenic: Bifidobacterium and Lactobacillus"
           ],
           "answer": 1,
-          "explanation": "S. epidermidis, Lactobacillus, Corynebacterium, and gut Bacteroides are normal commensals, whereas S. aureus, S. pyogenes, Salmonella, and M. tuberculosis are classic pathogens."
+          "explanation": "Normal microbiota examples include S. epidermidis, Lactobacillus, Corynebacterium, and gut Bacteroides; classic true pathogens include S. aureus, S. pyogenes, Salmonella, and M. tuberculosis.",
+          "wrongReasons": {
+            "0": "This swaps pathogens and normal flora—S. aureus and Salmonella are pathogens, while S. epidermidis and Lactobacillus are normal flora.",
+            "2": "M. tuberculosis and S. pyogenes are classic pathogens, while Corynebacterium and Bacteroides are normal flora.",
+            "3": "Bifidobacterium and Lactobacillus are classic beneficial normal flora, not pathogens."
+          }
         },
         {
           "id": "l36_q45",
@@ -14919,7 +15364,12 @@ window.SUBJECT_PHY101 = {
             "Vaccines are exclusively used to eliminate normal gut microbiota"
           ],
           "answer": 1,
-          "explanation": "Clinical medicine aims to preserve normal microbiota (probiotics, FMT, narrow-spectrum drugs) while targeting pathogens for elimination via antimicrobials, vaccines, and infection control."
+          "explanation": "Clinical management aims to PRESERVE normal microbiota (via narrow-spectrum antibiotics, probiotics, and FMT when needed) while ELIMINATING pathogens (via targeted antimicrobials, vaccines, and infection control).",
+          "wrongReasons": {
+            "0": "This completely reverses clinical goals—we preserve normal flora and eliminate pathogens.",
+            "2": "Using broad-spectrum antimicrobials against both causes dysbiosis and resistance rather than sparing normal flora.",
+            "3": "Vaccines are designed to protect against dangerous pathogens, never to wipe out beneficial gut microbiota."
+          }
         }
       ]
     },
@@ -14943,7 +15393,12 @@ window.SUBJECT_PHY101 = {
             "The process of isolating bacteria on a culture medium"
           ],
           "answer": 1,
-          "explanation": "Host-microbe interaction covers the full spectrum of relationships between the human body and microbes—helpful, neutral, or harmful."
+          "explanation": "Host-microbe interaction encompasses the entire spectrum of relationships between the human body (host) and microbes living on or inside it—whether beneficial (mutualistic), harmless (commensal), or harmful (parasitic).",
+          "wrongReasons": {
+            "0": "Host-microbe interactions include helpful and harmless relationships (like gut flora), not exclusively harmful viral invasions.",
+            "2": "Interactions between antibiotics and bacterial cell walls belong to antimicrobial pharmacology, not host-microbe biology.",
+            "3": "Isolating bacteria on agar is a laboratory diagnostic culture method rather than host-microbe interaction."
+          }
         },
         {
           "id": "l37_q2",
@@ -14956,7 +15411,12 @@ window.SUBJECT_PHY101 = {
             "It proves that every microbe present in a sample causes disease"
           ],
           "answer": 1,
-          "explanation": "Knowing a microbe's anatomical site of residence directs clinicians to collect the exact right diagnostic specimen (blood, urine, stool, or swab)."
+          "explanation": "Understanding where a pathogen colonizes or invades in the host directly guides clinicians to collect the right diagnostic specimen (blood, urine, stool, sputum, or swab).",
+          "wrongReasons": {
+            "0": "Antibiotic manufacturing cost is determined by pharmaceutical chemistry/economics, not by host-microbe site preference.",
+            "2": "Knowing host-microbe biology improves sample selection for lab tests—it never replaces diagnostic testing.",
+            "3": "Many microbes isolated from clinical sites are harmless normal flora rather than causative pathogens."
+          }
         },
         {
           "id": "l37_q3",
@@ -14969,7 +15429,12 @@ window.SUBJECT_PHY101 = {
             "Synthesizing red blood cells and regulating body temperature"
           ],
           "answer": 0,
-          "explanation": "Beyond explaining disease and guiding diagnosis, host-microbe knowledge guides targeted antimicrobial treatment and evidence-based prevention (vaccines, hygiene, clean water)."
+          "explanation": "Beyond explaining disease and guiding sample diagnosis, host-microbe interaction guides targeted treatment (attacking the microbe while sparing the host) and prevention (vaccines, hand hygiene, safe water, and food).",
+          "wrongReasons": {
+            "1": "Measuring bacterial doubling time and cell mass belong to microbial growth kinetics in vitro.",
+            "2": "Hormone synthesis and electrolyte balance are normal endocrine and renal physiology.",
+            "3": "Red blood cell formation and thermoregulation are host hematologic and physiological processes."
+          }
         },
         {
           "id": "l37_q4",
@@ -14982,7 +15447,12 @@ window.SUBJECT_PHY101 = {
             "Helminths"
           ],
           "answer": 2,
-          "explanation": "Bacteria are single-celled prokaryotes lacking a membrane-bound nucleus (e.g., Gram-positive cocci like S. aureus)."
+          "explanation": "Bacteria are unicellular prokaryotic microorganisms lacking a membrane-bound nucleus (e.g., purple Gram-positive cocci like Staphylococcus aureus).",
+          "wrongReasons": {
+            "0": "Protozoa are unicellular EUKARYOTES that possess a true membrane-bound nucleus.",
+            "1": "Fungi (yeasts and moulds) are eukaryotes with a true nucleus.",
+            "3": "Helminths are large multicellular eukaryotic worms, not single anucleate cells."
+          }
         },
         {
           "id": "l37_q5",
@@ -14995,7 +15465,12 @@ window.SUBJECT_PHY101 = {
             "Helminths"
           ],
           "answer": 2,
-          "explanation": "Viruses are obligate intracellular agents that can only replicate inside living host cells (e.g., influenza virus)."
+          "explanation": "Viruses (such as influenza virus) are acellular obligate intracellular parasites that lack ribosomes and can multiply ONLY inside living host cells.",
+          "wrongReasons": {
+            "0": "Most bacteria replicate independently outside host cells on inanimate nutrients or agar media.",
+            "1": "Fungi grow freely as yeasts or moulds outside host cells.",
+            "3": "Helminths are multicellular worms that do not replicate inside single host cells."
+          }
         },
         {
           "id": "l37_q6",
@@ -15008,7 +15483,12 @@ window.SUBJECT_PHY101 = {
             "Protozoa consist solely of yeasts and moulds"
           ],
           "answer": 1,
-          "explanation": "Protozoa (like Plasmodium) are unicellular eukaryotes with a true nucleus, whereas bacteria are prokaryotes without a nucleus."
+          "explanation": "Protozoa (like Plasmodium inside red blood cells) are single-celled eukaryotes containing a true nucleus, whereas bacteria are single-celled prokaryotes lacking a nucleus.",
+          "wrongReasons": {
+            "0": "Multicellular worms visible to the naked eye are HELMINTHS, whereas protozoa are microscopic single cells.",
+            "2": "Protozoa possess a plasma membrane and many (like Plasmodium and Toxoplasma) replicate inside host cells.",
+            "3": "Yeasts and moulds make up Kingdom FUNGI, not protozoa."
+          }
         },
         {
           "id": "l37_q7",
@@ -15021,7 +15501,12 @@ window.SUBJECT_PHY101 = {
             "Bacteria"
           ],
           "answer": 1,
-          "explanation": "Fungi include both unicellular yeasts and multicellular moulds, with dimorphic examples like Candida forming yeasts and pseudohyphae."
+          "explanation": "Fungi are eukaryotic microbes encompassing both unicellular yeasts and filamentous moulds (e.g., Candida forming yeasts and pseudohyphae).",
+          "wrongReasons": {
+            "0": "Viruses are acellular nucleic acid–protein particles, not yeasts or moulds.",
+            "2": "Protozoa are single-celled animal-like eukaryotes (like Plasmodium or Giardia), not yeasts and moulds.",
+            "3": "Bacteria are prokaryotes and do not form eukaryotic yeasts or moulds."
+          }
         },
         {
           "id": "l37_q8",
@@ -15034,7 +15519,12 @@ window.SUBJECT_PHY101 = {
             "Single-celled eukaryotic organisms confined to red blood cells"
           ],
           "answer": 2,
-          "explanation": "Helminths (parasitic worms such as Ascaris) are large multicellular eukaryotes often visible to the naked eye."
+          "explanation": "Helminths (parasitic worms such as adult Ascaris) are multicellular eukaryotic organisms often large enough to be seen with the naked eye.",
+          "wrongReasons": {
+            "0": "Single-celled organisms lacking a nucleus are BACTERIA.",
+            "1": "Acellular particles needing host cells to replicate are VIRUSES.",
+            "3": "Single-celled eukaryotes infecting red blood cells describe PROTOZOA like Plasmodium."
+          }
         },
         {
           "id": "l37_q9",
@@ -15047,7 +15537,12 @@ window.SUBJECT_PHY101 = {
             "The white blood cell that engulfs invading pathogens"
           ],
           "answer": 1,
-          "explanation": "In host-microbe interaction, the host is the human or animal providing shelter, habitat, and nutrients to the microbe."
+          "explanation": "In host-microbe interaction, the host is the living human or animal organism that provides shelter (habitat) and nutrients to the microbe.",
+          "wrongReasons": {
+            "0": "A toxin-producing microbe is a PATHOGEN, not the host.",
+            "2": "A contaminated non-living surface is a FOMITE (or environmental surface), not a living host.",
+            "3": "White blood cells engulfing microbes are host PHAGOCYTES (one defense cell), not the definition of the host."
+          }
         },
         {
           "id": "l37_q10",
@@ -15060,7 +15555,12 @@ window.SUBJECT_PHY101 = {
             "Infection only applies to viruses, whereas disease only applies to bacteria"
           ],
           "answer": 1,
-          "explanation": "Infection means a microbe has entered, settled, and multiplied; disease occurs only when that infection damages tissues and produces signs/symptoms."
+          "explanation": "Infection occurs when a microbe enters, settles, and multiplies in the body; disease occurs only when that infection damages tissues and produces noticeable signs and symptoms.",
+          "wrongReasons": {
+            "0": "Infection frequently occurs WITHOUT clinical disease (asymptomatic/subclinical or latent infection).",
+            "2": "Infection must happen FIRST—infectious disease cannot occur before a microbe enters and establishes.",
+            "3": "Both terms apply across all microbial classes (bacteria, viruses, fungi, protozoa, and helminths)."
+          }
         },
         {
           "id": "l37_q11",
@@ -15073,7 +15573,12 @@ window.SUBJECT_PHY101 = {
             "A chemical substance produced by host immune cells"
           ],
           "answer": 1,
-          "explanation": "A pathogen is any microorganism capable of causing disease in a host (such as Mycobacterium tuberculosis)."
+          "explanation": "A pathogen is any microorganism capable of causing disease in a host (such as Mycobacterium tuberculosis).",
+          "wrongReasons": {
+            "0": "A microbe that benefits the host by synthesizing vitamin K is a MUTUALIST (normal flora), not a pathogen.",
+            "2": "A microbe living harmlessly on intact skin is a COMMENSAL, not a pathogen.",
+            "3": "Chemicals secreted by host immune cells are cytokines or antibodies, not microbes."
+          }
         },
         {
           "id": "l37_q12",
@@ -15086,7 +15591,12 @@ window.SUBJECT_PHY101 = {
             "A host immune protein that neutralizes bacterial toxins"
           ],
           "answer": 1,
-          "explanation": "A parasite lives on or inside a host organism and derives benefits at the host's expense, causing harm (e.g., Plasmodium)."
+          "explanation": "A parasite is an organism that lives on or inside a host and harms the host to benefit itself (such as Plasmodium, or broadly any harmful infectious microbe).",
+          "wrongReasons": {
+            "0": "When both host and microbe benefit, the relationship is MUTUALISM, not parasitism.",
+            "2": "Living harmlessly on intact skin without hurting the host is COMMENSALISM.",
+            "3": "Host immune proteins neutralizing toxins are ANTIBODIES (antitoxins), not parasites."
+          }
         },
         {
           "id": "l37_q13",
@@ -15099,7 +15609,12 @@ window.SUBJECT_PHY101 = {
             "A harmless colonization of the colon by non-pathogenic E. coli"
           ],
           "answer": 1,
-          "explanation": "Opportunistic infections are caused by microbes that typically produce disease only when host immune defenses are weakened (e.g., Candida)."
+          "explanation": "An opportunistic infection is caused by a microbe (like Candida) that rarely harms healthy hosts but causes serious disease when host defenses are weakened.",
+          "wrongReasons": {
+            "0": "A microbe that routinely causes severe disease in healthy people is a PRIMARY (true) pathogen, not opportunistic.",
+            "2": "Waterborne viral transmission describes a route of spread, not opportunistic behavior.",
+            "3": "Harmless intestinal colonization by E. coli is normal commensal/mutualistic flora, not an infection."
+          }
         },
         {
           "id": "l37_q14",
@@ -15112,7 +15627,12 @@ window.SUBJECT_PHY101 = {
             "Antibodies produced by B cells during adaptive immunity"
           ],
           "answer": 1,
-          "explanation": "Virulence factors (like capsules, adhesins, and toxins) are specialized microbial tools for entering, surviving within, and damaging the host."
+          "explanation": "Virulence factors are the specialized structures, enzymes, or toxins a microbe uses to enter, attach, evade immunity, and injure the host (e.g., capsules, pili, toxins).",
+          "wrongReasons": {
+            "0": "Skin and stomach acid are HOST innate barriers, not microbial virulence factors.",
+            "2": "Antimicrobial drugs are clinical medications used to treat infections, not microbial tools.",
+            "3": "Antibodies are host adaptive immune proteins fighting the microbe, not virulence factors."
+          }
         },
         {
           "id": "l37_q15",
@@ -15125,7 +15645,12 @@ window.SUBJECT_PHY101 = {
             "The process by which bacteria divide into two identical cells"
           ],
           "answer": 0,
-          "explanation": "Symbiosis broadly describes any close, long-term biological relationship between two different organisms living together."
+          "explanation": "Symbiosis literally means 'living together'—any close, long-term biological relationship between two different organisms (mutualism, commensalism, or parasitism).",
+          "wrongReasons": {
+            "1": "Symbiosis includes mutually beneficial and neutral relationships, not only mutual harm.",
+            "2": "Destruction of normal flora by broad-spectrum antibiotics causes DYSBIOSIS, not symbiosis.",
+            "3": "Bacterial cell division is binary fission, unrelated to symbiosis."
+          }
         },
         {
           "id": "l37_q16",
@@ -15138,7 +15663,12 @@ window.SUBJECT_PHY101 = {
             "Predation"
           ],
           "answer": 2,
-          "explanation": "Mutualism is a win-win symbiosis where both host and microbe benefit—such as gut flora synthesizing vitamin K while gaining food."
+          "explanation": "Mutualism is a win–win symbiotic relationship in which BOTH host and microbe benefit—for instance, gut bacteria gain food/shelter while making vitamin K and aiding digestion.",
+          "wrongReasons": {
+            "0": "In commensalism, one partner benefits while the other is neither helped nor harmed.",
+            "1": "In parasitism, the microbe benefits while actively harming the host.",
+            "3": "Predation involves one organism killing and consuming another outright, not symbiotic vitamin production."
+          }
         },
         {
           "id": "l37_q17",
@@ -15151,7 +15681,12 @@ window.SUBJECT_PHY101 = {
             "Predation"
           ],
           "answer": 1,
-          "explanation": "In commensalism, the microbe (like S. epidermidis on intact skin) gains a habitat while neither helping nor harming the host."
+          "explanation": "Commensalism occurs when one organism (S. epidermidis) benefits from a habitat/nutrients while the host experiences neither clear benefit nor harm.",
+          "wrongReasons": {
+            "0": "Parasitism harms the host, whereas S. epidermidis causes no harm on healthy intact skin.",
+            "2": "Mutualism requires active mutual benefit to both sides; 'gains a habitat and causes no harm' is the textbook definition of commensalism.",
+            "3": "Predation involves killing prey, not harmless skin colonization."
+          }
         },
         {
           "id": "l37_q18",
@@ -15164,7 +15699,12 @@ window.SUBJECT_PHY101 = {
             "Symbiotic neutrality"
           ],
           "answer": 2,
-          "explanation": "Parasitism benefits the microbe (e.g., M. tuberculosis or Plasmodium) while actively injuring or depleting the host."
+          "explanation": "Parasitism is a win–lose symbiosis where the microbe (M. tuberculosis or Plasmodium) thrives at the direct expense of damaging the host.",
+          "wrongReasons": {
+            "0": "Mutualism benefits both partners—tuberculosis and malaria clearly harm the human host.",
+            "1": "Commensalism causes zero harm to the host, unlike lung damage in TB or RBC lysis in malaria.",
+            "3": "'Symbiotic neutrality' is not the term for a host-harming relationship."
+          }
         },
         {
           "id": "l37_q19",
@@ -15177,7 +15717,12 @@ window.SUBJECT_PHY101 = {
             "Never causes disease regardless of immune status"
           ],
           "answer": 1,
-          "explanation": "Primary (true) pathogens can cause disease even in immunocompetent healthy hosts, and typically cause more severe illness if immunity is weak."
+          "explanation": "A primary pathogenic microbe has enough virulence to cause disease even in healthy, immunocompetent individuals—and typically causes even more severe disease when host defenses are weakened.",
+          "wrongReasons": {
+            "0": "Causing no disease in healthy hosts and rarely even in weak hosts describes NON-PATHOGENIC microbes.",
+            "2": "Causing disease primarily in immunocompromised hosts describes OPPORTUNISTIC microbes, not primary pathogens.",
+            "3": "A microbe that never causes disease is non-pathogenic, the opposite of a pathogen."
+          }
         },
         {
           "id": "l37_q20",
@@ -15190,7 +15735,12 @@ window.SUBJECT_PHY101 = {
             "Staphylococcus epidermidis, Corynebacterium, and Cutibacterium"
           ],
           "answer": 2,
-          "explanation": "M. tuberculosis, Salmonella Typhi, influenza virus, and Plasmodium are all classic primary pathogens capable of infecting healthy people."
+          "explanation": "Mycobacterium tuberculosis, Salmonella Typhi, influenza virus, and Plasmodium are all classic primary pathogens capable of causing disease in healthy people.",
+          "wrongReasons": {
+            "0": "Lactobacillus, Bifidobacterium, and Entamoeba coli are NON-PATHOGENIC commensals/mutualists.",
+            "1": "Candida albicans, Pneumocystis jirovecii, and Pseudomonas aeruginosa are classic OPPORTUNISTIC pathogens.",
+            "3": "S. epidermidis, Corynebacterium, and Cutibacterium are normal skin microbiota, not primary pathogens."
+          }
         },
         {
           "id": "l37_q21",
@@ -15203,7 +15753,12 @@ window.SUBJECT_PHY101 = {
             "Mutualism"
           ],
           "answer": 2,
-          "explanation": "Pneumocystis jirovecii rarely harms healthy lungs but causes severe pneumonia in severely immunocompromised HIV patients—a textbook opportunistic infection."
+          "explanation": "Pneumocystis jirovecii rarely harms immunocompetent people but causes severe pneumonia in patients with advanced HIV/AIDS—a classic opportunistic infection.",
+          "wrongReasons": {
+            "0": "Non-pathogenic microbes rarely cause serious disease even when immunity is weak.",
+            "1": "Commensalism causes no harm, whereas Pneumocystis causes life-threatening pneumonia in HIV.",
+            "3": "Mutualism benefits both host and microbe, the opposite of opportunistic pneumonia."
+          }
         },
         {
           "id": "l37_q22",
@@ -15216,7 +15771,12 @@ window.SUBJECT_PHY101 = {
             "Plasmodium and Ascaris"
           ],
           "answer": 0,
-          "explanation": "Candida albicans, Pneumocystis jirovecii, Pseudomonas aeruginosa, and Toxoplasma act primarily as opportunistic pathogens when host defenses fail."
+          "explanation": "Candida albicans, Pneumocystis jirovecii, Pseudomonas aeruginosa, and Toxoplasma are classic opportunists—harmless or mild in healthy people but severe in immunocompromised hosts.",
+          "wrongReasons": {
+            "1": "M. tuberculosis, Salmonella Typhi, and influenza virus are PRIMARY pathogens causing disease in healthy hosts.",
+            "2": "Lactobacillus, Bifidobacterium, and Entamoeba coli are NON-PATHOGENIC normal residents.",
+            "3": "Plasmodium and Ascaris are primary parasites rather than the opportunistic quartet listed."
+          }
         },
         {
           "id": "l37_q23",
@@ -15229,7 +15789,12 @@ window.SUBJECT_PHY101 = {
             "Candida albicans and Pneumocystis jirovecii"
           ],
           "answer": 1,
-          "explanation": "Lactobacillus, Bifidobacterium, and Entamoeba coli are non-pathogenic commensals/mutualists that rarely cause disease even in weak hosts."
+          "explanation": "Vaginal Lactobacillus, gut Bifidobacterium, and intestinal Entamoeba coli are non-pathogenic organisms that cause no disease in healthy hosts and rarely cause disease even when defenses are weak.",
+          "wrongReasons": {
+            "0": "Salmonella Typhi and influenza virus are classic primary pathogens.",
+            "2": "Pseudomonas aeruginosa and Toxoplasma are opportunistic pathogens capable of severe disease in weak hosts.",
+            "3": "Candida albicans and Pneumocystis jirovecii are classic opportunistic fungal pathogens."
+          }
         },
         {
           "id": "l37_q24",
@@ -15242,7 +15807,12 @@ window.SUBJECT_PHY101 = {
             "Gut — Cutibacterium and Malassezia"
           ],
           "answer": 0,
-          "explanation": "Lactobacillus normally colonizes the healthy vagina, fermenting glycogen into lactic acid to keep pH low and block infections."
+          "explanation": "In the healthy female genital tract, resident Lactobacillus ferments glycogen to lactic acid, keeping vaginal pH low to inhibit infections.",
+          "wrongReasons": {
+            "1": "Bacteroides and Bifidobacterium are normal flora of the GUT, not the skin.",
+            "2": "Plasmodium is a blood-borne malaria parasite and Entamoeba coli lives in the gut—neither is normal mouth flora.",
+            "3": "Cutibacterium and Malassezia are normal flora of the SKIN, not the gut."
+          }
         },
         {
           "id": "l37_q25",
@@ -15255,7 +15825,12 @@ window.SUBJECT_PHY101 = {
             "When stomach acid is normal, skin is intact, and dietary fiber is high"
           ],
           "answer": 1,
-          "explanation": "Normal flora turns harmful when displaced to a sterile/new site (E. coli -> UTI), when immunity drops (oral Candida), or after antibiotics deplete protective flora (C. difficile)."
+          "explanation": "Normal flora becomes harmful ('friend turned enemy') in three classic scenarios: translocation to a sterile/new site (gut E. coli → UTI), weakened immunity (oral Candida in HIV), or antibiotic loss of competing flora (C. difficile diarrhea).",
+          "wrongReasons": {
+            "0": "Making vitamin K, training immunity, and occupying space are BENEFICIAL protective roles of normal flora.",
+            "2": "Vaccines, hand hygiene, and clean water prevent disease rather than turning normal flora harmful.",
+            "3": "Normal stomach acid, intact skin, and high fiber maintain healthy host-microbiota balance."
+          }
         },
         {
           "id": "l37_q26",
@@ -15268,7 +15843,12 @@ window.SUBJECT_PHY101 = {
             "Immune cross-reaction against heart valves"
           ],
           "answer": 0,
-          "explanation": "Uropathogenic E. coli ascending from the colon into the normally sterile urinary tract illustrates normal flora causing disease by moving to a new site."
+          "explanation": "E. coli is harmless in its normal colonic habitat, but migrating to a new, normally sterile anatomical site (the urinary tract) allows it to attach and cause a UTI.",
+          "wrongReasons": {
+            "1": "A UTI from gut E. coli is caused by anatomical translocation, not antibiotic destruction of skin flora.",
+            "2": "Genetic resistance to malaria (sickle cell trait) has no relation to endogenous E. coli UTIs.",
+            "3": "Immune cross-reaction against heart valves causes rheumatic heart disease after Streptococcus pyogenes, not E. coli UTI."
+          }
         },
         {
           "id": "l37_q27",
@@ -15281,7 +15861,12 @@ window.SUBJECT_PHY101 = {
             "Exit → Entry → Attachment → Avoid defences → Invasion → Damage"
           ],
           "answer": 1,
-          "explanation": "The six sequential steps of infection are: Entry → Attachment → Invasion and spread → Avoid defences → Damage → Exit."
+          "explanation": "Infection unfolds across six logical steps: Entry into the host → Attachment to target cells → Invasion & spread → Avoiding host defenses → Causing tissue damage → Exit to reach a new host.",
+          "wrongReasons": {
+            "0": "A microbe cannot attach before entering, nor cause damage before invading and avoiding defenses.",
+            "2": "Attachment must happen BEFORE invasion so the microbe isn't flushed away.",
+            "3": "Exit is the final step to transmit to a new host, never step one."
+          }
         },
         {
           "id": "l37_q28",
@@ -15294,7 +15879,12 @@ window.SUBJECT_PHY101 = {
             "The host permanently loses adaptive immunity"
           ],
           "answer": 2,
-          "explanation": "Because infection requires completing this entire chain, host defenses blocking the microbe at any single step can prevent disease."
+          "explanation": "The six steps form an unbroken chain—if the microbe fails at any single step or is blocked by host defenses, clinical disease may be prevented entirely.",
+          "wrongReasons": {
+            "0": "Blocking even one step (like preventing entry or attachment) stops pathogenesis so disease does not happen automatically.",
+            "1": "A blocked pathogen is cleared or contained—it does not magically convert into a mutualist.",
+            "3": "Stopping an infection actually reinforces or leaves adaptive immunity intact rather than erasing it."
+          }
         },
         {
           "id": "l37_q29",
@@ -15307,7 +15897,12 @@ window.SUBJECT_PHY101 = {
             "Hyaluronidase"
           ],
           "answer": 1,
-          "explanation": "Pili and adhesins (or specialized structures like Giardia's sucking disc) anchor pathogens firmly to host cell surfaces."
+          "explanation": "Pili and adhesins (and mechanical attachment structures like the ventral sucking disc of Giardia) anchor microbes firmly to host cells so fluid flow cannot wash them away.",
+          "wrongReasons": {
+            "0": "Capsules protect microbes from phagocytosis rather than serving as hair-like adherence fibers.",
+            "2": "Endotoxin (LPS) triggers systemic fever and shock, not urinary tract attachment.",
+            "3": "Hyaluronidase is a tissue-spreading enzyme that breaks down connective tissue cement, not an attachment pilus."
+          }
         },
         {
           "id": "l37_q30",
@@ -15320,7 +15915,12 @@ window.SUBJECT_PHY101 = {
             "Plasmid"
           ],
           "answer": 0,
-          "explanation": "Polysaccharide capsules (in S. pneumoniae and Cryptococcus) physically hinder phagocytes from gripping and engulfing the microbe."
+          "explanation": "A slippery polysaccharide capsule (as in Streptococcus pneumoniae and Cryptococcus neoformans) shields the microbe from engulfment (phagocytosis) by host neutrophils and macrophages.",
+          "wrongReasons": {
+            "1": "Ribosomes synthesize proteins inside the cell and do not block external phagocytes.",
+            "2": "The cell membrane regulates internal transport rather than providing anti-phagocytic capsule protection.",
+            "3": "Plasmids are internal extra-chromosomal DNA rings, not an external anti-phagocytic shield."
+          }
         },
         {
           "id": "l37_q31",
@@ -15333,7 +15933,12 @@ window.SUBJECT_PHY101 = {
             "They cause fever and septic shock directly from the Gram-negative outer wall"
           ],
           "answer": 1,
-          "explanation": "Spreading enzymes like hyaluronidase break down host extracellular matrix cement, allowing pathogens to penetrate deeper through tissues."
+          "explanation": "Spreading enzymes—such as hyaluronidase of Streptococcus pyogenes and lytic enzymes of Entamoeba histolytica—digest host extracellular matrix/tissue barriers so the pathogen can invade deeper and spread.",
+          "wrongReasons": {
+            "0": "Changing surface antigens is antigenic variation (used by influenza and Trypanosoma), not enzymatic tissue breakdown.",
+            "2": "Forming a clear unstained halo on India ink staining is a visual hallmark of a CAPSULE, not spreading enzymes.",
+            "3": "Triggering fever and septic shock from the Gram-negative outer wall is caused by ENDOTOXIN (LPS), not spreading enzymes."
+          }
         },
         {
           "id": "l37_q32",
@@ -15346,7 +15951,12 @@ window.SUBJECT_PHY101 = {
             "Both exotoxins and endotoxins are exclusively produced by viruses"
           ],
           "answer": 1,
-          "explanation": "Exotoxins are potent secreted proteins (tetanus, cholera), whereas endotoxin is structural LPS in Gram-negative walls triggering fever and septic shock."
+          "explanation": "Exotoxins are potent soluble proteins actively secreted by bacteria (e.g., tetanus and cholera toxins), whereas endotoxin is the lipopolysaccharide (LPS) component embedded in the Gram-negative outer wall (e.g., E. coli, N. meningitidis) that causes fever and shock.",
+          "wrongReasons": {
+            "0": "This swaps the definitions completely—endotoxin is Gram-negative LPS, while exotoxins are secreted proteins.",
+            "2": "Exotoxins are among the deadliest toxins known (not 'mild fever'), and endotoxins famously trigger septic shock.",
+            "3": "Exotoxins and endotoxins are classic BACTERIAL toxins—not viral products."
+          }
         },
         {
           "id": "l37_q33",
@@ -15359,7 +15969,12 @@ window.SUBJECT_PHY101 = {
             "Releasing cholera-like exotoxins"
           ],
           "answer": 2,
-          "explanation": "Antigenic variation ('changing the coat' in influenza virus and Trypanosoma) alters surface targets so existing host antibodies no longer bind."
+          "explanation": "Influenza virus (antigenic drift/shift) and Trypanosoma (variant surface glycoproteins) continually 'change their coat' (alter surface antigens) so pre-existing host antibodies can no longer bind them.",
+          "wrongReasons": {
+            "0": "Hyaluronidase is a bacterial spreading enzyme (e.g., S. pyogenes), not the antigenic-variation strategy of influenza and Trypanosoma.",
+            "1": "Forming a polysaccharide capsule protects bacteria/fungi from phagocytosis rather than changing surface coats to evade antibodies.",
+            "3": "Cholera exotoxin causes secretory diarrhea and is unrelated to antigenic coat switching."
+          }
         },
         {
           "id": "l37_q34",
@@ -15372,7 +15987,12 @@ window.SUBJECT_PHY101 = {
             "By attaching with pili to the skin surface"
           ],
           "answer": 1,
-          "explanation": "Intracellular pathogens (M. tuberculosis, viruses, Leishmania) hide inside host cells where circulating antibodies cannot reach them."
+          "explanation": "By living INSIDE host cells (intracellular persistence), M. tuberculosis, viruses, and Leishmania hide behind the host plasma membrane where circulating antibodies cannot reach them.",
+          "wrongReasons": {
+            "0": "Releasing endotoxins into blood triggers inflammation/shock and does not hide microbes from antibodies (and viruses/Leishmania lack LPS).",
+            "2": "Physically blocking the intestinal lumen is done by large Ascaris worms, not microscopic intracellular pathogens.",
+            "3": "Attaching on the external skin surface leaves microbes exposed rather than hidden inside host cells."
+          }
         },
         {
           "id": "l37_q35",
@@ -15385,7 +16005,12 @@ window.SUBJECT_PHY101 = {
             "Damage caused solely by viral entry without host reaction"
           ],
           "answer": 1,
-          "explanation": "Clinical infectious disease reflects the sum of both direct microbial injury and collateral damage from the host's own immune response."
+          "explanation": "Clinical infectious disease reflects the combined sum of direct harm inflicted by the microbe PLUS collateral tissue injury caused by the host's own immune/inflammatory response.",
+          "wrongReasons": {
+            "0": "Microbial toxins account for only part of pathogenesis—immune-mediated inflammation and scarring cause major tissue damage too.",
+            "2": "Antibiotic side effects are drug adverse reactions, not the core pathogenesis equation of infectious disease.",
+            "3": "Host immune reactions frequently contribute heavily to symptoms and organ injury alongside direct viral replication."
+          }
         },
         {
           "id": "l37_q36",
@@ -15398,7 +16023,12 @@ window.SUBJECT_PHY101 = {
             "Watery diarrhoea from cholera toxin, bursting of host cells by viruses, breaking of red cells by Plasmodium, or intestinal blockage by a ball of Ascaris worms"
           ],
           "answer": 3,
-          "explanation": "Cholera toxin secretion, viral cytolysis, malarial RBC rupture, and physical bowel obstruction by Ascaris are all direct microbial damage."
+          "explanation": "Cholera toxin driving watery diarrhea, lytic viruses bursting host cells, Plasmodium rupturing red blood cells, and tangled Ascaris worms blocking the intestine are all examples of DIRECT damage by the microbe itself.",
+          "wrongReasons": {
+            "0": "Lung cavities and caseating granulomas in tuberculosis are classic examples of IMMUNE-MEDIATED tissue destruction.",
+            "1": "Liver fibrosis around schistosome eggs is driven by the host's chronic granulomatous IMMUNE response.",
+            "2": "Rheumatic heart disease results from host antibodies cross-reacting with cardiac valve tissue (immune damage)."
+          }
         },
         {
           "id": "l37_q37",
@@ -15411,7 +16041,12 @@ window.SUBJECT_PHY101 = {
             "Oral thrush, urinary tract attachment by pili, and capsule evasion"
           ],
           "answer": 1,
-          "explanation": "TB lung cavities, schistosomal liver fibrosis around eggs, and post-streptococcal rheumatic heart disease are all driven by the host's own immune response."
+          "explanation": "TB lung cavities (intense inflammation), schistosomiasis liver fibrosis (granulomatous scarring around eggs), and rheumatic heart disease (autoimmune cross-reaction after Streptococcus) are all primarily caused by OUR OWN immune response.",
+          "wrongReasons": {
+            "0": "Cholera diarrhea, viral cell lysis, and Ascaris worm obstruction are all examples of DIRECT microbial damage.",
+            "2": "Malaria RBC lysis and tetanus neurotoxin are direct microbial/toxin effects rather than the three host-immune examples listed.",
+            "3": "Thrush, pili adherence, and capsule evasion are colonization/evasion events rather than the three immune-damage pathologies."
+          }
         },
         {
           "id": "l37_q38",
@@ -15424,7 +16059,12 @@ window.SUBJECT_PHY101 = {
             "Acquired only after vaccination or previous infection"
           ],
           "answer": 1,
-          "explanation": "Innate immunity provides fast, non-specific frontline defense via barriers (skin, mucus, acid), phagocytes, complement, fever, and inflammation."
+          "explanation": "Innate immunity ('born with it') is rapid and non-specific, combining external barriers (skin, mucus, cilia, stomach acid, tears), phagocytes (neutrophils, macrophages), complement, fever, and inflammation.",
+          "wrongReasons": {
+            "0": "Slow initial onset, high antigen specificity, and immunologic memory define ADAPTIVE immunity, not innate.",
+            "2": "B-cell antibodies and T-cell memory are hallmarks of ADAPTIVE immunity.",
+            "3": "Immunity acquired only after vaccination or prior infection is ADAPTIVE immunity—innate immunity is present from birth."
+          }
         },
         {
           "id": "l37_q39",
@@ -15437,7 +16077,12 @@ window.SUBJECT_PHY101 = {
             "Operates without any involvement of lymphocytes"
           ],
           "answer": 1,
-          "explanation": "Adaptive immunity responds more slowly with microbe-specific B-cell antibodies, cytotoxic/helper T cells, and lasting immunologic memory."
+          "explanation": "Adaptive immunity ('learned') takes longer initially but targets each microbe specifically via B-cell antibodies and helper/cytotoxic T cells, leaving long-lived immunologic memory (how vaccines work).",
+          "wrongReasons": {
+            "0": "Fast, non-specific barriers like skin and stomach acid belong to INNATE immunity.",
+            "2": "Adaptive immunity develops and strengthens through childhood and adulthood via exposures and vaccines—it is NOT lost in adulthood.",
+            "3": "B and T lymphocytes are the very centerpiece of adaptive immunity."
+          }
         },
         {
           "id": "l37_q40",
@@ -15450,7 +16095,12 @@ window.SUBJECT_PHY101 = {
             "(1) Neutrophils only; (2) eosinophils only; (3) B cells only"
           ],
           "answer": 1,
-          "explanation": "Cell-mediated T cells mainly clear intracellular viruses and TB; antibodies and phagocytes clear most bacteria; IgE and eosinophils defend against helminth worms."
+          "explanation": "Different immune effectors match different pathogen niches: (1) intracellular viruses & TB → mainly T cells; (2) most extracellular bacteria → antibodies & phagocytes; (3) large multicellular worms (helminths) → IgE & eosinophils.",
+          "wrongReasons": {
+            "0": "This scrambles all three pairs—IgE/eosinophils fight worms (not viruses/TB), and T cells fight intracellular viruses/TB.",
+            "2": "Antibodies alone cannot reach intracellular TB/viruses effectively, and stomach acid cannot clear established helminths.",
+            "3": "Neutrophils cannot clear viruses/TB alone, and B cells alone are not the specialized anti-helminth IgE/eosinophil defense."
+          }
         },
         {
           "id": "l37_q41",
@@ -15463,7 +16113,12 @@ window.SUBJECT_PHY101 = {
             "Age has no effect on host susceptibility to microbes"
           ],
           "answer": 0,
-          "explanation": "Immature immune systems in newborns and immunosenescence in the elderly both heighten vulnerability to infection."
+          "explanation": "At both extremes of age—newborns (immature immunity) and elderly adults (waning immune function)—host defenses are weaker, raising susceptibility to severe infections.",
+          "wrongReasons": {
+            "1": "Newborns have naive immune systems with minimal adaptive memory of their own (relying temporarily on maternal antibodies).",
+            "2": "Elderly individuals have HIGHER—not lower—risk of opportunistic and severe infections.",
+            "3": "Age is one of the strongest clinical host factors determining infection severity and risk."
+          }
         },
         {
           "id": "l37_q42",
@@ -15476,7 +16131,12 @@ window.SUBJECT_PHY101 = {
             "Normal gut Lactobacillus levels"
           ],
           "answer": 1,
-          "explanation": "HIV, corticosteroids, chemotherapy, transplant immunosuppressants, asplenia, and pregnancy all weaken immune defenses and increase infection risk."
+          "explanation": "HIV infection, corticosteroids, chemotherapy, transplant immunosuppressants, absence of a spleen (asplenia), and physiological immune modulation in pregnancy all compromise host immunity and raise infection risk.",
+          "wrongReasons": {
+            "0": "Intact skin and up-to-date vaccinations STRENGTHEN host defenses rather than compromising them.",
+            "2": "Sickle cell trait is a genetic factor that PROTECTS against severe malaria rather than causing broad immunodeficiency.",
+            "3": "Normal gut Lactobacillus supports colonization resistance and healthy immunity."
+          }
         },
         {
           "id": "l37_q43",
@@ -15489,7 +16149,12 @@ window.SUBJECT_PHY101 = {
             "Chronic liver disease"
           ],
           "answer": 2,
-          "explanation": "Burns, surgical incisions, wounds, urinary catheters, and IV lines bypass intact skin/mucosal barriers, giving microbes direct entry."
+          "explanation": "Burns, wounds, surgical incisions, urinary catheters, and IV lines all breach intact skin or mucosal surfaces—compromising the host's 'broken physical barriers' factor.",
+          "wrongReasons": {
+            "0": "Burns, catheters, and IV lines are acquired physical breaches, not inherited genetic traits.",
+            "1": "Vaccination status determines adaptive memory, not mechanical skin/mucosal breaches.",
+            "3": "Chronic liver disease impairs systemic metabolic/immune function rather than describing physical catheter/burn breaches."
+          }
         },
         {
           "id": "l37_q44",
@@ -15502,7 +16167,12 @@ window.SUBJECT_PHY101 = {
             "Genetics only affects susceptibility to helminth blockage"
           ],
           "answer": 1,
-          "explanation": "Genetic traits like sickle cell trait protect against severe Plasmodium falciparum malaria, and specific host receptor variants confer resistance to HIV."
+          "explanation": "Host genetic variations can confer marked protection—for example, heterozygous sickle cell trait protects against severe Plasmodium falciparum malaria, and specific receptor mutations (like CCR5-Δ32) protect against HIV.",
+          "wrongReasons": {
+            "0": "Well-established human polymorphisms strongly alter susceptibility or resistance to specific pathogens.",
+            "2": "Sickle cell trait protects against severe malaria; it does not cause severe influenza.",
+            "3": "Host genetics affects major protozoan, viral, and bacterial infections (malaria, HIV, etc.), not helminth obstruction."
+          }
         },
         {
           "id": "l37_q45",
@@ -15515,7 +16185,12 @@ window.SUBJECT_PHY101 = {
             "Lag phase, log phase, or death phase"
           ],
           "answer": 1,
-          "explanation": "Depending on microbial vs. host balance, an encounter ends in clearance (no disease), carrier/latent status (TB, herpes), or active disease (mild to fatal)."
+          "explanation": "Balancing microbial factors against host defenses yields three possible clinical outcomes: (1) complete clearance (no disease), (2) asymptomatic carrier or latent infection (e.g., TB, herpes), or (3) overt disease (mild, severe, chronic, or fatal).",
+          "wrongReasons": {
+            "0": "Mutualism, commensalism, and symbiosis describe ecological relationship types rather than the three clinical outcomes of an encounter.",
+            "2": "Entry, attachment, and exit are steps in the infection chain, not the three clinical outcomes.",
+            "3": "Lag, log, and death phases belong to an in vitro bacterial growth curve, not host-encounter outcomes."
+          }
         }
       ]
     },
@@ -15539,7 +16214,12 @@ window.SUBJECT_PHY101 = {
             "The process of bacterial binary fission"
           ],
           "answer": 1,
-          "explanation": "Pathogenesis combines Greek 'pathos' (disease) and 'genesis' (origin), literally translating to 'the origin of disease.'"
+          "explanation": "From Greek 'pathos' (disease/suffering) + 'genesis' (origin/creation), pathogenesis literally translates to 'the origin of disease'—how a microbe causes illness.",
+          "wrongReasons": {
+            "0": "Destroying host antibodies is just one narrow immune-evasion mechanism (e.g., IgA protease), not the literal meaning of pathogenesis.",
+            "2": "Studying normal flora is microbiome science, not 'pathogenesis'.",
+            "3": "Bacterial cell division is binary fission, not the literal translation of pathogenesis."
+          }
         },
         {
           "id": "l38_q2",
@@ -15552,7 +16232,12 @@ window.SUBJECT_PHY101 = {
             "Infectious disease can occur without any prior microbial infection"
           ],
           "answer": 1,
-          "explanation": "Infection is microbial entry and multiplication in/on host tissues; infectious disease occurs when tissue damage or immune reaction creates signs and symptoms."
+          "explanation": "Infection is simply the entry, establishment, and multiplication of a microbe in/on host tissues, whereas infectious disease occurs only when resulting tissue injury or strong immune reaction impairs function and produces signs and symptoms.",
+          "wrongReasons": {
+            "0": "This reverses the two concepts—noticeable functional impairment with signs/symptoms is infectious DISEASE, not mere infection.",
+            "2": "Many infections are mild, self-limited, or completely asymptomatic rather than fatal.",
+            "3": "An INFECTIOUS disease by definition requires prior infection (or intoxication) by an infectious agent."
+          }
         },
         {
           "id": "l38_q3",
@@ -15565,7 +16250,12 @@ window.SUBJECT_PHY101 = {
             "Signs and symptoms are both exclusively subjective feelings reported by the patient"
           ],
           "answer": 1,
-          "explanation": "Signs are objective, measurable findings observed by a clinician (fever, rash), whereas symptoms are subjective experiences reported by the patient (pain, fatigue)."
+          "explanation": "Clinical SIGNS are objective, measurable findings observed by a clinician (e.g., fever on a thermometer, visible rash), whereas SYMPTOMS are subjective experiences felt and reported by the patient (e.g., pain, fatigue).",
+          "wrongReasons": {
+            "0": "This swaps signs and symptoms—fever and rash are objective signs, while pain and fatigue are subjective symptoms.",
+            "2": "Antibody levels are lab findings and bacterial growth is microbiology—neither defines the bedside sign vs. symptom pair.",
+            "3": "Only symptoms are subjective; signs are objective findings measurable by an examiner."
+          }
         },
         {
           "id": "l38_q4",
@@ -15578,7 +16268,12 @@ window.SUBJECT_PHY101 = {
             "Any infection restricted strictly to the bloodstream"
           ],
           "answer": 1,
-          "explanation": "A primary infection is the initial acute infection caused by a pathogen in a previously healthy person with intact defenses."
+          "explanation": "A primary infection is the initial acute infection caused by a pathogen in a previously healthy host with intact baseline defenses.",
+          "wrongReasons": {
+            "0": "A new opportunistic infection taking advantage of weakened defenses or antibiotic disruption is a SECONDARY infection.",
+            "2": "A dormant infection reactivating years later (like shingles) is a LATENT infection.",
+            "3": "Bacteria in the bloodstream is bacteremia/septicemia—primary infections can occur at any site (lungs, gut, skin, etc.)."
+          }
         },
         {
           "id": "l38_q5",
@@ -15591,7 +16286,12 @@ window.SUBJECT_PHY101 = {
             "A subclinical infection"
           ],
           "answer": 1,
-          "explanation": "Bacterial pneumonia invading airways previously stripped of cilia by influenza is a classic secondary infection."
+          "explanation": "When a primary viral infection (Influenza) damages respiratory cilia/mucus barriers and allows an opportunist (Streptococcus pneumoniae) to invade and cause bacterial pneumonia, that follow-on pneumonia is a secondary infection.",
+          "wrongReasons": {
+            "0": "Influenza was the primary infection; the subsequent pneumococcal pneumonia is the SECONDARY infection.",
+            "2": "A latent infection sits dormant for years without multiplying (e.g., VZV/shingles), unlike acute post-flu bacterial pneumonia.",
+            "3": "A subclinical infection causes zero noticeable symptoms, whereas bacterial pneumonia produces overt clinical illness."
+          }
         },
         {
           "id": "l38_q6",
@@ -15604,7 +16304,12 @@ window.SUBJECT_PHY101 = {
             "The pathogen sleeps inside nerve ganglia without multiplying or triggering antibodies"
           ],
           "answer": 1,
-          "explanation": "In asymptomatic (subclinical) infection, the pathogen multiplies and triggers detectable antibodies without producing noticeable symptoms."
+          "explanation": "In an asymptomatic (subclinical/inapparent) infection, the pathogen actively multiplies and provokes a detectable host immune response (antibodies), yet causes no noticeable clinical symptoms.",
+          "wrongReasons": {
+            "0": "If no microbe entered and no immune response occurred, there is no infection at all.",
+            "2": "Rapid, severe symptoms over hours/days describes an overt ACUTE clinical infection.",
+            "3": "A dormant virus sleeping in nerve ganglia without multiplying describes a LATENT infection (like VZV)."
+          }
         },
         {
           "id": "l38_q7",
@@ -15617,7 +16322,12 @@ window.SUBJECT_PHY101 = {
             "They are completely resistant to all forms of hand hygiene and vaccination"
           ],
           "answer": 1,
-          "explanation": "Asymptomatic carriers feel well and continue normal contact without isolating, silently spreading pathogens like Hepatitis B, Poliovirus, and Salmonella Typhi."
+          "explanation": "Because subclinically infected people look and feel completely healthy, they do not isolate or seek medical care—acting as silent carriers who unknowingly spread Hepatitis B, Poliovirus, or Salmonella Typhi.",
+          "wrongReasons": {
+            "0": "Subclinical infections DO trigger detectable antibodies and can be identified by serology/PCR.",
+            "2": "By definition, asymptomatic infections cause zero symptoms—they do not progress to septic shock in 24 hours.",
+            "3": "Hand hygiene, safe food/water, and vaccination remain highly effective at blocking silent-carrier transmission."
+          }
         },
         {
           "id": "l38_q8",
@@ -15630,7 +16340,12 @@ window.SUBJECT_PHY101 = {
             "Secondary infection"
           ],
           "answer": 0,
-          "explanation": "Acute infections appear rapidly with intense symptoms over hours or days and resolve quickly as immunity clears the microbe (e.g., influenza, cholera)."
+          "explanation": "An acute infection strikes rapidly with noticeable or severe symptoms over hours to days and resolves quickly as the immune system clears the pathogen (e.g., Rhinovirus, Influenza, Cholera).",
+          "wrongReasons": {
+            "1": "Chronic infections develop slowly and persist for months or years without complete clearance.",
+            "2": "Latent infections remain dormant/silent between episodes before reactivating later.",
+            "3": "A secondary infection specifically follows and exploits damage from a preceding primary infection."
+          }
         },
         {
           "id": "l38_q9",
@@ -15643,7 +16358,12 @@ window.SUBJECT_PHY101 = {
             "Localized infection"
           ],
           "answer": 1,
-          "explanation": "Chronic infections develop slowly and persist for months, years, or a lifetime because immunity fails to clear continuous replication (e.g., TB, chronic Hep B/C)."
+          "explanation": "A chronic infection develops gradually and persists for months, years, or a lifetime because the host immune system cannot fully eradicate the continuously replicating pathogen (e.g., TB, chronic Hepatitis B/C).",
+          "wrongReasons": {
+            "0": "Acute infections appear suddenly and clear rapidly within days.",
+            "2": "In a latent infection, the pathogen goes dormant (stops active replication) between flare-ups, whereas chronic infections replicate continuously.",
+            "3": "Localized refers to anatomic confinement (single spot) rather than long-term duration."
+          }
         },
         {
           "id": "l38_q10",
@@ -15656,7 +16376,12 @@ window.SUBJECT_PHY101 = {
             "Secondary infection"
           ],
           "answer": 2,
-          "explanation": "In latent infections like Varicella-Zoster (chickenpox -> shingles), the virus lies dormant inside nerve ganglia without active replication until reactivating later."
+          "explanation": "Varicella-Zoster Virus hiding dormant inside sensory nerve ganglia after childhood chickenpox and reactivating decades later as shingles is the textbook example of a latent infection.",
+          "wrongReasons": {
+            "0": "Acute infections are cleared rapidly after initial illness rather than sleeping dormant for decades.",
+            "1": "Chronic infections involve continuous ongoing replication, whereas latent VZV stops multiplying while dormant in ganglia.",
+            "3": "Shingles is reactivation of the SAME dormant virus, not a new secondary invader."
+          }
         },
         {
           "id": "l38_q11",
@@ -15669,7 +16394,12 @@ window.SUBJECT_PHY101 = {
             "Latent Varicella-Zoster infection of the entire central nervous system"
           ],
           "answer": 1,
-          "explanation": "Furuncles (boils), dental abscesses, and uncomplicated cystitis stay confined to a single anatomical site as localized infections."
+          "explanation": "A skin boil (furuncle), dental abscess, or uncomplicated bladder infection (cystitis) remains confined to one localized anatomical site without spreading systemically.",
+          "wrongReasons": {
+            "0": "Measles, Typhoid fever, and Miliary TB spread widely through blood/lymph to multiple organs—they are SYSTEMIC infections.",
+            "2": "Septicemia and DIC represent life-threatening bloodstream-wide systemic spread.",
+            "3": "VZV typically stays latent in specific sensory nerve ganglia, not an active infection of the entire CNS."
+          }
         },
         {
           "id": "l38_q12",
@@ -15682,7 +16412,12 @@ window.SUBJECT_PHY101 = {
             "Microbes replicate only inside inanimate fomites outside the body"
           ],
           "answer": 1,
-          "explanation": "Systemic (generalized) infections breach local barriers and disseminate via blood or lymph to multiple organs (e.g., measles, typhoid, miliary TB)."
+          "explanation": "Systemic (generalized) infections breach local barriers and disseminate via blood or lymphatics to involve multiple organs—classic examples include Measles, Typhoid fever, and Miliary Tuberculosis.",
+          "wrongReasons": {
+            "0": "Furuncles and dental abscesses remain restricted to one small site (LOCALIZED infections).",
+            "2": "Simple cystitis stays confined to the urinary bladder mucosa (LOCALIZED infection).",
+            "3": "Fomites are inanimate surfaces outside the body—systemic infection refers to widespread dissemination inside the patient."
+          }
         },
         {
           "id": "l38_q13",
@@ -15695,7 +16430,12 @@ window.SUBJECT_PHY101 = {
             "Septicemia refers only to localized skin abscesses, whereas bacteremia refers to lung infections"
           ],
           "answer": 0,
-          "explanation": "Bacteremia is simply the presence of bacteria in blood, whereas septicemia (sepsis) involves active multiplication in blood driving life-threatening systemic inflammation."
+          "explanation": "Bacteremia simply means viable bacteria are present in the bloodstream (even transiently), whereas septicemia (sepsis) means bacteria are actively multiplying in blood and triggering a dangerous systemic inflammatory response.",
+          "wrongReasons": {
+            "1": "Both bacteremia and septicemia involve bacteria (viremia/fungemia are the terms for viruses/fungi in blood).",
+            "2": "Transient bacteremia (e.g., after toothbrushing) is often harmless/asymptomatic, whereas septicemia can be rapidly fatal.",
+            "3": "Both terms refer to bloodstream involvement, not localized skin abscesses vs. lung infections."
+          }
         },
         {
           "id": "l38_q14",
@@ -15708,7 +16448,12 @@ window.SUBJECT_PHY101 = {
             "Pathogenicity and virulence are identical terms with no clinical distinction"
           ],
           "answer": 1,
-          "explanation": "Pathogenicity is a qualitative Yes/No species trait (can it cause disease?), whereas virulence quantifies how severely a specific strain causes disease."
+          "explanation": "Pathogenicity is a qualitative Yes/No trait of a species (can it cause disease? e.g., V. cholerae vs. Lactobacillus), whereas virulence measures the quantitative degree/intensity of disease-causing power among specific strains.",
+          "wrongReasons": {
+            "0": "This reverses the two terms—pathogenicity is qualitative (Yes/No) and virulence is quantitative (degree/intensity).",
+            "2": "Both pathogenicity and virulence apply to bacteria, viruses, fungi, and parasites alike.",
+            "3": "Clinically and microbiologically, pathogenicity (capability) and virulence (degree/potency) are distinct concepts."
+          }
         },
         {
           "id": "l38_q15",
@@ -15721,7 +16466,12 @@ window.SUBJECT_PHY101 = {
             "Exotoxin versus endotoxin heat stability"
           ],
           "answer": 1,
-          "explanation": "Encapsulated vs. non-encapsulated S. pneumoniae belong to the same pathogenic species but differ dramatically in strain virulence."
+          "explanation": "Comparing an encapsulated fatal strain against an unencapsulated harmless mutant of the EXACT SAME pathogenic species (S. pneumoniae) is a classic demonstration of strain-level differences in virulence.",
+          "wrongReasons": {
+            "0": "Both strains belong to the exact same bacterial species (S. pneumoniae), not two unrelated kingdoms.",
+            "2": "The difference here is capsule presence/virulence, not mode of transmission.",
+            "3": "The comparison concerns an anti-phagocytic capsule, not toxin heat stability."
+          }
         },
         {
           "id": "l38_q16",
@@ -15734,7 +16484,12 @@ window.SUBJECT_PHY101 = {
             "Destroying endotoxins on surgical instruments by depyrogenation"
           ],
           "answer": 1,
-          "explanation": "Attenuation intentionally weakens a pathogen's virulence in the lab so it stimulates immunity without causing disease (e.g., live-attenuated MMR vaccine)."
+          "explanation": "Attenuation deliberately weakens a pathogen's virulence in the laboratory so it stimulates protective immunity without causing disease—the basis of live-attenuated vaccines like MMR.",
+          "wrongReasons": {
+            "0": "Making a capsule stronger would INCREASE virulence—attenuation weakens it.",
+            "2": "Measuring the dose that kills 50% of test animals defines LD50, not attenuation.",
+            "3": "Removing heat-stable endotoxins from instruments is depyrogenation, not attenuation."
+          }
         },
         {
           "id": "l38_q17",
@@ -15747,7 +16502,12 @@ window.SUBJECT_PHY101 = {
             "The concentration of antibody needed to neutralize 50% of an exotoxin"
           ],
           "answer": 1,
-          "explanation": "ID50 is the dose infecting 50% of exposed hosts—the golden rule is inverse: a LOWER ID50 means HIGHER virulence (fewer microbes needed)."
+          "explanation": "ID50 (Infectious Dose 50) is the number of microbes required to establish infection in 50% of an exposed group; its Golden Rule is inverse—the LOWER the ID50, the HIGHER the virulence.",
+          "wrongReasons": {
+            "0": "Killing 50% of animals is LD50 (not ID50), and LOWER—not higher—values mean higher virulence.",
+            "2": "Doubling time is generation time (Lecture 34), not ID50.",
+            "3": "Antibody neutralization concentration measures antitoxin titer, not microbial ID50."
+          }
         },
         {
           "id": "l38_q18",
@@ -15760,7 +16520,12 @@ window.SUBJECT_PHY101 = {
             "Shigella is non-pathogenic because its ID50 is below 1,000"
           ],
           "answer": 1,
-          "explanation": "Because Shigella requires only 10–100 organisms vs. ~1,000,000 for V. cholerae, Shigella has a much lower ID50 and higher virulence."
+          "explanation": "Applying the Golden Rule (lower ID50 = higher virulence), Shigella (ID50 = 10–100 cells) is vastly more virulent per organism than Vibrio cholerae (ID50 ≈ 1,000,000 cells, as stomach acid destroys most of them).",
+          "wrongReasons": {
+            "0": "Needing MORE organisms (higher ID50) means LOWER virulence, not higher.",
+            "2": "A 10,000-fold gap in ID50 proves their virulence per cell is dramatically different.",
+            "3": "An ID50 of 10–100 makes Shigella an extremely potent, highly infectious pathogen—never non-pathogenic."
+          }
         },
         {
           "id": "l38_q19",
@@ -15773,7 +16538,12 @@ window.SUBJECT_PHY101 = {
             "The antibiotic concentration that kills 50% of bacteria; Diphtheria toxin"
           ],
           "answer": 1,
-          "explanation": "LD50 measures the dose lethal to 50% of test animals; botulinum toxin has the lowest known LD50 (nanogram scale), making it the deadliest biological toxin."
+          "explanation": "LD50 (Lethal Dose 50) is the dose of a pathogen or toxin that kills 50% of exposed test animals; Botulinum toxin is the deadliest known biological substance with a nanogram-level LD50.",
+          "wrongReasons": {
+            "0": "Colonizing/infecting 50% of hosts is ID50 (not LD50), and Botulinum—not cholera—is the deadliest known toxin.",
+            "2": "Heat needed to kill bacteria is thermal death point/time, not LD50.",
+            "3": "Antibiotic concentration inhibiting bacteria is MIC (Lecture 39), not LD50."
+          }
         },
         {
           "id": "l38_q20",
@@ -15786,7 +16556,12 @@ window.SUBJECT_PHY101 = {
             "There is no difference between a reservoir and a source in epidemiology"
           ],
           "answer": 1,
-          "explanation": "A reservoir is the natural habitat sustaining long-term survival and replication, while a source is the immediate person, object, or substance transferring the germ."
+          "explanation": "A reservoir is the permanent natural habitat (living or non-living) where a pathogen continuously lives, multiplies, and persists long-term, whereas a source is the immediate person, object, or substance that transfers it to the patient.",
+          "wrongReasons": {
+            "0": "This reverses reservoir and source—reservoir is the long-term habitat and source is the immediate delivery vehicle.",
+            "2": "Reservoirs can be living (humans, animals) OR non-living (soil, water), and sources can also be living or non-living.",
+            "3": "Epidemiology strictly distinguishes long-term maintenance habitats (reservoirs) from immediate transfer vehicles (sources)."
+          }
         },
         {
           "id": "l38_q21",
@@ -15799,7 +16574,12 @@ window.SUBJECT_PHY101 = {
             "The patient's foot is the environmental reservoir"
           ],
           "answer": 1,
-          "explanation": "Soil is the long-term natural reservoir of Clostridium tetani, while the contaminated rusty nail is the immediate source inoculating the wound."
+          "explanation": "Soil is where Clostridium tetani continuously persists long-term (the reservoir), while the contaminated rusty nail that directly punctures the foot is the immediate source delivering the spores.",
+          "wrongReasons": {
+            "0": "This reverses the two—soil is the long-term habitat (reservoir) and the nail is the immediate source.",
+            "2": "Biological vectors are living arthropods (like mosquitoes) inside which pathogens multiply—neither soil nor a nail is a living vector.",
+            "3": "The patient's foot is the portal of entry/host tissue, not the environmental reservoir."
+          }
         },
         {
           "id": "l38_q22",
@@ -15812,7 +16592,12 @@ window.SUBJECT_PHY101 = {
             "Legionella and Vibrio cholerae exclusively"
           ],
           "answer": 1,
-          "explanation": "HIV, Measles, and Gonorrhea depend strictly on human reservoirs (symptomatic cases and asymptomatic carriers)."
+          "explanation": "HIV, Measles, and Gonorrhea are exclusively human-adapted pathogens maintained strictly in human reservoirs (symptomatic patients and asymptomatic/chronic carriers).",
+          "wrongReasons": {
+            "0": "Rabies, Plague, and Brucellosis are ZOONOSES maintained in animal reservoirs.",
+            "2": "Clostridium tetani and soil fungal spores persist in ENVIRONMENTAL (soil) reservoirs.",
+            "3": "Legionella and Vibrio cholerae persist in ENVIRONMENTAL (water) reservoirs."
+          }
         },
         {
           "id": "l38_q23",
@@ -15825,7 +16610,12 @@ window.SUBJECT_PHY101 = {
             "Tetanus (cats), Shingles (birds), and Influenza (fleas)"
           ],
           "answer": 0,
-          "explanation": "Classic zoonoses link Rabies to dogs/bats, Plague to rodents, and Brucellosis to cattle and unpasteurized milk."
+          "explanation": "Classic zoonoses and their animal reservoirs: Rabies (dogs, bats), Plague (rodents), and Brucellosis (cattle, often via unpasteurized milk).",
+          "wrongReasons": {
+            "1": "Measles, Gonorrhea, and HIV are human-reservoir pathogens—not zoonoses of dogs, rodents, or cattle.",
+            "2": "Cholera, Typhoid, and Polio are not classic zoonoses carried by bats, rodents, and dogs.",
+            "3": "Tetanus lives in soil and Shingles is human latent VZV—not zoonoses of cats and birds."
+          }
         },
         {
           "id": "l38_q24",
@@ -15838,7 +16628,12 @@ window.SUBJECT_PHY101 = {
             "Soil: Neisseria gonorrhoeae; Water: Streptococcus pneumoniae"
           ],
           "answer": 1,
-          "explanation": "Non-living environmental reservoirs include soil (fungal spores, Clostridium species) and contaminated water (Vibrio cholerae, Legionella)."
+          "explanation": "Environmental (non-living) reservoirs include soil (maintaining fungal spores and Clostridium species) and contaminated water (maintaining Vibrio cholerae and Legionella).",
+          "wrongReasons": {
+            "0": "HIV and Herpes Simplex Virus (HSV) depend strictly on living HUMAN reservoirs.",
+            "2": "Measles and Pertussis use human reservoirs, while Rabies and Brucellosis use animal reservoirs.",
+            "3": "Neisseria gonorrhoeae and Streptococcus pneumoniae are maintained in human reservoirs, not soil and water."
+          }
         },
         {
           "id": "l38_q25",
@@ -15851,7 +16646,12 @@ window.SUBJECT_PHY101 = {
             "Eating food contaminated by a housefly's feet"
           ],
           "answer": 1,
-          "explanation": "Direct contact transmission passes pathogens immediately person-to-person via touch, kissing, sex (HIV, HSV), or vertically across the placenta."
+          "explanation": "Direct contact transmission requires immediate physical contact between hosts—touching, kissing, sexual intercourse (HIV, HSV), or vertical transplacental transfer from mother to fetus.",
+          "wrongReasons": {
+            "0": "Transfer via contaminated stethoscopes or instruments is INDIRECT contact (fomite) transmission.",
+            "2": "Inhaling droplet nuclei suspended in air over >1 meter is AIRBORNE vehicle transmission.",
+            "3": "Food contaminated by a housefly's feet involves a MECHANICAL VECTOR and food vehicle, not direct host-to-host contact."
+          }
         },
         {
           "id": "l38_q26",
@@ -15864,7 +16664,12 @@ window.SUBJECT_PHY101 = {
             "Asymptomatic human carriers of Salmonella Typhi"
           ],
           "answer": 1,
-          "explanation": "Fomites are contaminated inanimate objects (needles, stethoscopes, door handles, instruments) mediating indirect contact transmission."
+          "explanation": "Fomites are contaminated inanimate objects (needles, stethoscopes, doorknobs, surgical tools) that passively carry pathogens between people in indirect contact transmission.",
+          "wrongReasons": {
+            "0": "Living arthropods (mosquitoes, ticks) are VECTORS, whereas fomites are inanimate objects.",
+            "2": "Large mucus droplets expelled during sneezing represent DROPLET transmission, not fomites.",
+            "3": "Asymptomatic human carriers are living human reservoirs, not inanimate fomites."
+          }
         },
         {
           "id": "l38_q27",
@@ -15877,7 +16682,12 @@ window.SUBJECT_PHY101 = {
             "Both terms exclusively describe vertical transmission across the placenta"
           ],
           "answer": 0,
-          "explanation": "Large mucus droplets settle within LESS than 1 meter (influenza, pertussis), while airborne droplet nuclei stay suspended and travel MORE than 1 meter (TB, measles)."
+          "explanation": "Droplet transmission involves heavier mucus droplets falling within <1 meter (e.g., Pertussis, Influenza), whereas airborne vehicle transmission involves tiny droplet nuclei suspended in air/dust traveling >1 meter (e.g., TB, Measles).",
+          "wrongReasons": {
+            "1": "This reverses distance and mechanism—droplets travel <1 meter and airborne nuclei travel >1 meter without skin touch.",
+            "2": "Water and food are liquid/food vehicles, not the definitions of droplet vs. airborne spread.",
+            "3": "Transplacental mother-to-fetus transfer is vertical direct contact transmission, not droplet or airborne spread."
+          }
         },
         {
           "id": "l38_q28",
@@ -15890,7 +16700,12 @@ window.SUBJECT_PHY101 = {
             "Biological vector transmission"
           ],
           "answer": 2,
-          "explanation": "Vehicle transmission spreads pathogens via shared contaminated media such as water (cholera), food (salmonellosis), or air."
+          "explanation": "Vehicle transmission spreads pathogens to many hosts via a shared inanimate medium such as contaminated water (Cholera), food (Salmonellosis), or air.",
+          "wrongReasons": {
+            "0": "Direct contact requires physical person-to-person touch rather than contaminated food or water.",
+            "1": "Indirect fomite transmission uses solid touched objects (doorknobs/needles), whereas bulk water/food/air are classified as vehicles.",
+            "3": "Biological vector transmission requires multiplication inside a living arthropod (like a mosquito)."
+          }
         },
         {
           "id": "l38_q29",
@@ -15903,7 +16718,12 @@ window.SUBJECT_PHY101 = {
             "Mechanical vectors transmit only viruses, whereas biological vectors transmit only fungi"
           ],
           "answer": 1,
-          "explanation": "Mechanical vectors carry germs passively on body parts (housefly feet), whereas biological vectors host internal pathogen replication before biting (Anopheles mosquito)."
+          "explanation": "A mechanical vector passively carries pathogens on its exterior body/feet (like a housefly moving from feces to food), whereas inside a biological vector the pathogen actively multiplies/develops before injection via a bite (like Plasmodium inside Anopheles).",
+          "wrongReasons": {
+            "0": "Doorknobs (fomites) and water (vehicles) are inanimate—both mechanical and biological vectors are living arthropods.",
+            "2": "This swaps the two definitions—biological vectors inject pathogens after internal multiplication, while mechanical vectors carry them passively.",
+            "3": "Vector classification depends on whether the pathogen multiplies inside the arthropod, not virus vs. fungus."
+          }
         },
         {
           "id": "l38_q30",
@@ -15916,7 +16736,12 @@ window.SUBJECT_PHY101 = {
             "Vehicle"
           ],
           "answer": 2,
-          "explanation": "Plasmodium reproduces inside the female Anopheles mosquito before injection into humans, making the mosquito a true biological vector."
+          "explanation": "Because Plasmodium actively undergoes part of its reproductive life cycle inside the Anopheles mosquito before being injected during a blood meal, Anopheles is a biological vector.",
+          "wrongReasons": {
+            "0": "A fomite is a non-living contaminated object, not a living mosquito.",
+            "1": "A mechanical vector only carries microbes passively on its feet/body without internal pathogen multiplication.",
+            "3": "A vehicle is an inanimate medium like contaminated water, food, or air."
+          }
         },
         {
           "id": "l38_q31",
@@ -15929,7 +16754,12 @@ window.SUBJECT_PHY101 = {
             "Tissue Invasion → Colonization → Toxigenesis → Immune Evasion"
           ],
           "answer": 1,
-          "explanation": "Bacterial virulence factors act sequentially: Adherence (pili) → Immune evasion (capsule) → Tissue invasion (enzymes) → Tissue damage (toxins)."
+          "explanation": "Bacterial virulence unfolds across four logical stages: (1) Colonization & Adherence (pili/fimbriae) → (2) Immune Evasion (capsule) → (3) Tissue Invasion (extracellular enzymes) → (4) Tissue Damage (exotoxins/endotoxins).",
+          "wrongReasons": {
+            "0": "A bacterium must adhere/colonize first before evading defenses and invading tissue.",
+            "2": "Tissue damage by toxins occurs AFTER colonization, immune evasion, and invasion—not first.",
+            "3": "Adherence/colonization precedes tissue invasion and toxin-mediated tissue damage."
+          }
         },
         {
           "id": "l38_q32",
@@ -15942,7 +16772,12 @@ window.SUBJECT_PHY101 = {
             "They digest hyaluronic acid between connective tissue cells"
           ],
           "answer": 1,
-          "explanation": "Pili/fimbriae tipped with adhesins bind host epithelial receptors in a lock-and-key manner so urine, mucus, or peristalsis cannot wash bacteria away."
+          "explanation": "Pili/fimbriae carry tip adhesins that bind host epithelial carbohydrate/glycoprotein receptors in a lock-and-key manner, anchoring bacteria against flushing forces (urine flow, coughing, sneezing, peristalsis).",
+          "wrongReasons": {
+            "0": "Dissolving fibrin clots is performed by fibrinolysins (streptokinase/staphylokinase), not pili.",
+            "2": "Complement C3b coating is HOST opsonization that flags bacteria for phagocytosis—bacteria try to BLOCK it with capsules.",
+            "3": "Digesting hyaluronic acid between connective tissue cells is performed by hyaluronidase, not adherence pili."
+          }
         },
         {
           "id": "l38_q33",
@@ -15955,7 +16790,12 @@ window.SUBJECT_PHY101 = {
             "Vibrio cholerae uses a capsule to attach to urethral cells"
           ],
           "answer": 0,
-          "explanation": "N. gonorrhoeae anchors to urethral mucosa via pili, while uropathogenic E. coli uses P-fimbriae to ascend to the kidneys (pyelonephritis)."
+          "explanation": "Neisseria gonorrhoeae uses pili to grip urethral mucosa against urine flow, and uropathogenic E. coli uses P-fimbriae to climb the urinary tract up to the kidneys (pyelonephritis).",
+          "wrongReasons": {
+            "1": "Clostridium perfringens causes gas gangrene via deep tissue collagenase and toxins, not P-fimbriae.",
+            "2": "Streptococcus pyogenes dissolves clots using streptokinase (an enzyme), not pili.",
+            "3": "Vibrio cholerae infects the small intestine (not the urethra) and relies on adherence pili plus cholera toxin."
+          }
         },
         {
           "id": "l38_q34",
@@ -15968,7 +16808,12 @@ window.SUBJECT_PHY101 = {
             "Composed of polypeptide exotoxins; causes flaccid paralysis, watery diarrhea, and cell death"
           ],
           "answer": 1,
-          "explanation": "Polysaccharide capsules evade phagocytosis by being physically slippery, masking cell-wall antigens, and blocking complement C3b opsonization."
+          "explanation": "Typically made of polysaccharides, a bacterial capsule foils immune clearance three ways: (1) slippery surface resists phagocyte grip, (2) masks underlying cell-wall antigens from antibodies, and (3) blocks complement C3b opsonization.",
+          "wrongReasons": {
+            "0": "Lipid A is Gram-negative ENDOTOXIN (triggering fever/DIC), not the polysaccharide anti-phagocytic capsule.",
+            "2": "Collagen is a host structural protein digested by bacterial collagenase, not the bacterial capsule.",
+            "3": "Polypeptide exotoxins cause specific syndromes like paralysis or diarrhea, distinct from polysaccharide capsules."
+          }
         },
         {
           "id": "l38_q35",
@@ -15981,7 +16826,12 @@ window.SUBJECT_PHY101 = {
             "Plasminogen"
           ],
           "answer": 2,
-          "explanation": "Capsules prevent complement component C3b from coating the bacterial surface, blocking immune opsonization tags."
+          "explanation": "Bacterial capsules block deposition of complement protein C3b onto the bacterial surface, preventing opsonization (tagging) so phagocytes fail to grab and engulf the bacterium.",
+          "wrongReasons": {
+            "0": "IL-1 is an inflammatory cytokine released by macrophages (especially in response to Lipid A), not the opsonizing complement tag.",
+            "1": "TNF-alpha is a pro-inflammatory cytokine driving fever/septic shock, not the complement opsonin blocked by capsules.",
+            "3": "Plasminogen is an inactive blood clotting-dissolution zymogen targeted by streptokinase, not a complement opsonin."
+          }
         },
         {
           "id": "l38_q36",
@@ -15994,7 +16844,12 @@ window.SUBJECT_PHY101 = {
             "Activates plasminogen to dissolve blood clots"
           ],
           "answer": 1,
-          "explanation": "Hyaluronidase ('spreading factor') dissolves connective-tissue hyaluronic acid cement so bacteria like S. pyogenes spread rapidly through soft tissue (cellulitis)."
+          "explanation": "Hyaluronidase ('Spreading Factor') digests hyaluronic acid—the gel-like intercellular cement of connective tissue—letting bacteria like Streptococcus pyogenes spread rapidly through soft tissues (cellulitis).",
+          "wrongReasons": {
+            "0": "Forming a protective fibrin clot shield around S. aureus is the role of COAGULASE, not hyaluronidase.",
+            "2": "Breaking down muscle collagen fibers to cause gas gangrene is the role of COLLAGENASE (C. perfringens).",
+            "3": "Activating plasminogen to dissolve blood clots is performed by STREPTOKINASE/STAPHYLOKINASE (fibrinolysins)."
+          }
         },
         {
           "id": "l38_q37",
@@ -16007,7 +16862,12 @@ window.SUBJECT_PHY101 = {
             "Coagulase"
           ],
           "answer": 1,
-          "explanation": "Collagenase destroys structural collagen fibers in muscle and connective tissue, enabling deep necrosis like C. perfringens gas gangrene."
+          "explanation": "Collagenase degrades tough collagen fibers in muscle, tendons, and connective tissue, enabling deep necrotizing invasion such as gas gangrene by Clostridium perfringens.",
+          "wrongReasons": {
+            "0": "Hyaluronidase digests hyaluronic acid ground cement (e.g., S. pyogenes cellulitis), not tough collagen fibers.",
+            "2": "Streptokinase activates plasminogen to dissolve fibrin clots rather than breaking down collagen.",
+            "3": "Coagulase triggers fibrin clot formation around S. aureus rather than destroying muscle collagen."
+          }
         },
         {
           "id": "l38_q38",
@@ -16020,7 +16880,12 @@ window.SUBJECT_PHY101 = {
             "They neutralize stomach acid to lower the bacterial ID50"
           ],
           "answer": 1,
-          "explanation": "Streptokinase and staphylokinase activate host plasminogen into plasmin to dissolve trapping fibrin clots, freeing bacteria into the bloodstream."
+          "explanation": "Streptokinase and staphylokinase (fibrinolysins) convert host plasminogen into active plasmin to dissolve fibrin clots, breaking open the host's wall-off barrier so bacteria can escape into blood.",
+          "wrongReasons": {
+            "0": "Building a protective fibrin clot shield is the opposite action, performed by COAGULASE.",
+            "2": "Digesting hyaluronic acid is performed by hyaluronidase, not fibrinolysins.",
+            "3": "Neutralizing stomach acid (e.g., H. pylori urease) is unrelated to fibrinolysin clot dissolution."
+          }
         },
         {
           "id": "l38_q39",
@@ -16033,7 +16898,12 @@ window.SUBJECT_PHY101 = {
             "Coagulase blocks complement C3b binding on Gram-negative outer membranes"
           ],
           "answer": 1,
-          "explanation": "Unlike clot-dissolving fibrinolysins, S. aureus coagulase forms a protective fibrin clot shield around bacteria to hide them from phagocytes."
+          "explanation": "Coagulase works in direct opposition to fibrinolysins: it clots host fibrinogen into a protective fibrin coat around Staphylococcus aureus to hide it from host phagocytes.",
+          "wrongReasons": {
+            "0": "Coagulase FORMS fibrin clots, the exact opposite of clot-dissolving fibrinolysins.",
+            "2": "Digesting deep muscle collagen is performed by collagenase (C. perfringens), not coagulase.",
+            "3": "Blocking complement C3b deposition is performed by polysaccharide capsules, not coagulase."
+          }
         },
         {
           "id": "l38_q40",
@@ -16046,7 +16916,12 @@ window.SUBJECT_PHY101 = {
             "Exotoxins are found only in Gram-negative cell walls, whereas endotoxins are found only in Gram-positive capsules"
           ],
           "answer": 0,
-          "explanation": "Exotoxins are actively secreted proteins (Gram+ and Gram-), whereas endotoxins are structural Lipid A of Gram-negative LPS released upon cell lysis."
+          "explanation": "Exotoxins are soluble proteins actively synthesized and secreted by living Gram-positive and Gram-negative bacteria, whereas endotoxins (Lipid A of LPS) are built into the Gram-negative outer membrane and released mainly upon cell death/lysis.",
+          "wrongReasons": {
+            "1": "This reverses release and Gram type—exotoxins are secreted by living cells (G+ and G-), while endotoxins are released on lysis of G- cells.",
+            "2": "Exotoxins are produced by BOTH Gram-positive and Gram-negative bacteria (and endotoxins are structural, not actively secreted).",
+            "3": "This swaps both locations—endotoxins reside in Gram-NEGATIVE outer walls, not Gram-positive capsules."
+          }
         },
         {
           "id": "l38_q41",
@@ -16059,7 +16934,12 @@ window.SUBJECT_PHY101 = {
             "Neither exotoxins nor endotoxins are encoded by DNA"
           ],
           "answer": 1,
-          "explanation": "Exotoxin genes typically reside on mobile plasmids or bacteriophages, whereas endotoxin (LPS) is encoded on the Gram-negative bacterial chromosome."
+          "explanation": "Exotoxin genes frequently reside on mobile plasmids or bacteriophages (across G+ and G- species), whereas endotoxin (LPS) synthesis genes sit permanently on the bacterial chromosome exclusively in Gram-negative bacteria.",
+          "wrongReasons": {
+            "0": "This reverses gene locations—endotoxin genes are chromosomal, while exotoxin genes are commonly on plasmids or prophages.",
+            "2": "Endotoxin genes are essential chromosomal Gram-negative genes, never bacteriophage genes.",
+            "3": "Both exotoxin proteins and the enzymes synthesizing LPS are genetically encoded by bacterial/mobile DNA."
+          }
         },
         {
           "id": "l38_q42",
@@ -16072,7 +16952,12 @@ window.SUBJECT_PHY101 = {
             "In exotoxins, subunit B dissolves fibrin; in endotoxins, the core polysaccharide causes fever"
           ],
           "answer": 1,
-          "explanation": "In A-B exotoxins, the B (binding) subunit docks onto host cells and the A (active) subunit executes enzymatic damage; in LPS, Lipid A causes toxicity."
+          "explanation": "In classic A-B exotoxins, the B ('Binding') subunit attaches to a specific host cell receptor while the A ('Active') subunit enters and executes the toxic enzymatic action; in endotoxins, the Lipid A fatty acid anchor causes all toxicity.",
+          "wrongReasons": {
+            "0": "This reverses A and B subunits (B = Binding, A = Active) and misattributes LPS toxicity to the O-antigen instead of Lipid A.",
+            "2": "Exotoxins are POLYPEPTIDES (proteins), and Lipid A is a LIPID (not a large protein).",
+            "3": "Subunit B mediates receptor binding (not clot lysis), and Lipid A (not core polysaccharide) triggers fever/shock."
+          }
         },
         {
           "id": "l38_q43",
@@ -16085,7 +16970,12 @@ window.SUBJECT_PHY101 = {
             "Both exotoxins and endotoxins survive standard autoclaving unchanged"
           ],
           "answer": 1,
-          "explanation": "Protein exotoxins are generally heat-labile (denatured >60°C), whereas Lipid A endotoxin is heat-stable and survives boiling (100°C) and standard autoclaving (121°C)."
+          "explanation": "Because exotoxins are folded proteins, they are generally heat-labile (denatured >60°C); endotoxins (Lipid A) are heat-stable and survive both 100°C boiling and standard 121°C autoclaving.",
+          "wrongReasons": {
+            "0": "This reverses thermal stability—exotoxins are heat-labile while endotoxins are famously heat-stable.",
+            "2": "Endotoxins are NOT destroyed at 60°C—they even survive 121°C autoclaving.",
+            "3": "Most protein exotoxins denature quickly above 60°C and do not survive autoclaving."
+          }
         },
         {
           "id": "l38_q44",
@@ -16098,7 +16988,12 @@ window.SUBJECT_PHY101 = {
             "Tetanus toxin is heat-stable; endotoxins convert into spores during autoclaving"
           ],
           "answer": 1,
-          "explanation": "S. aureus enterotoxin is a famous heat-stable exotoxin exception; surgical tools need special depyrogenation because endotoxins survive standard 121°C autoclaving."
+          "explanation": "Staphylococcus aureus enterotoxin is the classic heat-stable exotoxin exception (surviving cooking to cause food poisoning), and surgical tools require special high-heat/chemical depyrogenation because Gram-negative endotoxins survive 121°C autoclaving.",
+          "wrongReasons": {
+            "0": "Botulinum toxin IS heat-labile (destroyed by thorough heating), and endotoxins cause fever/shock rather than dissolving metal.",
+            "2": "Diphtheria toxin is heat-labile, and cold storage preserves—never destroys—endotoxins.",
+            "3": "Tetanus toxin is heat-labile, and Lipid A is a chemical glycolipid that never forms living spores."
+          }
         },
         {
           "id": "l38_q45",
@@ -16111,7 +17006,12 @@ window.SUBJECT_PHY101 = {
             "Neither exotoxins nor endotoxins interact with the human immune system"
           ],
           "answer": 0,
-          "explanation": "Large protein exotoxins are highly antigenic and induce protective neutralizing antitoxins, whereas small Lipid A endotoxins have weak antigenicity."
+          "explanation": "Exotoxins are large, complex foreign proteins with very high antigenicity that trigger potent neutralizing antibodies (antitoxins), whereas small Lipid A endotoxins have weak antigenicity and fail to induce protective neutralizing antibodies.",
+          "wrongReasons": {
+            "1": "This reverses antigenicity—exotoxins are strongly immunogenic (antitoxins), while endotoxins are weakly antigenic.",
+            "2": "Endotoxins do NOT trigger strong protective neutralizing antitoxins the way protein exotoxins do.",
+            "3": "Exotoxins stimulate adaptive antitoxins and endotoxins intensely overstimulate innate macrophages."
+          }
         },
         {
           "id": "l38_q46",
@@ -16124,7 +17024,12 @@ window.SUBJECT_PHY101 = {
             "Exotoxins are non-lethal, whereas endotoxins are always lethal at a single molecule"
           ],
           "answer": 1,
-          "explanation": "Exotoxins are extraordinarily potent at microgram/nanogram doses (1 mg botulinum kills >1 million guinea pigs), whereas endotoxins require much larger bacterial loads."
+          "explanation": "Exotoxins possess extreme potency—lethal at microgram or nanogram levels (1 mg of Botulinum toxin can kill >1,000,000 guinea pigs)—whereas endotoxins have low-to-moderate potency requiring much larger milligram bacterial doses.",
+          "wrongReasons": {
+            "0": "This reverses potency—exotoxins are active at nanograms while endotoxins require milligram-scale bacterial loads.",
+            "2": "Exotoxins are orders of magnitude more potent gram-for-gram than endotoxins.",
+            "3": "Exotoxins include the most lethal poisons known, whereas endotoxins require large circulating doses."
+          }
         },
         {
           "id": "l38_q47",
@@ -16137,7 +17042,12 @@ window.SUBJECT_PHY101 = {
             "Enterotoxins: Botulinum toxin causes septic shock; Cytotoxins: Lipid A blocks nerve signaling"
           ],
           "answer": 1,
-          "explanation": "Tetanus neurotoxin causes rigid spastic paralysis; Botulinum causes flaccid paralysis; Cholera enterotoxin causes watery diarrhea; Diphtheria cytotoxin kills cells."
+          "explanation": "Exotoxins act on precise targets: Tetanus neurotoxin causes RIGID (spastic) paralysis, Botulinum neurotoxin causes FLACCID paralysis, Cholera enterotoxin triggers massive watery diarrhea, and Diphtheria cytotoxin directly kills host cells.",
+          "wrongReasons": {
+            "0": "This swaps Tetanus (rigid, not flaccid) and Botulinum (flaccid, not rigid), and mislabels Diphtheria as an enterotoxin.",
+            "2": "Tetanus is a neurotoxin (not cytotoxin) and Cholera is an enterotoxin (not neurotoxin).",
+            "3": "Botulinum is a neurotoxin (not enterotoxin causing septic shock), and Lipid A is an endotoxin (not a nerve-blocking cytotoxin)."
+          }
         },
         {
           "id": "l38_q48",
@@ -16150,7 +17060,12 @@ window.SUBJECT_PHY101 = {
             "They directly convert plasminogen into plasmin to dissolve local clots"
           ],
           "answer": 1,
-          "explanation": "Lipid A overactivates macrophages to release IL-1 and TNF-alpha, driving non-specific fever, vasodilation, hypotension, DIC, and septic shock."
+          "explanation": "Regardless of the Gram-negative species, Lipid A triggers macrophages to flood the circulation with IL-1 and TNF-alpha, causing the uniform non-specific systemic triad of high fever, vasodilation/hypotension, DIC, and septic shock.",
+          "wrongReasons": {
+            "0": "Binding motor neuron receptors to cause flaccid paralysis is the specific action of BOTULINUM exotoxin, not endotoxin.",
+            "2": "Selective ciliated respiratory damage happens in viral influenza/pertussis, not systemic Lipid A endotoxemia.",
+            "3": "Converting plasminogen into plasmin is the enzymatic action of streptokinase/staphylokinase."
+          }
         },
         {
           "id": "l38_q49",
@@ -16163,7 +17078,12 @@ window.SUBJECT_PHY101 = {
             "Formaldehyde converts Lipid A into antitoxins, whereas exotoxins are destroyed by formaldehyde"
           ],
           "answer": 0,
-          "explanation": "Formaldehyde or mild heat detoxifies protein exotoxins into immunogenic toxoids (DTaP vaccine), whereas Lipid A endotoxin cannot be made into a toxoid."
+          "explanation": "Treating protein exotoxins with formaldehyde or mild heat neutralizes toxicity while preserving 3D antigenic shape to make safe toxoid vaccines (e.g., Diphtheria and Tetanus in DTaP); small, poorly antigenic Lipid A cannot be converted into a toxoid.",
+          "wrongReasons": {
+            "1": "Boiling endotoxin does not detoxify it (it is heat-stable!) and exotoxins ARE readily converted into safe toxoids.",
+            "2": "Freezing live bacteria does not create a toxoid, and exotoxins stimulate strong protective antitoxin antibodies.",
+            "3": "Formaldehyde turns EXOTOXINS into toxoids (not Lipid A into antitoxins)."
+          }
         },
         {
           "id": "l38_q50",
@@ -16176,7 +17096,12 @@ window.SUBJECT_PHY101 = {
             "Exotoxins are weak lipids that survive autoclaving at 121 degrees Celsius"
           ],
           "answer": 1,
-          "explanation": "The 'EX-o is EX-tra' mnemonic summarizes exotoxins: EXited (secreted), EXtra strong, EXact target, EXpired by heat, EXcellent for toxoid vaccines; ENdotoxins stay IN the wall and cause INflammation."
+          "explanation": "'EX-o is EX-tra': EXotoxins are EXited (secreted), EXtra strong, hit an EXact target, EXpire with heat (heat-labile), and make EXcellent toxoid vaccines—while ENdotoxins stay IN the Gram-negative wall and cause INflammation/fever.",
+          "wrongReasons": {
+            "0": "Staying IN the cell wall, being heat-stable, and causing non-specific fever describe ENDOTOXINS, not exotoxins.",
+            "2": "Endotoxins stay IN Gram-negative walls and cannot be made into toxoids.",
+            "3": "Weak heat-stable lipids surviving 121°C autoclaving describe ENDOTOXINS, not exotoxins."
+          }
         }
       ]
     },
@@ -16200,7 +17125,12 @@ window.SUBJECT_PHY101 = {
             "Vaccines used solely for disease prevention"
           ],
           "answer": 1,
-          "explanation": "Antimicrobial agents broadly encompass any chemical agent that kills microorganisms or inhibits their growth."
+          "explanation": "Antimicrobial agents are chemical drugs/substances that kill microorganisms or inhibit their growth across bacteria, viruses, fungi, and parasites.",
+          "wrongReasons": {
+            "0": "Drugs active only against viruses are antivirals (just one subset)—antimicrobials cover multiple microbial groups.",
+            "2": "Antimicrobials INHIBIT or disrupt microbial structures like cell walls rather than stimulating cell wall synthesis.",
+            "3": "Vaccines train the immune system for prevention, whereas antimicrobials directly kill or inhibit microbes."
+          }
         },
         {
           "id": "l39_q2",
@@ -16213,7 +17143,12 @@ window.SUBJECT_PHY101 = {
             "There is no difference; antibiotics automatically treat viruses and fungi as well"
           ],
           "answer": 1,
-          "explanation": "Antimicrobials cover drugs acting on bacteria, viruses, fungi, and parasites, while antibiotics specifically target bacteria."
+          "explanation": "Antimicrobials is the broad umbrella covering agents against bacteria, viruses, fungi, and parasites, whereas antibiotics specifically denote antibacterial agents.",
+          "wrongReasons": {
+            "0": "Drugs targeting fungi specifically are antifungals, and antibiotics target bacteria—not all microbes.",
+            "2": "Antibiotics include BOTH bactericidal (killing) and bacteriostatic (growth-inhibiting) drugs.",
+            "3": "Antibiotics act strictly against bacteria and have no activity against viruses or fungi."
+          }
         },
         {
           "id": "l39_q3",
@@ -16226,7 +17161,12 @@ window.SUBJECT_PHY101 = {
             "No, because common cold viruses are only treated with polyene antifungals"
           ],
           "answer": 2,
-          "explanation": "Antibiotics have zero activity against cold viruses; unnecessary prescribing exposes patients to side effects and accelerates antimicrobial resistance."
+          "explanation": "Antibiotics only act on bacteria and have zero effect on viral common colds; prescribing them unnecessarily exposes the patient to side effects and drives antimicrobial resistance.",
+          "wrongReasons": {
+            "0": "Broad-spectrum antibiotics cover wide ranges of BACTERIA, never respiratory viruses.",
+            "1": "Viruses do not possess 30S bacterial ribosomes—they hijack host eukaryotic ribosomes.",
+            "3": "Polyene antifungals (like amphotericin B) target fungal ergosterol and have no activity against common cold viruses."
+          }
         },
         {
           "id": "l39_q4",
@@ -16239,7 +17179,12 @@ window.SUBJECT_PHY101 = {
             "Viruses neutralize all antibiotics using beta-lactamase enzymes"
           ],
           "answer": 1,
-          "explanation": "Antibiotics target bacterial structures like peptidoglycan walls and 70S ribosomes, which viruses lack while replicating inside human host cells."
+          "explanation": "Antibiotics target uniquely bacterial machinery (peptidoglycan cell walls, 70S ribosomes, bacterial folate enzymes), which viruses completely lack because they replicate inside host cells using host machinery.",
+          "wrongReasons": {
+            "0": "Viruses are acellular particles with a protein capsid (and optional lipid envelope)—they have NO peptidoglycan cell wall.",
+            "2": "Most systemic antibiotics readily enter the bloodstream and reach infected tissues throughout the body.",
+            "3": "Beta-lactamases are BACTERIAL resistance enzymes, not viral enzymes."
+          }
         },
         {
           "id": "l39_q5",
@@ -16252,7 +17197,12 @@ window.SUBJECT_PHY101 = {
             "Route of transmission, reservoir, source, and incubation period"
           ],
           "answer": 1,
-          "explanation": "Antibiotics are classified across four dimensions: chemical class, mechanism of action, spectrum of activity, and bactericidal vs. bacteriostatic effect."
+          "explanation": "Antibiotics are systematically classified in four key ways: chemical class, mechanism of action, spectrum of activity, and bactericidal vs. bacteriostatic effect.",
+          "wrongReasons": {
+            "0": "Color, taste, molecular weight, and cost are physical/commercial attributes, not the four pharmacological classification systems.",
+            "2": "Gram stain, temperature, pH, and oxygen preference classify BACTERIA rather than antibiotics.",
+            "3": "Transmission route, reservoir, source, and incubation period belong to infectious disease epidemiology."
+          }
         },
         {
           "id": "l39_q6",
@@ -16265,7 +17215,12 @@ window.SUBJECT_PHY101 = {
             "Cell wall inhibitors and nucleic acid inhibitors"
           ],
           "answer": 2,
-          "explanation": "Penicillins, cephalosporins, tetracyclines, and macrolides group drugs by their shared chemical ring/molecular structure (chemical class)."
+          "explanation": "Penicillins, cephalosporins, tetracyclines, and macrolides group antibiotics by shared core chemical structure (chemical class).",
+          "wrongReasons": {
+            "0": "Broad-spectrum and narrow-spectrum classify antibiotics by SPECTRUM of activity, not chemical class.",
+            "1": "Bactericidal and bacteriostatic classify antibiotics by their EFFECT on bacterial survival/growth.",
+            "3": "Cell wall inhibitors and nucleic acid inhibitors classify antibiotics by MECHANISM OF ACTION."
+          }
         },
         {
           "id": "l39_q7",
@@ -16278,7 +17233,12 @@ window.SUBJECT_PHY101 = {
             "Classification by route of administration"
           ],
           "answer": 1,
-          "explanation": "Mechanism of action directly explains the exact cellular site and biochemical step disrupted by an antibiotic."
+          "explanation": "Grouping drugs by mechanism of action (cell wall synthesis, membrane disruption, 30S/50S protein synthesis, nucleic acid synthesis, or folate metabolism) directly explains HOW each antibiotic disables a bacterium.",
+          "wrongReasons": {
+            "0": "Spectrum only tells you HOW MANY bacterial types a drug covers, not the biochemical target or mechanism.",
+            "2": "Chemical class names the drug's molecular structure without directly spelling out its cellular target.",
+            "3": "Route of administration (oral, IV, topical) describes delivery into the body rather than antibacterial mechanism."
+          }
         },
         {
           "id": "l39_q8",
@@ -16291,7 +17251,12 @@ window.SUBJECT_PHY101 = {
             "Bacteriostatic drugs destroy bacterial cell membranes, whereas bactericidal drugs only bind plasmids"
           ],
           "answer": 0,
-          "explanation": "Bactericidal agents actively kill bacterial cells, whereas bacteriostatic agents halt multiplication so the host immune system can clear them."
+          "explanation": "Bactericidal antibiotics actively kill bacteria directly, whereas bacteriostatic antibiotics halt bacterial growth and multiplication so the host immune system can clear them.",
+          "wrongReasons": {
+            "1": "Both bactericidal and bacteriostatic drugs are antibacterial agents (neither treats viruses or fungi).",
+            "2": "Spectrum (broad vs. narrow) is independent of whether an antibiotic is bactericidal or bacteriostatic.",
+            "3": "This reverses and distorts both mechanisms—bactericidal drugs kill cells (e.g., cell wall/membrane lysis), while bacteriostatic drugs reversibly pause growth."
+          }
         },
         {
           "id": "l39_q9",
@@ -16304,7 +17269,12 @@ window.SUBJECT_PHY101 = {
             "Rifampin, sulfonamides, and trimethoprim"
           ],
           "answer": 2,
-          "explanation": "Penicillins, cephalosporins, and vancomycin block bacterial peptidoglycan cell wall synthesis."
+          "explanation": "Penicillins, cephalosporins (beta-lactams), and vancomycin (glycopeptide) block peptidoglycan cross-linking and bacterial cell wall synthesis, leading to osmotic lysis.",
+          "wrongReasons": {
+            "0": "Tetracyclines and aminoglycosides inhibit protein synthesis at the 30S ribosomal subunit.",
+            "1": "Macrolides and clindamycin inhibit protein synthesis at the 50S ribosomal subunit.",
+            "3": "Rifampin inhibits RNA synthesis, while sulfonamides and trimethoprim block the folate metabolic pathway."
+          }
         },
         {
           "id": "l39_q10",
@@ -16317,7 +17287,12 @@ window.SUBJECT_PHY101 = {
             "Sulfonamides"
           ],
           "answer": 0,
-          "explanation": "Polymyxins act like detergents that disrupt the integrity of the bacterial cell membrane."
+          "explanation": "Polymyxins act like cationic detergents that bind and disrupt bacterial cell membranes, causing lethal leakage of intracellular contents.",
+          "wrongReasons": {
+            "1": "Cephalosporins are beta-lactams that inhibit bacterial cell wall synthesis, not cell membrane disruption.",
+            "2": "Macrolides inhibit protein synthesis by binding the 50S ribosomal subunit.",
+            "3": "Sulfonamides are antimetabolites blocking bacterial folate synthesis."
+          }
         },
         {
           "id": "l39_q11",
@@ -16330,7 +17305,12 @@ window.SUBJECT_PHY101 = {
             "Rifampin and trimethoprim"
           ],
           "answer": 2,
-          "explanation": "Tetracyclines and aminoglycosides bind the prokaryotic 30S ribosomal subunit to halt protein synthesis."
+          "explanation": "Tetracyclines and aminoglycosides bind the bacterial 30S small ribosomal subunit to disrupt mRNA translation and block protein synthesis.",
+          "wrongReasons": {
+            "0": "Macrolides and clindamycin target the 50S large ribosomal subunit, not the 30S subunit.",
+            "1": "Penicillins and vancomycin inhibit bacterial cell wall synthesis rather than protein synthesis.",
+            "3": "Rifampin inhibits nucleic acid (RNA) synthesis and trimethoprim inhibits folate metabolism."
+          }
         },
         {
           "id": "l39_q12",
@@ -16343,7 +17323,12 @@ window.SUBJECT_PHY101 = {
             "Sulfonamides and rifampin"
           ],
           "answer": 1,
-          "explanation": "Macrolides and clindamycin bind the prokaryotic 50S ribosomal subunit to block protein elongation."
+          "explanation": "Macrolides and clindamycin bind the bacterial 50S large ribosomal subunit to block elongation/translocation during protein synthesis.",
+          "wrongReasons": {
+            "0": "Tetracyclines and aminoglycosides bind the 30S small ribosomal subunit, not 50S.",
+            "2": "Polymyxins disrupt cell membranes and cephalosporins inhibit cell wall synthesis.",
+            "3": "Sulfonamides block folate metabolism and rifampin inhibits RNA synthesis."
+          }
         },
         {
           "id": "l39_q13",
@@ -16356,7 +17341,12 @@ window.SUBJECT_PHY101 = {
             "Polymyxins and clindamycin"
           ],
           "answer": 2,
-          "explanation": "Rifampin inhibits nucleic acid (RNA) synthesis, while sulfonamides and trimethoprim block the bacterial folate metabolic pathway."
+          "explanation": "Rifampin inhibits bacterial nucleic acid (RNA) synthesis, while sulfonamides and trimethoprim block sequential steps in bacterial folate metabolism.",
+          "wrongReasons": {
+            "0": "Penicillins, cephalosporins, and vancomycin inhibit bacterial cell wall synthesis.",
+            "1": "Tetracyclines (30S) and macrolides (50S) inhibit ribosomal protein synthesis.",
+            "3": "Polymyxins disrupt cell membranes and clindamycin inhibits 50S protein synthesis."
+          }
         },
         {
           "id": "l39_q14",
@@ -16369,7 +17359,12 @@ window.SUBJECT_PHY101 = {
             "Inhibiting bacterial ribosomes immediately triggers antibody production"
           ],
           "answer": 1,
-          "explanation": "Because bacterial 70S (30S+50S) ribosomes differ structurally from human 80S ribosomes, antibiotics achieve selective toxicity with minimal human toxicity."
+          "explanation": "Bacterial 70S ribosomes (30S + 50S) differ structurally from human eukaryotic 80S ribosomes (40S + 60S), allowing selective toxicity—blocking bacterial protein synthesis with minimal harm to human cells.",
+          "wrongReasons": {
+            "0": "Human cells absolutely possess abundant cytoplasmic 80S ribosomes to synthesize host proteins.",
+            "2": "Ribosomes reside inside the bacterial cytoplasm, never outside the cell wall.",
+            "3": "Ribosome-targeting antibiotics block bacterial translation directly rather than triggering antibody production."
+          }
         },
         {
           "id": "l39_q15",
@@ -16382,7 +17377,12 @@ window.SUBJECT_PHY101 = {
             "1-D, 2-B, 3-A, 4-C"
           ],
           "answer": 1,
-          "explanation": "Penicillin targets cell wall (1-B), Tetracycline targets 30S ribosome (2-D), Polymyxin disrupts membrane (3-A), and Trimethoprim blocks folate pathway (4-C)."
+          "explanation": "Correct target matches: (1) Penicillin → B (cell wall), (2) Tetracycline → D (30S ribosome), (3) Polymyxin → A (cell membrane), and (4) Trimethoprim → C (folate pathway).",
+          "wrongReasons": {
+            "0": "Penicillin targets the cell wall (B), not the cell membrane (A), and Tetracycline targets 30S ribosomes (D).",
+            "2": "Tetracycline targets the 30S ribosome (D, not folate C), and Polymyxin targets the cell membrane (A, not 30S D).",
+            "3": "This swaps Penicillin (cell wall B) and Tetracycline (30S ribosome D)."
+          }
         },
         {
           "id": "l39_q16",
@@ -16395,7 +17395,12 @@ window.SUBJECT_PHY101 = {
             "Narrow-spectrum agents cannot be used once the causative organism is identified"
           ],
           "answer": 0,
-          "explanation": "Broad-spectrum antibiotics cover many bacterial groups (Gram+ and Gram-), while narrow-spectrum agents target a restricted group of bacteria."
+          "explanation": "Broad-spectrum antibiotics are active against a wide range of bacterial groups (e.g., many Gram-positives and Gram-negatives), whereas narrow-spectrum agents target only a restricted set of bacteria.",
+          "wrongReasons": {
+            "1": "Antibiotics never kill viruses—neither narrow-spectrum nor broad-spectrum.",
+            "2": "Broad-spectrum drugs actually carry HIGHER risk of dysbiosis, C. difficile, and resistance selection—not guaranteed superior safety.",
+            "3": "Once the causative pathogen is identified and susceptibility is known, switching TO a narrow-spectrum drug is actively preferred!"
+          }
         },
         {
           "id": "l39_q17",
@@ -16408,7 +17413,12 @@ window.SUBJECT_PHY101 = {
             "Plasmid size, flagellar count, and endospore shape"
           ],
           "answer": 1,
-          "explanation": "Choosing broad vs. narrow spectrum depends clinically on the likely pathogen, anatomical infection site, and susceptibility testing results."
+          "explanation": "Choosing between broad- and narrow-spectrum therapy depends clinically on the likely causative organism, the anatomical infection site, and laboratory antimicrobial susceptibility results.",
+          "wrongReasons": {
+            "0": "Height, hair color, and blood type do not determine antibiotic spectrum selection.",
+            "2": "Lab room temperature, agar color, and Gram-stain dye brand have no clinical bearing on drug spectrum choice.",
+            "3": "Plasmid size, flagellar count, and endospore shape do not guide clinical broad vs. narrow spectrum selection."
+          }
         },
         {
           "id": "l39_q18",
@@ -16421,7 +17431,12 @@ window.SUBJECT_PHY101 = {
             "Narrow-spectrum drugs also cover any hidden viral co-infections"
           ],
           "answer": 1,
-          "explanation": "Once susceptibility is known, narrow-spectrum antibiotics spare normal microbiota (reducing dysbiosis/C. diff) and curb selective pressure for resistance."
+          "explanation": "Once the pathogen and its susceptibility are known, narrow-spectrum therapy spares healthy host microbiota (preventing dysbiosis/C. difficile/Candida) and reduces selective pressure driving antibiotic resistance.",
+          "wrongReasons": {
+            "0": "Kirby-Bauer zone diameter depends on agar diffusion properties and is not inherently wider for narrow-spectrum drugs.",
+            "2": "Broad-spectrum drugs can also kill susceptible bacteria, but they cause unnecessary collateral damage to normal flora.",
+            "3": "Antibiotics have zero effect against viral co-infections regardless of spectrum."
+          }
         },
         {
           "id": "l39_q19",
@@ -16434,7 +17449,12 @@ window.SUBJECT_PHY101 = {
             "Diffusion, osmosis, endocytosis, and exocytosis"
           ],
           "answer": 0,
-          "explanation": "Bacteria resist antibiotics through four core biochemical strategies: enzymatic drug inactivation, reduced drug entry, target alteration, and metabolic bypass."
+          "explanation": "Bacteria resist antibiotics via four classic biochemical mechanisms: (1) enzymatic drug inactivation, (2) reduced drug entry (altered permeability/porins), (3) altered drug target, and (4) metabolic bypass.",
+          "wrongReasons": {
+            "1": "Binary fission, conjugation, sporulation, and chemotaxis are normal bacterial life/survival processes, not the four biochemical resistance mechanisms.",
+            "2": "Phagocytosis, opsonization, inflammation, and fever are HOST innate immune defenses.",
+            "3": "Diffusion, osmosis, endocytosis, and exocytosis are general membrane transport processes."
+          }
         },
         {
           "id": "l39_q20",
@@ -16447,7 +17467,12 @@ window.SUBJECT_PHY101 = {
             "By evaporation during autoclaving"
           ],
           "answer": 1,
-          "explanation": "Mobile plasmids rapidly transfer antibiotic resistance genes horizontally between bacterial cells and even across species."
+          "explanation": "Antibiotic resistance genes spread rapidly across bacterial populations—even between different species—on mobile plasmids transferred via horizontal gene transfer (such as conjugation).",
+          "wrongReasons": {
+            "0": "Bacteria are prokaryotes and do not contain eukaryotic mitochondria.",
+            "2": "Influenza virus infects animal respiratory cells, not bacteria, and does not transfer bacterial resistance genes.",
+            "3": "Autoclaving uses high-pressure steam (121°C) to kill vegetative bacteria rather than spreading resistance genes."
+          }
         },
         {
           "id": "l39_q21",
@@ -16460,7 +17485,12 @@ window.SUBJECT_PHY101 = {
             "The bacterium switches to an alternative folate metabolic pathway"
           ],
           "answer": 1,
-          "explanation": "Beta-lactamase enzymes hydrolyze and destroy the beta-lactam ring of susceptible penicillins, neutralizing the drug (drug inactivation)."
+          "explanation": "Beta-lactamase enzymes cleave and destroy the beta-lactam ring of susceptible penicillins—classic enzymatic drug inactivation that renders the antibiotic ineffective.",
+          "wrongReasons": {
+            "0": "Penicillins target cell-wall synthesis enzymes (PBPs), not 30S ribosomes, and beta-lactamase destroys rather than strengthens binding.",
+            "2": "Beta-lactamase chemically hydrolyzes the drug itself rather than blocking outer-membrane porins.",
+            "3": "Switching to an alternative folate route describes metabolic bypass (e.g., trimethoprim/sulfonamide resistance), not beta-lactamase."
+          }
         },
         {
           "id": "l39_q22",
@@ -16473,7 +17503,12 @@ window.SUBJECT_PHY101 = {
             "Metabolic bypass"
           ],
           "answer": 2,
-          "explanation": "Mutated outer-membrane porin channels block antibiotic molecules from diffusing into the bacterial cell (reduced drug entry)."
+          "explanation": "Mutations that narrow, alter, or eliminate outer-membrane porin channels block the antibiotic from entering the Gram-negative cell—a classic example of reduced drug entry (altered permeability).",
+          "wrongReasons": {
+            "0": "Drug destruction uses enzymes like beta-lactamase to break down the antibiotic chemically.",
+            "1": "Target alteration modifies the internal binding site (such as ribosomes or PBPs), not outer-membrane porin entry channels.",
+            "3": "Metabolic bypass builds an alternate enzymatic route around a blocked pathway like folate synthesis."
+          }
         },
         {
           "id": "l39_q23",
@@ -16486,7 +17521,12 @@ window.SUBJECT_PHY101 = {
             "Metabolic bypass"
           ],
           "answer": 2,
-          "explanation": "Modifying a ribosomal protein or penicillin-binding protein prevents the drug from docking at its active site (altered target)."
+          "explanation": "Mutating or modifying the molecular binding site on a ribosome or cell-wall penicillin-binding protein (PBP) so the drug can no longer attach is the 'altered target' resistance mechanism.",
+          "wrongReasons": {
+            "0": "Drug inactivation chemically destroys the antibiotic molecule itself (e.g., beta-lactamase).",
+            "1": "Reduced drug entry blocks the drug from crossing the outer membrane (e.g., porin mutations).",
+            "3": "Metabolic bypass circumvents a blocked metabolic pathway rather than mutating a ribosomal/PBP binding site."
+          }
         },
         {
           "id": "l39_q24",
@@ -16499,7 +17539,12 @@ window.SUBJECT_PHY101 = {
             "Cell membrane disruption"
           ],
           "answer": 0,
-          "explanation": "Developing an alternative enzymatic route to synthesize folate despite drug blockade exemplifies metabolic bypass."
+          "explanation": "Acquiring an alternative enzyme or biochemical route to synthesize an essential metabolite (such as folate) despite an antibiotic blocking the normal pathway is 'metabolic bypass'.",
+          "wrongReasons": {
+            "1": "Drug inactivation by beta-lactamase chemically cleaves beta-lactam antibiotics rather than bypassing folate synthesis.",
+            "2": "Reduced drug entry via porin changes blocks uptake across the outer membrane.",
+            "3": "Cell membrane disruption is the mechanism of action of polymyxin antibiotics, not a bacterial resistance bypass."
+          }
         },
         {
           "id": "l39_q25",
@@ -16512,7 +17557,12 @@ window.SUBJECT_PHY101 = {
             "Ignore patient allergies and organ function when selecting an antibiotic"
           ],
           "answer": 1,
-          "explanation": "Rational antimicrobial stewardship uses antibiotics only for suspected/confirmed bacterial infections, guided by cultures/susceptibility with proper drug, dose, interval, and duration."
+          "explanation": "Rational antimicrobial stewardship means prescribing antibiotics only when bacterial infection is suspected/confirmed, using cultures and susceptibility tests when indicated, and choosing the right drug, dose, dosing interval, and duration.",
+          "wrongReasons": {
+            "0": "Prescribing broad-spectrum antibiotics for viral colds is irrational misuse that accelerates antimicrobial resistance.",
+            "2": "Under-dosing for a single day fails to eradicate the infection and selects for resistant bacterial survivors.",
+            "3": "Ignoring patient allergies (risking anaphylaxis) or renal/hepatic organ function (risking severe toxicity) violates safe prescribing."
+          }
         },
         {
           "id": "l39_q26",
@@ -16525,7 +17575,12 @@ window.SUBJECT_PHY101 = {
             "Only whether the patient has had a common cold in the past"
           ],
           "answer": 0,
-          "explanation": "Safe prescribing accounts for patient-specific variables: infection site, age, pregnancy status, drug allergies, and kidney/liver organ function."
+          "explanation": "Safe, effective antibiotic selection must always account for the patient's infection site, age, pregnancy status, drug allergies, and kidney/liver organ function.",
+          "wrongReasons": {
+            "1": "Brand preference never overrides clinical safety, allergies, susceptibility, or pharmacokinetics.",
+            "2": "The cost of a lab agar plate has no relevance to clinical antibiotic choice for a patient.",
+            "3": "Past viral common colds do not dictate rational antibacterial selection."
+          }
         },
         {
           "id": "l39_q27",
@@ -16538,7 +17593,12 @@ window.SUBJECT_PHY101 = {
             "It converts viruses into antibiotic-resistant fungi"
           ],
           "answer": 1,
-          "explanation": "Inappropriate antibiotic exposure wipes out susceptible microbes while selecting for resistant mutants to dominate and spread."
+          "explanation": "Inappropriate antibiotic exposure creates strong selective pressure: susceptible bacteria are wiped out while naturally resistant mutants survive, multiply freely without competition, and spread their resistance genes.",
+          "wrongReasons": {
+            "0": "Human eukaryotic cells cannot mutate into bacteria—resistance arises inside bacterial populations.",
+            "2": "Antibiotic overuse selects FOR (not destroys) beta-lactamase–producing resistant strains.",
+            "3": "Viruses cannot convert into fungi under antibiotic exposure."
+          }
         },
         {
           "id": "l39_q28",
@@ -16551,7 +17611,12 @@ window.SUBJECT_PHY101 = {
             "The concentration of beta-lactamase in human blood"
           ],
           "answer": 1,
-          "explanation": "Kirby-Bauer disk diffusion measures the millimeter diameter of the clear zone of growth inhibition surrounding each antibiotic disk on agar."
+          "explanation": "In the Kirby-Bauer disk diffusion assay, antibiotic diffuses outward from a paper disk into seeded agar, and technologists measure the diameter (in mm) of the clear zone of inhibition where bacteria failed to grow.",
+          "wrongReasons": {
+            "0": "Kirby-Bauer measures antimicrobial growth inhibition on agar, not a molecule's molecular weight.",
+            "2": "Kirby-Bauer tests bacterial susceptibility on solid agar, not intracellular viral counts.",
+            "3": "Kirby-Bauer does not measure beta-lactamase concentration in human blood."
+          }
         },
         {
           "id": "l39_q29",
@@ -16564,7 +17629,12 @@ window.SUBJECT_PHY101 = {
             "By multiplying the zone size by 10,000"
           ],
           "answer": 1,
-          "explanation": "Because drugs diffuse at different rates, raw millimeter zone sizes must be compared against standardized organism- and drug-specific breakpoints."
+          "explanation": "Raw millimeter zone sizes must be compared against standardized clinical breakpoints (CLSI/EUCAST tables) specific to that exact drug and bacterial species to classify the isolate as Susceptible, Intermediate, or Resistant.",
+          "wrongReasons": {
+            "0": "Different drugs diffuse at different rates in agar, so the physically widest circle is NOT automatically the best drug.",
+            "2": "Dividing zone diameter by patient age is clinically meaningless.",
+            "3": "Multiplying by 10,000 is used for serial dilution viable counts (CFU/ml), not Kirby-Bauer breakpoints."
+          }
         },
         {
           "id": "l39_q30",
@@ -16577,7 +17647,12 @@ window.SUBJECT_PHY101 = {
             "The highest concentration of bacteria found in a urine sample"
           ],
           "answer": 1,
-          "explanation": "MIC (Minimum Inhibitory Concentration) is the lowest concentration of an antimicrobial agent that prevents visible bacterial growth in vitro."
+          "explanation": "The Minimum Inhibitory Concentration (MIC) is the lowest concentration of an antimicrobial drug that prevents visible bacterial growth in broth or on agar.",
+          "wrongReasons": {
+            "0": "The upper safe limit before patient harm relates to toxic concentration/therapeutic window, not MIC.",
+            "2": "The dose killing 50% of experimental animals is LD50 (Lecture 38), not MIC.",
+            "3": "Bacterial load in urine is measured in CFU/ml, not MIC."
+          }
         },
         {
           "id": "l39_q31",
@@ -16590,7 +17665,12 @@ window.SUBJECT_PHY101 = {
             "Yes, because all antibiotics diffuse at the exact same speed through agar"
           ],
           "answer": 1,
-          "explanation": "A wider Kirby-Bauer zone does not automatically mean clinical superiority because diffusion speed varies by drug—standardized breakpoints and clinical context decide."
+          "explanation": "A wider Kirby-Bauer zone does NOT automatically mean a drug is clinically superior—larger molecules diffuse slower through agar than small ones, so zones must be judged against drug-specific breakpoints plus clinical factors (site penetration, toxicity, allergies).",
+          "wrongReasons": {
+            "0": "Comparing raw millimeters between two different antibiotics ignores their different agar diffusion rates and breakpoints.",
+            "2": "A larger zone indicates greater inhibition around the disk, not complete resistance (resistance gives a tiny or zero zone).",
+            "3": "Antibiotics differ greatly in molecular size and solubility, so they diffuse through agar at very different speeds."
+          }
         },
         {
           "id": "l39_q32",
@@ -16603,7 +17683,12 @@ window.SUBJECT_PHY101 = {
             "Improved organ function and higher microbial diversity"
           ],
           "answer": 0,
-          "explanation": "Major clinical adverse effects of antimicrobial therapy fall into allergic hypersensitivity reactions (including anaphylaxis) and direct organ/drug toxicity."
+          "explanation": "Antimicrobial therapy carries two major adverse-effect categories: hypersensitivity/allergic reactions (ranging from rash to life-threatening anaphylaxis) and direct organ/drug toxicity (e.g., renal, hepatic, or ototoxicity).",
+          "wrongReasons": {
+            "1": "Enhanced immunity and faster wound healing are desirable outcomes, not adverse drug reactions.",
+            "2": "Antibiotics actually disrupt vitamin K–producing gut flora (potentially LOWERING vitamin K), rather than increasing it.",
+            "3": "Antibiotics often REDUCE microbial diversity (dysbiosis) and can impair—not improve—organ function when toxic."
+          }
         },
         {
           "id": "l39_q33",
@@ -16616,7 +17701,12 @@ window.SUBJECT_PHY101 = {
             "By disrupting bacterial 30S ribosomal subunits"
           ],
           "answer": 1,
-          "explanation": "Antiviral drugs work by selectively blocking specific steps in the viral replication cycle inside host cells."
+          "explanation": "Antiviral drugs inhibit viral infections by targeting specific virus-encoded enzymes or steps in the viral replication cycle (such as attachment, entry, polymerase/reverse transcriptase, protease, or release).",
+          "wrongReasons": {
+            "0": "Viruses lack peptidoglycan cell walls—peptidoglycan inhibition is an antibacterial mechanism.",
+            "2": "Ergosterol is a sterol in FUNGAL membranes (targeted by antifungals), not in viruses.",
+            "3": "30S ribosomal subunits belong strictly to BACTERIA, not viruses."
+          }
         },
         {
           "id": "l39_q34",
@@ -16629,7 +17719,12 @@ window.SUBJECT_PHY101 = {
             "Sulfonamides, trimethoprim, and rifampin"
           ],
           "answer": 2,
-          "explanation": "The three major antifungal drug classes covered in lecture are polyenes, azoles, and allylamines."
+          "explanation": "The three major antifungal drug classes highlighted are polyenes (e.g., amphotericin B), azoles (e.g., fluconazole), and allylamines (e.g., terbinafine), all exploiting fungal membrane/ergosterol biology.",
+          "wrongReasons": {
+            "0": "Penicillins, cephalosporins, and vancomycin are ANTIBACTERIAL cell-wall inhibitors, not antifungals.",
+            "1": "Tetracyclines, aminoglycosides, and macrolides are ANTIBACTERIAL 30S/50S ribosome inhibitors.",
+            "3": "Sulfonamides, trimethoprim, and rifampin are ANTIBACTERIAL folate/RNA inhibitors."
+          }
         },
         {
           "id": "l39_q35",
@@ -16642,7 +17737,12 @@ window.SUBJECT_PHY101 = {
             "Amphotericin B works exclusively by blocking viral DNA replication"
           ],
           "answer": 0,
-          "explanation": "Amphotericin B is a polyene antifungal that binds ergosterol in fungal membranes—a target absent from bacteria—showing why drug classes are organism-specific."
+          "explanation": "Amphotericin B is a polyene antifungal that binds ergosterol—a unique sterol present in fungal cell membranes that bacteria completely lack—demonstrating why antimicrobials must match organism-specific targets.",
+          "wrongReasons": {
+            "1": "Neither fungi nor viruses have bacterial peptidoglycan cell walls, and amphotericin B targets ergosterol.",
+            "2": "Amphotericin B is a polyene antifungal, not a beta-lactam antibiotic.",
+            "3": "Amphotericin B disrupts fungal cell membranes rather than blocking viral DNA replication."
+          }
         },
         {
           "id": "l39_q36",
@@ -16655,7 +17755,12 @@ window.SUBJECT_PHY101 = {
             "Mycoplasma species have outer-membrane porins that pump out beta-lactams"
           ],
           "answer": 1,
-          "explanation": "Beta-lactams inhibit peptidoglycan cell wall synthesis, so Mycoplasma species (which naturally lack a cell wall) are intrinsically resistant."
+          "explanation": "Beta-lactams (penicillins and cephalosporins) act exclusively by inhibiting bacterial peptidoglycan cell wall synthesis—because Mycoplasma species naturally lack a cell wall, beta-lactams have no target and are completely ineffective.",
+          "wrongReasons": {
+            "0": "Mycoplasma resistance to beta-lactams is intrinsic due to lacking a cell wall altogether, not beta-lactamase production.",
+            "2": "Mycoplasma species are tiny cell-wall-less BACTERIA (not viruses).",
+            "3": "Mycoplasma has only a sterol-stabilized plasma membrane and lacks a Gram-negative outer membrane with porins."
+          }
         },
         {
           "id": "l39_q37",
@@ -16668,7 +17773,12 @@ window.SUBJECT_PHY101 = {
             "Viral replication (Cephalosporin) and 50S ribosomal subunit (Trimethoprim)"
           ],
           "answer": 0,
-          "explanation": "Vancomycin inhibits bacterial cell wall synthesis and macrolides/clindamycin inhibit the 50S ribosomal subunit."
+          "explanation": "Vancomycin inhibits bacterial cell wall synthesis, and macrolides/clindamycin inhibit bacterial protein synthesis at the 50S ribosomal subunit—both pairings are completely accurate.",
+          "wrongReasons": {
+            "1": "This swaps the targets—Tetracycline inhibits the 30S ribosome (not cell wall) and Penicillin inhibits the cell wall (not 30S ribosome).",
+            "2": "This swaps/misassigns both—Rifampin inhibits nucleic acid (RNA) synthesis (not cell membrane) and Polymyxin disrupts cell membranes (not folate).",
+            "3": "Cephalosporins target bacterial cell walls (not viral replication) and Trimethoprim blocks the folate pathway (not the 50S ribosome)."
+          }
         },
         {
           "id": "l39_q38",
@@ -16681,7 +17791,12 @@ window.SUBJECT_PHY101 = {
             "Antibacterial drugs are never associated with adverse effects, whereas antiviral drugs always cause anaphylaxis"
           ],
           "answer": 0,
-          "explanation": "Antibacterials disrupt unique bacterial structures/pathways (cell wall, 70S ribosomes, folate), whereas antivirals interrupt viral replication steps inside host cells."
+          "explanation": "Antibacterial drugs exploit uniquely bacterial structures and metabolism (peptidoglycan cell walls, 70S ribosomes, folate synthesis), whereas antiviral drugs must selectively block specific steps of viral replication inside host cells.",
+          "wrongReasons": {
+            "1": "Antibacterial drugs treat BACTERIA (not fungi), and antivirals target viruses (not bacteria).",
+            "2": "Polyenes and azoles are ANTIFUNGALS (not antivirals), and reverse transcriptase is a viral/retroviral target.",
+            "3": "Antibacterials definitely carry allergy (including anaphylaxis) and toxicity risks, and antivirals do not always cause anaphylaxis."
+          }
         }
       ]
     },
@@ -16705,7 +17820,12 @@ window.SUBJECT_PHY101 = {
             "A harmless microorganism that lives only in soil"
           ],
           "answer": 1,
-          "explanation": "A pathogen is broadly any disease-causing germ—including a virus, bacterium, fungus, or parasite."
+          "explanation": "In infectious disease biology, a pathogen is broadly any disease-causing germ—whether a virus, bacterium, fungus, or parasite.",
+          "wrongReasons": {
+            "0": "Pathogens encompass bacteria, fungi, parasites, and viruses targeting all organ systems, not solely viruses inside RBCs.",
+            "2": "An arthropod (mosquito or tick) carrying a germ between hosts is a VECTOR, not the pathogen itself.",
+            "3": "A harmless soil organism that does not cause disease is non-pathogenic."
+          }
         },
         {
           "id": "l40_q2",
@@ -16718,7 +17838,12 @@ window.SUBJECT_PHY101 = {
             "A vaccine given to prevent viral transmission"
           ],
           "answer": 1,
-          "explanation": "A reservoir is the natural living or non-living place (animal, human, soil, water) where a germ normally lives and multiplies."
+          "explanation": "A reservoir is the natural living or non-living place where a germ normally lives, multiplies, and persists (such as an animal species, humans, soil, or water).",
+          "wrongReasons": {
+            "0": "A living insect injecting a germ through a bite is a VECTOR, not the general definition of a reservoir.",
+            "2": "A sudden spread of cases across multiple continents defines a PANDEMIC, not a reservoir.",
+            "3": "A vaccine is a preventive immunizing tool, not a pathogen reservoir."
+          }
         },
         {
           "id": "l40_q3",
@@ -16731,7 +17856,12 @@ window.SUBJECT_PHY101 = {
             "A bacterium that causes a chronic infection"
           ],
           "answer": 1,
-          "explanation": "A vector is a living organism—typically an arthropod like a mosquito or tick—that carries a pathogen between hosts."
+          "explanation": "A vector is a living organism (typically an arthropod such as a mosquito or tick) that carries and transmits a pathogen from one host to another.",
+          "wrongReasons": {
+            "0": "The animal species where a zoonotic germ naturally persists is the ANIMAL RESERVOIR, not necessarily a vector.",
+            "2": "Non-living contaminated media like raw milk or water are VEHICLES (or fomites), whereas vectors are living organisms.",
+            "3": "A bacterium causing chronic illness is a PATHOGEN, not a vector."
+          }
         },
         {
           "id": "l40_q4",
@@ -16744,7 +17874,12 @@ window.SUBJECT_PHY101 = {
             "An old disease that returns solely due to low childhood vaccination"
           ],
           "answer": 1,
-          "explanation": "A zoonosis is an infectious disease that naturally transmits from animals to humans."
+          "explanation": "A zoonosis is an infectious disease that naturally resides in animals and jumps/spreads from animals to humans (e.g., MERS, rabies, brucellosis).",
+          "wrongReasons": {
+            "0": "Infections acquired exclusively inside hospitals are nosocomial (hospital-acquired) infections, not zoonoses.",
+            "2": "Zoonoses are infectious diseases transmitted from animals, not non-infectious metabolic disorders.",
+            "3": "An old controlled disease returning due to low vaccination (like measles) is a RE-EMERGING infection, not the definition of zoonosis."
+          }
         },
         {
           "id": "l40_q5",
@@ -16757,7 +17892,12 @@ window.SUBJECT_PHY101 = {
             "There is no difference between an epidemic and a pandemic"
           ],
           "answer": 1,
-          "explanation": "An outbreak/epidemic is a sudden excess of cases in one area, while a pandemic is an epidemic that spreads across multiple countries and continents."
+          "explanation": "An outbreak or epidemic is a sudden increase of cases above expected levels in a specific area/time, whereas a pandemic is an epidemic that spreads internationally across many countries and continents.",
+          "wrongReasons": {
+            "0": "This reverses the two—an outbreak is local to one place, while a pandemic spans multiple countries and continents.",
+            "2": "Both outbreaks and pandemics can be caused by viruses, bacteria, or other pathogens—not bacteria vs. fungi.",
+            "3": "Geographic scale sharply separates a localized outbreak/epidemic from a multi-continent pandemic."
+          }
         },
         {
           "id": "l40_q6",
@@ -16770,7 +17910,12 @@ window.SUBJECT_PHY101 = {
             "Because a vaccine was already widely available in 2019"
           ],
           "answer": 1,
-          "explanation": "Early COVID-19 in Wuhan was initially classified as an outbreak because cases were newly emerging and localized to one city before global spread."
+          "explanation": "When SARS-CoV-2 first appeared in late 2019, cases were initially concentrated in one local city (Wuhan)—fitting the definition of an outbreak before international spread turned it into a pandemic.",
+          "wrongReasons": {
+            "0": "SARS-CoV-2 is a coronavirus (an RNA virus), not a bacterium.",
+            "2": "Human-to-human transmission definitely occurred in Wuhan—geographic containment to one city is why it began as an outbreak.",
+            "3": "No COVID-19 vaccine existed in 2019 when the Wuhan outbreak began."
+          }
         },
         {
           "id": "l40_q7",
@@ -16783,7 +17928,12 @@ window.SUBJECT_PHY101 = {
             "Emerging = always non-zoonotic; Re-emerging = always caused by RNA viruses"
           ],
           "answer": 1,
-          "explanation": "Emerging diseases are new, spreading to new regions, or rapidly increasing; re-emerging diseases are older controlled diseases returning after declining."
+          "explanation": "Emerging infections are NEW in humans, spreading to NEW geographic areas, or rising rapidly; re-emerging infections are OLD diseases that were previously controlled/declining but are now coming back.",
+          "wrongReasons": {
+            "0": "This reverses emerging and re-emerging completely.",
+            "2": "Both emerging and re-emerging diseases include viruses, bacteria, and parasites—not strictly parasites vs. mosquitoes.",
+            "3": "Most emerging infections ARE zoonotic (3 in 4) and frequently RNA viruses, so 'always non-zoonotic' is backwards."
+          }
         },
         {
           "id": "l40_q8",
@@ -16796,7 +17946,12 @@ window.SUBJECT_PHY101 = {
             "Universal pasteurization of milk and clean water access"
           ],
           "answer": 1,
-          "explanation": "Re-emerging infections typically bounce back due to antimicrobial drug resistance, falling vaccination rates, or weakened public health services."
+          "explanation": "Previously controlled diseases typically re-emerge because of antimicrobial drug resistance (e.g., MDR-TB), falling vaccination rates (e.g., measles), or weakened health services.",
+          "wrongReasons": {
+            "0": "A brand-new coronavirus appearing in one city creates a NEW EMERGING disease rather than a re-emerging old disease.",
+            "2": "Eradicating arthropod vectors would PREVENT vector-borne disease rather than causing re-emergence.",
+            "3": "Pasteurizing milk and clean water prevent infections like brucellosis and cholera rather than driving re-emergence."
+          }
         },
         {
           "id": "l40_q9",
@@ -16809,7 +17964,12 @@ window.SUBJECT_PHY101 = {
             "They spread very slowly and never cross borders"
           ],
           "answer": 1,
-          "explanation": "Emerging infections frequently originate as animal zoonoses and are often fast-mutating RNA viruses capable of quickly generating new strains."
+          "explanation": "Emerging infectious diseases frequently originate in animals (starting as zoonoses) and are commonly fast-mutating RNA viruses that rapidly generate new strains.",
+          "wrongReasons": {
+            "0": "Roughly 3 in 4 emerging human infections originate in animals—not rarely in animals or sterile water.",
+            "2": "At initial emergence, vaccines, specific drugs, and diagnostic tests are usually NOT yet available.",
+            "3": "Thanks to global air travel and crowds, emerging infections can cross borders and spread rapidly worldwide."
+          }
         },
         {
           "id": "l40_q10",
@@ -16822,7 +17982,12 @@ window.SUBJECT_PHY101 = {
             "Because they are always mild and resolve without treatment"
           ],
           "answer": 1,
-          "explanation": "At onset, novel emerging pathogens often lack vaccines, drugs, or lab tests, allowing rapid surges that overwhelm hospitals and disrupt economies and daily life."
+          "explanation": "Because an emerging pathogen is new to human medicine, vaccines, specific drugs, and lab tests often do not exist yet—allowing rapid spread that overwhelms hospitals and disrupts health, economies, and daily life.",
+          "wrongReasons": {
+            "0": "Microbes constantly mutate/adapt, and major emerging outbreaks (like COVID-19) heavily impact hospitals and societies.",
+            "2": "Once spillover reaches humans, emerging diseases can profoundly disrupt human health and society.",
+            "3": "Many emerging infections (e.g., MERS, Ebola, severe COVID-19) carry high morbidity and mortality rather than always being mild."
+          }
         },
         {
           "id": "l40_q11",
@@ -16835,7 +18000,12 @@ window.SUBJECT_PHY101 = {
             "Zika"
           ],
           "answer": 2,
-          "explanation": "Measles is a classic re-emerging infection that resurges whenever childhood vaccination coverage drops."
+          "explanation": "Measles is a classic RE-emerging infection: an old vaccine-preventable disease that was widely controlled but returns whenever childhood vaccination coverage drops.",
+          "wrongReasons": {
+            "0": "COVID-19 (SARS-CoV-2, first seen in 2019) is a newly EMERGING infection, not re-emerging.",
+            "1": "MERS (MERS-CoV, first found in 2012) is an EMERGING zoonotic infection.",
+            "3": "Zika virus spreading rapidly into new regions is an EMERGING infection."
+          }
         },
         {
           "id": "l40_q12",
@@ -16848,7 +18018,12 @@ window.SUBJECT_PHY101 = {
             "Mosquitoes"
           ],
           "answer": 1,
-          "explanation": "Dromedary camels are the primary animal reservoir of MERS-CoV."
+          "explanation": "Dromedary (one-humped) camels are the main animal reservoir carrying MERS-CoV (Middle East Respiratory Syndrome coronavirus).",
+          "wrongReasons": {
+            "0": "Dogs are a classic reservoir for rabies, not MERS-CoV.",
+            "2": "Chickens/poultry are reservoirs for avian influenza and Salmonella, not MERS-CoV.",
+            "3": "Mosquitoes are arthropod vectors for dengue, Zika, and malaria—not the reservoir of MERS-CoV."
+          }
         },
         {
           "id": "l40_q13",
@@ -16861,7 +18036,12 @@ window.SUBJECT_PHY101 = {
             "Children and adults"
           ],
           "answer": 1,
-          "explanation": "One Health explicitly recognizes the interconnected health of humans, animals, and the environment."
+          "explanation": "One Health is the integrated framework recognizing that human health, animal health, and environmental health are deeply interconnected.",
+          "wrongReasons": {
+            "0": "One Health goes far beyond human doctors and nurses to include veterinarians, farmers, and environmental scientists.",
+            "2": "Hospitals and clinics belong solely to the human health sector and omit animal and environmental health.",
+            "3": "Children and adults are both within the human health sector alone."
+          }
         },
         {
           "id": "l40_q14",
@@ -16874,7 +18054,12 @@ window.SUBJECT_PHY101 = {
             "All three are bacterial diseases transmitted exclusively by ticks"
           ],
           "answer": 0,
-          "explanation": "COVID-19 (SARS-CoV-2, 2019 pandemic), MERS (MERS-CoV, Saudi Arabia 2012, camels), and Zika (Aedes mosquito, congenital harm) are all emerging viral infections."
+          "explanation": "All three emerging viruses match accurately: COVID-19 (SARS-CoV-2, 2019 pandemic), MERS (MERS-CoV, Saudi Arabia 2012, camels), and Zika (Zika virus, Aedes mosquitoes, harms unborn babies).",
+          "wrongReasons": {
+            "1": "This scrambles every single pathogen—TB is a re-emerging bacterium, not COVID-19; Dengue is not MERS; Measles is not Zika.",
+            "2": "This swaps Dengue, Zika, and SARS-CoV-2 across the wrong diseases.",
+            "3": "COVID-19, MERS, and Zika are all VIRAL diseases—none is a tick-borne bacterium."
+          }
         },
         {
           "id": "l40_q15",
@@ -16887,7 +18072,12 @@ window.SUBJECT_PHY101 = {
             "All three first appeared in 2019 as respiratory coronaviruses"
           ],
           "answer": 0,
-          "explanation": "TB (re-emerging via HIV/MDR strains), Measles (re-emerging via low vaccination), and Dengue (emerging in new areas like Jeddah/Makkah via Aedes mosquitoes) match the lecture examples."
+          "explanation": "Tuberculosis is re-emerging due to HIV and multidrug-resistant (MDR) strains; Measles re-emerges when childhood vaccination drops; and Dengue (Aedes mosquito) is emerging in new areas including Jeddah and Makkah.",
+          "wrongReasons": {
+            "1": "All three are major INFECTIOUS diseases (caused by M. tuberculosis, Measles virus, and Dengue virus), not genetic disorders.",
+            "2": "TB and Measles spread via airborne droplets/nuclei (not Aedes mosquitoes), and Dengue is mosquito-borne (not camel milk).",
+            "3": "Only SARS-CoV-2 (COVID-19) appeared in 2019 as a coronavirus—TB, Measles, and Dengue are distinct older/vector pathogens."
+          }
         },
         {
           "id": "l40_q16",
@@ -16900,7 +18090,12 @@ window.SUBJECT_PHY101 = {
             "High vaccination coverage, clean water, and proper waste management"
           ],
           "answer": 3,
-          "explanation": "High vaccination, clean water, and proper waste management prevent outbreaks rather than driving new disease emergence."
+          "explanation": "High vaccination coverage, clean water, and proper waste management PREVENT emerging/re-emerging diseases—they are NOT drivers causing new diseases to appear.",
+          "wrongReasons": {
+            "0": "Microbial mutation/AMR and global travel/mass gatherings (like Hajj & Umrah) ARE key drivers of emerging/spreading diseases.",
+            "1": "Climate change expanding vector ranges and land-use changes/deforestation bringing people near wildlife ARE major drivers.",
+            "2": "Close animal contact (farming, live markets, bushmeat) and weak health systems (war, poverty, low vaccination) ARE key drivers."
+          }
         },
         {
           "id": "l40_q17",
@@ -16913,7 +18108,12 @@ window.SUBJECT_PHY101 = {
             "They convert zoonotic diseases into non-contagious conditions"
           ],
           "answer": 0,
-          "explanation": "Mass gatherings such as Hajj and Umrah involve global travel and dense crowds that can accelerate person-to-person disease spread."
+          "explanation": "Large international mass gatherings like Hajj and Umrah bring millions of travelers into close contact from worldwide regions, exemplifying how travel and crowds facilitate rapid infectious disease spread.",
+          "wrongReasons": {
+            "1": "Mass gatherings do not stop RNA virus mutations; crowding actually gives pathogens more chances to transmit and evolve.",
+            "2": "Gatherings do not remove Aedes mosquitoes from coastal cities—vector control requires eliminating standing water.",
+            "3": "Travel and crowds increase transmission risk rather than making zoonoses non-contagious."
+          }
         },
         {
           "id": "l40_q18",
@@ -16926,7 +18126,12 @@ window.SUBJECT_PHY101 = {
             "Warmer weather destroys all viruses in the environment"
           ],
           "answer": 0,
-          "explanation": "Climate warming expands habitable geographic ranges for arthropod vectors like mosquitoes and ticks into previously unaffected regions."
+          "explanation": "Warmer global temperatures allow cold-sensitive arthropod vectors (such as Aedes mosquitoes and ticks) to survive and breed in new geographic areas, introducing vector-borne diseases there.",
+          "wrongReasons": {
+            "1": "Climate change involves warming trends and does not halt bacterial mutation.",
+            "2": "Vector breeding and geographic distribution are directly tied to temperature and rainfall shifts.",
+            "3": "Environmental warming expands vector habitats and survival rather than sterilizing all viruses."
+          }
         },
         {
           "id": "l40_q19",
@@ -16939,7 +18144,12 @@ window.SUBJECT_PHY101 = {
             "None of the known or emerging human infectious diseases come from animals"
           ],
           "answer": 1,
-          "explanation": "Roughly 6 in 10 known human infectious diseases and 3 in 4 new/emerging infectious diseases originate from animals."
+          "explanation": "Key One Health epidemiology statistics: roughly 6 in 10 (60%) known human infectious diseases can spread from animals, and 3 in 4 (75%) new or emerging infectious diseases originate in animals.",
+          "wrongReasons": {
+            "0": "1 in 10 and 1 in 4 drastically underestimate the huge zoonotic share of human infections (6/10 and 3/4).",
+            "2": "9 in 10 overestimates known human diseases (6 in 10) and 2 in 4 underestimates emerging diseases (3 in 4).",
+            "3": "The majority of human and emerging infectious diseases actually DO have animal origins."
+          }
         },
         {
           "id": "l40_q20",
@@ -16952,7 +18162,12 @@ window.SUBJECT_PHY101 = {
             "The process of pasteurizing milk in a factory"
           ],
           "answer": 0,
-          "explanation": "Spillover is the critical cross-species transmission event where a pathogen jumps from an animal reservoir into humans."
+          "explanation": "Spillover is the critical cross-species transmission event in which a pathogen jumps from its natural animal reservoir into a human host.",
+          "wrongReasons": {
+            "1": "Evaporation of standing water is a physical weather event (helpful for reducing mosquito breeding), not biological spillover.",
+            "2": "Recovery after antibiotics is clinical treatment success, not spillover.",
+            "3": "Pasteurization heats milk to kill pathogens and PREVENT spillover of milk-borne zoonoses like brucellosis."
+          }
         },
         {
           "id": "l40_q21",
@@ -16965,7 +18180,12 @@ window.SUBJECT_PHY101 = {
             "Rabies and brucellosis spread rapidly from person to person in crowded markets"
           ],
           "answer": 0,
-          "explanation": "Spillover moves from animal reservoir → human contact (animals, raw milk/meat, waste, vector bite) → human infection; some then spread person-to-person, while rabies and brucellosis usually stop at the first human."
+          "explanation": "Spillover starts in a healthy-looking animal reservoir (bats, camels, birds) → human contact (animals, raw milk/meat, waste, or vector bite) → human infection; some then spread person-to-person into outbreaks, while others (rabies, brucellosis) usually stop at the infected human.",
+          "wrongReasons": {
+            "1": "Many zoonotic spillovers never achieve sustained human-to-human spread and do not cause global pandemics.",
+            "2": "Animal reservoirs often carry the pathogen asymptomatically WITHOUT becoming sick or dying.",
+            "3": "Rabies and brucellosis are classic examples of zoonoses that usually STOP at the first human rather than spreading rapidly person-to-person."
+          }
         },
         {
           "id": "l40_q22",
@@ -16978,7 +18198,12 @@ window.SUBJECT_PHY101 = {
             "First identified in 2012; causes only mild asymptomatic carriage; main reservoir is rodents"
           ],
           "answer": 1,
-          "explanation": "MERS was first identified in Saudi Arabia in 2012; it is a coronavirus carried by dromedary camels causing fever, cough, and pneumonia."
+          "explanation": "MERS (Middle East Respiratory Syndrome) was first identified in Saudi Arabia in 2012; it is caused by a coronavirus (MERS-CoV) that produces fever, cough, and severe pneumonia, with dromedary camels as its main reservoir.",
+          "wrongReasons": {
+            "0": "2019 in Wuhan was COVID-19 (SARS-CoV-2), and rash/joint pain from mosquitoes describes dengue or Zika.",
+            "2": "MERS was discovered in 2012 (not 1980), is a coronavirus (not a bacterium), and comes from camels (not dogs).",
+            "3": "MERS causes severe pneumonia with high fatality (~1 in 3 reported cases) and comes from camels, not rodents."
+          }
         },
         {
           "id": "l40_q23",
@@ -16991,7 +18216,12 @@ window.SUBJECT_PHY101 = {
             "Caught only by inhaling soil dust; never spreads in families or hospitals"
           ],
           "answer": 0,
-          "explanation": "MERS-CoV spreads from camels/raw camel milk, transmits human-to-human mainly in hospitals and families (~1 in 3 fatality rate), and is prevented by handwashing, avoiding raw milk, and hospital infection control."
+          "explanation": "MERS-CoV transmits from camels via close contact or raw camel milk, spreads between humans mainly via close contact in hospitals/families, carried ~1 in 3 reported fatality, and is prevented by handwashing after camel contact, avoiding raw milk, and strict hospital infection control.",
+          "wrongReasons": {
+            "1": "MERS is camel/respiratory-associated (not mosquito-borne), had ~1 in 3 (not 1 in 100) reported fatality, and antifungals do not prevent viruses.",
+            "2": "MERS is linked to camels (not pork or drinking water), and hospital outbreaks were a major route of human-to-human spread.",
+            "3": "MERS is not caught from inhaling soil dust, and close contact in families and hospitals DID transmit MERS-CoV."
+          }
         },
         {
           "id": "l40_q24",
@@ -17004,7 +18234,12 @@ window.SUBJECT_PHY101 = {
             "One Health is led only by pharmaceutical companies without public health agencies"
           ],
           "answer": 0,
-          "explanation": "One Health unites human, animal, and environmental health through coordinated data-sharing led globally by WHO, FAO, WOAH, and UNEP."
+          "explanation": "One Health recognizes that human, animal, and environmental health are deeply linked so physicians, veterinarians, and environmental experts must collaborate—led globally by the Quadripartite: WHO, FAO, WOAH, and UNEP.",
+          "wrongReasons": {
+            "1": "Relying only on human hospitals ignores the animal reservoirs and environmental drivers causing 75% of emerging infections.",
+            "2": "One Health explicitly emphasizes that human, animal, and environmental health are CONNECTED, not separate.",
+            "3": "Global One Health leadership comes from international public health/animal/environmental agencies (WHO, FAO, WOAH, UNEP), not pharmaceutical companies alone."
+          }
         },
         {
           "id": "l40_q25",
@@ -17017,7 +18252,12 @@ window.SUBJECT_PHY101 = {
             "Only one sector needs to act because the other two do not affect transmission"
           ],
           "answer": 0,
-          "explanation": "Controlling emerging infections requires all three sectors: human health (clinical care, reporting, vaccines), animal health (farm/camel testing & vaccination), and environment (clean water, waste, mosquito control)."
+          "explanation": "No single sector can stop emerging diseases alone: human health diagnoses/treats/vaccinates/reports cases, animal health tests/vaccinates livestock and farm/market animals (e.g., camels for MERS), and environmental/municipal services secure clean water, waste management, and mosquito control (e.g., dengue).",
+          "wrongReasons": {
+            "1": "Veterinarians handle animal health (not human surgeries), and municipal/environmental services handle mosquito vector control.",
+            "2": "Human health services deliver human vaccinations, while animal health/agriculture manages farm health.",
+            "3": "Because zoonoses cross all three domains, all three sectors must coordinate—one sector alone cannot stop spillover."
+          }
         },
         {
           "id": "l40_q26",
@@ -17030,7 +18270,12 @@ window.SUBJECT_PHY101 = {
             "Keeping animal and human disease data separate until an outbreak becomes a pandemic"
           ],
           "answer": 0,
-          "explanation": "One Health in action spans early cross-sector surveillance, vaccinating animals (rabies), curbing AMR on farms/hospitals, safe pasteurized food, vector removal (standing water), and curbing deforestation."
+          "explanation": "One Health in action integrates joint human-animal surveillance, animal vaccination (e.g., rabies in dogs), wise antibiotic stewardship in hospitals and farms, food safety (pasteurizing/boiling milk against brucellosis), vector control (removing standing water for Aedes/dengue), and protecting forests/water.",
+          "wrongReasons": {
+            "1": "Deforestation and standing water INCREASE wildlife spillover and Aedes mosquito breeding rather than preventing disease.",
+            "2": "Uncontrolled farm antibiotic use fuels dangerous antimicrobial resistance rather than practicing One Health stewardship.",
+            "3": "Keeping human and animal surveillance siloed delays early outbreak warning—One Health requires sharing data early."
+          }
         },
         {
           "id": "l40_q27",
@@ -17043,7 +18288,12 @@ window.SUBJECT_PHY101 = {
             "Prescribe antibiotics for every illness regardless of cause or duration"
           ],
           "answer": 0,
-          "explanation": "Future doctors apply One Health daily by taking travel/animal/food/bite histories, promptly reporting notifiable diseases, practicing antimicrobial stewardship, and maintaining infection-control teamwork."
+          "explanation": "Future doctors apply One Health daily by taking thorough exposure histories (travel, animals, raw milk/meat, insect bites), reporting notifiable diseases promptly, practicing rational antibiotic stewardship, and using infection control (hand hygiene, masks) with multidisciplinary teamwork.",
+          "wrongReasons": {
+            "1": "Skipping travel, animal, food, and bite histories causes clinicians to miss zoonotic and emerging infections like MERS, brucellosis, or dengue.",
+            "2": "Delaying disease reporting lets localized outbreaks escalate into epidemics or pandemics.",
+            "3": "Prescribing antibiotics indiscriminately drives antimicrobial resistance and harms patients."
+          }
         }
       ]
     },
