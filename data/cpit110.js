@@ -2665,7 +2665,12 @@ window.SUBJECT_CPIT110 = {
             "To define permanent constants that cannot be modified."
           ],
           "answer": 1,
-          "explanation": "A loop construct automates repetition by repeatedly executing a block of statements as long as a condition holds or across a sequence."
+          "explanation": "A loop construct automates repetition by repeatedly running a block of statements as long as a condition remains True or across every item in a sequence.",
+          "wrongReasons": {
+            "0": "Evaluating a single Boolean comparison once to choose a branch is what an if statement does, not a loop.",
+            "2": "Converting floating-point numbers into integers is done by int() or round(), not loops.",
+            "3": "Loops control repetition and have nothing to do with locking permanent constants."
+          }
         },
         {
           "id": "cpit_ch5_q2",
@@ -2678,7 +2683,12 @@ window.SUBJECT_CPIT110 = {
             "Both while and for loops require importing the math module to run."
           ],
           "answer": 1,
-          "explanation": "A while loop is condition-controlled (runs while a Boolean condition stays True), whereas a for loop is count-controlled (iterates across a known sequence or range)."
+          "explanation": "A while loop is condition-controlled (it keeps repeating while a Boolean expression stays True), whereas a for loop is count/sequence-controlled (it iterates over a predetermined sequence or range).",
+          "wrongReasons": {
+            "0": "This reverses the two loop types—while is condition-controlled and for is count-controlled.",
+            "2": "while loops do not require a fixed count; they frequently use sentinel values or user confirmation.",
+            "3": "Both while and for are built-in Python keywords that never require importing the math module."
+          }
         },
         {
           "id": "cpit_ch5_q3",
@@ -2691,7 +2701,12 @@ window.SUBJECT_CPIT110 = {
             "A sequence"
           ],
           "answer": 2,
-          "explanation": "Each single pass through the statements inside a loop body is formally called an iteration."
+          "explanation": "One complete single execution of the statements inside a loop body is formally called an iteration.",
+          "wrongReasons": {
+            "0": "A sentinel is a special input value (like 0 or -1) used to signal the end of a loop, not one pass of the body.",
+            "1": "Associativity governs evaluation direction for equal-precedence operators, unrelated to loop terminology.",
+            "3": "A sequence is a collection of items (like range(5) or a string) that a for loop iterates over."
+          }
         },
         {
           "id": "cpit_ch5_q4",
@@ -2704,7 +2719,12 @@ window.SUBJECT_CPIT110 = {
             "Python raises a SyntaxError."
           ],
           "answer": 1,
-          "explanation": "Once a while loop's continuation condition evaluates to False, the loop exits immediately and control moves to the first statement after the loop."
+          "explanation": "A while loop checks its continuation condition before each iteration; once it evaluates to False, the loop exits immediately and execution resumes at the first statement after the loop.",
+          "wrongReasons": {
+            "0": "Python's while loop is a pre-test loop—it does NOT run one extra final time after the condition turns False.",
+            "2": "Loop control variables keep their final value after the loop ends; Python never resets them to zero automatically.",
+            "3": "A False loop condition is the normal way every while loop stops—it never raises a SyntaxError."
+          }
         },
         {
           "id": "cpit_ch5_q5",
@@ -2717,7 +2737,12 @@ window.SUBJECT_CPIT110 = {
             "sum is 10"
           ],
           "answer": 1,
-          "explanation": "i runs through 1, 2, 3, 4, 5, 6, 7, 8, and 9 (stopping when i reaches 10); 1+2+3+4+5+6+7+8+9 = 45, so it prints 'sum is 45'."
+          "explanation": "The loop starts at i = 1 and adds i while i < 10, so it sums 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45 (stopping when i becomes 10).",
+          "wrongReasons": {
+            "0": "55 would be the sum from 1 to 10 inclusive (while i <= 10:), but i < 10 excludes 10.",
+            "2": "36 is the sum of 1 through 8 only—it misses i = 9, which still satisfies 9 < 10.",
+            "3": "10 is the final value of i after the loop finishes, not the accumulated sum."
+          }
         },
         {
           "id": "cpit_ch5_q6",
@@ -2730,7 +2755,12 @@ window.SUBJECT_CPIT110 = {
             "The print statement is placed outside the loop."
           ],
           "answer": 2,
-          "explanation": "Because i = i + 1 is not indented inside the while block, i stays permanently at 1, so i < 10 remains True forever."
+          "explanation": "Because i = i + 1 is unindented outside the while block, only sum = sum + i runs inside the loop; i stays stuck at 1 forever, so i < 10 never becomes False.",
+          "wrongReasons": {
+            "0": "Initializing sum = 0 is completely correct for an accumulator; starting at 1 would inflate the sum by 1.",
+            "1": "The < relational operator is standard and completely valid in while conditions.",
+            "3": "Placing print() outside the loop is intentional so the total prints once at the end—it does not cause an infinite loop."
+          }
         },
         {
           "id": "cpit_ch5_q7",
@@ -2743,7 +2773,12 @@ window.SUBJECT_CPIT110 = {
             "Wait 10 seconds for Python to automatically skip the loop."
           ],
           "answer": 1,
-          "explanation": "In PyCharm, clicking the red square Stop button in the Run tool window forcefully interrupts and terminates an infinite loop."
+          "explanation": "In PyCharm's Run tool window, clicking the red square Stop button immediately interrupts and terminates a runaway infinite loop.",
+          "wrongReasons": {
+            "0": "Pressing Enter in the console only sends blank input lines if the program is waiting for input(); it cannot stop an infinite loop.",
+            "2": "Typing 'break' into the output console does nothing because 'break' is Python source code, not an interactive terminal kill command.",
+            "3": "Python never auto-skips an infinite loop after 10 seconds—it runs until stopped manually or the process is killed."
+          }
         },
         {
           "id": "cpit_ch5_q8",
@@ -2756,7 +2791,12 @@ window.SUBJECT_CPIT110 = {
             "A sentinel error"
           ],
           "answer": 2,
-          "explanation": "Using <= 100 starting from count = 0 executes 101 iterations (0 through 100) instead of 100—a textbook off-by-one error."
+          "explanation": "Starting at count = 0 with count <= 100 runs for 0, 1, 2, ..., 100—which is 101 times instead of 100, a textbook off-by-one error (fix: use count < 100).",
+          "wrongReasons": {
+            "0": "Underflow occurs when a floating-point number is too close to zero to represent in memory, not from loop boundary mistakes.",
+            "1": "while count <= 100: is completely valid Python syntax—it is a logic (off-by-one) error, not a syntax error.",
+            "3": "A sentinel error involves mishandling a special termination input value, not miscounting a counter boundary by 1."
+          }
         },
         {
           "id": "cpit_ch5_q9",
@@ -2769,7 +2809,12 @@ window.SUBJECT_CPIT110 = {
             "Initialize a sentinel value, import random, and execute the loop once."
           ],
           "answer": 1,
-          "explanation": "Good loop design starts by identifying the statements to repeat, wrapping them in while True:, and then refining the continuation condition and control updates."
+          "explanation": "Section 5.2 recommends three structured steps: (1) identify the statements to repeat, (2) wrap them inside a while True: loop, and (3) replace True with the proper continuation condition and add control statements.",
+          "wrongReasons": {
+            "0": "Removing indentation breaks Python's loop block syntax completely.",
+            "2": "You do not start with a for loop and convert it to a while loop with break as the general design strategy.",
+            "3": "Not every loop needs a sentinel value or the random module."
+          }
         },
         {
           "id": "cpit_ch5_q10",
@@ -2782,7 +2827,12 @@ window.SUBJECT_CPIT110 = {
             "Using eval() on every line of code before running the script."
           ],
           "answer": 1,
-          "explanation": "Coding incrementally means building and verifying the logic for a single pass first before wrapping it inside a loop."
+          "explanation": "Coding incrementally means first writing and verifying the core logic for ONE pass (without any loop), then wrapping that working code inside a loop to repeat it.",
+          "wrongReasons": {
+            "0": "Writing inner nested loops before the outer structure is not what incremental loop coding means.",
+            "2": "Incrementing variables by 2 is simply a step size of 2, unrelated to incremental program development.",
+            "3": "Using eval() on every line is unnecessary and unrelated to incremental coding."
+          }
         },
         {
           "id": "cpit_ch5_q11",
@@ -2795,7 +2845,12 @@ window.SUBJECT_CPIT110 = {
             "Because numbers above 50 cause an overflow error."
           ],
           "answer": 1,
-          "explanation": "Guessing the midpoint (50) applies binary search thinking: whether too high or too low, each feedback eliminates half of the remaining candidates."
+          "explanation": "Guessing the midpoint 50 applies binary search: whether 50 is too high or too low, half of the 0–100 search space is eliminated in a single guess (guaranteeing the answer in at most 7 guesses).",
+          "wrongReasons": {
+            "0": "random.randint(0, 100) is uniform—every integer from 0 to 100 has the exact same 1/101 probability.",
+            "2": "50 is just a midpoint guess, not a sentinel value that exits the loop.",
+            "3": "Python integers have arbitrary precision and numbers above 50 never cause an overflow error."
+          }
         },
         {
           "id": "cpit_ch5_q12",
@@ -2808,7 +2863,12 @@ window.SUBJECT_CPIT110 = {
             "Initializing guess to 0 converts number into a float."
           ],
           "answer": 1,
-          "explanation": "Because random.randint(0, 100) can produce 0 (1/101 chance), initializing guess = 0 risks matching the secret number immediately and skipping the loop entirely."
+          "explanation": "Since number is drawn from 0..100 inclusive, setting guess = 0 creates a 1/101 (~0.99%) chance that guess == number before the user even guesses once—skipping the while loop entirely. Using -1 guarantees entering the loop.",
+          "wrongReasons": {
+            "0": "guess = 0 defines guess cleanly and never raises a NameError.",
+            "2": "Python while loops accept any starting value (0, positive, negative, strings); -1 is chosen solely because it lies outside [0, 100].",
+            "3": "Assigning integer 0 to guess never converts number into a float."
+          }
         },
         {
           "id": "cpit_ch5_q13",
@@ -2821,7 +2881,12 @@ window.SUBJECT_CPIT110 = {
             "Nested for loop"
           ],
           "answer": 2,
-          "explanation": "Asking the user after each iteration (e.g., 'Y' to continue or 'N' to stop) controls repetition through user confirmation."
+          "explanation": "Asking the user at the end of each pass whether to continue ('Y' or 'N') is called controlling a loop with user confirmation.",
+          "wrongReasons": {
+            "0": "A counter-controlled loop runs a fixed, predetermined number of times using a numeric counter.",
+            "1": "A sentinel-controlled loop watches for a special termination data value (like 0 or -1) mixed directly into the data stream, rather than a separate 'Continue? Y/N' prompt.",
+            "3": "A nested for loop places one count-controlled loop inside another."
+          }
         },
         {
           "id": "cpit_ch5_q14",
@@ -2834,7 +2899,12 @@ window.SUBJECT_CPIT110 = {
             "The total number of iterations executed by an infinite loop."
           ],
           "answer": 1,
-          "explanation": "A sentinel value is a special designated input (such as 0 or -1) that signals the end of data entry when the total count is unknown beforehand."
+          "explanation": "A sentinel value is a special designated input (e.g., 0 or -1) that marks the end of data entry when the program doesn't know in advance how many inputs the user will type.",
+          "wrongReasons": {
+            "0": "The starting value of a for loop counter is the start argument of range(), not a sentinel value.",
+            "2": "The math module holds constants like math.pi and math.e, not sentinel values.",
+            "3": "An infinite loop never terminates and has no finite iteration count."
+          }
         },
         {
           "id": "cpit_ch5_q15",
@@ -2847,7 +2917,12 @@ window.SUBJECT_CPIT110 = {
             "0 is added to the sum, and the loop continues until -1 is entered."
           ],
           "answer": 2,
-          "explanation": "Because while data != 0 is checked before entering the loop body, entering 0 first skips the loop entirely and prints sum = 0."
+          "explanation": "Because SentinelValue.py reads data before the loop and tests while data != 0:, entering 0 first makes the condition False immediately—the body runs 0 times and sum prints 0.",
+          "wrongReasons": {
+            "0": "The pre-test condition data != 0 fails immediately on 0, so the loop body does not execute even once.",
+            "1": "Entering the sentinel value first is a valid edge case and never crashes the program.",
+            "3": "0 IS the sentinel that stops the loop—it is not added while waiting for -1."
+          }
         },
         {
           "id": "cpit_ch5_q16",
@@ -2860,7 +2935,12 @@ window.SUBJECT_CPIT110 = {
             "The != operator only works with strings and booleans."
           ],
           "answer": 1,
-          "explanation": "Floating-point binary approximation means subtracting 0.1 repeatedly may yield 0.0000000000000001 instead of exact 0, causing item != 0 to loop infinitely."
+          "explanation": "Binary floating-point approximations accumulate tiny rounding errors (e.g., 1.0 - 0.1 repeated 10 times is ~1.38e-16, not 0.0), so while item != 0: stays True forever and creates an infinite loop.",
+          "wrongReasons": {
+            "0": "Floats support -= without any issue; the problem is binary precision drift, not the operator.",
+            "2": "Python never auto-rounds 0.1 to 0.",
+            "3": "!= works on all Python types including ints and floats; it's just unsafe for exact float equality checks."
+          }
         },
         {
           "id": "cpit_ch5_q17",
@@ -2873,7 +2953,12 @@ window.SUBJECT_CPIT110 = {
             "Point A: always False; Point B: sometimes True; Point C: always True"
           ],
           "answer": 1,
-          "explanation": "At Point A (top of loop), count < 100 is always True; at Point B (after count += 1), it is True 99 times and False once (when count hits 100); at Point C (after exit), it is always False."
+          "explanation": "At Point A (right after entering while count < 100:), count < 100 is always True. At Point B (after count += 1), count < 100 is True for counts 1..99 and False once when count hits 100. At Point C (after exiting), it is always False.",
+          "wrongReasons": {
+            "0": "At Point B, on the final iteration count increments from 99 to 100, making count < 100 False once—so Point B is NOT always True.",
+            "2": "Point A can never be reached unless count < 100 is True, and Point C is only reached once count < 100 becomes False.",
+            "3": "This completely inverts Point A (always True) and Point C (always False)."
+          }
         },
         {
           "id": "cpit_ch5_q18",
@@ -2886,7 +2971,12 @@ window.SUBJECT_CPIT110 = {
             "max is 2 and number 0"
           ],
           "answer": 2,
-          "explanation": "The loop updates max to 2, 3, 4, then 5; entering 0 terminates the loop, leaving max = 5 and number = 0."
+          "explanation": "number starts at 2 (max = 2), then updates through 3 (max = 3), 4 (max = 4), 5 (max = 5), and finally reads 0 (0 > 5 is False, so max stays 5 and the loop stops with number = 0).",
+          "wrongReasons": {
+            "0": "The loop exits only after number is overwritten with the sentinel 0, so number prints 0, not 5.",
+            "1": "max only updates when number > max; since 0 is not greater than 5, max stays 5.",
+            "3": "2 was only the initial value of max before 3, 4, and 5 updated it."
+          }
         },
         {
           "id": "cpit_ch5_q19",
@@ -2899,7 +2989,12 @@ window.SUBJECT_CPIT110 = {
             "for var to sequence:"
           ],
           "answer": 1,
-          "explanation": "Python's for loop iterates directly over items of a sequence using the syntax: for var in sequence:."
+          "explanation": "Python's for loop iterates directly over elements of any sequence using: for var in sequence:.",
+          "wrongReasons": {
+            "0": "for (i = 0; i < n; i++) is C/C++/Java syntax and causes a SyntaxError in Python.",
+            "2": "Condition-based looping uses while, not for condition == True:.",
+            "3": "Python uses the keyword 'in', not 'to', in for loops."
+          }
         },
         {
           "id": "cpit_ch5_q20",
@@ -2912,7 +3007,12 @@ window.SUBJECT_CPIT110 = {
             "start defaults to 1, step defaults to -1, and stop is inclusive."
           ],
           "answer": 1,
-          "explanation": "In range(start, stop, step), start defaults to 0, step defaults to 1, and stop is strictly exclusive (stops before reaching stop)."
+          "explanation": "In range(start, stop, step), omitted start defaults to 0, omitted step defaults to 1, and stop is strictly exclusive (generates up to stop - 1 for positive steps).",
+          "wrongReasons": {
+            "0": "start defaults to 0 (not 1), and stop is always exclusive (not inclusive).",
+            "2": "step defaults to 1—a step of 0 is illegal in range() and raises a ValueError.",
+            "3": "Default step is +1 (counting up), start defaults to 0, and stop is exclusive."
+          }
         },
         {
           "id": "cpit_ch5_q21",
@@ -2925,7 +3025,12 @@ window.SUBJECT_CPIT110 = {
             "2, 4, 6, 8"
           ],
           "answer": 2,
-          "explanation": "range(3, 9, 2) starts at 3 and increments by 2 while strictly less than 9, producing 3, 5, 7."
+          "explanation": "range(3, 9, 2) starts at 3, steps by +2 (3 -> 5 -> 7 -> 9), and stops strictly before 9 because stop is exclusive, producing 3, 5, 7.",
+          "wrongReasons": {
+            "0": "9 is excluded because the stop argument in range() is strictly exclusive.",
+            "1": "3, 4, 5, 6, 7, 8 uses step 1 (range(3, 9)), ignoring the step of 2.",
+            "3": "2, 4, 6, 8 starts at 2 instead of 3."
+          }
         },
         {
           "id": "cpit_ch5_q22",
@@ -2938,7 +3043,12 @@ window.SUBJECT_CPIT110 = {
             "It raises a ValueError because negative step values are not allowed."
           ],
           "answer": 1,
-          "explanation": "With a negative step of -1, range(5, 1, -1) counts down from 5 and stops before 1, producing 5, 4, 3, 2."
+          "explanation": "With step = -1, range(5, 1, -1) counts downward from 5 and stops right before the exclusive stop value 1, yielding 5, 4, 3, 2.",
+          "wrongReasons": {
+            "0": "range(5, 1) with default step +1 would be empty, but step -1 explicitly counts backward from 5 toward 1.",
+            "2": "1 is excluded because stop is always exclusive—even when counting backward.",
+            "3": "Negative step values are completely legal in range() for counting downward (only step = 0 raises a ValueError)."
+          }
         },
         {
           "id": "cpit_ch5_q23",
@@ -2951,7 +3061,12 @@ window.SUBJECT_CPIT110 = {
             "The loop runs infinitely."
           ],
           "answer": 2,
-          "explanation": "range() accepts only integer arguments; passing a float like 6.5 raises a TypeError."
+          "explanation": "Python's range() accepts integers ONLY; passing a float like 6.5 immediately raises TypeError: 'float' object cannot be interpreted as an integer.",
+          "wrongReasons": {
+            "0": "range() never auto-truncates floats to integers.",
+            "1": "range() never rounds floats up to integers.",
+            "3": "The program crashes immediately with a TypeError before executing even a single iteration."
+          }
         },
         {
           "id": "cpit_ch5_q24",
@@ -2964,7 +3079,12 @@ window.SUBJECT_CPIT110 = {
             "[-3, -2, -1, 0, 1]"
           ],
           "answer": 2,
-          "explanation": "Because step defaults to +1 and start (2) is already greater than stop (-3), range(2, -3) yields an empty sequence []."
+          "explanation": "When step is omitted it defaults to +1 (counting upward). Since start (2) is already greater than stop (-3), no value can be generated, yielding an empty sequence [].",
+          "wrongReasons": {
+            "0": "Counting down [2, 1, 0, -1, -2] requires explicitly passing a negative step: range(2, -3, -1).",
+            "1": "Even with step -1, -3 would still be excluded because stop is exclusive.",
+            "3": "range(2, -3) does not swap start and stop automatically."
+          }
         },
         {
           "id": "cpit_ch5_q25",
@@ -2977,7 +3097,12 @@ window.SUBJECT_CPIT110 = {
             "sum is 9 and count is 4"
           ],
           "answer": 1,
-          "explanation": "The loop sums 2+3+4+5+0 = 14 across range(5) = [0, 1, 2, 3, 4], so the final value of count is 4."
+          "explanation": "range(5) generates 0, 1, 2, 3, 4 (5 iterations). Summing 2 + 3 + 4 + 5 + 0 = 14, and count retains its final sequence value of 4 after the loop finishes.",
+          "wrongReasons": {
+            "0": "5 is excluded from range(5); count ends at 4, not 5.",
+            "2": "2 + 3 + 4 + 5 + 0 equals 14 (not 15), and count ends at 4.",
+            "3": "Summing all 5 inputs gives 14, not 9 (9 would omit the 5)."
+          }
         },
         {
           "id": "cpit_ch5_q26",
@@ -2990,7 +3115,12 @@ window.SUBJECT_CPIT110 = {
             "Both loop types can always be converted into each other without exception."
           ],
           "answer": 1,
-          "explanation": "Every count-controlled for loop can be rewritten as an equivalent while loop, but sentinel or event-driven while loops cannot always be written as simple for loops."
+          "explanation": "Any count-controlled for loop can be rewritten as an equivalent while loop with a manual counter, but event/sentinel-controlled while loops (unknown repetition count) cannot always be written as simple for loops.",
+          "wrongReasons": {
+            "0": "This reverses the relationship—for loops can always become while loops, not the other way around.",
+            "2": "for loops convert directly into while loops by initializing and incrementing a counter manually.",
+            "3": "Sentinel or user-confirmation while loops don't have a fixed sequence ahead of time, so they cannot always be directly written as standard for loops."
+          }
         },
         {
           "id": "cpit_ch5_q27",
@@ -3003,7 +3133,12 @@ window.SUBJECT_CPIT110 = {
             "A for loop does not require indentation for its loop body."
           ],
           "answer": 1,
-          "explanation": "A for loop explicitly states the repetition sequence upfront and automatically advances the loop variable, eliminating forgotten-update infinite loops."
+          "explanation": "For counter-controlled loops, a for loop states the exact iteration range cleanly in one header line and updates the loop variable automatically—preventing forgotten-increment infinite loops.",
+          "wrongReasons": {
+            "0": "range() only accepts integers, so for loops cannot iterate over floating-point ranges directly.",
+            "2": "A for loop still checks whether more items remain on every iteration; it does not skip condition checking.",
+            "3": "Every Python loop body (both for and while) strictly requires indentation."
+          }
         },
         {
           "id": "cpit_ch5_q28",
@@ -3016,7 +3151,12 @@ window.SUBJECT_CPIT110 = {
             "n times"
           ],
           "answer": 2,
-          "explanation": "Starting at 5 and stepping by 3 while count < n executes ceil((n - 5) / 3) times (for n > 5)."
+          "explanation": "count starts at 5 and increases by 3 per iteration until count >= n. The distance to cover is (n - 5), and dividing by step 3 rounded up gives ceil((n - 5) / 3) iterations (for n > 5).",
+          "wrongReasons": {
+            "0": "n - 5 would be the count if count increased by 1 each time (count += 1), not by 3.",
+            "1": "n // 3 ignores both the starting offset of 5 and the partial final step.",
+            "3": "n times would require starting at 0 and stepping by 1."
+          }
         },
         {
           "id": "cpit_ch5_q29",
@@ -3029,7 +3169,12 @@ window.SUBJECT_CPIT110 = {
             "The inner loop executes in parallel with the outer loop."
           ],
           "answer": 2,
-          "explanation": "On every new pass of the outer loop, the inner loop resets and runs completely from its initial state."
+          "explanation": "On every single pass of the outer loop, execution re-enters the inner loop from scratch, resetting the inner loop's control variable to its initial value.",
+          "wrongReasons": {
+            "0": "The inner loop does not resume where it left off; it starts completely fresh each outer pass.",
+            "1": "The inner loop runs on EVERY iteration of the outer loop, not just the first one.",
+            "3": "Nested loops execute sequentially (the inner loop finishes all its iterations before the outer loop advances by 1), never in parallel."
+          }
         },
         {
           "id": "cpit_ch5_q30",
@@ -3042,7 +3187,12 @@ window.SUBJECT_CPIT110 = {
             "0 0 1 0 1 2 Done"
           ],
           "answer": 0,
-          "explanation": "For i = 1 it prints '0'; for i = 2 it prints '0 1'; for i = 3 it prints '0 1 2'; after the outer loop finishes it prints 'Done'."
+          "explanation": "i takes values 1, 2, 3. For each i, j prints 0 up to i-1 on one line followed by print() newline: row 1 is '0', row 2 is '0 1', row 3 is '0 1 2', then 'Done' prints once after the outer loop.",
+          "wrongReasons": {
+            "1": "range(1, 4) stops at 3 (excluding 4), so it never prints a '0 1 2 3' row, and row 1 starts with just '0'.",
+            "2": "j is initialized to 0 (not 1), so each line begins with 0, not 1.",
+            "3": "There is an empty print() at the end of every outer iteration, which puts each row on its own separate line rather than all on one line."
+          }
         },
         {
           "id": "cpit_ch5_q31",
@@ -3055,7 +3205,12 @@ window.SUBJECT_CPIT110 = {
             "The inner variables overwrite the outer variables automatically."
           ],
           "answer": 1,
-          "explanation": "Three nested loops of 1,000 iterations each run 1000 × 1000 × 1000 = 1,000,000,000 inner steps, taking hundreds of hours at 1 ms per step."
+          "explanation": "Nested loop counts multiply: 1,000 × 1,000 × 1,000 = 1,000,000,000 inner executions—at 1 ms each, that is 1,000,000 seconds (~277.8 hours)!",
+          "wrongReasons": {
+            "0": "Python supports arbitrary loop nesting depth, not just two levels.",
+            "2": "Three nested loops are completely valid Python syntax—the issue is runtime performance, not syntax.",
+            "3": "As long as you use distinct loop variable names (i, j, k), inner loops do not overwrite outer variables."
+          }
         },
         {
           "id": "cpit_ch5_q32",
@@ -3068,7 +3223,12 @@ window.SUBJECT_CPIT110 = {
             "55 times"
           ],
           "answer": 2,
-          "explanation": "For i = 0..9, the inner loop runs 0+1+2+3+4+5+6+7+8+9 = 45 times."
+          "explanation": "For i = 0..9, range(i) runs i times: 0 + 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 9 × 10 / 2 = 45 executions.",
+          "wrongReasons": {
+            "0": "100 times would occur if the inner loop were range(10) instead of range(i).",
+            "1": "90 times would be 10 × 9, not the triangular sum 0 + 1 + ... + 9.",
+            "3": "55 times is 1 + 2 + ... + 10 (if the inner loop were range(i + 1) instead of range(i))."
+          }
         },
         {
           "id": "cpit_ch5_q33",
@@ -3081,7 +3241,12 @@ window.SUBJECT_CPIT110 = {
             "1xxx2xxx3xxx4xxx5xxx"
           ],
           "answer": 1,
-          "explanation": "On the first outer pass (i = 5), j runs 5 times starting at num = 1 and doubling each step: 1xxx2xxx4xxx8xxx16xxx."
+          "explanation": "On the first outer pass, i = 5, so j runs 5 times (range(1, 6)). num starts at 1, prints with 'xxx', and doubles each time: 1 -> 2 -> 4 -> 8 -> 16, printing 1xxx2xxx4xxx8xxx16xxx.",
+          "wrongReasons": {
+            "0": "num is printed BEFORE num *= 2, so the first number printed is 1, not 2.",
+            "2": "num *= 2 doubles num (powers of 2), rather than adding 2 for odd numbers.",
+            "3": "The loop prints num (which doubles), not the loop counter j (1, 2, 3, 4, 5)."
+          }
         },
         {
           "id": "cpit_ch5_q34",
@@ -3094,7 +3259,12 @@ window.SUBJECT_CPIT110 = {
             "Because while loops cannot use <= with floats."
           ],
           "answer": 1,
-          "explanation": "Tiny binary floating-point rounding accumulates so i becomes ~1.0000000000000007 (> 1.0) on the final step, causing 1.0 to be skipped."
+          "explanation": "Adding 0.01 repeatedly in binary floating-point accumulates tiny upward drift, so on the last step i becomes ~1.0000000000000007 (> 1.0)—making while i <= 1.0: False and skipping the final 1.0 (50.5 - 1.0 = 49.5).",
+          "wrongReasons": {
+            "0": "0.01 is a float, never truncated to integer 0.",
+            "2": "+= preserves full float precision; it does not truncate decimal places.",
+            "3": "while loops syntactically allow <= with floats—the issue is floating-point imprecision, not syntax."
+          }
         },
         {
           "id": "cpit_ch5_q35",
@@ -3107,7 +3277,12 @@ window.SUBJECT_CPIT110 = {
             "Use math.ceil() on i during every iteration."
           ],
           "answer": 1,
-          "explanation": "Driving the loop with an exact integer counter (such as range(100)) eliminates floating-point boundary drift in the loop condition."
+          "explanation": "Controlling the loop with an exact integer counter (for count in range(100):) guarantees the exact intended number of iterations (100) without floating-point boundary drift.",
+          "wrongReasons": {
+            "0": "Using == with floats is even WORSE than <= because float imprecision almost guarantees an infinite loop.",
+            "2": "eval() only parses strings and does nothing to fix binary float precision.",
+            "3": "math.ceil(i) would jump 0.01 immediately to 1, destroying the entire series."
+          }
         },
         {
           "id": "cpit_ch5_q36",
@@ -3120,7 +3295,12 @@ window.SUBJECT_CPIT110 = {
             "if divisor % number == 0:"
           ],
           "answer": 2,
-          "explanation": "A number is evenly divisible by divisor whenever the remainder is zero: number % divisor == 0."
+          "explanation": "divisor divides number evenly if and only if the remainder of number divided by divisor is 0: if number % divisor == 0:.",
+          "wrongReasons": {
+            "0": "number / divisor == 0 is only True when number is 0, never for positive divisors.",
+            "1": "number // divisor == 1 only checks if the quotient rounds to 1 (e.g., 5 // 3 == 1 even though 3 is not a divisor of 5).",
+            "3": "divisor % number == 0 reverses the operands—for divisor < number, divisor % number equals divisor (never 0)."
+          }
         },
         {
           "id": "cpit_ch5_q37",
@@ -3133,7 +3313,12 @@ window.SUBJECT_CPIT110 = {
             "number / ((100 + x) / 100)"
           ],
           "answer": 1,
-          "explanation": "Increasing a value by x% multiplies it by (100 + x) / 100 (e.g., +7% multiplies by 1.07)."
+          "explanation": "Increasing a number by x% means keeping 100% plus x%, i.e., multiplying by (100 + x) / 100 (for x = 7, multiplying by 1.07).",
+          "wrongReasons": {
+            "0": "number * ((100 - x) / 100) DECREASES the number by x% (a discount), rather than increasing it.",
+            "2": "number + (x / 100) adds a tiny flat decimal (like +0.07) instead of x% of the number.",
+            "3": "Dividing by (100 + x) / 100 shrinks the number instead of increasing it."
+          }
         },
         {
           "id": "cpit_ch5_q38",
@@ -3146,7 +3331,12 @@ window.SUBJECT_CPIT110 = {
             "14 years"
           ],
           "answer": 2,
-          "explanation": "Compounding $10,000 by 1.07 each year yields $19,671.51 at year 10 and $21,048.52 at year 11, so it takes 11 years to reach at least $20,000."
+          "explanation": "Starting at $10,000 × 1.07^year: after 10 years tuition is $19,671.51 (still < $20,000), and after 11 years it reaches $21,048.52 (>= $20,000), so it takes 11 years.",
+          "wrongReasons": {
+            "0": "After 7 years tuition is only ~$16,058, well short of doubling.",
+            "1": "After 10 years tuition is $19,671.51—just $328.49 shy of $20,000, so the loop must run one more year.",
+            "3": "14 years would be roughly right for 5% growth, not 7% (at 7% tuition is already ~$25,785 by year 14)."
+          }
         },
         {
           "id": "cpit_ch5_q39",
@@ -3159,7 +3349,12 @@ window.SUBJECT_CPIT110 = {
             "It restarts the loop from the first iteration."
           ],
           "answer": 1,
-          "explanation": "break immediately exits the innermost enclosing loop and transfers execution to the statement right after that loop."
+          "explanation": "break immediately aborts the entire enclosing loop and transfers execution straight to the first statement after that loop.",
+          "wrongReasons": {
+            "0": "Skipping only the rest of the current iteration and moving to the next iteration is what 'continue' does, not 'break'.",
+            "2": "Pausing for Enter is done by input(), never by break.",
+            "3": "break exits the loop completely; it never restarts it from iteration 1."
+          }
         },
         {
           "id": "cpit_ch5_q40",
@@ -3172,7 +3367,12 @@ window.SUBJECT_CPIT110 = {
             "It forces an infinite loop to stop."
           ],
           "answer": 1,
-          "explanation": "continue skips the remaining lines in the current iteration and jumps straight to the next iteration check."
+          "explanation": "continue ends only the current iteration—skipping any remaining statements in the loop body—and jumps right back to start the next iteration.",
+          "wrongReasons": {
+            "0": "Exiting the entire loop immediately is what 'break' does, not 'continue'.",
+            "2": "continue only affects the current loop iteration; it does not terminate the whole program.",
+            "3": "continue keeps the loop running (and can even CAUSE an infinite loop if it skips updating the control variable!)."
+          }
         },
         {
           "id": "cpit_ch5_q41",
@@ -3185,7 +3385,12 @@ window.SUBJECT_CPIT110 = {
             "They prevent the print() function from displaying output."
           ],
           "answer": 1,
-          "explanation": "Excessive break and continue statements scatter exit and jump points throughout a loop, reducing readability and making bugs harder to trace."
+          "explanation": "Overusing break and continue scatters multiple abrupt exit/jump paths inside a loop, making the control flow harder to read, trace, and debug.",
+          "wrongReasons": {
+            "0": "break and continue are lightweight control-flow jumps; they do not double memory usage.",
+            "2": "Neither keyword converts a for loop into a while loop.",
+            "3": "print() works normally before or after break/continue as long as the statement is actually reached."
+          }
         },
         {
           "id": "cpit_ch5_q42",
@@ -3198,7 +3403,12 @@ window.SUBJECT_CPIT110 = {
             "The number is 15 and The sum is 120"
           ],
           "answer": 2,
-          "explanation": "Summing 1+2+...+13 = 91 (< 100), then adding 14 gives sum = 105 (>= 100), triggering break with number = 14 and sum = 105."
+          "explanation": "Summing 1 + 2 + ... + 13 gives sum = 91 (< 100), so the loop continues. At number = 14, sum becomes 91 + 14 = 105 (>= 100), triggering break—printing 'The number is 14' and 'The sum is 105'.",
+          "wrongReasons": {
+            "0": "20 and 210 would happen only if there were no break statement stopping at sum >= 100.",
+            "1": "At number = 13, sum is 91, which does NOT satisfy sum >= 100 yet, so the loop runs once more.",
+            "3": "The loop breaks as soon as sum hits 105 (at number = 14), so it never reaches 15."
+          }
         },
         {
           "id": "cpit_ch5_q43",
@@ -3211,7 +3421,12 @@ window.SUBJECT_CPIT110 = {
             "189"
           ],
           "answer": 3,
-          "explanation": "Skipping 10 and 11 subtracts 10 + 11 = 21 from the full sum 210, leaving 210 - 21 = 189."
+          "explanation": "The full sum 1..20 is 210. Skipping number == 10 and number == 11 via continue omits 10 + 11 = 21 from the sum, leaving 210 - 21 = 189.",
+          "wrongReasons": {
+            "0": "210 includes both 10 and 11, ignoring the continue statement.",
+            "1": "200 only subtracts 10 and forgets to skip 11.",
+            "2": "199 only subtracts 11 and forgets to skip 10."
+          }
         },
         {
           "id": "cpit_ch5_q44",
@@ -3224,7 +3439,12 @@ window.SUBJECT_CPIT110 = {
             "Both loops terminate and print Balance is 0."
           ],
           "answer": 1,
-          "explanation": "1000 % 9 = 1; Loop (a) breaks out cleanly when balance reaches 1, while Loop (b) executes continue forever because balance stays 1 (< 9) and never stops."
+          "explanation": "Subtracting 9 from 1000 leaves balance = 1 (< 9) after 111 steps. Loop (a) hits break and exits cleanly (printing 1), while Loop (b) hits continue inside while True:, skipping subtraction and looping infinitely with balance stuck at 1.",
+          "wrongReasons": {
+            "0": "Loop (b) uses continue instead of break inside while True:, so it never exits the loop.",
+            "2": "This swaps Loop (a) and Loop (b)—break exits cleanly while continue causes the infinite loop.",
+            "3": "1000 is not divisible by 9 (1000 = 111 × 9 + 1), so balance reaches 1, not 0."
+          }
         },
         {
           "id": "cpit_ch5_q45",
@@ -3237,7 +3457,12 @@ window.SUBJECT_CPIT110 = {
             "Placing print(sum) outside the while loop."
           ],
           "answer": 1,
-          "explanation": "In a while loop, hitting continue before i += 1 jumps back to the condition with the exact same i, trapping the program in an infinite loop."
+          "explanation": "In a for loop, the counter advances automatically even when continue runs. In a while loop, if continue executes BEFORE i += 1, i never increments—re-testing the exact same value forever in an infinite loop.",
+          "wrongReasons": {
+            "0": "Initializing i = 0 is normal and valid before a while loop.",
+            "2": "Testing if i % 3 == 0: inside a while loop is completely valid as long as i still increments.",
+            "3": "Placing print(sum) outside the while loop is correct so the final total prints once."
+          }
         },
         {
           "id": "cpit_ch5_q46",
@@ -3250,7 +3475,12 @@ window.SUBJECT_CPIT110 = {
             "The outer loop restarts from its first iteration."
           ],
           "answer": 1,
-          "explanation": "break only exits the innermost loop that contains it; the outer loop continues its remaining iterations normally."
+          "explanation": "A break statement always exits ONLY the single innermost loop that directly contains it; control resumes at the next line of the outer loop.",
+          "wrongReasons": {
+            "0": "break never exits an outer enclosing loop automatically.",
+            "2": "Skipping only the current iteration is what 'continue' does, not 'break'.",
+            "3": "The outer loop continues normally with the rest of its current iteration rather than restarting from scratch."
+          }
         },
         {
           "id": "cpit_ch5_q47",
@@ -3263,7 +3493,12 @@ window.SUBJECT_CPIT110 = {
             "No, continue cannot be replaced by any if condition."
           ],
           "answer": 1,
-          "explanation": "Any loop using break or continue can always be rewritten cleanly using Boolean flag variables and structured if-else logic."
+          "explanation": "break and continue are convenience keywords only—any loop using them can always be rewritten using a Boolean flag variable (e.g., done = False) in the loop condition or structured if-else blocks.",
+          "wrongReasons": {
+            "0": "A while True: loop with break can always be replaced by while not done: using a Boolean flag.",
+            "2": "import math has nothing to do with replacing loop control flow.",
+            "3": "Any continue inside an if condition can be rewritten cleanly by putting the remaining body inside the opposite if/else branch."
+          }
         },
         {
           "id": "cpit_ch5_q48",
@@ -3276,7 +3511,12 @@ window.SUBJECT_CPIT110 = {
             "It divides number by 0.5 using math.sqrt() and checks if the result is an integer."
           ],
           "answer": 1,
-          "explanation": "CheckPrime assumes isPrime = True, tests candidate divisors from 2 to number - 1, and breaks immediately setting isPrime = False if any divisor divides evenly."
+          "explanation": "CheckPrime.py assumes isPrime = True, checks candidate divisors from 2 up to number - 1 (or number // 2), and as soon as number % divisor == 0 sets isPrime = False and breaks early.",
+          "wrongReasons": {
+            "0": "Being odd (number % 2 != 0) does not guarantee primality—for example, 9, 15, and 21 are odd but NOT prime.",
+            "2": "A prime number has exactly 2 positive divisors (1 and itself), never 3.",
+            "3": "Dividing by 0.5 doubles a number; checking primality requires testing divisibility across candidate divisors."
+          }
         }
       ]
     },
