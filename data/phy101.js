@@ -19092,22 +19092,947 @@ window.SUBJECT_PHY101 = {
           }
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
+      "id": "l43",
       "code": "L43",
       "week": "W15",
       "department": "Microbiology & Immunology",
-      "title": "Antigens and Antibodies (Introductory Concepts)",
-      "tag": ""
+      "title": "Antigens and Antibodies",
+      "subtitle": "Antigens, epitopes, haptens, affinity & avidity, Fab/Fc antibody structure & five isotypes (IgG, IgA, IgM, IgD, IgE)",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l43_q1",
+          "num": 1,
+          "q": "How is an \"antigen (Ag)\" formally defined in immunology?",
+          "options": [
+            "A white blood cell that phagocytizes bacteria",
+            "A foreign body that stimulates a specific immune response",
+            "A soluble protein secreted exclusively by plasma cells",
+            "A chemical barrier found in tears and saliva"
+          ],
+          "answer": 1,
+          "explanation": "An antigen (Ag) is formally defined as any foreign substance or molecule that is recognized by the immune system and stimulates a specific adaptive immune response.",
+          "wrongReasons": {
+            "0": "A white blood cell that engulfs bacteria is a phagocyte (such as a neutrophil or macrophage), not an antigen.",
+            "2": "Soluble proteins secreted by plasma cells are ANTIBODIES (immunoglobulins), which bind antigens rather than being antigens.",
+            "3": "Chemical barriers in tears and saliva (like lysozyme) are innate host defenses, not foreign antigens."
+          }
+        },
+        {
+          "id": "l43_q2",
+          "num": 2,
+          "q": "What is an \"epitope\" (also known as an antigenic determinant)?",
+          "options": [
+            "The stem of an antibody that binds complement",
+            "The small part of an antigen that an antibody recognizes and binds",
+            "A low-molecular-weight drug that cannot bind antibodies",
+            "The hinge region connecting heavy and light chains"
+          ],
+          "answer": 1,
+          "explanation": "An epitope (antigenic determinant) is the specific small surface region of an antigen molecule that an antibody (or lymphocyte receptor) directly recognizes and binds.",
+          "wrongReasons": {
+            "0": "The stem of an antibody that binds complement and immune cells is the Fc region, not an epitope.",
+            "2": "A low-molecular-weight molecule that cannot trigger immunity alone is a HAPTEN (and haptens can bind antibodies once recognized).",
+            "3": "The flexible region connecting heavy-chain arms and stem is the hinge region of an antibody, not an epitope."
+          }
+        },
+        {
+          "id": "l43_q3",
+          "num": 3,
+          "q": "How is a \"hapten\" characterized, and what does it require to trigger an immune response?",
+          "options": [
+            "A large, complex protein over 10 kDa that triggers strong immunity alone",
+            "An incomplete antigen of low molecular weight that is NOT immunogenic by itself and must attach to a large carrier protein to stimulate antibody production",
+            "A type of pentameric antibody found in mucosal secretions",
+            "A surface marker found exclusively on red blood cells"
+          ],
+          "answer": 1,
+          "explanation": "A hapten is a small, incomplete antigen of low molecular weight that is NOT immunogenic on its own—it must covalently attach to a large carrier protein before the immune system produces antibodies against it.",
+          "wrongReasons": {
+            "0": "A large, complex protein over 10 kDa is a COMPLETE, strong immunogen on its own—the opposite of a small hapten.",
+            "2": "Pentameric antibodies are IgM (in blood), and mucosal secretions are protected mainly by dimeric IgA—neither is a hapten.",
+            "3": "Red blood cell surface markers are blood group antigens (A, B, AB, O), not the general definition of a hapten."
+          }
+        },
+        {
+          "id": "l43_q4",
+          "num": 4,
+          "q": "Which clinical example from the lecture illustrates a hapten triggering an immune reaction?",
+          "options": [
+            "Penicillin (a small molecule) binding to body proteins to act as a hapten-carrier complex and trigger an allergic reaction",
+            "Tetanus toxoid inducing neutralizing antibodies",
+            "Maternal IgG crossing the placenta to protect a fetus",
+            "Bacterial capsules blocking complement C3b"
+          ],
+          "answer": 0,
+          "explanation": "Penicillin is a small low-molecular-weight drug (a hapten) that cannot provoke immunity alone, but when it binds to host body proteins it forms a hapten-carrier complex that can trigger penicillin allergy.",
+          "wrongReasons": {
+            "1": "Tetanus toxoid is a large, complex inactivated protein toxin (a complete immunogen), not a small hapten.",
+            "2": "Maternal IgG crossing the placenta is natural passive immunity, unrelated to hapten-carrier allergic reactions.",
+            "3": "Bacterial capsules blocking complement C3b is an anti-phagocytic immune evasion mechanism, not a hapten reaction."
+          }
+        },
+        {
+          "id": "l43_q5",
+          "num": 5,
+          "q": "What is a \"paratope,\" and how does it interact with an epitope?",
+          "options": [
+            "The part of the antigen recognized by T cells; binds via covalent peptide bonds",
+            "The part of the antibody that binds the epitope—the antigen-binding site at the tip of each Fab arm (formed by heavy and light chains)—fitting together like a lock and key",
+            "The Fc region of an antibody that binds mast cells",
+            "The J chain that joins IgM monomers into a pentamer"
+          ],
+          "answer": 1,
+          "explanation": "The paratope is the antigen-binding pocket at the tip of each Fab arm of an antibody (formed jointly by variable regions of heavy and light chains) that fits its complementary epitope like a lock and key.",
+          "wrongReasons": {
+            "0": "Antibody–antigen binding relies on non-covalent weak bonds (hydrogen, ionic, hydrophobic, van der Waals), not covalent peptide bonds, and paratopes are on the ANTIBODY (not the antigen).",
+            "2": "The Fc stem binds immune cells (like mast cells for IgE) and complement rather than binding the antigen's epitope.",
+            "3": "The J (joining) chain links IgM monomers into a pentamer or IgA into a dimer—it does not form the antigen-binding site."
+          }
+        },
+        {
+          "id": "l43_q6",
+          "num": 6,
+          "q": "How is \"affinity\" defined in antigen-antibody binding?",
+          "options": [
+            "The total combined strength of all binding sites on a pentameric IgM molecule",
+            "The strength of binding between ONE paratope and ONE epitope (determined by closeness of fit and number of weak bonds)",
+            "The number of heavy chains present in an antibody molecule",
+            "The speed at which an antibody crosses the placenta"
+          ],
+          "answer": 1,
+          "explanation": "Affinity measures the binding strength of a SINGLE paratope–epitope interaction, determined by how closely their 3D shapes fit and how many weak non-covalent bonds form between them.",
+          "wrongReasons": {
+            "0": "The combined total binding strength of all sites on a multivalent antibody like pentameric IgM is AVIDITY, not affinity.",
+            "2": "The number of heavy chains is a structural property of the antibody molecule (2 per monomer), not binding affinity.",
+            "3": "Placental transport is an Fc-mediated property of IgG, unrelated to paratope-epitope affinity."
+          }
+        },
+        {
+          "id": "l43_q7",
+          "num": 7,
+          "q": "Compare an antibody with low affinity versus one with high affinity.",
+          "options": [
+            "Low affinity has a close fit with many weak bonds; high affinity has a poor fit and lets go easily",
+            "Low affinity has a poor fit and few weak bonds so the antibody lets go easily; high affinity has a close fit and many weak bonds so the antibody holds on tightly",
+            "Low affinity binds ten epitopes at once; high affinity can only bind lipids",
+            "Both low and high affinity antibodies detach at the exact same rate"
+          ],
+          "answer": 1,
+          "explanation": "Low-affinity antibodies have a loose/poor complementary fit with few weak bonds so they dissociate easily; high-affinity antibodies fit snugly with many weak bonds so they grip the epitope tightly.",
+          "wrongReasons": {
+            "0": "This reverses low affinity and high affinity completely.",
+            "2": "Binding ten epitopes simultaneously describes pentameric IgM's multivalency/avidity, not low affinity.",
+            "3": "High-affinity antibodies remain tightly bound much longer than low-affinity antibodies rather than detaching at the same rate."
+          }
+        },
+        {
+          "id": "l43_q8",
+          "num": 8,
+          "q": "How is \"avidity\" defined, and why does IgM exhibit very high avidity even if each individual binding site is weak?",
+          "options": [
+            "Avidity is the strength of a single paratope-epitope bond; IgM has only one binding arm",
+            "Avidity is the combined strength of ALL binding sites together (greater than the affinity of a single site); pentameric IgM has 10 binding arms, making overall binding very strong compared to 2-armed IgG or a single bound arm",
+            "Avidity refers solely to the strength of the Fc stem binding to macrophages",
+            "Avidity is always weaker than single-site affinity"
+          ],
+          "answer": 1,
+          "explanation": "Avidity is the combined overall binding strength of ALL antigen-binding sites acting together; because pentameric IgM has 10 Fab binding arms, its combined avidity is very high even when individual sites have low affinity.",
+          "wrongReasons": {
+            "0": "Single paratope–epitope strength is AFFINITY, and pentameric IgM has 10 binding sites (not 1).",
+            "2": "Fc binding to macrophage Fc receptors mediates opsonization, not antigen-binding avidity.",
+            "3": "Avidity is GREATER than single-site affinity because multiple simultaneous binding sites reinforce each other."
+          }
+        },
+        {
+          "id": "l43_q9",
+          "num": 9,
+          "q": "Microorganisms carry diverse structures that act as antigens. Which pairing correctly matches each microbial group with its antigenic components from the lecture?",
+          "options": [
+            "Bacteria (cell wall, capsule, toxins); Viruses (coat and envelope proteins); Fungi (cell wall sugars and spores); Parasites (surface and secreted proteins); Algae (surface proteins that can cause allergy)",
+            "Bacteria (envelope proteins only); Viruses (cell wall sugars only); Fungi (toxins only)",
+            "Parasites (peptidoglycan cell walls); Algae (bacterial capsules)",
+            "Only bacteria and viruses can act as antigens; fungi, parasites, and algae are non-antigenic"
+          ],
+          "answer": 0,
+          "explanation": "All five microbial groups carry recognizable antigens: bacteria (cell wall, capsule, toxins), viruses (capsid coat and envelope proteins), fungi (cell wall sugars and spores), parasites (surface/secreted proteins), and algae (surface proteins that can trigger allergies).",
+          "wrongReasons": {
+            "1": "Bacteria have cell walls/capsules/toxins (not solely envelope proteins), viruses have coat/envelope proteins (not cell wall sugars), and fungi have cell wall sugars/spores.",
+            "2": "Peptidoglycan walls and bacterial capsules belong to BACTERIA, not parasites or algae.",
+            "3": "Fungi, parasites, and algae all possess surface/secreted molecules that act as antigens."
+          }
+        },
+        {
+          "id": "l43_q10",
+          "num": 10,
+          "q": "Beyond microorganisms and haptens, which two human cell-surface marker systems act as clinically important antigens?",
+          "options": [
+            "Major Histocompatibility Complex (MHC) molecules (donor MHC looks foreign, causing transplant rejection) and blood group markers (A, B, AB, O on red blood cells, where antibodies attack the wrong blood type)",
+            "Hemoglobin and insulin molecules inside platelets",
+            "Ribosomes and lysosomes inside mature red blood cells",
+            "Pepsin and hydrochloric acid in the stomach"
+          ],
+          "answer": 0,
+          "explanation": "In clinical medicine, Major Histocompatibility Complex (MHC) molecules on donor cells trigger organ transplant rejection, and ABO red blood cell markers trigger transfusion reactions when mismatched.",
+          "wrongReasons": {
+            "1": "Hemoglobin resides inside red blood cells (not platelets) and insulin is a secreted hormone—neither is the two major cell-surface rejection/transfusion antigen systems.",
+            "2": "Mature human red blood cells lack ribosomes and lysosomes, and those are internal organelles rather than surface marker antigens.",
+            "3": "Pepsin and hydrochloric acid are stomach digestive secretions, not human cell-surface marker systems."
+          }
+        },
+        {
+          "id": "l43_q11",
+          "num": 11,
+          "q": "Which combination of chemical and physical properties makes a molecule the BEST antigen?",
+          "options": [
+            "Self-derived, small (under 1 kDa), simple lipid, and non-degradable",
+            "Foreign, large (over 10 kDa), complex (proteins are best; lipids and sugars are weak), and degradable (able to be broken down for presentation)",
+            "Small sugar molecule given orally in an extremely high dose",
+            "Identical to host proteins and resistant to enzymatic degradation"
+          ],
+          "answer": 1,
+          "explanation": "The strongest antigens are foreign (non-self), large (molecular weight >10 kDa), chemically complex (proteins are strongest; lipids and simple sugars are weak), and degradable so APCs can process and present them.",
+          "wrongReasons": {
+            "0": "Self molecules are normally tolerated, and tiny (<1 kDa), simple, non-degradable lipids are poor or non-immunogenic.",
+            "2": "Small sugars are weak antigens, and oral ingestion (swallowing) is generally less immunogenic than injection.",
+            "3": "Host-identical molecules are tolerated as self, and non-degradable molecules cannot be processed for MHC presentation."
+          }
+        },
+        {
+          "id": "l43_q12",
+          "num": 12,
+          "q": "Besides foreignness, size, complexity, and degradability, which three additional factors influence antigenicity?",
+          "options": [
+            "Temperature, pH, and osmotic pressure",
+            "Host genetics (MHC genes decide who responds), dose (too little or too much can fail), and route (injection works better than swallowing)",
+            "Blood type, heart rate, and respiratory rate",
+            "Presence of cilia, skin thickness, and stomach volume"
+          ],
+          "answer": 1,
+          "explanation": "Beyond intrinsic molecular features, antigenicity also depends on host genetics (MHC alleles determining who can present the peptide), antigen dose (too little or excessively high doses can fail/induce tolerance), and route of entry (injection is generally more immunogenic than swallowing).",
+          "wrongReasons": {
+            "0": "Temperature, pH, and osmotic pressure are environmental factors governing bacterial growth (L34), not the three extra host/delivery factors of antigenicity.",
+            "2": "Blood type, heart rate, and respiratory rate do not govern general immunogenic responsiveness.",
+            "3": "Cilia, skin thickness, and stomach volume are physical/anatomical traits rather than the three immunological factors (genetics, dose, route)."
+          }
+        },
+        {
+          "id": "l43_q13",
+          "num": 13,
+          "q": "Describe the basic structural organization of a monomeric antibody molecule.",
+          "options": [
+            "Two identical heavy chains and two identical light chains arranged in a flexible Y shape, with a hinge letting the arms swing, variable regions at the arm tips that bind antigen, and constant regions forming the rest",
+            "One heavy chain and three light chains arranged in a rigid circle without a hinge",
+            "Four identical light chains with variable regions located exclusively in the stem",
+            "Two lipid bilayers connected by a carbohydrate bridge"
+          ],
+          "answer": 0,
+          "explanation": "A monomeric antibody is a flexible Y-shaped protein made of 2 identical heavy chains and 2 identical light chains, featuring a central hinge for arm flexibility, variable (V) regions at the arm tips for antigen binding, and constant (C) regions forming the remainder.",
+          "wrongReasons": {
+            "1": "Monomeric antibodies have TWO heavy and TWO light chains in a flexible Y shape with a hinge—never one heavy + three light in a rigid circle.",
+            "2": "Antibodies require heavy chains (not four light chains), and variable regions sit at the arm TIPS, not in the stem.",
+            "3": "Antibodies are soluble/membrane immunoglobulin PROTEINS, not lipid bilayers bridged by carbohydrates."
+          }
+        },
+        {
+          "id": "l43_q14",
+          "num": 14,
+          "q": "What are the respective names and functions of the two working ends of an antibody (Fab and Fc)?",
+          "options": [
+            "Fab (Fragment crystallisable) activates complement; Fc (Fragment antigen-binding) binds two antigens",
+            "Fab (Fragment antigen-binding): two arms that bind the antigen (grabbing two antigens at once); Fc (Fragment crystallisable): the stem that attaches to immune cells and complement and determines the antibody class",
+            "Both Fab and Fc are exclusively responsible for binding epitopes",
+            "Neither Fab nor Fc interacts with immune cells or complement"
+          ],
+          "answer": 1,
+          "explanation": "The two Fab ('Fragment antigen-binding') arms bind epitopes (allowing one monomer to grab two identical epitopes at once), while the Fc ('Fragment crystallisable') stem determines antibody class and engages host immune cells and complement.",
+          "wrongReasons": {
+            "0": "This reverses Fab and Fc completely—Fab binds antigen, while Fc activates complement and binds immune cells.",
+            "2": "Only the Fab arm tips bind epitopes; the Fc stem carries out effector functions.",
+            "3": "The Fc stem specifically binds Fc receptors on phagocytes/mast cells and activates the complement cascade."
+          }
+        },
+        {
+          "id": "l43_q15",
+          "num": 15,
+          "q": "What determines the isotype (class) of an antibody, and what types of light chains are found across all five antibody isotypes?",
+          "options": [
+            "The light chain determines the isotype; heavy chains are either kappa or lambda",
+            "The heavy chain determines the isotype (gamma, alpha, mu, delta, or epsilon); light chains are kappa or lambda in all five isotypes",
+            "The hinge region determines the isotype; light chains differ uniquely for each isotype",
+            "The J chain determines the isotype; only IgG possesses light chains"
+          ],
+          "answer": 1,
+          "explanation": "The constant region of the HEAVY chain determines the five antibody isotypes (γ → IgG, α → IgA, μ → IgM, δ → IgD, ε → IgE), whereas every isotype uses either kappa (κ) or lambda (λ) light chains.",
+          "wrongReasons": {
+            "0": "This reverses heavy and light chains—heavy chains determine isotype (γ/α/μ/δ/ε), while light chains are κ or λ.",
+            "2": "The hinge confers flexibility rather than defining isotype, and all five isotypes share the same two light chain types (κ or λ).",
+            "3": "The J chain only links polymeric IgA/IgM, and ALL five isotypes possess two light chains per monomer."
+          }
+        },
+        {
+          "id": "l43_q16",
+          "num": 16,
+          "q": "Which pairing correctly matches all five antibody isotypes with their corresponding heavy chain and structural form?",
+          "options": [
+            "IgG (gamma, monomer), IgA (alpha, dimer + J chain), IgM (mu, pentamer + J chain), IgD (delta, monomer), IgE (epsilon, monomer)",
+            "IgG (mu, pentamer), IgA (gamma, monomer), IgM (alpha, dimer), IgD (epsilon, monomer), IgE (delta, pentamer)",
+            "IgG (alpha, dimer), IgA (gamma, monomer), IgM (delta, pentamer), IgD (mu, monomer), IgE (epsilon, dimer)",
+            "All five isotypes exist strictly as monomers without J chains"
+          ],
+          "answer": 0,
+          "explanation": "Heavy chain + structure for all five classes: IgG (γ, monomer), IgA (α, dimer + J chain in secretions), IgM (μ, pentamer + J chain), IgD (δ, monomer), and IgE (ε, monomer).",
+          "wrongReasons": {
+            "1": "This scrambles every single heavy chain and multimer—IgG is monomeric γ (not pentameric μ), and IgM is pentameric μ (not dimeric α).",
+            "2": "IgG is γ monomer (not α dimer), IgA is α dimer (not γ monomer), and IgE is ε monomer (not dimer).",
+            "3": "Secretory IgA is a dimer (+ J chain) and circulating IgM is a pentamer (+ J chain)—not strictly monomers."
+          }
+        },
+        {
+          "id": "l43_q17",
+          "num": 17,
+          "q": "Which antibody isotype is the most abundant in blood, crosses the placenta to protect the fetus, neutralizes/coats microbes for phagocytes, and is associated with chronic infection?",
+          "options": [
+            "IgM",
+            "IgA",
+            "IgG",
+            "IgE"
+          ],
+          "answer": 2,
+          "explanation": "IgG is the most abundant serum immunoglobulin, the ONLY isotype that crosses the placenta to protect the fetus, a potent opsonin/neutralizer, and the predominant antibody in chronic and secondary responses.",
+          "wrongReasons": {
+            "0": "IgM is a large pentamer that CANNOT cross the placenta and predominates early in acute primary infection.",
+            "1": "IgA protects mucosal surfaces (tears, saliva, breast milk) rather than crossing the placenta or dominating blood serum.",
+            "3": "IgE is present at tiny serum levels and mediates allergy and anti-parasite defense, not placental transfer."
+          }
+        },
+        {
+          "id": "l43_q18",
+          "num": 18,
+          "q": "Which antibody isotype is found in tears, saliva, and breast milk, protects mucosal surfaces, and stops microbes from sticking to mucosa?",
+          "options": [
+            "IgG",
+            "IgA",
+            "IgD",
+            "IgE"
+          ],
+          "answer": 1,
+          "explanation": "Secretory IgA (dimer + J chain) is abundant in tears, saliva, mucus, and breast milk, coating mucosal surfaces to prevent microbes from adhering and invading.",
+          "wrongReasons": {
+            "0": "IgG predominates in blood and crosses the placenta rather than being the primary secreted mucosal antibody.",
+            "2": "IgD acts primarily as a surface antigen receptor on naive B cells rather than a mucosal secretion.",
+            "3": "IgE binds mast cells and basophils in allergies/parasite defense rather than protecting secretions like saliva and breast milk."
+          }
+        },
+        {
+          "id": "l43_q19",
+          "num": 19,
+          "q": "Which antibody isotype is the FIRST antibody made during an acute infection, is best at agglutination, and strongly activates complement?",
+          "options": [
+            "IgG",
+            "IgA",
+            "IgM",
+            "IgD"
+          ],
+          "answer": 2,
+          "explanation": "IgM is the FIRST antibody class synthesized during an acute primary infection; its pentameric structure (10 binding sites) makes it unmatched at agglutinating microbes and strongly activating complement.",
+          "wrongReasons": {
+            "0": "IgG rises later after class switching and predominates in chronic/secondary immunity rather than being first made in acute infection.",
+            "1": "IgA defends mucosal surfaces rather than being the first circulating acute-phase pentamer.",
+            "3": "IgD serves primarily as a B-cell surface receptor and is not the first secreted acute-phase agglutinating antibody."
+          }
+        },
+        {
+          "id": "l43_q20",
+          "num": 20,
+          "q": "Which antibody isotype is present in very small amounts in serum and serves primarily as a receptor on the B-cell surface to help activate B cells?",
+          "options": [
+            "IgD",
+            "IgE",
+            "IgA",
+            "IgG"
+          ],
+          "answer": 0,
+          "explanation": "IgD circulates only in trace amounts in serum; its main physiological role is sitting on the surface of naive B cells as an antigen receptor (BCR) to help activate them.",
+          "wrongReasons": {
+            "1": "IgE is also low in serum, but it binds mast cells/basophils for allergy and parasite defense—not as the classic B-cell activation surface receptor.",
+            "2": "IgA protects mucosal surfaces in secretions (tears, saliva, breast milk).",
+            "3": "IgG is the MOST abundant antibody in blood serum (not trace amounts)."
+          }
+        },
+        {
+          "id": "l43_q21",
+          "num": 21,
+          "q": "Which antibody isotype mediates allergy and hypersensitivity, defends against parasites, and binds to mast cells and basophils?",
+          "options": [
+            "IgM",
+            "IgG",
+            "IgD",
+            "IgE"
+          ],
+          "answer": 3,
+          "explanation": "IgE binds via its Fc stem to mast cells and basophils, triggering histamine release in immediate allergic/hypersensitivity reactions and defending against multicellular parasites (helminths).",
+          "wrongReasons": {
+            "0": "IgM is the first acute-phase pentamer for agglutination and complement activation, not allergy.",
+            "1": "IgG is the abundant serum/placental antibody for neutralization and opsonization, not mast-cell allergy.",
+            "2": "IgD serves as a naive B-cell surface receptor rather than mediating allergy or parasite defense."
+          }
+        },
+        {
+          "id": "l43_q22",
+          "num": 22,
+          "q": "Using the quick memory map for the five antibody isotypes, which sequence correctly matches Placenta, Mucosa, First made, B-cell receptor, and Allergy?",
+          "options": [
+            "IgM, IgG, IgA, IgE, IgD",
+            "IgG, IgA, IgM, IgD, IgE",
+            "IgA, IgG, IgD, IgM, IgE",
+            "IgG, IgE, IgM, IgA, IgD"
+          ],
+          "answer": 1,
+          "explanation": "Using the classic GAMDE mnemonic in order: Placenta = IgG, Mucosa = IgA, First made = IgM, B-cell receptor = IgD, and Allergy = IgE → IgG, IgA, IgM, IgD, IgE.",
+          "wrongReasons": {
+            "0": "IgM does NOT cross the placenta (IgG does), and IgD (not IgE) is the B-cell receptor.",
+            "2": "IgA is mucosa (not placenta), and IgG is placenta (not mucosa).",
+            "3": "This swaps IgE (allergy) and IgA (mucosa) into the wrong positions."
+          }
+        }
+      ]
     },
     {
+      "id": "l44",
       "code": "L44",
       "week": "W15",
       "department": "Microbiology & Immunology",
       "title": "Vaccination and Immunization",
-      "tag": ""
+      "subtitle": "Active vs. passive immunity, herd immunity, vaccine platforms, safety, Saudi MOH schedule & Hajj/Umrah",
+      "tag": "",
+      "questions": [
+        {
+          "id": "l44_q1",
+          "num": 1,
+          "q": "What is the precise difference between \"vaccination\" and \"immunisation\"?",
+          "options": [
+            "Vaccination and immunisation are completely identical processes that only occur via injection",
+            "Vaccination is the administration of a vaccine to stimulate a protective immune response against a specific disease, whereas immunisation is the process of acquiring protection (actively or passively); immunisation can occur without vaccination",
+            "Immunisation only provides passive immunity, whereas vaccination only provides natural immunity",
+            "Vaccination refers only to giving antibodies, whereas immunisation refers only to natural infection"
+          ],
+          "answer": 1,
+          "explanation": "Vaccination is the clinical act of administering a vaccine to induce protective immunity, whereas immunisation is the broader biological process of becoming protected (actively or passively)—so immunisation can occur without vaccination (e.g., natural infection or maternal IgG transfer).",
+          "wrongReasons": {
+            "0": "Vaccination and immunisation are distinct concepts, and vaccines can also be given orally (OPV, rotavirus) or intranasally—not only by injection.",
+            "2": "Immunisation includes BOTH active and passive immunity, and vaccination produces ARTIFICIAL active immunity (not natural).",
+            "3": "Giving preformed antibodies is passive immunisation (immunoglobulin), NOT vaccination."
+          }
+        },
+        {
+          "id": "l44_q2",
+          "num": 2,
+          "q": "[In-Class Knowledge Check 3] Maternal antibodies (IgG) are transferred across the placenta to the fetus, providing temporary protection against infections. Which process does this represent?",
+          "options": [
+            "Vaccination only",
+            "Immunisation only",
+            "Both vaccination and immunisation",
+            "Artificial active immunity"
+          ],
+          "answer": 1,
+          "explanation": "Transplacental transfer of maternal IgG protects the fetus passively without administering any vaccine—making it natural passive IMMUNISATION ONLY (not vaccination).",
+          "wrongReasons": {
+            "0": "No vaccine is administered to the fetus here, so it is NOT vaccination.",
+            "2": "Because no vaccine is given to the fetus, it is immunisation only—not both.",
+            "3": "Artificial active immunity comes from receiving a vaccine; maternal IgG across the placenta is NATURAL PASSIVE immunity."
+          }
+        },
+        {
+          "id": "l44_q3",
+          "num": 3,
+          "q": "Which historical timeline correctly matches major milestones in the history of vaccination?",
+          "options": [
+            "1721: Variolation introduced to Europe; 1796: Edward Jenner's smallpox vaccine; 1885: Louis Pasteur's rabies vaccine; 1980: Global smallpox eradication; 2023: Nobel Prize for mRNA vaccine discoveries",
+            "1721: Louis Pasteur's rabies vaccine; 1796: Global smallpox eradication; 1885: mRNA Nobel Prize; 1980: Edward Jenner's smallpox vaccine",
+            "1796: Global polio eradication; 1885: Edward Jenner's diphtheria vaccine; 1980: Variolation introduced to Europe",
+            "1721: SARS-CoV-2 vaccine; 1796: Hepatitis B vaccine; 1980: Measles eradication"
+          ],
+          "answer": 0,
+          "explanation": "Correct historical milestones: 1721 variolation brought to Europe → 1796 Jenner's cowpox/smallpox vaccine → 1885 Pasteur's rabies vaccine → 1980 WHO global smallpox eradication → 2023 Nobel Prize for mRNA vaccine discoveries.",
+          "wrongReasons": {
+            "1": "Pasteur's rabies vaccine was 1885 (not 1721), smallpox eradication was 1980 (not 1796), and Jenner was 1796 (not 1980).",
+            "2": "Polio has not yet been globally eradicated as of 1796, and Jenner developed the smallpox vaccine in 1796 (not diphtheria in 1885).",
+            "3": "SARS-CoV-2 emerged in 2019 (not 1721), and measles was not eradicated in 1980."
+          }
+        },
+        {
+          "id": "l44_q4",
+          "num": 4,
+          "q": "How do vaccines mediate adaptive protection inside the body following administration?",
+          "options": [
+            "Vaccine antigen enters red blood cells directly and turns them into antibodies",
+            "Vaccine antigen and innate danger signals are captured by dendritic cells, which travel to lymph nodes to activate B cells (forming antibody-secreting plasma cells and memory B cells) and T cells (helper, cytotoxic, and memory T cells)",
+            "Vaccines permanently replace the innate physical barriers of the skin",
+            "Vaccines inject preformed antibodies that multiply inside the spleen"
+          ],
+          "answer": 1,
+          "explanation": "Dendritic cells capture vaccine antigens plus innate danger signals, migrate to lymph nodes, and activate adaptive B cells (plasma cells + memory B cells) and T cells (helper, cytotoxic, and memory T cells).",
+          "wrongReasons": {
+            "0": "Red blood cells transport oxygen and lack nuclei/immune machinery—they never turn into antibodies.",
+            "2": "Vaccines train adaptive immunity rather than replacing physical innate skin barriers.",
+            "3": "Preformed antibodies (immunoglobulins) provide temporary passive immunity and cannot multiply inside the spleen."
+          }
+        },
+        {
+          "id": "l44_q5",
+          "num": 5,
+          "q": "In vaccine formulation, what are the distinct roles of the \"antigen\" and the \"adjuvant\"?",
+          "options": [
+            "The antigen determines HOW STRONGLY the immune system responds; the adjuvant determines WHAT it responds to",
+            "The antigen (e.g., viral proteins, bacterial polysaccharides, modified toxins) determines WHAT the immune system responds to; the adjuvant enhances HOW STRONGLY the immune system responds to the antigen",
+            "Adjuvants are live replicating viruses, whereas antigens are always inert saline",
+            "Both antigens and adjuvants exclusively provide passive immunity without activating B or T cells"
+          ],
+          "answer": 1,
+          "explanation": "In a vaccine, the ANTIGEN specifies WHAT pathogen target the adaptive immune system learns to recognize, while the ADJUVANT boosts innate danger signaling to determine HOW STRONGLY the immune system responds.",
+          "wrongReasons": {
+            "0": "This reverses the two roles—antigen sets specificity ('WHAT'), and adjuvant amplifies magnitude ('HOW STRONGLY').",
+            "2": "Adjuvants are non-infectious immune-enhancing compounds (like alum), and antigens are the specific pathogen molecules (not inert saline).",
+            "3": "Vaccines induce ACTIVE immunity specifically by activating adaptive B and T lymphocytes."
+          }
+        },
+        {
+          "id": "l44_q6",
+          "num": 6,
+          "q": "How is \"active immunity\" defined, and what are its key immunological features?",
+          "options": [
+            "Protection from preformed antibodies; immediate onset, temporary duration, and no memory",
+            "Protection generated by the individual's own immune system after antigen exposure (natural via infection like measles, or artificial via vaccination like hepatitis B); delayed onset, stimulates B and T cells, establishes immunological memory, and is generally long-lasting (boosters may be needed)",
+            "Protection acquired solely across the placenta during pregnancy",
+            "Protection that lasts only a few days and never involves T cells"
+          ],
+          "answer": 1,
+          "explanation": "Active immunity is generated by the person's OWN immune system upon antigen exposure (natural infection or artificial vaccination); onset is delayed days/weeks, involves B & T cells, forms memory, and provides long-lasting protection.",
+          "wrongReasons": {
+            "0": "Immediate, temporary protection from preformed antibodies with no memory defines PASSIVE immunity, not active immunity.",
+            "2": "Maternal IgG crossing the placenta is NATURAL PASSIVE immunity, not active immunity.",
+            "3": "Active immunity typically lasts years to life and actively engages both B and T lymphocytes."
+          }
+        },
+        {
+          "id": "l44_q7",
+          "num": 7,
+          "q": "How is \"passive immunity\" defined, and what are its main features and clinical applications?",
+          "options": [
+            "Protection generated by vaccination; delayed onset and lifelong memory",
+            "Protection acquired through transfer of preformed antibodies (natural via maternal IgG across placenta, or artificial via immunoglobulin administration); immediate protection, temporary (weeks to months), NO immunological memory; used clinically for post-exposure prophylaxis (e.g., rabies, hepatitis B) and selected immunocompromised patients",
+            "Protection mediated exclusively by cytotoxic T cells",
+            "Protection that takes 2–3 weeks to begin working"
+          ],
+          "answer": 1,
+          "explanation": "Passive immunity transfers preformed antibodies (naturally via placenta/breast milk or artificially via immunoglobulin injection), giving immediate yet temporary (weeks–months) protection with NO memory—vital for post-exposure prophylaxis (rabies, Hep B) and selected immunodeficient patients.",
+          "wrongReasons": {
+            "0": "Vaccination with delayed onset and lifelong memory describes ARTIFICIAL ACTIVE immunity, not passive immunity.",
+            "2": "Passive immunity transfers preformed ANTIBODIES, not cytotoxic T cells.",
+            "3": "Passive immunity works IMMEDIATELY upon transfer—it does not take 2–3 weeks to begin protecting."
+          }
+        },
+        {
+          "id": "l44_q8",
+          "num": 8,
+          "q": "[In-Class Knowledge Check 1] A previously unvaccinated patient receives immunoglobulin after a high-risk exposure. Which type of immunity does this provide?",
+          "options": [
+            "Natural active immunity",
+            "Artificial active immunity",
+            "Artificial passive immunity",
+            "Natural passive immunity"
+          ],
+          "answer": 2,
+          "explanation": "Administering medical immunoglobulin (preformed antibodies) after a high-risk exposure provides immediate ARTIFICIAL PASSIVE immunity.",
+          "wrongReasons": {
+            "0": "Natural active immunity follows catching a natural infection, not receiving an immunoglobulin injection.",
+            "1": "Artificial active immunity comes from a VACCINE stimulating the patient's own immune system, not preformed immunoglobulin.",
+            "3": "Natural passive immunity is maternal antibody transfer across the placenta or via breast milk, not a medical injection."
+          }
+        },
+        {
+          "id": "l44_q9",
+          "num": 9,
+          "q": "[Clinical Reasoning: Ahmed's Needlestick Case] Ahmed, an unvaccinated 25-year-old nurse, sustains a needlestick injury from an HBsAg-positive patient and is given BOTH hepatitis B immunoglobulin (HBIG) and the hepatitis B vaccine. Why is he given both rather than the vaccine alone?",
+          "options": [
+            "Because the vaccine alone destroys HBIG if given separately",
+            "HBIG provides immediate, temporary artificial passive immunity to protect him right away during the window before active immunity develops, while the hepatitis B vaccine stimulates artificial active immunity for long-term protection and immunological memory",
+            "The vaccine provides immediate passive protection while HBIG creates lifelong memory B cells",
+            "Both HBIG and the vaccine provide identical temporary passive protection"
+          ],
+          "answer": 1,
+          "explanation": "Giving HBIG + Hepatitis B vaccine combines the best of both worlds: HBIG delivers immediate temporary passive antibody protection during the early vulnerability window while the vaccine stimulates Ahmed's own B/T cells for lasting active immunity and memory.",
+          "wrongReasons": {
+            "0": "The vaccine does not destroy HBIG—they are deliberately co-administered at separate injection sites for immediate plus long-term protection.",
+            "2": "This reverses their roles—HBIG gives immediate passive protection, while the vaccine builds lasting active memory.",
+            "3": "Only HBIG is temporary passive protection; the HepB vaccine builds long-term active immunological memory."
+          }
+        },
+        {
+          "id": "l44_q10",
+          "num": 10,
+          "q": "What is the immunological purpose of a \"booster\" vaccination, and does a fall in circulating antibody levels over time mean all immunity is lost?",
+          "options": [
+            "A booster reactivates immunological memory and increases antibody levels to maintain or restore protection; NO, waning antibody levels do not mean all immunity is lost because memory B and T cells persist to mount a faster, stronger secondary response",
+            "A booster is only needed because memory cells die within 24 hours; any drop in antibodies means zero immunity remains",
+            "Boosters provide passive immunity only; yellow fever vaccine requires monthly boosters",
+            "A primary series never requires more than one dose for any vaccine"
+          ],
+          "answer": 0,
+          "explanation": "A booster dose re-exposes memory B and T cells to rapidly raise circulating antibody levels and sustain protection; waning serum antibody titers do NOT mean immunity is gone because long-lived memory cells persist to launch a rapid secondary response.",
+          "wrongReasons": {
+            "1": "Memory B and T cells survive for years or decades (not 24 hours), so lower antibody levels do not equal zero immunity.",
+            "2": "Boosters stimulate ACTIVE memory (not passive immunity), and yellow fever vaccine is famous for lifelong protection after primary vaccination.",
+            "3": "Many primary immunization series (e.g., HepB, DTaP, HPV) require multiple spaced doses to build optimal durable immunity."
+          }
+        },
+        {
+          "id": "l44_q11",
+          "num": 11,
+          "q": "Which vaccine is highlighted on the slides as an example of providing lifelong protective antibody levels after primary vaccination?",
+          "options": [
+            "Seasonal influenza vaccine",
+            "Yellow fever vaccine",
+            "Tetanus toxoid vaccine",
+            "Whole-cell pertussis vaccine"
+          ],
+          "answer": 1,
+          "explanation": "The yellow fever vaccine (a live attenuated vaccine) is highlighted as a classic example generating lifelong protective antibody levels after primary vaccination.",
+          "wrongReasons": {
+            "0": "Seasonal influenza requires annual revaccination due to rapid viral antigenic drift and waning immunity.",
+            "2": "Tetanus toxoid requires routine booster doses (e.g., every 10 years) to maintain protective antitoxin titers.",
+            "3": "Pertussis immunity wanes over time and requires multiple childhood and adolescent booster doses (DTaP/Tdap)."
+          }
+        },
+        {
+          "id": "l44_q12",
+          "num": 12,
+          "q": "How does \"herd immunity\" work, and which vulnerable groups benefit most when community vaccine coverage rises above the herd protection threshold?",
+          "options": [
+            "Vaccinated people transfer their antibodies through the air; only healthy young adults benefit",
+            "When coverage exceeds the threshold, infection cannot spread through the population, indirectly protecting susceptible people—including infants too young to be vaccinated, immunocompromised individuals, and people who fail to mount an adequate immune response after vaccination",
+            "Herd immunity works even when vaccination coverage is zero",
+            "Herd immunity eliminates the need for any childhood vaccines"
+          ],
+          "answer": 1,
+          "explanation": "When community vaccination exceeds the herd protection threshold, chains of transmission break—indirectly shielding unvaccinated infants too young for vaccines, immunocompromised patients, and rare vaccine non-responders.",
+          "wrongReasons": {
+            "0": "Antibodies cannot travel through the air from person to person—herd immunity works by blocking pathogen transmission chains, and it specifically protects vulnerable people.",
+            "2": "At zero coverage, everyone is susceptible and pathogens spread unchecked—herd immunity requires high coverage above the threshold.",
+            "3": "High ongoing childhood vaccination coverage is precisely what CREATES and MAINTAINS herd immunity."
+          }
+        },
+        {
+          "id": "l44_q13",
+          "num": 13,
+          "q": "[Clinical Reasoning: Herd Immunity Limits] A newborn is too young for the measles vaccine, and an unvaccinated adult suffers a deep wound exposed to soil (tetanus risk). Does community herd immunity protect both of them?",
+          "options": [
+            "Yes, herd immunity protects both the newborn from measles and the adult from tetanus",
+            "Community vaccination protects the newborn from measles (which spreads person-to-person), but it CANNOT protect the unvaccinated adult from tetanus (which is acquired directly from environmental spores in soil, not person-to-person spread)",
+            "Community vaccination protects the adult from tetanus, but cannot protect the newborn from measles",
+            "Herd immunity fails to protect against either measles or tetanus"
+          ],
+          "answer": 1,
+          "explanation": "Herd immunity only works for pathogens transmitted PERSON-TO-PERSON (so community vaccination shields the newborn from measles); tetanus comes directly from environmental Clostridium tetani spores in soil, so other people's vaccination CANNOT protect an unvaccinated wounded adult.",
+          "wrongReasons": {
+            "0": "Tetanus is acquired from environmental soil spores, never person-to-person, so herd immunity provides zero protection against tetanus.",
+            "2": "This reverses the two diseases—herd immunity protects against person-to-person measles, NOT soil-acquired tetanus.",
+            "3": "Community measles vaccination DOES effectively protect too-young newborns by stopping measles circulation."
+          }
+        },
+        {
+          "id": "l44_q14",
+          "num": 14,
+          "q": "Vaccine platforms deliver antigen in three overarching ways. What are these three platform categories?",
+          "options": [
+            "Oral drops, skin patches, and nasal sprays",
+            "Whole organism (live attenuated or inactivated), selected components (toxoid, subunit, conjugate, VLP, OMV), and genetic instructions (viral vector, mRNA, or DNA)",
+            "IgG, IgA, and IgM preparations",
+            "Antibiotics, antivirals, and antifungals"
+          ],
+          "answer": 1,
+          "explanation": "Modern vaccine platforms fall into three overarching categories: (1) Whole organism (live attenuated or inactivated), (2) Selected components (toxoid, subunit, conjugate, VLP, OMV), and (3) Genetic instructions (viral vector, mRNA, or DNA).",
+          "wrongReasons": {
+            "0": "Oral drops, skin patches, and nasal sprays are ROUTES OF ADMINISTRATION, not the three antigen-delivery platform categories.",
+            "2": "IgG, IgA, and IgM are antibody isotypes, not vaccine platforms.",
+            "3": "Antibiotics, antivirals, and antifungals are therapeutic antimicrobial drugs, not vaccine platforms."
+          }
+        },
+        {
+          "id": "l44_q15",
+          "num": 15,
+          "q": "Compare \"live attenuated\" vaccines versus \"killed (inactivated) whole organism\" vaccines.",
+          "options": [
+            "Live attenuated (MMR, BCG, OPV, rotavirus, varicella): weakened organism capable of limited replication, giving strong/long-lasting antibody and T-cell responses mimicking natural infection; Killed whole organism (IPV, hepatitis A, rabies, whole-cell pertussis): incapable of replication, predominantly antibody response, often requiring adjuvants and boosters",
+            "Killed whole organism vaccines replicate extensively inside host cells and are contraindicated in pregnancy; live attenuated vaccines cannot replicate",
+            "Live attenuated vaccines include IPV and rabies; killed whole organism vaccines include MMR and varicella",
+            "Neither platform stimulates antibody production"
+          ],
+          "answer": 0,
+          "explanation": "Live attenuated vaccines (MMR, BCG, OPV, rotavirus, varicella) undergo limited replication to drive strong, long-lasting B- and T-cell immunity; killed whole-organism vaccines (IPV, Hep A, rabies, whole-cell pertussis) cannot replicate, elicit mainly antibodies, and often need adjuvants/boosters.",
+          "wrongReasons": {
+            "1": "This reverses the two platforms—LIVE ATTENUATED vaccines replicate (and require caution in pregnancy/immunodeficiency), while KILLED vaccines cannot replicate.",
+            "2": "This swaps the clinical examples—MMR and varicella are live attenuated, while IPV and rabies are inactivated (killed).",
+            "3": "Both live attenuated and killed whole-organism vaccines strongly stimulate protective antibody production."
+          }
+        },
+        {
+          "id": "l44_q16",
+          "num": 16,
+          "q": "[In-Class Knowledge Check 2] A severely immunocompromised patient (or a pregnant patient) is being assessed for vaccination. Which vaccine platform is generally contraindicated and requires particular caution because the organisms can replicate?",
+          "options": [
+            "Toxoid",
+            "Inactivated (killed)",
+            "Live attenuated",
+            "Protein subunit"
+          ],
+          "answer": 2,
+          "explanation": "Because live attenuated vaccines contain weakened organisms still capable of replication, they risk causing unchecked disease in severely immunocompromised patients or crossing to harm a fetus in pregnancy—so they are generally contraindicated.",
+          "wrongReasons": {
+            "0": "Toxoid vaccines contain inactivated toxins with zero living organisms and cannot replicate.",
+            "1": "Inactivated (killed) vaccines contain dead organisms incapable of replication, making them safe in immunodeficiency and pregnancy.",
+            "3": "Protein subunit vaccines contain purified non-living antigens that cannot replicate."
+          }
+        },
+        {
+          "id": "l44_q17",
+          "num": 17,
+          "q": "[In-Class Question] Could an inactivated polio vaccine (IPV) cause poliomyelitis if the virus were not completely inactivated during manufacturing, and why?",
+          "options": [
+            "No, because IPV contains only bacterial toxoids",
+            "Yes, because incomplete inactivation would leave live, replication-competent poliovirus capable of infecting host cells and causing disease",
+            "No, because poliovirus cannot replicate in humans",
+            "Yes, because adjuvants convert killed viruses back into live bacteria"
+          ],
+          "answer": 1,
+          "explanation": "If chemical inactivation during IPV manufacturing is incomplete, residual live, replication-competent poliovirus remains intact and can infect host cells to cause paralytic poliomyelitis (as historically happened in the Cutter Incident).",
+          "wrongReasons": {
+            "0": "IPV is an inactivated viral vaccine (poliovirus), not a bacterial toxoid.",
+            "2": "Humans are the natural host of poliovirus, which readily replicates in human gut and motor neurons if live.",
+            "3": "Adjuvants enhance immune signaling; they can never resurrect killed viruses or turn viruses into bacteria."
+          }
+        },
+        {
+          "id": "l44_q18",
+          "num": 18,
+          "q": "Which pairing accurately describes the five \"selected component\" vaccine platforms?",
+          "options": [
+            "Toxoid (diphtheria, tetanus: inactivated bacterial toxin -> neutralizing antibodies); Subunit (hepatitis B, acellular pertussis: selected antigen -> mainly antibodies, often need adjuvants); Virus-like particle/VLP (HPV, hepatitis B: resembles virus but lacks genome -> strong antibodies from repetitive structures); Outer membrane vesicle/OMV (meningococcal group B: Gram-negative outer membrane vesicles -> antibodies + innate stimulation); Protein-polysaccharide conjugate (Hib, pneumococcal, meningococcal: polysaccharide linked to carrier protein -> T-cell-dependent antibodies and memory)",
+            "Toxoid (HPV, hepatitis B); VLP (diphtheria, tetanus); OMV (MMR, varicella)",
+            "Conjugate vaccines use viral DNA inside a lipid coat without any carrier protein",
+            "Subunit vaccines always replicate inside host cells and never require adjuvants"
+          ],
+          "answer": 0,
+          "explanation": "All five selected-component platforms match cleanly: Toxoid (diphtheria/tetanus inactivated toxin), Subunit (HepB/acellular pertussis), VLP (HPV/HepB genome-free viral shell), OMV (meningococcal B Gram-negative outer membrane vesicles), and Conjugate (Hib/pneumococcal/meningococcal polysaccharide linked to carrier protein).",
+          "wrongReasons": {
+            "1": "This scrambles all examples—HPV is VLP (not toxoid), diphtheria/tetanus are toxoids (not VLP), and MMR/varicella are live attenuated (not OMV).",
+            "2": "Conjugate vaccines link bacterial POLYSACCHARIDES to a CARRIER PROTEIN—not viral DNA in a lipid coat (that describes genetic/mRNA platforms).",
+            "3": "Subunit vaccines contain purified non-living protein pieces—they NEVER replicate inside cells and frequently DO need adjuvants."
+          }
+        },
+        {
+          "id": "l44_q19",
+          "num": 19,
+          "q": "Why is a bacterial polysaccharide chemically linked to a carrier protein in protein-polysaccharide conjugate vaccines (such as Hib, pneumococcal, and meningococcal vaccines)?",
+          "options": [
+            "To convert the vaccine into a live attenuated organism",
+            "To induce T-cell-dependent antibody responses and immunological memory (since pure polysaccharides alone stimulate poor T-cell memory)",
+            "To prevent the vaccine from being injected intramuscularly",
+            "To eliminate all antibody responses and rely solely on innate skin barriers"
+          ],
+          "answer": 1,
+          "explanation": "Pure bacterial capsule polysaccharides activate B cells poorly without T-cell help (especially in infants), generating weak IgM and poor memory; linking them to a carrier protein recruits helper T cells to drive strong T-cell-dependent IgG switching and durable immunological memory.",
+          "wrongReasons": {
+            "0": "Conjugate vaccines contain non-living purified sugar + protein components—never live attenuated organisms.",
+            "2": "Conjugate vaccines (like Hib, PCV, MCV4) ARE routinely injected intramuscularly.",
+            "3": "Conjugation specifically ENHANCES high-affinity T-cell-dependent antibody responses rather than eliminating antibodies."
+          }
+        },
+        {
+          "id": "l44_q20",
+          "num": 20,
+          "q": "How do \"viral vectored\" vaccines and \"nucleic acid\" vaccines work, and what is a specific limitation of viral vectored vaccines?",
+          "options": [
+            "Viral vectored (Ebola, SARS-CoV-2): uses a modified virus carrying genetic instructions for an antigen to induce strong antibody and T-cell responses, though pre-existing immunity to the vector may reduce effectiveness; Nucleic acid (SARS-CoV-2 mRNA/DNA): delivers DNA or mRNA so host cells produce the antigen, inducing both antibody and T-cell responses",
+            "Viral vectored vaccines inject preformed IgG antibodies; nucleic acid vaccines inject killed whole bacteria",
+            "Pre-existing immunity to the lipid coat makes mRNA vaccines completely non-functional after one dose",
+            "Neither platform induces T-cell responses"
+          ],
+          "answer": 0,
+          "explanation": "Viral vectored vaccines (Ebola, Oxford-AstraZeneca COVID-19) use a harmless modified virus carrying antigen genes (effective, though pre-existing vector immunity can blunt responses), while nucleic acid vaccines (mRNA/DNA) deliver genetic instructions directly for host cells to make the antigen—both inducing antibody and T-cell immunity.",
+          "wrongReasons": {
+            "1": "Neither platform injects preformed IgG (that's passive immunoglobulin) or killed whole bacteria.",
+            "2": "Pre-existing immunity is a specific limitation of VIRAL VECTORED vaccines (against the viral carrier), not lipid-nanoparticle mRNA vaccines.",
+            "3": "Because host cells express the encoded antigen intracellularly, BOTH viral vector and nucleic acid vaccines robustly induce T-cell and antibody responses."
+          }
+        },
+        {
+          "id": "l44_q21",
+          "num": 21,
+          "q": "[In-Class Knowledge Check Matching] Match each licensed vaccine to its correct platform: (1) MMR, (2) Hepatitis B, (3) Pfizer COVID-19, (4) Inactivated polio (IPV), (5) Tetanus, (6) Oxford-AstraZeneca COVID-19 with (A) Nucleic acid, (B) Toxoid, (C) Live attenuated, (D) Viral vector, (E) Inactivated, (F) Recombinant protein subunit.",
+          "options": [
+            "1-C, 2-F, 3-A, 4-E, 5-B, 6-D",
+            "1-E, 2-B, 3-D, 4-C, 5-F, 6-A",
+            "1-C, 2-A, 3-F, 4-E, 5-D, 6-B",
+            "1-B, 2-F, 3-A, 4-D, 5-C, 6-E"
+          ],
+          "answer": 0,
+          "explanation": "Exact platform matches: (1) MMR → C (Live attenuated), (2) Hepatitis B → F (Recombinant protein subunit), (3) Pfizer COVID-19 → A (Nucleic acid/mRNA), (4) IPV → E (Inactivated), (5) Tetanus → B (Toxoid), (6) Oxford-AstraZeneca COVID-19 → D (Viral vector).",
+          "wrongReasons": {
+            "1": "MMR is live attenuated (C, not inactivated E), and Tetanus is a toxoid (B, not subunit F).",
+            "2": "Hepatitis B is recombinant protein subunit (F, not nucleic acid A), and Pfizer COVID-19 is nucleic acid mRNA (A, not F).",
+            "3": "MMR is live attenuated (C, not toxoid B), and Tetanus is toxoid (B, not live attenuated C)."
+          }
+        },
+        {
+          "id": "l44_q22",
+          "num": 22,
+          "q": "Regarding vaccine safety and adverse reactions, which statement is TRUE?",
+          "options": [
+            "Injection-site pain, mild fever, fatigue, and headache are expected common reactions; anaphylaxis is a rare but serious reaction requiring immediate medical treatment; and an absence of noticeable side effects does NOT mean the vaccine failed",
+            "If a patient has no fever or arm pain after vaccination, the vaccine completely failed and must be repeated immediately",
+            "Anaphylaxis is an expected mild reaction that requires no treatment",
+            "Common side effects indicate the patient has contracted the full disease from the vaccine"
+          ],
+          "answer": 0,
+          "explanation": "Local arm soreness, mild fever, fatigue, and headache are common expected signs of immune activation; anaphylaxis is a rare severe emergency needing prompt epinephrine/treatment; and having NO noticeable side effects does NOT mean the vaccine failed to build protection.",
+          "wrongReasons": {
+            "1": "Many people develop strong protective immunity with zero fever or soreness—repeating a dose solely due to mild/absent side effects is unnecessary.",
+            "2": "Anaphylaxis is a rare, life-threatening allergic emergency requiring immediate medical intervention.",
+            "3": "Mild fever/fatigue reflects normal innate immune signaling, NOT contracting the actual full infectious disease."
+          }
+        },
+        {
+          "id": "l44_q23",
+          "num": 23,
+          "q": "[In-Class Clinical Question] How do true contraindications and precautions differ, and should a child with a mild runny nose miss their scheduled vaccination?",
+          "options": [
+            "A mild runny nose is a strict permanent contraindication, so vaccination must be canceled",
+            "True contraindications include severe allergic reaction to a previous dose/component (and pregnancy/severe immunodeficiency for most live vaccines); moderate or severe acute illness is a precaution where vaccination may be postponed; a child with a mild runny nose should NOT miss vaccination",
+            "Moderate acute illness and mild runny nose are both permanent contraindications to all inactivated vaccines",
+            "Severe allergic reaction to a previous dose is only a minor precaution"
+          ],
+          "answer": 1,
+          "explanation": "True contraindications (severe allergy to a prior dose/component; pregnancy or severe immunodeficiency for most live vaccines) mean do NOT give; moderate/severe acute illness is a precaution (consider postponing); a mild runny nose is NOT a barrier and the child SHOULD still be vaccinated on schedule.",
+          "wrongReasons": {
+            "0": "A mild runny nose or low-grade cold is NOT a contraindication—delaying vaccines for minor colds leaves children unnecessarily unprotected.",
+            "2": "Neither a mild runny nose nor moderate acute illness is a permanent contraindication to inactivated vaccines.",
+            "3": "A severe allergic reaction (anaphylaxis) to a previous dose is a TRUE CONTRAINDICATION, not a minor precaution."
+          }
+        },
+        {
+          "id": "l44_q24",
+          "num": 24,
+          "q": "What major historical event highlighted in the lecture fueled widespread vaccine hesitancy against the MMR vaccine?",
+          "options": [
+            "The 1980 global eradication of smallpox",
+            "A 1998 paper in The Lancet by Dr. Andrew Wakefield implying a false link between the MMR vaccine and autism, which was retracted 12 years later after being found incorrect and unethical",
+            "The 2023 Nobel Prize for mRNA discoveries",
+            "The introduction of the diphtheria vaccine in 1940"
+          ],
+          "answer": 1,
+          "explanation": "In 1998, Dr. Andrew Wakefield published a flawed, unethical paper in The Lancet falsely implying a link between the MMR vaccine and autism—retracted 12 years later after thorough investigations disproved it, yet it sparked lasting MMR vaccine hesitancy.",
+          "wrongReasons": {
+            "0": "The 1980 global eradication of smallpox was one of vaccination's greatest triumphs, not a driver of MMR hesitancy.",
+            "2": "The 2023 Nobel Prize honored breakthroughs enabling safe mRNA vaccines, not MMR hesitancy.",
+            "3": "Introducing diphtheria vaccination in 1940 dramatically lowered childhood deaths and did not cause MMR hesitancy."
+          }
+        },
+        {
+          "id": "l44_q25",
+          "num": 25,
+          "q": "Which three key clinical lessons from the COVID-19 pandemic are emphasized in the lecture?",
+          "options": [
+            "Existing vaccine platforms enabled rapid development; prevention of severe disease is distinct from prevention of infection; and waning immunity plus viral evolution can affect vaccine recommendations",
+            "Vaccines permanently stop all viral mutations; only live attenuated vaccines were used; boosters are never needed",
+            "COVID-19 proved that passive immunity lasts longer than active immunity",
+            "Existing platforms could not be adapted quickly, taking 20 years to develop a vaccine"
+          ],
+          "answer": 0,
+          "explanation": "Three key pandemic vaccine lessons: (1) pre-existing vaccine platforms enabled record-fast development, (2) preventing severe disease/death is distinct from sterilizing prevention of all infection, and (3) waning immunity + viral evolution drive updated recommendations/boosters.",
+          "wrongReasons": {
+            "1": "SARS-CoV-2 continued evolving into new variants, mRNA/viral-vector/subunit platforms were used (not solely live attenuated), and boosters were needed.",
+            "2": "Active immunity from vaccination/infection lasts far longer than temporary passive immunity.",
+            "3": "Pre-existing mRNA and viral-vector platforms allowed safe, effective COVID-19 vaccines to be deployed in under a year—not 20 years."
+          }
+        },
+        {
+          "id": "l44_q26",
+          "num": 26,
+          "q": "According to the Saudi Ministry of Health National Childhood Immunisation Schedule shown in the lecture, which vaccine is given at Birth, and at what age is the BCG vaccine scheduled?",
+          "options": [
+            "Birth: MMR; BCG at 18 years",
+            "Birth: Hepatitis B (HepB); BCG at 6 months",
+            "Birth: HPV; BCG at 11 years",
+            "Birth: Varicella; BCG at 4–6 years"
+          ],
+          "answer": 1,
+          "explanation": "On the Saudi MOH National Childhood Immunisation Schedule, Hepatitis B (HepB) is administered at Birth, and the BCG vaccine is scheduled at 6 months of age.",
+          "wrongReasons": {
+            "0": "MMR is given later in infancy/childhood (not at birth), and 18 years is scheduled for MCV4 (not BCG).",
+            "2": "HPV is introduced at 11–12 years (not at birth), and BCG is scheduled at 6 months (not 11 years).",
+            "3": "Varicella is given later in childhood (not at birth), and BCG is scheduled at 6 months (not 4–6 years)."
+          }
+        },
+        {
+          "id": "l44_q27",
+          "num": 27,
+          "q": "According to the Saudi National Childhood Immunisation Schedule, which vaccines are introduced at 11–12 years and 18 years of age?",
+          "options": [
+            "11–12 years: Tdap (11 years) and HPV (11 and 12 years); 18 years: Quadrivalent meningococcal conjugate vaccine (MCV4)",
+            "11–12 years: Rotavirus (RV) and BCG; 18 years: HepB birth dose",
+            "11–12 years: IPV only; 18 years: OPV only",
+            "No vaccines are scheduled after 24 months of age"
+          ],
+          "answer": 0,
+          "explanation": "In the Saudi National Childhood Immunisation Schedule, adolescents receive Tdap (at 11 years) and HPV (at 11 and 12 years), followed by the quadrivalent meningococcal conjugate vaccine (MCV4) at 18 years.",
+          "wrongReasons": {
+            "1": "Rotavirus (RV), BCG, and the HepB birth dose are infant vaccines given in the first year of life—not at 11–18 years.",
+            "2": "Polio vaccines (IPV/OPV) are given during early childhood primary and preschool schedules, not newly introduced at 11–18 years.",
+            "3": "Important adolescent and young-adult vaccines (Tdap, HPV, MCV4) ARE scheduled well past 24 months."
+          }
+        },
+        {
+          "id": "l44_q28",
+          "num": 28,
+          "q": "Regarding vaccination for Hajj (1447H / 2026) and Umrah in Saudi Arabia, which vaccine is REQUIRED for domestic pilgrims (and part of Hajj/Umrah protection), and which two are RECOMMENDED?",
+          "options": [
+            "Required: Quadrivalent meningococcal (ACWY) vaccination; Recommended: seasonal influenza and COVID-19 (subject to current MOH guidance)",
+            "Required: Yellow fever only; Recommended: BCG and rotavirus",
+            "Required: Rabies immunoglobulin; Recommended: smallpox vaccine",
+            "No vaccines are required or recommended for mass gatherings like Hajj"
+          ],
+          "answer": 0,
+          "explanation": "For Hajj (1447H / 2026) and Umrah mass-gathering protection in Saudi Arabia, quadrivalent meningococcal (ACWY) vaccination is REQUIRED for pilgrims, while seasonal influenza and COVID-19 vaccines are RECOMMENDED per current MOH guidance.",
+          "wrongReasons": {
+            "1": "Yellow fever is required only for travelers arriving from yellow-fever-endemic countries (not as the sole domestic pilgrim requirement), and BCG/rotavirus are infant vaccines.",
+            "2": "Rabies immunoglobulin is post-exposure prophylaxis and smallpox has been eradicated since 1980.",
+            "3": "Mass gatherings carry heightened respiratory/meningococcal transmission risk, so Hajj/Umrah has strict MOH vaccination requirements."
+          }
+        },
+        {
+          "id": "l44_q29",
+          "num": 29,
+          "q": "Which public health principle of infection prevention in Islam is illustrated by the Hadith of Usamah ibn Zayd (narrated from the Prophet Muhammad, peace be upon him) included in the lecture?",
+          "options": [
+            "Quarantine and movement restriction during an outbreak (\"If you hear of a plague in a land, do not enter it; and if it breaks out in a land while you are in it, do not leave it\")",
+            "Mandatory use of broad-spectrum antibiotics for viral colds",
+            "Passive transfer of maternal IgA through tears",
+            "Conjugation of bacterial polysaccharides to carrier proteins"
+          ],
+          "answer": 0,
+          "explanation": "The Hadith of Usamah ibn Zayd ('If you hear of a plague in a land, do not enter it; and if it breaks out in a land while you are in it, do not leave it') establishes the timeless public health principle of quarantine and movement restriction to contain outbreaks.",
+          "wrongReasons": {
+            "1": "Antibiotics are modern antibacterial medicines and are never indicated for viral colds.",
+            "2": "Passive transfer of maternal IgA in secretions is a physiological immune mechanism, not the public health principle of the Hadith.",
+            "3": "Polysaccharide-protein conjugation is a modern vaccine chemistry technique, not the quarantine principle taught in the Hadith."
+          }
+        }
+      ]
     }
-  ]
+  ],
+  "upcoming": []
 };
