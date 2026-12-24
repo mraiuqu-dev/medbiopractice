@@ -1919,6 +1919,25 @@ body {
 .self-learn-summary-copy { font-size: .98rem; line-height: 1.85; overflow-wrap: anywhere; }
 .self-learn-summary-copy p + p { margin-top: 12px; }
 .self-learn-summary-copy code { padding: 1px 5px; border-radius: 4px; background: var(--surface); }
+.self-learn-guide-link { display: block; }
+.self-learn-guide-image { display: block; width: 100%; height: auto; background: white; }
+.self-learn-guide-text { margin-top: 14px; }
+.self-learn-guide-text summary { cursor: pointer; color: var(--royal); font-weight: 700; }
+.self-learn-guide-text pre {
+  margin-top: 10px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-align: left;
+  font: inherit;
+  line-height: 1.65;
+}
+.self-learn-correction {
+  margin: 0 0 14px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-weight: 700;
+}
 .self-learn-slide-controls {
   display: flex;
   align-items: center;
