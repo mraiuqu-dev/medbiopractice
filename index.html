@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
   <header class="site-header">
@@ -47,6 +47,18 @@
         <div><div class="drive-banner-kicker">Slide-Aligned Test Banks & Summaries</div><h2 id="bannerTitle"></h2><p id="bannerNote"></p></div>
         <a id="bannerDriveLink" class="btn btn-cyan btn-lg hidden" href="#" target="_blank" rel="noopener noreferrer">Open Google Drive</a>
       </div>
+      <section id="selfLearnEntry" class="self-learn-entry hidden" aria-labelledby="selfLearnEntryTitle">
+        <div><span class="self-learn-kicker">A second way to study CPIT110</span><h2 id="selfLearnEntryTitle">Self-Learn</h2><p>Study every slide page in order, then choose a general or recommended exam-style quiz.</p></div>
+        <button class="btn btn-primary btn-lg" id="openSelfLearnBtn">Open Self-Learn →</button>
+      </section>
+      <section id="selfLearnPanel" class="self-learn-panel hidden" aria-live="polite"></section>
+      <section id="cpitPracticeEntry" class="cpit-practice-entry hidden" aria-labelledby="cpitPracticeTitle">
+        <div><span class="self-learn-kicker">CPIT110 PRACTICE</span><h2 id="cpitPracticeTitle">Extra MCQ practice</h2><p>Open the supplied sample-question quiz or a mixed original exam-style practice quiz. Both have an Arabic translation toggle.</p></div>
+        <div class="cpit-practice-actions">
+          <button class="btn btn-outline btn-lg" id="openCpitSampleQuizBtn">Sample Questions MCQ · 39 questions</button>
+          <button class="btn btn-primary btn-lg" id="openCpitExamPracticeBtn">Mixed Exam-Style MCQ · 210 questions</button>
+        </div>
+      </section>
       <div class="stats-grid" id="statsGrid">
         <div class="stat-card"><div class="stat-label">Overall Progress</div><div class="stat-value"><span id="statAnswered">0</span> <span class="stat-denom">/ <span id="statTotal">0</span></span></div><div class="progress-track sm"><div class="progress-fill" id="overallProgressBar" style="width:0%"></div></div><div class="stat-meta" id="statPercent">0% completed</div></div>
         <div class="stat-card stat-success"><div class="stat-label">Overall Accuracy</div><div class="stat-value" id="statAccuracy">—</div><div class="stat-meta"><span id="statCorrect">0</span> correct · <span id="statWrong">0</span> mistakes</div></div>
@@ -73,7 +85,7 @@
       </div>
       <div class="quiz-subbar">
         <div class="subbar-left"><span id="modeBanner" class="mode-badge hidden"></span><label class="toggle-chip"><input type="checkbox" id="shuffleToggle" /><span>Shuffle Order</span></label><label class="toggle-chip hidden" id="hideOptionalWrap"><input type="checkbox" id="hideOptionalToggle" /><span>Skip Optional Qs</span></label></div>
-        <div class="subbar-right"><button class="btn btn-sm btn-outline" id="finishEarlyBtn">Summary & Mistakes</button><button class="btn btn-sm btn-danger-outline" id="resetLectureBtn">Reset Lecture</button></div>
+        <div class="subbar-right"><button class="btn btn-sm btn-outline hidden" id="studyArabicToggle">العربية</button><button class="btn btn-sm btn-outline" id="finishEarlyBtn">Summary & Mistakes</button><button class="btn btn-sm btn-danger-outline" id="resetLectureBtn">Reset Lecture</button></div>
       </div>
       <div class="progress-track md quiz-progress-bar"><div class="progress-fill" id="quizProgressFill" style="width:0%"></div></div>
       <div class="q-nav-strip" id="qNavStrip"></div>
@@ -82,8 +94,8 @@
         <div class="study-note-banner hidden" id="studyNoteBanner"></div>
         <h3 class="q-stem" id="qStem"></h3>
         <div class="options-list" id="optionsList"></div>
-        <div class="explanation-box hidden" id="explanationBox"><div class="exp-header"><span class="exp-verdict" id="expVerdict"></span><span class="exp-key" id="expKey"></span></div><div class="exp-body" id="expBody"></div><div class="exp-report">If there are mistakes, please send it to me through <a href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot</a> ↗</div></div>
-        <div class="q-footer"><button class="btn btn-outline" id="prevBtn">← Previous</button><div class="q-shortcuts-hint">Keys: A–D · ←/→ · F flag</div><button class="btn btn-primary" id="nextBtn">Next Question →</button></div>
+        <div class="explanation-box hidden" id="explanationBox"><div class="exp-header"><span class="exp-verdict" id="expVerdict"></span><span class="exp-key" id="expKey"></span></div><div class="exp-body" id="expBody"></div><div class="exp-report" id="expReport">If there are mistakes, please send it to me through <a href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot</a> ↗</div></div>
+        <div class="q-footer"><button class="btn btn-outline" id="prevBtn">← Previous</button><div class="q-shortcuts-hint" id="qShortcutsHint">Keys: A–D · ←/→ · F flag</div><button class="btn btn-primary" id="nextBtn">Next Question →</button></div>
       </article>
       <section class="summary-card hidden" id="summaryCard">
         <div class="summary-hero"><div class="summary-ring"><span id="summaryScorePct">0%</span></div><div><div class="quiz-kicker" id="summaryKicker"></div><h2 id="summaryHeadline"></h2><p class="summary-sub" id="summarySubtext"></p></div></div>
@@ -118,7 +130,7 @@
       <p class="footer-meta">First Year Study Hub (PHY101 · CPIT110 · الثقافة الإسلامية) · Built on Official Slide Objectives · Saved on this device only (changing devices resets progress unless backed up)</p>
     </div>
   </footer>
-  <script src="data/drive-links.js?v=6"></script><script src="data/phy101.js?v=35"></script><script src="data/cpit110.js?v=16"></script><script src="data/islamic101.js?v=12"></script>
-  <script src="app.js?v=14"></script>
+  <script src="data/drive-links.js?v=6"></script><script src="data/phy101.js?v=35"></script><script src="data/cpit110.js?v=16"></script><script src="data/cpit-selflearn.js?v=3"></script><script src="data/cpit-selflearn-chapters4-7.js?v=1"></script><script src="data/cpit-selflearn-slides.js?v=1"></script><script src="data/cpit-sample-questions.js?v=1"></script><script src="data/islamic101.js?v=12"></script>
+  <script src="app.js?v=17"></script>
 </body>
 </html>
