@@ -9,6 +9,12 @@ A fast, zero-backend interactive quiz bank aligned to the **2026–2027 Medical 
 - **Device-Saved Progress (`localStorage`)** — every student's progress stays saved privately on their own phone, iPad, or laptop (no login required), with JSON backup/restore
 - **Dark / Light Mode**, **Flagged Questions Deck**, **Shuffle Order**, and **Keyboard Shortcuts** (`A–D`, `←/→`, `F`)
 
+## Medical Biology Exam Practice
+- The Medical Biology chooser keeps the existing **General Practice** bank separate from the gold-highlighted **Recommended Exam Practice** bank.
+- Recommended practice contains 1,440 questions across 38 in-scope lectures, with two routes: 24 mixed modules covering every question once (60 questions per 80-minute module), or a lecture picker that quizzes one selected lecture.
+- Every recommended question is labeled and color-coded as **Slide MCQ**, **Doctor Example**, or **Past Paper**. Slide numbers appear in the quiz when mapped. The readable source bank is `lecture_mcq_bank.txt`; the site loads `data/medbio-generated.js`.
+- Module timers, practice position, and answers are saved locally in the browser, so a timed module can be resumed. The chooser also links to the Medical Biology slide-summary Drive folder.
+
 ## Free Launch on GitHub Pages (2 Minutes)
 1. Create a new **public** GitHub repository (for example: `medbio-quizbank`).
 2. Upload all extracted files (`index.html`, `styles.css`, `app.js`, `README.md`, and the `data/` folder containing `lectures.js`) to the root of the repository — or push via terminal:

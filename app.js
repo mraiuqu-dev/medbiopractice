@@ -12,6 +12,16 @@
   const CPIT_SAMPLE_QUESTIONS = window.CPIT_SAMPLE_QUESTIONS || null;
   const SUBJECTS = [window.SUBJECT_PHY101, window.SUBJECT_CPIT110, window.SUBJECT_ISLAMIC101].filter(Boolean);
   const SUBJECT_MAP = {}, LECTURE_MAP = {}, QUESTION_MAP = {};
+  const MEDBIO_GENERATED = window.MEDBIO_GENERATED || { lectures: [] };
+  const MEDBIO_MODULE_LAYOUT_VERSION = (() => {
+    let hash = 2166136261;
+    const ids = (MEDBIO_GENERATED.lectures || []).flatMap(lecture => lecture.questions || []).map(question => question.id);
+    for (const character of `all-lectures-v2:${ids.join("|")}`) {
+      hash ^= character.charCodeAt(0);
+      hash = Math.imul(hash, 16777619);
+    }
+    return `all-lectures-v2-${(hash >>> 0).toString(36)}`;
+  })();
 
   SUBJECTS.forEach(s => {
     SUBJECT_MAP[s.id] = s;
@@ -19,6 +29,12 @@
       LECTURE_MAP[l.id] = { ...l, subjectId: s.id };
       (l.questions || []).forEach(q => {
         QUESTION_MAP[q.id] = { ...q, subjectId: s.id, lectureId: l.id, lectureCode: l.code, lectureTitle: l.title };
+      });
+
+      (MEDBIO_GENERATED.lectures || []).forEach(l => {
+        (l.questions || []).forEach(q => {
+          QUESTION_MAP[q.id] = { ...q, subjectId: "phy101", lectureId: l.id, lectureCode: l.code, lectureTitle: l.title };
+        });
       });
     });
   });
@@ -128,8 +144,14 @@
   function loadState() {
     try {
       const p = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-      const st = { answers: p.answers || {}, bookmarks: p.bookmarks || {} };
-      let mig = false;
+      const moduleLayoutChanged = p.medbioModuleLayoutVersion !== MEDBIO_MODULE_LAYOUT_VERSION;
+      const st = {
+        answers: p.answers || {},
+        bookmarks: p.bookmarks || {},
+        medbioModules: moduleLayoutChanged ? {} : p.medbioModules || {},
+        medbioModuleLayoutVersion: MEDBIO_MODULE_LAYOUT_VERSION
+      };
+      let mig = moduleLayoutChanged;
       for (let i = 1; i <= 23; i++) {
         const o = `l14-15_q${i}`, n = i <= 13 ? `l14_q${i}` : `l15_q${i - 13}`;
         if (st.answers[o] && !st.answers[n]) { st.answers[n] = st.answers[o]; mig = true; }
@@ -163,10 +185,12 @@
   };
 
   let currentSubjectId = null, activeDept = "All", searchQuery = "";
+  let moduleTimerInterval = null;
   let selfLearnLanguage = "en", currentSelfLearnChapter = null;
   let session = {
     mode: "lecture", lectureId: null, title: "", kicker: "",
-    questionIds: [], optionOrders: {}, sessionAnswers: {},
+    questionIds: [], optionOrders: {}, sessionAnswers: {}, generatedLectureId: null,
+    moduleIndex: null, timerDeadlineAt: null, moduleReviewMode: false, moduleTimedOut: false,
     index: 0, shuffle: false, hideOptional: false,
     selfLearnChapter: null, studyVersionId: null, studyLang: "en"
   };
@@ -179,6 +203,17 @@
   const studyText = pair => pair ? pair[selfLearnLanguage === "ar" ? 1 : 0] : "";
   const isRtlSubj = () => Boolean((SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl) || isArabicStudy());
   const getLetters = () => isRtlSubj() ? AR_LETTERS : LETTERS;
+  const isGeneratedMode = mode => mode === "medbio-general" || mode === "medbio-recommended" ||
+    mode === "medbio-recommended-lecture" || mode === "medbio-module";
+
+  function modeLabel() {
+    if (session.mode === "bookmarks") return "Flagged Questions Mode";
+    if (session.mode === "general-mixed") return "General Practice Mixed Quiz";
+    if (session.mode === "medbio-module") return session.moduleReviewMode ? "Module Review" : session.moduleTimedOut ? "Overtime · Continue Answering" : "Timed Module";
+    if (session.mode === "medbio-recommended-lecture") return "Recommended Lecture Quiz";
+    if (session.mode === "medbio-recommended") return "Recommended Exam Practice";
+    return "Mistakes Retry Mode — Answer correctly to clear!";
+  }
 
   function setGlobalStudyLanguage(ar) {
     el("switchSubjectBtn").textContent = ar ? "⌂ الصفحة الرئيسية" : "⌂ Home";
@@ -313,11 +348,17 @@
         payload.session = {
           mode: session.mode,
           lectureId: session.lectureId,
+          generatedLectureId: session.generatedLectureId,
           title: session.title,
           kicker: session.kicker,
           questionIds: session.questionIds,
           optionOrders: session.optionOrders,
           sessionAnswers: session.sessionAnswers,
+          moduleIndex: session.moduleIndex,
+          timerDeadlineAt: session.timerDeadlineAt,
+          moduleReviewMode: session.moduleReviewMode,
+          moduleTimedOut: session.moduleTimedOut,
+          moduleLayoutVersion: session.mode === "medbio-module" ? MEDBIO_MODULE_LAYOUT_VERSION : null,
           index: session.index,
           shuffle: session.shuffle,
           hideOptional: session.hideOptional,
@@ -332,6 +373,9 @@
       localStorage.setItem(NAV_KEY, JSON.stringify(payload));
       let hash = "#home";
       if ((view === "dashboard" || view === "self-learn") && currentSubjectId) hash = `#${currentSubjectId}`;
+      else if (view === "medbio-chooser") hash = "#phy101/practice";
+      else if (view === "medbio-modules") hash = "#phy101/modules";
+      else if (view === "medbio-lectures") hash = "#phy101/lectures";
       else if ((view === "quiz" || view === "summary") && currentSubjectId) {
         const part = session.lectureId || session.mode || "quiz";
         hash = view === "summary" ? `#${currentSubjectId}/${part}/summary` : `#${currentSubjectId}/${part}/q${session.index + 1}`;
@@ -342,6 +386,9 @@
 
   function openQuizViewUI() {
     el("landingView").classList.add("hidden");
+    el("medbioChoiceView").classList.add("hidden");
+    el("medbioModulesView").classList.add("hidden");
+    el("medbioLectureChooserView").classList.add("hidden");
     el("dashboardView").classList.add("hidden");
     el("quizView").classList.remove("hidden");
     if (el("switchSubjectBtn")) el("switchSubjectBtn").classList.remove("hidden");
@@ -359,7 +406,7 @@
     el("modeBanner").classList.toggle("hidden", !isR);
     el("modeBanner").textContent = isArabicStudy()
       ? "وضع مراجعة الأخطاء — أجب بشكل صحيح للمراجعة"
-      : (session.mode === "bookmarks" ? "Flagged Questions Mode" : "Mistakes Retry Mode — Answer correctly to clear!");
+      : modeLabel();
     el("shuffleToggle").checked = session.shuffle;
     const hasOpt = session.mode === "lecture" && LECTURE_MAP[session.lectureId] && LECTURE_MAP[session.lectureId].questions.some(q => q.optional);
     el("hideOptionalWrap").classList.toggle("hidden", !hasOpt); el("hideOptionalToggle").checked = session.hideOptional;
@@ -367,6 +414,13 @@
     el("studyArabicToggle").classList.toggle("hidden", !isSelfLearnSession());
     el("studyArabicToggle").textContent = isArabicStudy() ? "English" : "العربية";
     applyStudyQuizLabels();
+    if (!isSelfLearnSession()) {
+      el("backToDashBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
+        session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" :
+        session.mode === "medbio-recommended" || session.mode === "general-mixed" ? "← Practice Choices" : "← All Lectures";
+      el("summaryBackBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
+        session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" : "← Back to All Lectures";
+    }
   }
 
   function restoreLastPlace() {
@@ -379,7 +433,16 @@
       searchQuery = saved.searchQuery || "";
       selfLearnLanguage = (saved.session && saved.session.studyLang === "ar") || saved.studyLang === "ar" ? "ar" : "en";
       if (el("searchInput")) el("searchInput").value = searchQuery;
+      if ((saved.view === "quiz" || saved.view === "summary") &&
+          saved.session?.mode === "medbio-module" &&
+          saved.session.moduleLayoutVersion !== MEDBIO_MODULE_LAYOUT_VERSION) {
+        localStorage.removeItem(NAV_KEY);
+        return renderMedbioModuleChooser();
+      }
 
+      if (saved.view === "medbio-chooser" && currentSubjectId === "phy101") return renderMedbioChooser();
+      if (saved.view === "medbio-modules" && currentSubjectId === "phy101") return renderMedbioModuleChooser();
+      if (saved.view === "medbio-lectures" && currentSubjectId === "phy101") return renderMedbioLectureChooser();
       if (saved.view === "dashboard") return renderDashboard();
       if (saved.view === "self-learn") return renderSelfLearnHome();
 
@@ -391,11 +454,16 @@
         session = {
           mode: ss.mode || "lecture",
           lectureId: ss.lectureId || null,
+          generatedLectureId: ss.generatedLectureId || null,
           title: ss.title || "",
           kicker: ss.kicker || "",
           questionIds: validIds,
           optionOrders: ss.optionOrders || {},
           sessionAnswers: ss.sessionAnswers || {},
+          moduleIndex: Number.isInteger(ss.moduleIndex) ? ss.moduleIndex : null,
+          timerDeadlineAt: Number.isFinite(ss.timerDeadlineAt) ? ss.timerDeadlineAt : null,
+          moduleReviewMode: !!ss.moduleReviewMode,
+          moduleTimedOut: !!ss.moduleTimedOut,
           index: Math.max(0, Math.min(+ss.index || 0, validIds.length - 1)),
           shuffle: !!ss.shuffle,
           hideOptional: !!ss.hideOptional,
@@ -427,26 +495,35 @@
 
   function renderLanding() {
     currentSubjectId = null;
+    stopModuleTimer();
     setGlobalStudyLanguage(false);
     el("dashboardView").dir = "ltr"; el("quizView").dir = "ltr";
-    el("landingView").classList.remove("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.add("hidden");
+    el("landingView").classList.remove("hidden"); el("medbioChoiceView").classList.add("hidden"); el("medbioModulesView").classList.add("hidden"); el("medbioLectureChooserView").classList.add("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.add("hidden");
     if (el("switchSubjectBtn")) el("switchSubjectBtn").classList.add("hidden");
     el("brandBadge").textContent = "SH";
     el("headerTitle").textContent = "First Year Study Hub";
     el("headerSub").textContent = "Slide-Aligned Interactive Test Banks · Progress Saved on This Device Only";
 
     const grid = el("subjectGrid");
-    grid.innerHTML = SUBJECTS.map(s => {
+    const renderSubjectCard = s => {
       const st = subjStats(s), n = (s.lectures || []).length, pct = st.total ? Math.round(st.answered / st.total * 100) : 0;
       const drv = DRIVE_LINKS[s.id] || {};
       const drvBar = isUrl(drv.url)
         ? `<div class="subject-drive-bar"><span>${esc(drv.barLabel || "Same PDF testbanks + slide summaries (Google Drive):")}</span><a href="${esc(drv.url)}" target="_blank" rel="noopener noreferrer">${esc(drv.linkText || s.name)} ↗</a></div>`
         : `<div class="subject-drive-bar"><span>${esc(drv.barLabel || ("Google Drive (" + (drv.linkText || s.name) + " — Summaries + PDFs):"))}</span><span>Add URL in data/drive-links.js</span></div>`;
       return `<div class="subject-wrap">${drvBar}<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n ? "status-live" : "status-soon"}">${n ? `${n} Lectures · ${st.total} Qs` : "Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n ? `<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered ? Math.round(st.correct / st.answered * 100) + "% acc" : "Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>` : ""}<div class="subject-card-footer"><span>${n ? "Enter Interactive Quizzes →" : "Open Interactive Quizzes →"}</span></div></article></div>`;
-    }).join("");
+    };
+    const islamicSubject = SUBJECTS.find(s => s.id === "islamic101");
+    grid.innerHTML = SUBJECTS.filter(s => s.id !== "islamic101").map(renderSubjectCard).join("") +
+      (islamicSubject
+        ? `<details class="islamic-subject-collapse"><summary><span>الثقافة الإسلامية · Islamic Studies</span><span>Open subject ▾</span></summary>${renderSubjectCard(islamicSubject)}</details>`
+        : "");
 
     grid.querySelectorAll(".subject-card").forEach(c => {
-      const go = () => { currentSubjectId = c.getAttribute("data-subj"); activeDept = "All"; searchQuery = ""; el("searchInput").value = ""; renderDashboard(); };
+      const go = () => {
+        currentSubjectId = c.getAttribute("data-subj"); activeDept = "All"; searchQuery = ""; el("searchInput").value = "";
+        if (currentSubjectId === "phy101") renderMedbioChooser(); else renderDashboard();
+      };
       c.addEventListener("click", go);
       c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
     });
@@ -455,12 +532,172 @@
     saveNav("landing");
   }
 
+  function renderMedbioChooser() {
+    const s = SUBJECT_MAP.phy101;
+    if (!s) return renderLanding();
+    stopModuleTimer();
+    currentSubjectId = "phy101";
+    activeDept = "All";
+    searchQuery = "";
+    el("landingView").classList.add("hidden");
+    el("medbioChoiceView").classList.remove("hidden");
+    el("medbioModulesView").classList.add("hidden");
+    el("medbioLectureChooserView").classList.add("hidden");
+    el("dashboardView").classList.add("hidden");
+    el("quizView").classList.add("hidden");
+    el("dashboardView").dir = "ltr";
+    el("quizView").dir = "ltr";
+    el("brandBadge").textContent = s.badge;
+    el("headerTitle").textContent = s.fullName;
+    el("headerSub").textContent = s.tagline;
+    el("switchSubjectBtn").classList.remove("hidden");
+    updateMedbioBankStatus();
+    saveNav("medbio-chooser");
+  }
+
+  function getMedbioModules() {
+    const lectures = MEDBIO_GENERATED.lectures || [];
+    const moduleSize = 60;
+    const totalQuestions = lectures.reduce((count, lecture) => count + (lecture.questions || []).length, 0);
+    const moduleCount = Math.ceil(totalQuestions / moduleSize);
+    const buckets = Array.from({ length: moduleCount }, () => ({ count: 0, byLecture: new Map() }));
+
+    lectures.forEach((lecture, lectureIndex) => {
+      const questions = lecture.questions || [];
+      const start = lectureIndex % Math.max(1, moduleCount);
+      questions.forEach((question, questionIndex) => {
+        let moduleIndex;
+        if (questionIndex < moduleCount) {
+          moduleIndex = (start + questionIndex) % moduleCount;
+        } else {
+          moduleIndex = start;
+          for (let offset = 1; offset < moduleCount; offset++) {
+            const candidate = (start + offset) % moduleCount;
+            if (buckets[candidate].count < buckets[moduleIndex].count) moduleIndex = candidate;
+          }
+        }
+        const bucket = buckets[moduleIndex];
+        const group = bucket.byLecture.get(lecture.id) || [];
+        group.push(question);
+        bucket.byLecture.set(lecture.id, group);
+        bucket.count++;
+      });
+    });
+
+    return buckets.map((bucket, index) => {
+      const groups = lectures
+        .map(lecture => bucket.byLecture.get(lecture.id) || [])
+        .filter(group => group.length);
+      const rotation = groups.length ? index % groups.length : 0;
+      const orderedGroups = groups.slice(rotation).concat(groups.slice(0, rotation));
+      const moduleQuestions = [];
+      for (let questionIndex = 0; moduleQuestions.length < moduleSize; questionIndex++) {
+        let added = false;
+        for (const group of orderedGroups) {
+          if (group[questionIndex]) {
+            moduleQuestions.push(group[questionIndex]);
+            added = true;
+            if (moduleQuestions.length === moduleSize) break;
+          }
+        }
+        if (!added) break;
+      }
+      return {
+        index,
+        number: index + 1,
+        questions: moduleQuestions,
+        questionIds: moduleQuestions.map(question => question.id),
+        durationMs: moduleQuestions.length * 80 * 1000
+      };
+    });
+  }
+
+  function getModuleProgress(index) {
+    if (!state.medbioModules || typeof state.medbioModules !== "object") state.medbioModules = {};
+    return state.medbioModules[index] || {};
+  }
+
+  function isModuleComplete(module) {
+    return !!getModuleProgress(module.index).completed ||
+      module.questionIds.every(id => !!state.answers[id]);
+  }
+
+  function formatTime(ms) {
+    const seconds = Math.max(0, Math.ceil(ms / 1000));
+    const minutes = Math.floor(seconds / 60);
+    return `${minutes}:${String(seconds % 60).padStart(2, "0")}`;
+  }
+
+  function renderMedbioModuleChooser() {
+    stopModuleTimer();
+    const modules = getMedbioModules();
+    const totalQuestions = modules.reduce((count, module) => count + module.questions.length, 0);
+    const answeredTotal = modules.reduce((count, module) =>
+      count + module.questionIds.filter(id => state.answers[id]).length, 0);
+    el("landingView").classList.add("hidden");
+    el("medbioChoiceView").classList.add("hidden");
+    el("medbioModulesView").classList.remove("hidden");
+    el("medbioLectureChooserView").classList.add("hidden");
+    el("dashboardView").classList.add("hidden");
+    el("quizView").classList.add("hidden");
+    el("medbioModulesStatus").textContent = `${modules.length} modules · ${answeredTotal}/${totalQuestions} answered`;
+    el("medbioModulesGrid").innerHTML = modules.map(module => {
+      const progress = getModuleProgress(module.index);
+      const answered = module.questionIds.filter(id => state.answers[id]).length;
+      const complete = isModuleComplete(module);
+      const overtime = !complete && (progress.timedOut || (progress.deadlineAt && progress.deadlineAt <= Date.now()));
+      const active = !complete && !overtime && progress.deadlineAt > Date.now();
+      const label = complete ? "Completed" : overtime ? "Overtime · continue" : active ? `In progress · ${formatTime(progress.deadlineAt - Date.now())} left` : "Not started";
+      const action = complete ? "Review Module" : overtime ? "Continue Module" : active ? "Resume Module" : "Start Module";
+      const pct = module.questions.length ? Math.round(answered / module.questions.length * 100) : 0;
+      return `<article class="medbio-module-card"><div class="medbio-module-card-top"><strong>Module ${module.number}</strong><span>${module.questions.length} questions</span></div><p>Questions ${module.index * 60 + 1}–${module.index * 60 + module.questions.length} · ${formatTime(module.durationMs)} allocated</p><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div><div class="medbio-module-progress">${answered}/${module.questions.length} answered · ${label}</div><button class="btn ${complete ? "btn-outline" : "btn-gold"} btn-sm" data-module="${module.index}">${action}</button></article>`;
+    }).join("");
+    el("medbioModulesGrid").querySelectorAll("[data-module]").forEach(button =>
+      button.addEventListener("click", () => startMedbioModule(Number(button.getAttribute("data-module")))));
+    currentSubjectId = "phy101";
+    el("brandBadge").textContent = SUBJECT_MAP.phy101.badge;
+    el("headerTitle").textContent = SUBJECT_MAP.phy101.fullName;
+    el("headerSub").textContent = SUBJECT_MAP.phy101.tagline;
+    el("switchSubjectBtn").classList.remove("hidden");
+    saveNav("medbio-modules");
+  }
+
+  function renderMedbioLectureChooser() {
+    stopModuleTimer();
+    const groups = getMedbioPracticeQuestions();
+    el("landingView").classList.add("hidden");
+    el("medbioChoiceView").classList.add("hidden");
+    el("medbioModulesView").classList.add("hidden");
+    el("medbioLectureChooserView").classList.remove("hidden");
+    el("dashboardView").classList.add("hidden");
+    el("quizView").classList.add("hidden");
+    el("medbioLectureBankStatus").textContent = `${groups.length} lectures`;
+    el("medbioLectureGrid").innerHTML = groups.map(({ lecture, questions }) => {
+      const answered = questions.filter(question => state.answers[question.id]).length;
+      const pct = questions.length ? Math.round(answered / questions.length * 100) : 0;
+      return `<article class="lecture-card medbio-lecture-card" data-generated-lecture="${esc(lecture.id)}"><div class="lec-card-top"><span class="lec-code">${esc(lecture.code)}</span><span class="lec-qcount">${questions.length} Qs</span></div><h3 class="lec-title">${esc(lecture.title)}</h3><div class="lec-progress-row"><div class="lec-progress-meta"><span>${answered}/${questions.length} answered</span><span>${pct}%</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-generated-lecture="${esc(lecture.id)}">${answered ? "Continue Lecture Quiz" : "Start Lecture Quiz"}</button></div></article>`;
+    }).join("");
+    el("medbioLectureGrid").querySelectorAll(".medbio-lecture-card").forEach(card =>
+      card.addEventListener("click", () => startMedbioLecture(card.getAttribute("data-generated-lecture"))));
+    currentSubjectId = "phy101";
+    el("brandBadge").textContent = SUBJECT_MAP.phy101.badge;
+    el("headerTitle").textContent = SUBJECT_MAP.phy101.fullName;
+    el("headerSub").textContent = SUBJECT_MAP.phy101.tagline;
+    el("switchSubjectBtn").classList.remove("hidden");
+    saveNav("medbio-lectures");
+  }
+
   function renderDashboard() {
+    stopModuleTimer();
     const s = SUBJECT_MAP[currentSubjectId]; if (!s) return renderLanding();
     currentSelfLearnChapter = null;
     setGlobalStudyLanguage(false);
     const _dir = s.rtl ? "rtl" : "ltr";
     el("dashboardView").dir = _dir; el("quizView").dir = _dir;
+    el("medbioChoiceView").classList.add("hidden");
+    el("medbioModulesView").classList.add("hidden");
+    el("medbioLectureChooserView").classList.add("hidden");
+    el("medbioPracticeModesBtn").classList.toggle("hidden", s.id !== "phy101");
     el("landingView").classList.add("hidden"); el("dashboardView").classList.remove("hidden"); el("quizView").classList.add("hidden");
     el("dashHomeBtn").closest(".dash-home-row").classList.remove("hidden");
     el("selfLearnPanel").classList.add("hidden");
@@ -518,6 +755,146 @@
       const mb = e.target.closest("[data-mistakes]"); if (mb) { e.stopPropagation(); startMistakes(mb.getAttribute("data-mistakes")); return; }
       startLecture(c.getAttribute("data-open"));
     }));
+  }
+
+  function getMedbioPracticeQuestions() {
+    return (MEDBIO_GENERATED.lectures || []).map(lecture => ({
+      lecture,
+      questions: lecture.questions || []
+    })).filter(group => group.questions.length);
+  }
+
+  function updateMedbioBankStatus() {
+    const groups = MEDBIO_GENERATED.lectures || [];
+    const recommendedCount = groups.reduce((n, lecture) => n + (lecture.questions || []).length, 0);
+    const status = el("medbioBankStatus");
+    const ready = recommendedCount > 0;
+    status.classList.toggle("is-error", !ready);
+    status.textContent = ready
+      ? `${groups.length} lectures · ${recommendedCount} new MCQs`
+      : "New question bank is not available yet.";
+    el("medbioRecommendedModulesBtn").disabled = recommendedCount === 0;
+    el("medbioRecommendedByLectureBtn").disabled = recommendedCount === 0;
+  }
+
+  function startMedbioModule(index) {
+    const module = getMedbioModules()[index];
+    if (!module) return;
+    const progress = getModuleProgress(index);
+    const answered = module.questionIds.filter(id => state.answers[id]).length;
+    const complete = progress.completed || answered === module.questionIds.length;
+    let deadlineAt = Number(progress.deadlineAt) || null;
+    const timedOut = !!progress.timedOut || (!complete && deadlineAt !== null && deadlineAt <= Date.now());
+    const reviewMode = complete;
+
+    if (!complete && deadlineAt === null) {
+      deadlineAt = Date.now() + module.durationMs;
+      state.medbioModules[index] = { ...progress, deadlineAt, timedOut: false, completed: false };
+      saveState();
+    } else if (timedOut && !progress.timedOut) {
+      state.medbioModules[index] = { ...progress, deadlineAt, timedOut: true };
+      saveState();
+    } else if (complete && !progress.completed) {
+      state.medbioModules[index] = { ...progress, completed: true };
+      saveState();
+    }
+
+    session = {
+      mode: "medbio-module",
+      lectureId: null,
+      generatedLectureId: null,
+      moduleIndex: index,
+      timerDeadlineAt: reviewMode ? null : deadlineAt,
+      moduleReviewMode: reviewMode,
+      moduleTimedOut: timedOut,
+      title: `Recommended Exam Practice — Module ${module.number}`,
+      kicker: `${module.questions.length} Questions · ${formatTime(module.durationMs)}${reviewMode ? " · Review Mode" : timedOut ? " · Overtime" : " · Timed"}`,
+      questionIds: module.questionIds,
+      optionOrders: {},
+      sessionAnswers: Object.fromEntries(module.questionIds.filter(id => state.answers[id]).map(id => [id, state.answers[id]])),
+      index: Math.max(0, module.questionIds.findIndex(id => !state.answers[id])),
+      shuffle: false,
+      hideOptional: false
+    };
+    if (complete) session.kicker = `${module.questions.length} Questions · Review Mode`;
+    openQuiz();
+  }
+
+  function startMedbioLecture(lectureId) {
+    const lecture = (MEDBIO_GENERATED.lectures || []).find(item => item.id === lectureId);
+    if (!lecture || !lecture.questions || !lecture.questions.length) return;
+    const questionIds = lecture.questions.map(question => question.id);
+    const firstUnanswered = questionIds.findIndex(id => !state.answers[id]);
+    session = {
+      mode: "medbio-recommended-lecture",
+      lectureId: null,
+      generatedLectureId: lecture.id,
+      moduleIndex: null,
+      timerDeadlineAt: null,
+      moduleReviewMode: false,
+      moduleTimedOut: false,
+      title: `Recommended Exam Practice — ${lecture.title}`,
+      kicker: `${lecture.code} · ${lecture.questions.length} Questions`,
+      questionIds,
+      optionOrders: {},
+      sessionAnswers: Object.fromEntries(questionIds.filter(id => state.answers[id]).map(id => [id, state.answers[id]])),
+      index: firstUnanswered < 0 ? 0 : firstUnanswered,
+      shuffle: false,
+      hideOptional: false
+    };
+    openQuiz();
+  }
+
+  function stopModuleTimer() {
+    if (moduleTimerInterval) clearInterval(moduleTimerInterval);
+    moduleTimerInterval = null;
+    const chip = el("moduleTimerChip");
+    if (chip) chip.classList.add("hidden");
+  }
+
+  function updateModuleTimer() {
+    const chip = el("moduleTimerChip");
+    const active = session.mode === "medbio-module" && session.timerDeadlineAt && !session.moduleReviewMode;
+    if (!active) {
+      stopModuleTimer();
+      return;
+    }
+    const remaining = session.timerDeadlineAt - Date.now();
+    const expired = remaining <= 0;
+    chip.classList.remove("hidden");
+    chip.classList.toggle("is-warning", remaining > 0 && remaining <= 600000);
+    chip.classList.toggle("is-expired", expired);
+    el("moduleTimerText").textContent = expired ? `+${formatTime(Math.max(0, -remaining))}` : formatTime(remaining);
+
+    if (expired && !session.moduleTimedOut) {
+      session.moduleTimedOut = true;
+      session.kicker = session.kicker.replace(/ · Timed$/, " · Overtime");
+      el("quizKicker").textContent = session.kicker;
+      el("modeBanner").textContent = modeLabel();
+      state.medbioModules[session.moduleIndex] = { ...getModuleProgress(session.moduleIndex), timedOut: true };
+      saveState();
+    }
+    if (!moduleTimerInterval) moduleTimerInterval = setInterval(updateModuleTimer, 1000);
+  }
+
+  function startGeneralMixedQuiz() {
+    const subject = SUBJECT_MAP.phy101;
+    const groups = (subject && subject.lectures || []).filter(lecture => (lecture.questions || []).length);
+    const ids = shuffleArr(groups.flatMap(lecture => shuffleArr(lecture.questions).slice(0, 2).map(q => q.id)));
+    if (!ids.length) return alert("The General Practice question bank is not available.");
+    session = {
+      mode: "general-mixed",
+      lectureId: null,
+      title: "Medical Biology — General Mixed Quiz",
+      kicker: `${groups.length} Lectures · Up to 2 Questions Each`,
+      questionIds: ids,
+      optionOrders: {},
+      sessionAnswers: {},
+      index: 0,
+      shuffle: false,
+      hideOptional: false
+    };
+    openQuiz();
   }
 
   function showSelfLearnElements() {
@@ -753,9 +1130,10 @@
   }
 
   function openQuiz() {
+    stopModuleTimer();
     session.optionOrders = {};
     session.questionIds.forEach(qid => { session.optionOrders[qid] = buildOptionOrder(QUESTION_MAP[qid]); });
-    el("landingView").classList.add("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.remove("hidden");
+    el("landingView").classList.add("hidden"); el("medbioChoiceView").classList.add("hidden"); el("medbioModulesView").classList.add("hidden"); el("medbioLectureChooserView").classList.add("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.remove("hidden");
     if (el("switchSubjectBtn")) el("switchSubjectBtn").classList.remove("hidden");
     el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden");
     el("quizKicker").textContent = isArabicStudy() ? (session.kickerAr || session.kicker) : session.kicker;
@@ -764,7 +1142,7 @@
     el("modeBanner").classList.toggle("hidden", !isR);
     el("modeBanner").textContent = isArabicStudy()
       ? "وضع مراجعة الأخطاء — أجب بشكل صحيح للمراجعة"
-      : (session.mode === "bookmarks" ? "Flagged Questions Mode" : "Mistakes Retry Mode — Answer correctly to clear!");
+      : modeLabel();
     el("shuffleToggle").checked = session.shuffle;
     const hasOpt = session.mode === "lecture" && LECTURE_MAP[session.lectureId].questions.some(q => q.optional);
     el("hideOptionalWrap").classList.toggle("hidden", !hasOpt); el("hideOptionalToggle").checked = session.hideOptional;
@@ -772,6 +1150,13 @@
     el("studyArabicToggle").classList.toggle("hidden", !isSelfLearnSession());
     el("studyArabicToggle").textContent = isArabicStudy() ? "English" : "العربية";
     applyStudyQuizLabels();
+    if (!isSelfLearnSession()) {
+      el("backToDashBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
+        session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" :
+        session.mode === "medbio-recommended" || session.mode === "general-mixed" ? "← Practice Choices" : "← All Lectures";
+      el("summaryBackBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
+        session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" : "← Back to All Lectures";
+    }
     renderQ(); window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -830,6 +1215,7 @@
   function renderQ() {
     const total = session.questionIds.length; if (!total) return showSummary();
     session.index = Math.max(0, Math.min(session.index, total - 1));
+    el("qNavStrip").classList.remove("hidden");
     let ans = 0, cor = 0, wrg = 0;
     session.questionIds.forEach(id => { const r = getRec(id); if (r) { ans++; r.correct ? cor++ : wrg++; } });
     el("counterProgress").textContent = `${session.index + 1}/${total}`; el("counterCorrect").textContent = cor; el("counterWrong").textContent = wrg;
@@ -853,9 +1239,22 @@
     const ltr = getLetters();
 
     el("qNumberBadge").textContent = isArabicStudy() ? `السؤال ${session.index + 1} من ${total}` : `Question ${session.index + 1} of ${total}`;
-    const showSrc = session.mode === "all-mistakes" || session.mode === "bookmarks";
+    const showSrc = session.mode === "all-mistakes" || session.mode === "bookmarks" || session.mode === "general-mixed" || isGeneratedMode(session.mode);
     el("qSourceBadge").classList.toggle("hidden", !showSrc);
-    if (showSrc) el("qSourceBadge").textContent = `${q.lectureCode} · ${q.lectureTitle}`;
+    if (showSrc) {
+      const sourceLabel = q.sourceType === "past" ? "Past Paper" : q.sourceType === "doctor" ? "Doctor Example" : "Slide MCQ";
+      const detail = isGeneratedMode(session.mode) ? ` (${sourceLabel})` : session.mode === "general-mixed" ? " · Existing MCQ" : "";
+      const sourceSlides = Array.isArray(q.sourceSlides) && q.sourceSlides.length
+        ? ` · Slide${q.sourceSlides.length === 1 ? "" : "s"} ${q.sourceSlides.join(", ")}`
+        : "";
+      el("qSourceBadge").classList.remove("source-slide", "source-doctor", "source-past", "very-important");
+      if (isGeneratedMode(session.mode) && ["slide", "doctor", "past"].includes(q.sourceType)) {
+        el("qSourceBadge").classList.add(`source-${q.sourceType}`);
+      }
+      if (q.veryImportant) el("qSourceBadge").classList.add("very-important");
+      const priority = q.veryImportant ? " · VERY IMPORTANT" : "";
+      el("qSourceBadge").textContent = `${q.lectureCode} · ${q.lectureTitle}${sourceSlides}${detail}${priority}`;
+    } else el("qSourceBadge").classList.remove("source-slide", "source-doctor", "source-past", "very-important");
     el("qOptionalBadge").classList.toggle("hidden", !q.optional);
     const studyNote = q.note || (isArabicStudy() && q.sourceEnglish ? "هذا السؤال من بنك CPIT الأصلي ونصه متاح باللغة الإنجليزية." : "");
     el("studyNoteBanner").classList.toggle("hidden", !studyNote); if (studyNote) el("studyNoteBanner").textContent = studyNote;
@@ -900,9 +1299,12 @@
       ? (session.index === total - 1 ? "إنهاء وعرض النتيجة ←" : "السؤال التالي ←")
       : (session.index === total - 1 ? "Finish & View Results →" : "Next Question →");
     saveNav("quiz");
+    updateModuleTimer();
   }
 
   function showSummary() {
+    stopModuleTimer();
+    el("qNavStrip").classList.add("hidden");
     applyStudyQuizLabels();
     el("questionCard").classList.add("hidden"); el("summaryCard").classList.remove("hidden");
     let cor = 0, wrg = 0, un = 0; const ms = [], unIdx = [];
@@ -917,14 +1319,38 @@
     el("counterCorrect").textContent = cor;
     el("counterWrong").textContent = wrg;
     el("counterAcc").textContent = `${pct}%`;
+    el("quizProgressFill").style.width = `${session.questionIds.length ? Math.round(ans / session.questionIds.length * 100) : 0}%`;
+    if (session.mode === "medbio-module") {
+      const progress = getModuleProgress(session.moduleIndex);
+      if (un === 0) {
+        state.medbioModules[session.moduleIndex] = { ...progress, completed: true, timedOut: !!session.moduleTimedOut };
+        saveState();
+      } else if (session.moduleTimedOut && !progress.timedOut) {
+        state.medbioModules[session.moduleIndex] = { ...progress, timedOut: true };
+        saveState();
+      }
+    }
     el("summaryScorePct").textContent = pct + "%"; el("summaryKicker").textContent = session.kicker;
     el("sumCorrect").textContent = cor; el("sumWrong").textContent = wrg; el("sumUnanswered").textContent = un; el("sumTotal").textContent = session.questionIds.length;
-    el("summaryHeadline").textContent = isArabicStudy()
-      ? (!ans ? "لم تتم الإجابة عن أي سؤال بعد" : (!wrg && !un) ? "نتيجة كاملة! أتقنت الفصل" : `ملخص الاختبار: ${cor} من ${ans} إجابة صحيحة`)
-      : (!ans ? "No questions answered yet" : (!wrg && !un) ? "Perfect Score! 100% Mastered" : `Session Summary: ${cor}/${ans} Correct`);
-    el("summarySubtext").textContent = isArabicStudy()
-      ? (wrg ? `أخطأت في ${wrg} سؤال. أعد الإجابة عن الأخطاء أدناه.` : "لا توجد أخطاء في هذا الاختبار.")
-      : (wrg ? `You missed ${wrg} question${wrg > 1 ? "s" : ""}. Retake just your mistakes below!` : "Zero mistakes in this session!");
+    const modules = getMedbioModules();
+    const moduleCount = modules.length;
+    const totalModuleQuestions = modules.reduce((count, module) => count + module.questions.length, 0);
+    const moduleComplete = session.mode === "medbio-module" && un === 0;
+    const allModulesComplete = moduleComplete && modules.every(isModuleComplete);
+    el("summaryHeadline").textContent = session.mode === "medbio-module" && session.moduleTimedOut && un
+      ? "Module time is up"
+      : allModulesComplete ? "All Modules Complete!"
+      : moduleComplete ? `Module ${session.moduleIndex + 1} Complete`
+      : isArabicStudy()
+        ? (!ans ? "لم تتم الإجابة عن أي سؤال بعد" : (!wrg && !un) ? "نتيجة كاملة! أتقنت الفصل" : `ملخص الاختبار: ${cor} من ${ans} إجابة صحيحة`)
+        : !ans ? "No questions answered yet" : (!wrg && !un) ? "Perfect Score! 100% Mastered" : `Session Summary: ${cor}/${ans} Correct`;
+    el("summarySubtext").textContent = session.mode === "medbio-module" && session.moduleTimedOut && un
+      ? `${un} unanswered question${un === 1 ? "" : "s"} remain. Review them without a timer before moving on.`
+      : allModulesComplete ? `You answered all ${totalModuleQuestions} questions across every module.`
+      : moduleComplete ? `You finished Module ${session.moduleIndex + 1}. Continue with the next unfinished module when ready.`
+      : isArabicStudy()
+        ? (wrg ? `أخطأت في ${wrg} سؤال. أعد الإجابة عن الأخطاء أدناه.` : "لا توجد أخطاء في هذا الاختبار.")
+        : wrg ? `You missed ${wrg} question${wrg > 1 ? "s" : ""}. Retake just your mistakes below!` : "Zero mistakes in this session!";
     if (isSelfLearnSession()) {
       el("summaryKicker").textContent = isArabicStudy() ? (session.kickerAr || session.kicker) : session.kicker;
       el("summaryCard").querySelector(".s-correct .s-metric-label").textContent = isArabicStudy() ? "صحيحة" : "Correct";
@@ -960,11 +1386,23 @@
 
     const cu = el("continueUnansweredBtn"); cu.classList.toggle("hidden", !unIdx.length);
     if (unIdx.length) {
-      cu.textContent = isArabicStudy() ? `أكمل دون إجابة (${unIdx.length})` : `Finish Unanswered (${unIdx.length})`;
+      cu.textContent = isArabicStudy()
+        ? `أكمل دون إجابة (${unIdx.length})`
+        : session.mode === "medbio-module" && session.moduleTimedOut
+          ? `Review Unanswered Without Timer (${unIdx.length})`
+          : `Finish Unanswered (${unIdx.length})`;
       cu.onclick = () => { session.index = unIdx[0]; el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden"); renderQ(); };
     }
 
     const rf = el("retakeFullBtn"); rf.classList.toggle("hidden", !session.lectureId); rf.onclick = () => resetLec(true);
+    const nextModuleBtn = el("nextMedbioModuleBtn");
+    const nextModule = modules.find(module => !isModuleComplete(module));
+    const canStartNextModule = moduleComplete && !allModulesComplete && !!nextModule;
+    nextModuleBtn.classList.toggle("hidden", !canStartNextModule);
+    if (canStartNextModule) {
+      nextModuleBtn.textContent = `Continue to Module ${nextModule.number} →`;
+      nextModuleBtn.onclick = () => startMedbioModule(nextModule.index);
+    }
     if (isSelfLearnSession()) rf.textContent = isArabicStudy() ? "إعادة اختبار الفصل كاملاً" : "Reset & Retake Full Chapter";
 
     const ltr = getLetters();
@@ -1013,8 +1451,19 @@
   el("homeLogo").addEventListener("click", renderLanding);
   if (el("switchSubjectBtn")) el("switchSubjectBtn").addEventListener("click", renderLanding);
   ["dashHomeBtn", "quizHomeBtn", "summaryHomeBtn"].forEach(id => { if (el(id)) el(id).addEventListener("click", renderLanding); });
-  el("backToDashBtn").addEventListener("click", returnToStudy);
-  el("summaryBackBtn").addEventListener("click", returnToStudy);
+  el("medbioChooseHomeBtn").addEventListener("click", renderLanding);
+  el("medbioPracticeModesBtn").addEventListener("click", renderMedbioChooser);
+  const returnFromQuiz = () => {
+    if (isSelfLearnSession()) return returnToStudy();
+    if (session.mode === "medbio-module") renderMedbioModuleChooser();
+    else if (session.mode === "medbio-recommended-lecture") renderMedbioLectureChooser();
+    else if (session.mode === "medbio-recommended" || session.mode === "general-mixed") renderMedbioChooser();
+    else renderDashboard();
+  };
+  el("backToDashBtn").addEventListener("click", returnFromQuiz);
+  el("summaryBackBtn").addEventListener("click", returnFromQuiz);
+  el("medbioModulesBackBtn").addEventListener("click", renderMedbioChooser);
+  el("medbioLecturesBackBtn").addEventListener("click", renderMedbioChooser);
   el("openSelfLearnBtn").addEventListener("click", renderSelfLearnHome);
   el("openCpitSampleQuizBtn").addEventListener("click", () => startCpitPracticeQuiz("sample"));
   el("openCpitExamPracticeBtn").addEventListener("click", () => startCpitPracticeQuiz("mixed"));
@@ -1088,7 +1537,7 @@
     r.onload = () => {
       try {
         const p = JSON.parse(r.result);
-        state = { answers: p.answers || {}, bookmarks: p.bookmarks || {} };
+        state = { answers: p.answers || {}, bookmarks: p.bookmarks || {}, medbioModules: p.medbioModules || {} };
         if (p.selfLearnProgress && typeof p.selfLearnProgress === "object") {
           selfLearnProgress = p.selfLearnProgress;
           localStorage.setItem(SELF_LEARN_PROGRESS_KEY, JSON.stringify(selfLearnProgress));
@@ -1101,9 +1550,18 @@
   });
   el("wipeAllProgressBtn").addEventListener("click", () => {
     if (!confirm("Erase all saved progress?")) return;
-    state = { answers: {}, bookmarks: {} }; selfLearnProgress = {}; localStorage.removeItem(SELF_LEARN_PROGRESS_KEY); saveState(); currentSubjectId ? renderDashboard() : renderLanding();
+    state = { answers: {}, bookmarks: {}, medbioModules: {} };
+    selfLearnProgress = {};
+    localStorage.removeItem(SELF_LEARN_PROGRESS_KEY);
+    saveState(); currentSubjectId ? renderDashboard() : renderLanding();
     fb.textContent = "Cleared."; fb.classList.remove("hidden");
   });
 
+  el("medbioGeneralAllBtn").addEventListener("click", renderDashboard);
+  el("medbioGeneralMixedBtn").addEventListener("click", startGeneralMixedQuiz);
+  el("medbioRecommendedModulesBtn").addEventListener("click", renderMedbioModuleChooser);
+  el("medbioRecommendedByLectureBtn").addEventListener("click", renderMedbioLectureChooser);
+
+  updateMedbioBankStatus();
   restoreLastPlace();
 })();

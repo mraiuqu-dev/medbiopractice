@@ -19,10 +19,13 @@
       </div>
       <div class="header-actions">
         <button class="icon-btn hidden" id="switchSubjectBtn" title="Back to Home">⌂ Home</button>
-        <a class="icon-btn tg-header-btn" href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer" title="Report a mistake via Telegram">Report Mistake</a>
         <button class="icon-btn" id="backupBtn">Backup</button>
         <button class="icon-btn" id="themeToggle">Theme</button>
       </div>
+    </div>
+    <div class="container header-quick-links">
+      <span>Found a mistake? <a href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">Report it ↗</a></span>
+      <span><strong>Medical Biology slide summaries:</strong> <a href="https://drive.google.com/drive/folders/1uCjgdesUOuNQhfAEa78hHQlxi3u1HcP0" target="_blank" rel="noopener noreferrer">Open the same Google Drive folder ↗</a></span>
     </div>
   </header>
   <main class="container main-content">
@@ -39,9 +42,85 @@
       <div class="subject-grid" id="subjectGrid"></div>
     </section>
 
+    <section id="medbioChoiceView" class="hidden">
+      <div class="dash-home-row">
+        <button class="btn btn-ghost btn-sm" id="medbioChooseHomeBtn">← Home (All Subjects)</button>
+      </div>
+      <div class="medbio-new-practice" aria-labelledby="medbioNewPracticeTitle">
+        <div class="medbio-new-heading">
+          <div>
+            <span class="medbio-new-kicker">MEDICAL BIOLOGY · PHY101</span>
+            <h2 id="medbioNewPracticeTitle">Choose Your Practice</h2>
+            <p>Answers appear immediately after you choose an option.</p>
+          </div>
+          <span class="medbio-bank-status" id="medbioBankStatus" role="status">Loading question bank…</span>
+        </div>
+        <div class="medbio-mode-grid">
+          <article class="medbio-mode-card">
+            <div class="medbio-mode-label">General Practice</div>
+            <p class="medbio-mode-description" dir="auto">شامل كل شيء — all slide content, with nothing deleted. No doctors’ extra questions or instructions.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-primary btn-sm" id="medbioGeneralAllBtn">Open General Practice</button>
+              <button class="btn btn-outline btn-sm" id="medbioGeneralMixedBtn">Random Quiz · 2 per lecture</button>
+            </div>
+          </article>
+          <article class="medbio-mode-card medbio-mode-card-recommended">
+            <div class="medbio-recommended-ribbon">RECOMMENDED</div>
+            <div class="medbio-mode-label">Recommended Exam Practice</div>
+            <p class="medbio-mode-description" dir="auto">This follows the edited slides, with doctor questions and deduplicated past papers. Choose full timed modules or quiz one lecture at a time.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-gold btn-sm" id="medbioRecommendedModulesBtn" disabled>Practice All in Modules</button>
+              <button class="btn btn-gold-outline btn-sm" id="medbioRecommendedByLectureBtn" disabled>Quiz by Lecture</button>
+            </div>
+          </article>
+        </div>
+        <div class="medbio-source-legend" aria-label="Question source labels">
+          <span class="medbio-source-legend-label">Question labels:</span>
+          <span class="medbio-source-chip source-slide">Slide MCQ</span>
+          <span class="medbio-source-chip source-doctor">Doctor Example</span>
+          <span class="medbio-source-chip source-past">Past Paper</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="medbioModulesView" class="hidden">
+      <div class="dash-home-row">
+        <button class="btn btn-ghost btn-sm" id="medbioModulesBackBtn">← Practice Choices</button>
+      </div>
+      <div class="medbio-new-practice" aria-labelledby="medbioModulesTitle">
+        <div class="medbio-new-heading">
+          <div>
+            <span class="medbio-new-kicker">RECOMMENDED EXAM PRACTICE</span>
+            <h2 id="medbioModulesTitle">Practice All in Modules</h2>
+            <p>Questions are mixed across all lectures, and every question is included once. Each 60-question module has an 80-minute target; you can keep answering in overtime.</p>
+          </div>
+          <span class="medbio-bank-status" id="medbioModulesStatus" role="status"></span>
+        </div>
+        <div class="medbio-module-grid" id="medbioModulesGrid"></div>
+      </div>
+    </section>
+
+    <section id="medbioLectureChooserView" class="hidden">
+      <div class="dash-home-row">
+        <button class="btn btn-ghost btn-sm" id="medbioLecturesBackBtn">← Practice Choices</button>
+      </div>
+      <div class="medbio-new-practice" aria-labelledby="medbioLectureChooserTitle">
+        <div class="medbio-new-heading">
+          <div>
+            <span class="medbio-new-kicker">RECOMMENDED EXAM PRACTICE</span>
+            <h2 id="medbioLectureChooserTitle">Choose a Lecture</h2>
+            <p>Each lecture quiz includes its slide MCQs, doctor questions, and past papers.</p>
+          </div>
+          <span class="medbio-bank-status" id="medbioLectureBankStatus" role="status"></span>
+        </div>
+        <div class="lecture-grid medbio-lecture-grid" id="medbioLectureGrid"></div>
+      </div>
+    </section>
+
     <section id="dashboardView" class="hidden">
       <div class="dash-home-row">
         <button class="btn btn-ghost btn-sm" id="dashHomeBtn">← Home (All Subjects)</button>
+        <button class="btn btn-ghost btn-sm hidden" id="medbioPracticeModesBtn">← Medical Biology Choices</button>
       </div>
       <div class="drive-banner">
         <div><div class="drive-banner-kicker">Slide-Aligned Test Banks & Summaries</div><h2 id="bannerTitle"></h2><p id="bannerNote"></p></div>
@@ -81,6 +160,7 @@
           <div class="counter-chip chip-correct"><span>✓</span><strong id="counterCorrect">0</strong></div>
           <div class="counter-chip chip-wrong"><span>✕</span><strong id="counterWrong">0</strong></div>
           <div class="counter-chip chip-accent"><strong id="counterAcc">0%</strong></div>
+          <div class="counter-chip module-timer hidden" id="moduleTimerChip" role="timer" aria-live="polite"><span>⏱</span><strong id="moduleTimerText">80:00</strong></div>
         </div>
       </div>
       <div class="quiz-subbar">
@@ -105,7 +185,7 @@
           <div class="s-metric"><span class="s-metric-num" id="sumUnanswered">0</span><span class="s-metric-label">Unanswered</span></div>
           <div class="s-metric"><span class="s-metric-num" id="sumTotal">0</span><span class="s-metric-label">Total</span></div>
         </div>
-        <div class="summary-actions"><button class="btn btn-danger btn-lg" id="retakeMistakesBtn">Retake Mistakes Only</button><button class="btn btn-primary btn-lg hidden" id="continueUnansweredBtn">Finish Unanswered</button><button class="btn btn-outline" id="retakeFullBtn">Reset & Retake Full Lecture</button><button class="btn btn-ghost" id="summaryBackBtn">← Back to All Lectures</button><button class="btn btn-ghost" id="summaryHomeBtn">⌂ Home</button></div>
+        <div class="summary-actions"><button class="btn btn-danger btn-lg" id="retakeMistakesBtn">Retake Mistakes Only</button><button class="btn btn-primary btn-lg hidden" id="continueUnansweredBtn">Finish Unanswered</button><button class="btn btn-gold btn-lg hidden" id="nextMedbioModuleBtn"></button><button class="btn btn-outline" id="retakeFullBtn">Reset & Retake Full Lecture</button><button class="btn btn-ghost" id="summaryBackBtn">← Back to All Lectures</button><button class="btn btn-ghost" id="summaryHomeBtn">⌂ Home</button></div>
         <div id="mistakesReviewWrap" class="mistakes-review-wrap hidden"><h3>Review Your Mistakes</h3><div id="mistakesReviewList" class="mistakes-review-list"></div></div>
       </section>
     </section>
@@ -120,17 +200,11 @@
   </div>
   <footer class="site-footer">
     <div class="container">
-      <div class="tg-report-bar">
-        <div class="tg-report-text">
-          <strong>Found a mistake? / هل لاحظت خطأ في سؤال أو إجابة؟</strong>
-          <span>If there are mistakes, please send it to me through Telegram · يرجى إرسال أي خطأ أو ملاحظة عبر بوت التليجرام</span>
-        </div>
-        <a class="tg-report-btn" href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot ↗</a>
-      </div>
       <p class="footer-meta">First Year Study Hub (PHY101 · CPIT110 · الثقافة الإسلامية) · Built on Official Slide Objectives · Saved on this device only (changing devices resets progress unless backed up)</p>
     </div>
   </footer>
   <script src="data/drive-links.js?v=6"></script><script src="data/phy101.js?v=35"></script><script src="data/cpit110.js?v=16"></script><script src="data/cpit-selflearn.js?v=3"></script><script src="data/cpit-selflearn-chapters4-7.js?v=1"></script><script src="data/cpit-selflearn-slides.js?v=1"></script><script src="data/cpit-sample-questions.js?v=1"></script><script src="data/islamic101.js?v=12"></script>
-  <script src="app.js?v=17"></script>
+  <script src="data/medbio-generated.js?v=34"></script>
+  <script src="app.js?v=20"></script>
 </body>
 </html>
