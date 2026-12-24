@@ -8,6 +8,7 @@ A fast, zero-backend interactive quiz bank aligned to the **2026–2027 Medical 
 - **One-Click "Retake Mistakes Only"** at the end of every lecture and right from each lecture card, plus a global **All Mistakes Bank**
 - **Device-Saved Progress (`localStorage`)** — every student's progress stays saved privately on their own phone, iPad, or laptop (no login required), with JSON backup/restore
 - **Dark / Light Mode**, **Flagged Questions Deck**, **Shuffle Order**, and **Keyboard Shortcuts** (`A–D`, `←/→`, `F`)
+- **CPIT110 Self-Learn** — the supplied English study guides are available page by page, followed by general and exam-style chapter quizzes. The Arabic control translates navigation, not the guide pages; guide progress is saved separately from earlier slide-summary progress.
 
 ## Medical Biology Exam Practice
 - The Medical Biology chooser keeps the existing **General Practice** bank separate from the gold-highlighted **Recommended Exam Practice** bank.
