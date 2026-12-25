@@ -3523,28 +3523,6 @@ C. Sarcolemma
 D. Mitochondria
 Answer: B
 Explanation: Myofibrils contain repeating sarcomeres arranged end to end.
-38. What is the cell membrane of a muscle cell called?
-A. Sarcomere
-B. Sarcoplasm
-C. Sarcolemma
-D. Sarcoplasmic reticulum
-Answer: C
-Explanation: The plasma membrane of a muscle cell is called the sarcolemma.
-39. During sarcomere shortening, which band becomes shorter?
-A. I band
-B. A band
-C. H zone
-D. Z line
-Answer: A
-Explanation: During contraction, thin filaments slide inward, reducing the width of the I band.
-40. During relaxation, which event occurs in the sarcomere?
-A. I band lengthens
-B. A band shortens
-C. H zone disappears
-D. Z lines move closer
-Answer: A
-Explanation: During relaxation, the sarcomere lengthens and the I band becomes wider again.
-
 L18 - Excitable Tissue
 1. Which sequence correctly follows the main structural regions of a typical neuron?
 A. Dendrites → cell body → axon → terminals

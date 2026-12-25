@@ -1599,6 +1599,29 @@ body {
 .medbio-module-card .btn { align-self: flex-start; margin-top: 3px; }
 .medbio-lecture-card { cursor: pointer; }
 .medbio-lecture-card .lec-actions { margin-top: 10px; }
+.medbio-drill-panel {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.medbio-drill-panel > span {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.medbio-drill-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.medbio-drill-actions .btn { margin: 0; }
+.medbio-drill-actions .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
 .module-timer { color: var(--success); border-color: var(--success-border); }
 .module-timer.is-warning { color: var(--warn); border-color: var(--warn-border); background: var(--warn-bg); }
 .module-timer.is-expired { color: var(--danger); border-color: var(--danger-border); background: var(--danger-bg); }
