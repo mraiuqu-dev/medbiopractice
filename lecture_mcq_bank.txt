@@ -2966,56 +2966,35 @@ C. Asthma
 D. Anemia
 Answer: A
 Explanation: Osteomalacia is the adult condition linked to vitamin D deficiency.
-32. What is a major function of yellow marrow in adult long bones?
-A. Storing fat as an energy reserve
-B. Producing most circulating antibodies
-C. Forming the articular cartilage surface
-D. Secreting digestive enzymes
-Answer: A
-Explanation: Yellow marrow in the medullary cavity is rich in fat and serves as an energy reserve.
-33. Which statement correctly matches a bone cell with its function?
+32. Which statement correctly matches a bone cell with its function?
 A. Osteoblast — resorbs bone tissue
 B. Osteoclast — synthesizes organic matrix
 C. Chondrocyte — mineralizes bone matrix
 D. Osteocyte — maintains bone matrix
 Answer: D
 Explanation: Osteocytes are mature bone cells that maintain the existing bone matrix.
-34. What type of bone forms the diaphysis of a long bone?
+33. What type of bone forms the diaphysis of a long bone?
 A. Compact bone
 B. Cancellous bone
 C. Spongy bone
 D. Flat bone
 Answer: A
 Explanation: The shaft, or diaphysis, of a long bone is primarily compact bone.
-35. What process is performed by osteoclasts?
+34. What process is performed by osteoclasts?
 A. Bone formation
 B. Matrix maintenance
 C. Collagen synthesis
 D. Bone resorption
 Answer: D
 Explanation: Osteoclasts resorb bone by breaking down its matrix.
-36. During bone remodeling, which event directly raises blood calcium concentration?
+35. During bone remodeling, which event directly raises blood calcium concentration?
 A. Osteoblast deposition of matrix
 B. Osteoclast breakdown of bone tissue
 C. Collagen synthesis by osteocytes
 D. Mineralization of osteoid
 Answer: B
 Explanation: Osteoclast-mediated bone resorption releases stored calcium into the blood.
-37. The shoulder is a:
-A. Hinge joint
-B. Ball-and-socket joint
-C. Pivot joint
-D. Saddle joint
-Answer: B
-Explanation: The shoulder is a ball-and-socket joint, allowing movement in multiple directions.
-38. Which statement correctly describes the vertebral column bones?
-A. 26 movable vertebrae
-B. 33 total vertebrae including fused bones
-C. 30 vertebrae
-D. 24 total bones without the sacrum
-Answer: B
-Explanation: The vertebral column develops from 33 vertebrae, including those that later fuse.
-39. Which of the following bones contains yellow marrow in adults?
+36. Which of the following bones contains yellow marrow in adults?
 A. Epiphysis of long bones
 B. Skull bones
 C. Shafts of long bones (diaphysis)
