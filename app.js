@@ -3,13 +3,10 @@
   const STORAGE_KEY = "medbio_quizbank_v1";
   const THEME_KEY = "medbio_quizbank_theme_v2";
   const NAV_KEY = "medbio_quizbank_nav_v1";
-  const SELF_LEARN_PROGRESS_KEY = "cpit110_selflearn_page_progress_v1";
   const LETTERS = ["A", "B", "C", "D"];
   const AR_LETTERS = ["أ", "ب", "ج", "د"];
   const DRIVE_LINKS = window.DRIVE_LINKS || {};
   const SELF_LEARN = window.CPIT_SELF_LEARN || null;
-  const SELF_LEARN_SLIDES = window.CPIT_SELF_LEARN_SLIDES || {};
-  const STUDY_GUIDES = window.CPIT_STUDY_GUIDES || {};
   const CPIT_SAMPLE_QUESTIONS = window.CPIT_SAMPLE_QUESTIONS || null;
   const SUBJECTS = [window.SUBJECT_PHY101, window.SUBJECT_CPIT110, window.SUBJECT_ISLAMIC101].filter(Boolean);
   const SUBJECT_MAP = {}, LECTURE_MAP = {}, QUESTION_MAP = {};
@@ -75,8 +72,8 @@
         const lecture = {
           id: lectureId,
           code: `${chapter.code} · ${version.id === "general" ? "GENERAL" : "RECOMMENDED"}`,
-          week: "Self-Learn",
-          department: "Self-Learning",
+          week: "Chapter Questions",
+          department: "Programming Practice",
           title: `${chapter.title[0]} — ${version.title[0]}`,
           title_ar: `${chapter.title[1]} — ${version.title[1]}`,
           subtitle: version.description[0],
@@ -170,24 +167,9 @@
 
   let state = loadState();
   const saveState = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} };
-  let selfLearnProgress = {};
-  try {
-    const savedProgress = JSON.parse(localStorage.getItem(SELF_LEARN_PROGRESS_KEY) || "{}");
-    if (savedProgress && typeof savedProgress === "object" && !Array.isArray(savedProgress)) selfLearnProgress = savedProgress;
-  } catch {}
-  const getSelfLearnProgress = chapterId => {
-    const progress = selfLearnProgress[chapterId];
-    return progress && typeof progress === "object"
-      ? { ...progress, currentPage: Math.max(1, Number(progress.currentPage) || 1), completedThrough: Math.max(0, Number(progress.completedThrough) || 0), guidePage: Math.max(1, Number(progress.guidePage) || 1), guideCompletedThrough: Math.max(0, Number(progress.guideCompletedThrough) || 0) }
-      : { currentPage: 1, completedThrough: 0, guidePage: 1, guideCompletedThrough: 0 };
-  };
-  const saveSelfLearnProgress = chapterId => {
-    try { localStorage.setItem(SELF_LEARN_PROGRESS_KEY, JSON.stringify(selfLearnProgress)); } catch {}
-  };
-
   let currentSubjectId = null, activeDept = "All", searchQuery = "";
   let moduleTimerInterval = null;
-  let selfLearnLanguage = "en", currentSelfLearnChapter = null;
+  let selfLearnLanguage = "en";
   let session = {
     mode: "lecture", lectureId: null, title: "", kicker: "",
     questionIds: [], optionOrders: {}, sessionAnswers: {}, generatedLectureId: null,
@@ -201,7 +183,6 @@
   const isUrl = u => typeof u === "string" && /^(https?:\/\/|\.\/)/i.test(u.trim());
   const isSelfLearnSession = () => Boolean(session.selfLearnChapter || session.studySource);
   const isArabicStudy = () => isSelfLearnSession() && session.studyLang === "ar";
-  const studyText = pair => pair ? pair[selfLearnLanguage === "ar" ? 1 : 0] : "";
   const isRtlSubj = () => Boolean((SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl) || isArabicStudy());
   const getLetters = () => isRtlSubj() ? AR_LETTERS : LETTERS;
   const isGeneratedMode = mode => mode === "medbio-general" || mode === "medbio-recommended" ||
@@ -257,7 +238,10 @@
     el("quizHomeBtn").textContent = ar ? "⌂ الصفحة الرئيسية" : "⌂ Home";
     el("backToDashBtn").textContent = session.studySource
       ? (ar ? "← قائمة التدريب" : "← Practice Menu")
-      : (ar ? "← العودة إلى ملخص الفصل" : "← Chapter Summary");
+      : (ar ? "← العودة إلى أسئلة الفصل" : "← Chapter MCQs");
+    el("summaryBackBtn").textContent = session.studySource
+      ? (ar ? "← قائمة التدريب" : "← Practice Menu")
+      : (ar ? "← العودة إلى أسئلة الفصل" : "← Back to Chapter MCQs");
     el("finishEarlyBtn").textContent = ar ? "الملخص والأخطاء" : "Summary & Mistakes";
     el("resetLectureBtn").textContent = ar ? "إعادة الاختبار" : "Reset Lecture";
     el("shuffleToggle").nextElementSibling.textContent = ar ? "خلط الترتيب" : "Shuffle Order";
@@ -397,9 +381,11 @@
     if (s) {
       const _dir = (s.rtl || isArabicStudy()) ? "rtl" : "ltr";
       el("dashboardView").dir = _dir; el("quizView").dir = _dir;
-      el("brandBadge").textContent = isArabicStudy() ? "تعلم" : s.badge;
-      el("headerTitle").textContent = isArabicStudy() ? (session.studySource === "sample" ? "أسئلة CPIT النموذجية" : session.studySource === "mixed" ? "تدريب CPIT المختلط" : "التعلم الذاتي — CPIT110") : s.fullName;
-      el("headerSub").textContent = isArabicStudy() ? "ملخصات الفصول وأسئلة اختيار من متعدد" : s.tagline;
+      el("brandBadge").textContent = s.badge;
+      el("headerTitle").textContent = isArabicStudy()
+        ? (session.studySource === "sample" ? "أسئلة CPIT النموذجية" : session.studySource === "mixed" ? "تدريب CPIT المختلط" : "أسئلة فصول CPIT110")
+        : session.selfLearnChapter ? "CPIT110 Chapter MCQs" : session.studySource ? "CPIT110 Practice" : s.fullName;
+      el("headerSub").textContent = isArabicStudy() ? "أسئلة الفصول والاختبارات" : s.tagline;
     }
     el("quizKicker").textContent = isArabicStudy() ? (session.kickerAr || session.kicker) : session.kicker;
     el("quizTitle").textContent = isArabicStudy() ? (session.titleAr || session.title) : session.title;
@@ -449,7 +435,6 @@
 
       if ((saved.view === "quiz" || saved.view === "summary") && saved.session) {
         const ss = saved.session;
-        currentSelfLearnChapter = ss.selfLearnChapter || null;
         const validIds = (ss.questionIds || []).filter(id => QUESTION_MAP[id]);
         if (!validIds.length) return renderDashboard();
         session = {
@@ -691,7 +676,6 @@
   function renderDashboard() {
     stopModuleTimer();
     const s = SUBJECT_MAP[currentSubjectId]; if (!s) return renderLanding();
-    currentSelfLearnChapter = null;
     setGlobalStudyLanguage(false);
     const _dir = s.rtl ? "rtl" : "ltr";
     el("dashboardView").dir = _dir; el("quizView").dir = _dir;
@@ -704,6 +688,7 @@
     el("selfLearnPanel").classList.add("hidden");
     el("selfLearnEntry").classList.toggle("hidden", !(s.id === "cpit110" && SELF_LEARN));
     el("cpitPracticeEntry").classList.toggle("hidden", !(s.id === "cpit110" && CPIT_SAMPLE_QUESTIONS));
+    el("cpitStudyGuidesEntry").classList.toggle("hidden", s.id !== "cpit110");
     if (CPIT_SAMPLE_QUESTIONS) el("openCpitSampleQuizBtn").textContent = `Sample Questions MCQ · ${CPIT_SAMPLE_QUESTIONS.questions.length} questions`;
     if (LECTURE_MAP.cpit_exam_style_mixed) el("openCpitExamPracticeBtn").textContent = `Mixed Exam-Style MCQ · ${LECTURE_MAP.cpit_exam_style_mixed.questions.length} questions`;
     el("bannerTitle").closest(".drive-banner").classList.remove("hidden");
@@ -910,127 +895,47 @@
     el("selfLearnPanel").classList.remove("hidden");
     el("cpitPracticeEntry").classList.add("hidden");
     el("dashboardView").dir = selfLearnLanguage === "ar" ? "rtl" : "ltr";
-    el("brandBadge").textContent = selfLearnLanguage === "ar" ? "تعلم" : "PY";
-    el("headerTitle").textContent = selfLearnLanguage === "ar" ? "التعلم الذاتي — CPIT110" : "Self-Learn — CPIT110";
-    el("headerSub").textContent = selfLearnLanguage === "ar" ? "ملخصات الفصول وأسئلة اختيار من متعدد" : "Chapter summaries followed by interactive MCQs";
+    el("brandBadge").textContent = "PY";
+    el("headerTitle").textContent = selfLearnLanguage === "ar" ? "أسئلة CPIT110" : "CPIT110 Chapter MCQs";
+    el("headerSub").textContent = selfLearnLanguage === "ar" ? "أسئلة الفصول والاختبارات" : "Generated chapter questions and exam practice";
   }
 
   function renderSelfLearnHeader() {
-    const backLabel = currentSelfLearnChapter
-      ? (selfLearnLanguage === "ar" ? "← جميع فصول التعلم الذاتي" : "← All Self-Learn Chapters")
-      : (selfLearnLanguage === "ar" ? "← العودة إلى محاضرات CPIT" : "← Back to CPIT Lectures");
+    const backLabel = selfLearnLanguage === "ar" ? "← العودة إلى محاضرات CPIT" : "← Back to CPIT Lectures";
     return `<div class="self-learn-nav"><button class="btn btn-ghost btn-sm" id="selfLearnBackBtn">${backLabel}</button><button class="btn btn-outline btn-sm" id="selfLearnLanguageToggle">${selfLearnLanguage === "ar" ? "English" : "العربية"}</button></div>`;
   }
 
   function bindSelfLearnHeader() {
-    el("selfLearnBackBtn").addEventListener("click", () => currentSelfLearnChapter ? renderSelfLearnHome() : renderDashboard());
+    el("selfLearnBackBtn").addEventListener("click", renderDashboard);
     el("selfLearnLanguageToggle").addEventListener("click", () => {
       selfLearnLanguage = selfLearnLanguage === "ar" ? "en" : "ar";
-      if (currentSelfLearnChapter) renderSelfLearnChapter(currentSelfLearnChapter, getSelfLearnProgress(currentSelfLearnChapter).guidePage);
-      else renderSelfLearnHome();
+      renderSelfLearnHome();
     });
   }
 
   function renderSelfLearnHome() {
     if (!SELF_LEARN || currentSubjectId !== "cpit110") return renderDashboard();
-    currentSelfLearnChapter = null;
     showSelfLearnElements();
     const ar = selfLearnLanguage === "ar";
     el("selfLearnPanel").innerHTML = `${renderSelfLearnHeader()}
       <div class="self-learn-intro">
-        <span class="self-learn-kicker">${ar ? "دليل دراسة CPIT110" : "CPIT110 STUDY GUIDE"}</span>
-        <h2>${ar ? "التعلم الذاتي — CPIT110" : "Self-learning — CPIT110"}</h2>
-        <p>${ar ? "دليلك للتعلم الذاتي في CPIT110: ادرس دليل الفصل هنا أولاً، ثم أجب عن أسئلة الاختيار من متعدد. تبقى المحاضرات وبنوك الأسئلة متاحة بشكل منفصل." : "Your CPIT110 self-learning guide: study each chapter here first, then answer its MCQs. The existing lectures and question banks remain available separately."}</p>
-        <p class="self-learn-sequence">${ar ? "اقرأ دليل كل فصل صفحةً بصفحة، ثم أجب عن أسئلة الفصل. محتوى الأدلة باللغة الإنجليزية؛ تُترجم عناصر التنقل فقط." : "Read each supplied study guide page by page, then answer its chapter MCQs. The guide content is in English; the Arabic button translates navigation only."}</p>
+        <span class="self-learn-kicker">${ar ? "أسئلة فصول CPIT110" : "CPIT110 CHAPTER MCQS"}</span>
+        <h2>${ar ? "اختر أسئلة الفصل" : "Choose chapter questions"}</h2>
+        <p>${ar ? "كل أسئلة الفصول والاختبارات متاحة مباشرةً دون صفحات دراسة." : "All chapter MCQs and exam-style versions are available directly, with no study-guide pages."}</p>
       </div>
       <div class="self-learn-chapters">${SELF_LEARN.chapters.map(chapter => `<article class="self-learn-chapter-card">
-        <div class="self-learn-card-top"><span class="self-learn-code">${esc(chapter.code)}</span><span>${(STUDY_GUIDES[chapter.id] || []).length} ${ar ? "صفحات الدليل" : "guide pages"}</span></div>
-        <h3>${esc(studyText(chapter.title))}</h3><p>${esc(studyText(chapter.subtitle))}</p>
-        <div class="self-learn-card-progress">${(() => { const pages = STUDY_GUIDES[chapter.id] || []; const progress = getSelfLearnProgress(chapter.id); return `${Math.min(progress.guideCompletedThrough, pages.length)} / ${pages.length} ${ar ? "صفحة مكتملة" : "pages completed"}`; })()}</div>
-        <button class="btn btn-primary btn-sm" data-study-chapter="${chapter.id}">${(() => { const progress = getSelfLearnProgress(chapter.id); return ar ? (progress.guideCompletedThrough ? "تابع التعلم ←" : "ابدأ التعلم ←") : (progress.guideCompletedThrough ? "Continue learning →" : "Start learning →"); })()}</button>
+        <div class="self-learn-card-top"><span class="self-learn-code">${esc(chapter.code)}</span></div>
+        <h3>${esc(chapter.title[ar ? 1 : 0])}</h3><p>${esc(chapter.subtitle[ar ? 1 : 0])}</p>
+        <div class="self-learn-version-grid">${chapter.versions.map(version => `<section class="self-learn-version">
+          <h4>${esc(version.title[ar ? 1 : 0])}</h4>
+          <p>${esc(version.description[ar ? 1 : 0])}</p>
+          <span class="self-learn-question-count">${version.questionCount} ${ar ? "سؤالاً" : "questions"}</span>
+          <button class="btn btn-primary btn-sm" data-chapter="${chapter.id}" data-version="${version.id}">${ar ? "ابدأ الأسئلة ←" : "Start MCQs →"}</button>
+        </section>`).join("")}</div>
       </article>`).join("")}</div>`;
     bindSelfLearnHeader();
-    el("selfLearnPanel").querySelectorAll("[data-study-chapter]").forEach(button => button.addEventListener("click", () => {
-      const chapterId = button.getAttribute("data-study-chapter");
-      renderSelfLearnChapter(chapterId, getSelfLearnProgress(chapterId).guidePage);
-    }));
-    saveNav("self-learn");
-  }
-
-  function renderSelfLearnChapter(chapterId, requestedPage) {
-    const chapter = SELF_LEARN && SELF_LEARN.chapters.find(item => item.id === chapterId);
-    if (!chapter) return renderSelfLearnHome();
-    currentSelfLearnChapter = chapterId;
-    showSelfLearnElements();
-    const ar = selfLearnLanguage === "ar";
-    const pages = STUDY_GUIDES[chapter.id] || [];
-    const slides = SELF_LEARN_SLIDES[chapter.id] || [];
-    if (!pages.length) throw new Error(`Missing study guide for ${chapter.code}.`);
-    const progress = getSelfLearnProgress(chapter.id);
-    const pageNumber = Math.max(1, Math.min(Number(requestedPage) || progress.guidePage || 1, pages.length));
-    progress.guidePage = pageNumber;
-    selfLearnProgress[chapter.id] = progress;
-    saveSelfLearnProgress(chapter.id);
-    const readyForQuiz = progress.guideCompletedThrough >= pages.length;
-    const remaining = Math.max(0, pages.length - progress.guideCompletedThrough);
-    const chapterNumber = SELF_LEARN.chapters.indexOf(chapter) + 1;
-    const imagePath = `data/cpit-study-guides/ch${chapterNumber}-page${pageNumber}.jpg`;
-    const correction = chapterNumber === 2 && pageNumber === 4
-      ? (ar ? "تصحيح: العامل // يقرب الناتج إلى الأسفل، وليس نحو الصفر. مثلاً ‎-5 // 2 = -3." : "Correction: // rounds down, not toward zero. For example, -5 // 2 is -3.")
-      : chapterNumber === 4 && pageNumber === 5
-        ? (ar ? "تصحيح: الأس ** يتجمع من اليمين، ولا يمكن سلسلة الإسناد المعزز مثل a = b += c." : "Correction: exponentiation (**) associates right to left, and augmented assignment cannot be chained as in a = b += c.")
-        : "";
-    el("selfLearnPanel").innerHTML = `${renderSelfLearnHeader()}
-      <div class="self-learn-intro">
-        <span class="self-learn-kicker">${esc(chapter.code)} · ${pages.length} ${ar ? "صفحات الدليل" : "study guide pages"}</span>
-        <h2>${esc(studyText(chapter.title))}</h2><p>${esc(studyText(chapter.subtitle))}</p>
-        <p class="self-learn-sequence">${ar ? "الدليل المرفق باللغة الإنجليزية. تُترجم عناصر التنقل فقط. يُحفظ تقدمك على هذا الجهاز." : "This is the supplied English study guide. Arabic mode translates navigation only. Progress is saved on this device."}</p>
-      </div>
-      <section class="self-learn-slide">
-        <div class="self-learn-slide-top">
-          <div><span class="self-learn-kicker">${ar ? `الصفحة ${pageNumber} من ${pages.length}` : `GUIDE PAGE ${pageNumber} OF ${pages.length}`}</span>
-            <h3>${ar ? "دليل الفصل" : "Chapter study guide"}</h3></div>
-          <span class="self-learn-code">${Math.min(progress.guideCompletedThrough, pages.length)} / ${pages.length} ${ar ? "مكتمل" : "completed"}</span>
-        </div>
-        <div class="progress-track md self-learn-page-progress"><div class="progress-fill" style="width:${Math.round(Math.min(progress.guideCompletedThrough, pages.length) / pages.length * 100)}%"></div></div>
-        <section class="self-learn-summary-block">
-          <div class="self-learn-summary-meta">
-            <span>${ar ? "الدليل المرفق · باللغة الإنجليزية" : "SUPPLIED GUIDE · ENGLISH"}</span>
-            <span>${ar ? `الصفحة ${pageNumber} من ${pages.length}` : `Page ${pageNumber} of ${pages.length}`}</span>
-          </div>
-          ${correction ? `<p class="self-learn-correction">${esc(correction)}</p>` : ""}
-          <a class="self-learn-guide-link" href="${imagePath}" target="_blank" rel="noopener noreferrer" aria-label="${ar ? `افتح صفحة الدليل ${pageNumber} للتكبير` : `Open guide page ${pageNumber} to zoom`}"><img class="self-learn-guide-image" src="${imagePath}" alt="${ar ? `صفحة الدليل ${pageNumber} باللغة الإنجليزية` : `Study guide page ${pageNumber} in English`}" /></a>
-          <details class="self-learn-guide-text"><summary>${ar ? "عرض النص المستخرج باللغة الإنجليزية" : "Show extracted text in English"}</summary><pre dir="ltr">${esc(pages[pageNumber - 1])}</pre></details>
-        </section>
-        <div class="self-learn-slide-controls">
-          <button class="btn btn-outline" id="selfLearnPrevPage" ${pageNumber <= 1 ? "disabled" : ""}>${ar ? "← الصفحة السابقة" : "← Previous page"}</button>
-          <span>${ar ? `الصفحة ${pageNumber} من ${pages.length}` : `Page ${pageNumber} of ${pages.length}`}</span>
-          <button class="btn btn-primary" id="selfLearnNextPage" ${pageNumber === pages.length && progress.guideCompletedThrough >= pages.length ? "disabled" : ""}>${pageNumber < pages.length ? (ar ? "الصفحة التالية →" : "Next page →") : (ar ? "إكمال الدليل →" : "Finish guide →")}</button>
-        </div>
-      </section>
-      ${readyForQuiz ? `<section class="self-learn-quiz-choices">
-        <div><span class="self-learn-kicker">${ar ? "اختبار الفصل متاح" : "CHAPTER QUIZ AVAILABLE"}</span><h3>${ar ? "اختر نمط أسئلة الفصل" : "Choose a chapter MCQ format"}</h3><p>${ar ? "كل خيار يحتوي على 30 سؤالاً على الأقل. اختر النسخة العامة أو أسئلة التطبيق بأسلوب الاختبارات." : "Each option contains at least 30 questions. Choose the general version or the recommended exam-style practice."}</p></div>
-        <div class="self-learn-version-grid">${chapter.versions.map(version => `<article class="self-learn-version">
-          <h4>${esc(studyText(version.title))}</h4><p>${esc(studyText(version.description))}</p><span class="self-learn-question-count">${version.questionCount} ${ar ? "سؤالاً" : "questions"}</span>
-          <button class="btn btn-primary btn-sm" data-selflearn-version="${version.id}">${ar ? "ابدأ الأسئلة ←" : "Start chapter MCQs →"}</button>
-        </article>`).join("")}</div>
-      </section>` : `<section class="self-learn-quiz-locked"><strong>${ar ? "اختبار الفصل سيظهر بعد إكمال صفحات الدليل." : "Chapter quizzes unlock after completing the guide pages."}</strong><span>${ar ? `متبقٍ ${remaining} صفحة.` : `${remaining} guide pages remaining.`}</span></section>`}`;
-    bindSelfLearnHeader();
-    el("selfLearnPrevPage").addEventListener("click", () => {
-      if (pageNumber > 1) {
-        renderSelfLearnChapter(chapter.id, pageNumber - 1);
-        el("selfLearnPanel").scrollIntoView({ block: "start" });
-      }
-    });
-    el("selfLearnNextPage").addEventListener("click", () => {
-      progress.guideCompletedThrough = Math.max(progress.guideCompletedThrough, pageNumber);
-      progress.guidePage = Math.min(pageNumber + 1, pages.length);
-      selfLearnProgress[chapter.id] = progress;
-      saveSelfLearnProgress(chapter.id);
-      renderSelfLearnChapter(chapter.id, progress.guidePage);
-      el("selfLearnPanel").scrollIntoView({ block: "start" });
-    });
-    el("selfLearnPanel").querySelectorAll("[data-selflearn-version]").forEach(button => button.addEventListener("click", () => startSelfLearnQuiz(chapter.id, button.getAttribute("data-selflearn-version"))));
+    el("selfLearnPanel").querySelectorAll("[data-chapter]").forEach(button => button.addEventListener("click", () =>
+      startSelfLearnQuiz(button.getAttribute("data-chapter"), button.getAttribute("data-version"))));
     saveNav("self-learn");
   }
 
@@ -1340,7 +1245,7 @@
       el("summaryCard").querySelector(".s-wrong .s-metric-label").textContent = isArabicStudy() ? "أخطاء" : "Mistakes";
       el("summaryCard").querySelectorAll(".s-metric-label")[2].textContent = isArabicStudy() ? "دون إجابة" : "Unanswered";
       el("summaryCard").querySelectorAll(".s-metric-label")[3].textContent = isArabicStudy() ? "المجموع" : "Total";
-      el("summaryBackBtn").textContent = isArabicStudy() ? "العودة إلى ملخص الفصل" : "← Back to Chapter Summary";
+      el("summaryBackBtn").textContent = isArabicStudy() ? "العودة إلى أسئلة الفصل" : "← Back to Chapter MCQs";
       el("summaryHomeBtn").textContent = isArabicStudy() ? "⌂ الصفحة الرئيسية" : "⌂ Home";
       el("mistakesReviewWrap").querySelector("h3").textContent = isArabicStudy() ? "راجع أخطاءك" : "Review Your Mistakes";
     }
@@ -1423,8 +1328,7 @@
   }
 
   function returnToStudy() {
-    if (session.selfLearnChapter) return renderSelfLearnChapter(session.selfLearnChapter);
-    if (session.studySource) return renderDashboard();
+    if (session.selfLearnChapter) return renderSelfLearnHome();
     renderDashboard();
   }
 
@@ -1455,9 +1359,11 @@
     session.studyLang = session.studyLang === "ar" ? "en" : "ar";
     selfLearnLanguage = session.studyLang;
     el("quizView").dir = isArabicStudy() ? "rtl" : "ltr";
-    el("brandBadge").textContent = isArabicStudy() ? "تعلم" : "PY";
-    el("headerTitle").textContent = isArabicStudy() ? (session.studySource === "sample" ? "أسئلة CPIT النموذجية" : session.studySource === "mixed" ? "تدريب CPIT المختلط" : "التعلم الذاتي — CPIT110") : (session.studySource ? "CPIT110 Practice" : "Self-Learn — CPIT110");
-    el("headerSub").textContent = isArabicStudy() ? "ملخصات الفصول وأسئلة اختيار من متعدد" : "Chapter summaries followed by interactive MCQs";
+    el("brandBadge").textContent = "PY";
+    el("headerTitle").textContent = isArabicStudy()
+      ? (session.studySource === "sample" ? "أسئلة CPIT النموذجية" : session.studySource === "mixed" ? "تدريب CPIT المختلط" : "أسئلة فصول CPIT110")
+      : (session.studySource ? "CPIT110 Practice" : "CPIT110 Chapter MCQs");
+    el("headerSub").textContent = isArabicStudy() ? "أسئلة الفصول والاختبارات" : "Generated chapter questions and exam practice";
     setGlobalStudyLanguage(isArabicStudy());
     el("quizKicker").textContent = isArabicStudy() ? (session.kickerAr || session.kicker) : session.kicker;
     el("quizTitle").textContent = isArabicStudy() ? (session.titleAr || session.title) : session.title;
@@ -1510,7 +1416,7 @@
   el("closeModalBtn").addEventListener("click", () => modal.classList.add("hidden"));
   modal.addEventListener("click", e => { if (e.target === modal) modal.classList.add("hidden"); });
   el("exportProgressBtn").addEventListener("click", () => {
-    const a = document.createElement("a"), u = URL.createObjectURL(new Blob([JSON.stringify({ ...state, selfLearnProgress }, null, 2)], { type: "application/json" }));
+    const a = document.createElement("a"), u = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: "application/json" }));
     a.href = u; a.download = `studyhub-progress-${new Date().toISOString().slice(0, 10)}.json`; a.click(); URL.revokeObjectURL(u);
     fb.textContent = "Backup downloaded!"; fb.classList.remove("hidden");
   });
@@ -1521,10 +1427,6 @@
       try {
         const p = JSON.parse(r.result);
         state = { answers: p.answers || {}, bookmarks: p.bookmarks || {}, medbioModules: p.medbioModules || {} };
-        if (p.selfLearnProgress && typeof p.selfLearnProgress === "object") {
-          selfLearnProgress = p.selfLearnProgress;
-          localStorage.setItem(SELF_LEARN_PROGRESS_KEY, JSON.stringify(selfLearnProgress));
-        }
         saveState(); currentSubjectId ? renderDashboard() : renderLanding();
         fb.textContent = "Restored!"; fb.classList.remove("hidden");
       } catch { alert("Invalid JSON."); }
@@ -1534,8 +1436,6 @@
   el("wipeAllProgressBtn").addEventListener("click", () => {
     if (!confirm("Erase all saved progress?")) return;
     state = { answers: {}, bookmarks: {}, medbioModules: {} };
-    selfLearnProgress = {};
-    localStorage.removeItem(SELF_LEARN_PROGRESS_KEY);
     saveState(); currentSubjectId ? renderDashboard() : renderLanding();
     fb.textContent = "Cleared."; fb.classList.remove("hidden");
   });
