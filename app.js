@@ -18,7 +18,7 @@
       hash ^= character.charCodeAt(0);
       hash = Math.imul(hash, 16777619);
     }
-    return `all-lectures-v2-${(hash >>> 0).toString(36)}`;
+    return `all-lectures-v3-${(hash >>> 0).toString(36)}`;
   })();
 
   SUBJECTS.forEach(s => {
@@ -146,10 +146,36 @@
       const st = {
         answers: p.answers || {},
         bookmarks: p.bookmarks || {},
-        medbioModules: moduleLayoutChanged ? {} : p.medbioModules || {},
+        medbioModules: p.medbioModules && typeof p.medbioModules === "object" ? p.medbioModules : {},
         medbioModuleLayoutVersion: MEDBIO_MODULE_LAYOUT_VERSION
       };
       let mig = moduleLayoutChanged;
+      if (moduleLayoutChanged) {
+        Object.keys(st.medbioModules).forEach(index => {
+          const progress = st.medbioModules[index];
+          if (!progress || typeof progress !== "object") return;
+          const answers = progress.answers && typeof progress.answers === "object" ? progress.answers : {};
+          const previousAttempts = Array.isArray(progress.previousAttempts) ? [...progress.previousAttempts] : [];
+          const hasAttempt = Object.keys(answers).length || progress.deadlineAt || progress.timedOut || progress.completed;
+          if (hasAttempt) {
+            previousAttempts.push({
+              answers: { ...answers },
+              deadlineAt: progress.deadlineAt || null,
+              timedOut: !!progress.timedOut,
+              completed: !!progress.completed,
+              savedAt: Date.now()
+            });
+          }
+          st.medbioModules[index] = {
+            answers: {},
+            legacyProgress: progress.legacyProgress || (progress.answers ? null : { ...progress }),
+            previousAttempts,
+            deadlineAt: null,
+            timedOut: false,
+            completed: false
+          };
+        });
+      }
       for (let i = 1; i <= 23; i++) {
         const o = `l14-15_q${i}`, n = i <= 13 ? `l14_q${i}` : `l15_q${i - 13}`;
         if (st.answers[o] && !st.answers[n]) { st.answers[n] = st.answers[o]; mig = true; }
@@ -186,13 +212,16 @@
   const isRtlSubj = () => Boolean((SUBJECT_MAP[currentSubjectId] && SUBJECT_MAP[currentSubjectId].rtl) || isArabicStudy());
   const getLetters = () => isRtlSubj() ? AR_LETTERS : LETTERS;
   const isGeneratedMode = mode => mode === "medbio-general" || mode === "medbio-recommended" ||
-    mode === "medbio-recommended-lecture" || mode === "medbio-module";
+    mode === "medbio-recommended-lecture" || mode === "medbio-module" ||
+    mode === "medbio-lecture-drill" || mode === "medbio-module-drill";
 
   function modeLabel() {
     if (session.mode === "bookmarks") return "Flagged Questions Mode";
     if (session.mode === "general-mixed") return "General Practice Mixed Quiz";
     if (session.mode === "medbio-module") return session.moduleReviewMode ? "Module Review" : session.moduleTimedOut ? "Overtime · Continue Answering" : "Timed Module";
     if (session.mode === "medbio-recommended-lecture") return "Recommended Lecture Quiz";
+    if (session.mode === "medbio-lecture-drill") return "Lecture Auto Drill";
+    if (session.mode === "medbio-module-drill") return "Module Auto Drill";
     if (session.mode === "medbio-recommended") return "Recommended Exam Practice";
     return "Mistakes Retry Mode — Answer correctly to clear!";
   }
@@ -350,6 +379,8 @@
           selfLearnChapter: session.selfLearnChapter,
           studyVersionId: session.studyVersionId,
           studySource: session.studySource || null,
+          medbioDrillContext: session.medbioDrillContext || null,
+          medbioDrillTarget: session.medbioDrillTarget || null,
           studyLang: session.studyLang,
           titleAr: session.titleAr,
           kickerAr: session.kickerAr
@@ -402,11 +433,11 @@
     el("studyArabicToggle").textContent = isArabicStudy() ? "English" : "العربية";
     applyStudyQuizLabels();
     if (!isSelfLearnSession()) {
-      el("backToDashBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
-        session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" :
+      el("backToDashBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
+        session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ? "← Practice Choices" : "← All Lectures";
-      el("summaryBackBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
-        session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" : "← Back to All Lectures";
+      el("summaryBackBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
+        session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" : "← Back to All Lectures";
     }
   }
 
@@ -456,6 +487,8 @@
           selfLearnChapter: ss.selfLearnChapter || null,
           studyVersionId: ss.studyVersionId || null,
           studySource: ss.studySource || null,
+          medbioDrillContext: ss.medbioDrillContext || null,
+          medbioDrillTarget: ss.medbioDrillTarget || null,
           studyLang: ss.studyLang === "ar" ? "ar" : "en",
           titleAr: ss.titleAr || "",
           kickerAr: ss.kickerAr || ""
@@ -603,9 +636,15 @@
     return state.medbioModules[index] || {};
   }
 
+  function getModuleAnswers(index) {
+    const progress = getModuleProgress(index);
+    if (!progress.answers || typeof progress.answers !== "object") progress.answers = {};
+    state.medbioModules[index] = progress;
+    return progress.answers;
+  }
+
   function isModuleComplete(module) {
-    return !!getModuleProgress(module.index).completed ||
-      module.questionIds.every(id => !!state.answers[id]);
+    return module.questionIds.every(id => !!getModuleAnswers(module.index)[id]);
   }
 
   function formatTime(ms) {
@@ -619,7 +658,7 @@
     const modules = getMedbioModules();
     const totalQuestions = modules.reduce((count, module) => count + module.questions.length, 0);
     const answeredTotal = modules.reduce((count, module) =>
-      count + module.questionIds.filter(id => state.answers[id]).length, 0);
+      count + module.questionIds.filter(id => getModuleAnswers(module.index)[id]).length, 0);
     el("landingView").classList.add("hidden");
     el("medbioChoiceView").classList.add("hidden");
     el("medbioModulesView").classList.remove("hidden");
@@ -629,17 +668,32 @@
     el("medbioModulesStatus").textContent = `${modules.length} modules · ${answeredTotal}/${totalQuestions} answered`;
     el("medbioModulesGrid").innerHTML = modules.map(module => {
       const progress = getModuleProgress(module.index);
-      const answered = module.questionIds.filter(id => state.answers[id]).length;
+      const moduleAnswers = getModuleAnswers(module.index);
+      const answered = module.questionIds.filter(id => moduleAnswers[id]).length;
+      const mistakeIds = module.questionIds.filter(id => moduleAnswers[id] && !moduleAnswers[id].correct);
+      const flaggedIds = module.questionIds.filter(id => state.bookmarks[id]);
       const complete = isModuleComplete(module);
       const overtime = !complete && (progress.timedOut || (progress.deadlineAt && progress.deadlineAt <= Date.now()));
       const active = !complete && !overtime && progress.deadlineAt > Date.now();
-      const label = complete ? "Completed" : overtime ? "Overtime · continue" : active ? `In progress · ${formatTime(progress.deadlineAt - Date.now())} left` : "Not started";
+      const savedAttempts = (progress.previousAttempts || []).length;
+      const label = complete ? "Completed" : overtime ? "Overtime · continue" : active ? `In progress · ${formatTime(progress.deadlineAt - Date.now())} left` : progress.legacyProgress ? "Previous shared progress preserved · new separate attempt" : "Not started";
+      const history = savedAttempts ? ` · ${savedAttempts} earlier attempt${savedAttempts === 1 ? "" : "s"} saved` : "";
       const action = complete ? "Review Module" : overtime ? "Continue Module" : active ? "Resume Module" : "Start Module";
       const pct = module.questions.length ? Math.round(answered / module.questions.length * 100) : 0;
-      return `<article class="medbio-module-card"><div class="medbio-module-card-top"><strong>Module ${module.number}</strong><span>${module.questions.length} questions</span></div><p>Questions ${module.index * 60 + 1}–${module.index * 60 + module.questions.length} · ${formatTime(module.durationMs)} allocated</p><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div><div class="medbio-module-progress">${answered}/${module.questions.length} answered · ${label}</div><button class="btn ${complete ? "btn-outline" : "btn-gold"} btn-sm" data-module="${module.index}">${action}</button></article>`;
+      return `<article class="medbio-module-card"><div class="medbio-module-card-top"><strong>Module ${module.number}</strong><span>${module.questions.length} questions</span></div><p>Questions ${module.index * 60 + 1}–${module.index * 60 + module.questions.length} · ${formatTime(module.durationMs)} allocated</p><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div><div class="medbio-module-progress">${answered}/${module.questions.length} answered · ${label}${history}</div><div class="medbio-drill-panel"><span>Saved practice · ${mistakeIds.length} mistakes · ${flaggedIds.length} flagged</span><div class="medbio-drill-actions"><button class="btn btn-danger-outline btn-sm" data-module-drill="${module.index}" data-drill-kind="mistakes" ${mistakeIds.length ? "" : "disabled"}>Auto Drill Mistakes</button><button class="btn btn-outline btn-sm" data-module-drill="${module.index}" data-drill-kind="flagged" ${flaggedIds.length ? "" : "disabled"}>Drill Flagged</button></div></div><button class="btn ${complete ? "btn-outline" : "btn-gold"} btn-sm" data-module="${module.index}">${action}</button></article>`;
     }).join("");
     el("medbioModulesGrid").querySelectorAll("[data-module]").forEach(button =>
       button.addEventListener("click", () => startMedbioModule(Number(button.getAttribute("data-module")))));
+    el("medbioModulesGrid").querySelectorAll("[data-module-drill]").forEach(button =>
+      button.addEventListener("click", () => {
+        const module = modules[Number(button.getAttribute("data-module-drill"))];
+        if (!module) return;
+        const answers = getModuleAnswers(module.index);
+        const kind = button.getAttribute("data-drill-kind");
+        const questionIds = module.questionIds.filter(id =>
+          kind === "mistakes" ? answers[id] && !answers[id].correct : !!state.bookmarks[id]);
+        startMedbioDrill(questionIds, "module", module.number, kind);
+      }));
     currentSubjectId = "phy101";
     el("brandBadge").textContent = SUBJECT_MAP.phy101.badge;
     el("headerTitle").textContent = SUBJECT_MAP.phy101.fullName;
@@ -660,11 +714,35 @@
     el("medbioLectureBankStatus").textContent = `${groups.length} lectures`;
     el("medbioLectureGrid").innerHTML = groups.map(({ lecture, questions }) => {
       const answered = questions.filter(question => state.answers[question.id]).length;
+      const mistakeIds = questions.filter(question => state.answers[question.id] && !state.answers[question.id].correct).map(question => question.id);
+      const flaggedIds = questions.filter(question => state.bookmarks[question.id]).map(question => question.id);
       const pct = questions.length ? Math.round(answered / questions.length * 100) : 0;
-      return `<article class="lecture-card medbio-lecture-card" data-generated-lecture="${esc(lecture.id)}"><div class="lec-card-top"><span class="lec-code">${esc(lecture.code)}</span><span class="lec-qcount">${questions.length} Qs</span></div><h3 class="lec-title">${esc(lecture.title)}</h3><div class="lec-progress-row"><div class="lec-progress-meta"><span>${answered}/${questions.length} answered</span><span>${pct}%</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-generated-lecture="${esc(lecture.id)}">${answered ? "Continue Lecture Quiz" : "Start Lecture Quiz"}</button></div></article>`;
+      return `<article class="lecture-card medbio-lecture-card" data-generated-lecture="${esc(lecture.id)}"><div class="lec-card-top"><span class="lec-code">${esc(lecture.code)}</span><span class="lec-qcount">${questions.length} Qs</span></div><h3 class="lec-title">${esc(lecture.title)}</h3><div class="lec-progress-row"><div class="lec-progress-meta"><span>${answered}/${questions.length} answered</span><span>${pct}%</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div><div class="medbio-drill-panel"><span>Saved practice · ${mistakeIds.length} mistakes · ${flaggedIds.length} flagged</span><div class="medbio-drill-actions"><button class="btn btn-danger-outline btn-sm" data-generated-drill="${esc(lecture.id)}" data-drill-kind="mistakes" ${mistakeIds.length ? "" : "disabled"}>Auto Drill Mistakes</button><button class="btn btn-outline btn-sm" data-generated-drill="${esc(lecture.id)}" data-drill-kind="flagged" ${flaggedIds.length ? "" : "disabled"}>Drill Flagged</button></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-generated-lecture="${esc(lecture.id)}">${answered ? "Continue Lecture Quiz" : "Start Lecture Quiz"}</button>${answered ? `<button class="btn btn-outline btn-sm" data-reset-generated="${esc(lecture.id)}">Restart Lecture</button>` : ""}</div></article>`;
     }).join("");
     el("medbioLectureGrid").querySelectorAll(".medbio-lecture-card").forEach(card =>
-      card.addEventListener("click", () => startMedbioLecture(card.getAttribute("data-generated-lecture"))));
+      card.addEventListener("click", event => {
+        const drillButton = event.target.closest("[data-generated-drill]");
+        if (drillButton) {
+          event.stopPropagation();
+          const lecture = groups.find(group => group.lecture.id === drillButton.getAttribute("data-generated-drill"));
+          if (!lecture) return;
+          const kind = drillButton.getAttribute("data-drill-kind");
+          const questionIds = lecture.questions
+            .filter(question => kind === "mistakes"
+              ? state.answers[question.id] && !state.answers[question.id].correct
+              : !!state.bookmarks[question.id])
+            .map(question => question.id);
+          startMedbioDrill(questionIds, "lecture", lecture.lecture.title, kind);
+          return;
+        }
+        const resetButton = event.target.closest("[data-reset-generated]");
+        if (resetButton) {
+          event.stopPropagation();
+          resetGeneratedLecture(resetButton.getAttribute("data-reset-generated"));
+          return;
+        }
+        startMedbioLecture(card.getAttribute("data-generated-lecture"));
+      }));
     currentSubjectId = "phy101";
     el("brandBadge").textContent = SUBJECT_MAP.phy101.badge;
     el("headerTitle").textContent = SUBJECT_MAP.phy101.fullName;
@@ -735,9 +813,11 @@
     grid.innerHTML = list.map(l => {
       const st = lecStats(l), cls = st.acc === null ? "" : st.acc >= 80 ? "score-good" : st.acc >= 60 ? "score-mid" : "score-bad";
       const txt = st.answered === 0 ? "Start Quiz" : st.answered < st.total ? "Continue Quiz" : "Review Lecture";
-      return `<article class="lecture-card" data-open="${l.id}"><div class="lec-card-top"><div class="lec-badges"><span class="lec-code">${esc(l.code)}</span><span class="dept-pill ${deptCls(l.department)}">${esc(l.department)}</span>${l.tag ? `<span class="tag-pill">${esc(l.tag)}</span>` : ""}</div><span class="lec-qcount">${st.total} Qs</span></div><h3 class="lec-title">${esc(l.title)}</h3><p class="lec-subtitle">${esc(l.subtitle)}</p><div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${st.pct}%)</span><span class="${cls}">${st.acc === null ? "Not started" : `${st.correct}/${st.answered} (${st.acc}%)`}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${st.pct}%"></div></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-open="${l.id}">${txt}</button>${st.wrong ? `<button class="btn btn-danger-outline btn-sm" data-mistakes="${l.id}">Retry Mistakes (${st.wrong})</button>` : ""}</div></article>`;
+      return `<article class="lecture-card" data-open="${l.id}"><div class="lec-card-top"><div class="lec-badges"><span class="lec-code">${esc(l.code)}</span><span class="dept-pill ${deptCls(l.department)}">${esc(l.department)}</span>${l.tag ? `<span class="tag-pill">${esc(l.tag)}</span>` : ""}</div><span class="lec-qcount">${st.total} Qs</span></div><h3 class="lec-title">${esc(l.title)}</h3><p class="lec-subtitle">${esc(l.subtitle)}</p><div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${st.pct}%)</span><span class="${cls}">${st.acc === null ? "Not started" : `${st.correct}/${st.answered} (${st.acc}%)`}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${st.pct}%"></div></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-open="${l.id}">${txt}</button>${st.wrong ? `<button class="btn btn-danger-outline btn-sm" data-mistakes="${l.id}">Retry Mistakes (${st.wrong})</button>` : ""}${st.answered ? `<button class="btn btn-outline btn-sm" data-reset-lecture="${l.id}">Restart Lecture</button>` : ""}</div></article>`;
     }).join("");
     grid.querySelectorAll(".lecture-card").forEach(c => c.addEventListener("click", e => {
+      const reset = e.target.closest("[data-reset-lecture]");
+      if (reset) { e.stopPropagation(); resetLectureAnswers(reset.getAttribute("data-reset-lecture")); return; }
       const mb = e.target.closest("[data-mistakes]"); if (mb) { e.stopPropagation(); startMistakes(mb.getAttribute("data-mistakes")); return; }
       startLecture(c.getAttribute("data-open"));
     }));
@@ -767,8 +847,9 @@
     const module = getMedbioModules()[index];
     if (!module) return;
     const progress = getModuleProgress(index);
-    const answered = module.questionIds.filter(id => state.answers[id]).length;
-    const complete = progress.completed || answered === module.questionIds.length;
+    const moduleAnswers = getModuleAnswers(index);
+    const answered = module.questionIds.filter(id => moduleAnswers[id]).length;
+    const complete = answered === module.questionIds.length;
     let deadlineAt = Number(progress.deadlineAt) || null;
     const timedOut = !!progress.timedOut || (!complete && deadlineAt !== null && deadlineAt <= Date.now());
     const reviewMode = complete;
@@ -797,8 +878,8 @@
       kicker: `${module.questions.length} Questions · ${formatTime(module.durationMs)}${reviewMode ? " · Review Mode" : timedOut ? " · Overtime" : " · Timed"}`,
       questionIds: module.questionIds,
       optionOrders: {},
-      sessionAnswers: Object.fromEntries(module.questionIds.filter(id => state.answers[id]).map(id => [id, state.answers[id]])),
-      index: Math.max(0, module.questionIds.findIndex(id => !state.answers[id])),
+      sessionAnswers: Object.fromEntries(module.questionIds.filter(id => moduleAnswers[id]).map(id => [id, moduleAnswers[id]])),
+      index: Math.max(0, module.questionIds.findIndex(id => !moduleAnswers[id])),
       shuffle: false,
       hideOptional: false
     };
@@ -829,6 +910,75 @@
       hideOptional: false
     };
     openQuiz();
+  }
+
+  function startMedbioDrill(questionIds, context, target, kind) {
+    if (!questionIds.length) return;
+    const moduleDrill = context === "module";
+    const noun = kind === "flagged" ? "Flagged Questions" : "Mistakes";
+    session = {
+      mode: moduleDrill ? "medbio-module-drill" : "medbio-lecture-drill",
+      lectureId: null,
+      generatedLectureId: null,
+      moduleIndex: null,
+      medbioDrillContext: context,
+      medbioDrillTarget: target,
+      timerDeadlineAt: null,
+      moduleReviewMode: false,
+      moduleTimedOut: false,
+      title: `${moduleDrill ? `Module ${target}` : target} — ${kind === "flagged" ? "Flagged Drill" : "Auto Drill"}`,
+      kicker: `${questionIds.length} ${noun} · Progress remains unchanged`,
+      questionIds: shuffleArr(questionIds),
+      optionOrders: {},
+      sessionAnswers: {},
+      index: 0,
+      shuffle: false,
+      hideOptional: false
+    };
+    openQuiz();
+  }
+
+  function resetLectureAnswers(lectureId) {
+    const lecture = LECTURE_MAP[lectureId];
+    if (!lecture) return;
+    if (!confirm(`Reset all saved answers for ${lecture.code}?`)) return;
+    lecture.questions.forEach(question => delete state.answers[question.id]);
+    saveState();
+    renderDashboard();
+  }
+
+  function resetGeneratedLecture(lectureId) {
+    const lecture = (MEDBIO_GENERATED.lectures || []).find(item => item.id === lectureId);
+    if (!lecture) return;
+    if (!confirm(`Reset all saved answers for ${lecture.code}?`)) return;
+    lecture.questions.forEach(question => delete state.answers[question.id]);
+    saveState();
+    renderMedbioLectureChooser();
+  }
+
+  function restartMedbioModule(index) {
+    const module = getMedbioModules()[index];
+    if (!module || !confirm(`Restart Module ${module.number} and clear its saved answers?`)) return;
+    const progress = getModuleProgress(index);
+    state.medbioModules[index] = {
+      answers: {},
+      legacyProgress: progress.legacyProgress || null,
+      previousAttempts: [
+        ...(progress.previousAttempts || []),
+        {
+          answers: { ...(progress.answers || {}) },
+          deadlineAt: progress.deadlineAt || null,
+          timedOut: !!progress.timedOut,
+          completed: !!progress.completed,
+          savedAt: Date.now()
+        }
+      ],
+      deadlineAt: null,
+      timedOut: false,
+      completed: false
+    };
+    saveState();
+    startMedbioModule(index);
   }
 
   function stopModuleTimer() {
@@ -1039,20 +1189,30 @@
     el("studyArabicToggle").textContent = isArabicStudy() ? "English" : "العربية";
     applyStudyQuizLabels();
     if (!isSelfLearnSession()) {
-      el("backToDashBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
-        session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" :
+      el("backToDashBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
+        session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ? "← Practice Choices" : "← All Lectures";
-      el("summaryBackBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
-        session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" : "← Back to All Lectures";
+      el("summaryBackBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
+        session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" : "← Back to All Lectures";
     }
     renderQ(); window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  const getRec = id => session.mode === "lecture" ? (state.answers[id] || null) : (session.sessionAnswers[id] || null);
+  const getRec = id => session.mode === "medbio-module"
+    ? (getModuleAnswers(session.moduleIndex)[id] || null)
+    : session.mode === "lecture" ? (state.answers[id] || null) : (session.sessionAnswers[id] || null);
   function setRec(id, origIdx) {
     const q = QUESTION_MAP[id], r = { selected: origIdx, correct: origIdx === q.answer, timestamp: Date.now() };
-    state.answers[id] = r; saveState();
-    if (session.mode !== "lecture") session.sessionAnswers[id] = r;
+    if (session.mode === "medbio-module") {
+      getModuleAnswers(session.moduleIndex)[id] = r;
+      session.sessionAnswers[id] = r;
+    } else if (session.mode === "medbio-lecture-drill" || session.mode === "medbio-module-drill") {
+      session.sessionAnswers[id] = r;
+    } else {
+      state.answers[id] = r;
+      if (session.mode !== "lecture") session.sessionAnswers[id] = r;
+    }
+    saveState();
   }
 
   function getWrongReason(q, origIdx) {
@@ -1262,6 +1422,10 @@
           startSelfLearnQuiz(session.selfLearnChapter, session.studyVersionId, ms.map(x => x.q.id));
           return;
         }
+        if (session.medbioDrillContext) {
+          startMedbioDrill(ms.map(item => item.q.id), session.medbioDrillContext, session.medbioDrillTarget, "mistakes");
+          return;
+        }
         session = {
           mode: session.lectureId ? "lecture-mistakes" : "all-mistakes", lectureId: session.lectureId,
           title: session.lectureId ? `${LECTURE_MAP[session.lectureId].title} — Mistakes Retry` : "Mistakes Retry",
@@ -1282,7 +1446,12 @@
       cu.onclick = () => { session.index = unIdx[0]; el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden"); renderQ(); };
     }
 
-    const rf = el("retakeFullBtn"); rf.classList.toggle("hidden", !session.lectureId); rf.onclick = () => resetLec(true);
+    const rf = el("retakeFullBtn");
+    rf.classList.toggle("hidden", !session.lectureId && !session.generatedLectureId);
+    rf.onclick = () => resetLec(true);
+    const restartModuleBtn = el("restartMedbioModuleBtn");
+    restartModuleBtn.classList.toggle("hidden", session.mode !== "medbio-module");
+    restartModuleBtn.onclick = () => restartMedbioModule(session.moduleIndex);
     const nextModuleBtn = el("nextMedbioModuleBtn");
     const nextModule = modules.find(module => !isModuleComplete(module));
     const canStartNextModule = moduleComplete && !allModulesComplete && !!nextModule;
@@ -1311,6 +1480,15 @@
   }
 
   function resetLec(skip) {
+    if (session.generatedLectureId) {
+      const generatedLecture = (MEDBIO_GENERATED.lectures || []).find(item => item.id === session.generatedLectureId);
+      if (!generatedLecture) return;
+      if (!skip && !confirm(`Reset all saved answers for ${generatedLecture.code}?`)) return;
+      generatedLecture.questions.forEach(question => delete state.answers[question.id]);
+      saveState();
+      startMedbioLecture(generatedLecture.id);
+      return;
+    }
     if (!session.lectureId) return;
     const l = LECTURE_MAP[session.lectureId];
     const resetPrompt = isArabicStudy() ? `إعادة جميع إجابات ${l.code}؟` : `Reset all saved answers for ${l.code}?`;
@@ -1342,8 +1520,9 @@
   el("medbioPracticeModesBtn").addEventListener("click", renderMedbioChooser);
   const returnFromQuiz = () => {
     if (isSelfLearnSession()) return returnToStudy();
-    if (session.mode === "medbio-module") renderMedbioModuleChooser();
+    if (session.mode === "medbio-module" || session.medbioDrillContext === "module") renderMedbioModuleChooser();
     else if (session.mode === "medbio-recommended-lecture") renderMedbioLectureChooser();
+    else if (session.medbioDrillContext === "lecture") renderMedbioLectureChooser();
     else if (session.mode === "medbio-recommended" || session.mode === "general-mixed") renderMedbioChooser();
     else renderDashboard();
   };
