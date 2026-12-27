@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc">
+  <title id="title">Replicated chromosome and centromere</title>
+  <desc id="desc">A replicated chromosome with two chromatids joined at the centromere.</desc>
+  <rect width="760" height="420" fill="#fff"/>
+  <text x="380" y="46" text-anchor="middle" fill="#24324a" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Replicated chromosome</text>
+  <path d="M280 105 L480 315" fill="none" stroke="#3576b8" stroke-width="32" stroke-linecap="round"/>
+  <path d="M480 105 L280 315" fill="none" stroke="#db6a54" stroke-width="32" stroke-linecap="round"/>
+  <circle cx="380" cy="210" r="24" fill="#f3c64e" stroke="#715b1a" stroke-width="3"/>
+  <path d="M405 205 L545 150 L620 150" fill="none" stroke="#35465d" stroke-width="3"/>
+  <circle cx="405" cy="205" r="5" fill="#35465d"/>
+  <text x="630" y="158" fill="#24324a" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600">Centromere</text>
+  <path d="M298 128 L190 82 L110 82" fill="none" stroke="#35465d" stroke-width="3"/>
+  <circle cx="298" cy="128" r="5" fill="#35465d"/>
+  <text x="40" y="75" fill="#24324a" font-family="Arial, Helvetica, sans-serif" font-size="20">Chromatid</text>
+  <path d="M462 290 L565 350 L650 350" fill="none" stroke="#35465d" stroke-width="3"/>
+  <circle cx="462" cy="290" r="5" fill="#35465d"/>
+  <text x="660" y="357" fill="#24324a" font-family="Arial, Helvetica, sans-serif" font-size="20">Chromatid</text>
+</svg>

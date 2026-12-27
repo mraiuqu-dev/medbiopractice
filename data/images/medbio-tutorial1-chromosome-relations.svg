@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" role="img" aria-labelledby="title desc">
+  <title id="title">Chromosome relationships after DNA replication</title>
+  <desc id="desc">Two replicated chromosomes are grouped as A; the two chromatids within one replicated chromosome are marked B.</desc>
+  <rect width="820" height="440" fill="#fff"/>
+  <text x="410" y="45" text-anchor="middle" fill="#24324a" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Chromosome relationships after replication</text>
+  <rect x="68" y="80" width="684" height="280" rx="20" fill="#f7f9fc" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M245 130 L335 270 M335 130 L245 270" fill="none" stroke="#d65a52" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="290" cy="200" r="14" fill="#f3c64e" stroke="#715b1a" stroke-width="2"/>
+  <path d="M475 130 L565 270 M565 130 L475 270" fill="none" stroke="#377bb5" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="520" cy="200" r="14" fill="#f3c64e" stroke="#715b1a" stroke-width="2"/>
+  <path d="M222 302 L222 324 L587 324 L587 302" fill="none" stroke="#35465d" stroke-width="3"/>
+  <circle cx="406" cy="324" r="22" fill="#24324a"/>
+  <text x="406" y="332" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">A</text>
+  <path d="M346 140 L362 140 L362 260 L346 260 M362 200 L382 200" fill="none" stroke="#35465d" stroke-width="3"/>
+  <circle cx="405" cy="200" r="22" fill="#24324a"/>
+  <text x="405" y="208" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">B</text>
+</svg>

@@ -28,7 +28,9 @@ window.MEDBIO_DOCTOR_IMPORTS = [
         answer: 1,
         explanation: "The centromere joins sister chromatids and provides the site where the kinetochore forms for spindle-microtubule attachment.",
         sourceType: "doctor",
-        sourceSlides: []
+        sourceSlides: [],
+        image: "data/images/medbio-tutorial1-centromere.svg",
+        imageAlt: "Original schematic of a replicated chromosome marking its centromere"
       },
       {
         id: "medbio_doctor_tutorial1_l07_q3",
@@ -69,7 +71,7 @@ window.MEDBIO_DOCTOR_IMPORTS = [
       },
       {
         id: "medbio_doctor_tutorial1_l07_q17_diagram",
-        q: "In the annotated chromosome diagram, which statement correctly distinguishes homologous chromosomes from sister chromatids?",
+        q: "In the diagram, which statement correctly describes the chromosome pair marked A and the two structures marked B within one chromosome?",
         options: [
           "Homologous chromosomes are one from each parent; sister chromatids are copies of one chromosome formed after replication.",
           "Homologous chromosomes are identical copies formed in S phase; sister chromatids come from different parents.",
@@ -79,7 +81,9 @@ window.MEDBIO_DOCTOR_IMPORTS = [
         answer: 0,
         explanation: "Homologous chromosomes form a pair with one member inherited from each parent. Sister chromatids are the replicated copies of a single chromosome.",
         sourceType: "doctor",
-        sourceSlides: []
+        sourceSlides: [],
+        image: "data/images/medbio-tutorial1-chromosome-relations.svg",
+        imageAlt: "Original schematic comparing a pair of replicated chromosomes with the chromatids within one chromosome"
       },
       {
         id: "medbio_past_l07_q9_image",
@@ -123,7 +127,9 @@ window.MEDBIO_DOCTOR_IMPORTS = [
         answer: 0,
         explanation: "The handout labels the blue arrow on the left as nondisjunction during Meiosis II and the green arrow on the right as nondisjunction during Meiosis I.",
         sourceType: "doctor",
-        sourceSlides: []
+        sourceSlides: [],
+        image: "data/images/medbio-tutorial1-nondisjunction.svg",
+        imageAlt: "Original schematic using colored arrows to indicate two chromosome-separation errors"
       },
       {
         id: "medbio_doctor_tutorial1_l08_q17_recombinant",
