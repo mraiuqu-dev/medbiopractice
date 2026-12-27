@@ -14,11 +14,11 @@
   const MEDBIO_MODULE_LAYOUT_VERSION = (() => {
     let hash = 2166136261;
     const ids = (MEDBIO_GENERATED.lectures || []).flatMap(lecture => lecture.questions || []).map(question => question.id);
-    for (const character of `all-lectures-v2:${ids.join("|")}`) {
+    for (const character of `all-lectures-v4:${ids.join("|")}`) {
       hash ^= character.charCodeAt(0);
       hash = Math.imul(hash, 16777619);
     }
-    return `all-lectures-v3-${(hash >>> 0).toString(36)}`;
+    return `all-lectures-v4-${(hash >>> 0).toString(36)}`;
   })();
 
   SUBJECTS.forEach(s => {
@@ -151,11 +151,20 @@
       };
       let mig = moduleLayoutChanged;
       if (moduleLayoutChanged) {
-        Object.keys(st.medbioModules).forEach(index => {
-          const progress = st.medbioModules[index];
+        const oldModules = st.medbioModules;
+        const migratedAnswers = {};
+        const oldProgressByIndex = {};
+        Object.keys(oldModules).forEach(index => {
+          const progress = oldModules[index];
           if (!progress || typeof progress !== "object") return;
           const answers = progress.answers && typeof progress.answers === "object" ? progress.answers : {};
           const previousAttempts = Array.isArray(progress.previousAttempts) ? [...progress.previousAttempts] : [];
+          Object.entries(answers).forEach(([id, answer]) => {
+            const existing = migratedAnswers[id];
+            if (!existing || (Number(answer.timestamp) || 0) > (Number(existing.timestamp) || 0)) {
+              migratedAnswers[id] = answer;
+            }
+          });
           const hasAttempt = Object.keys(answers).length || progress.deadlineAt || progress.timedOut || progress.completed;
           if (hasAttempt) {
             previousAttempts.push({
@@ -166,13 +175,25 @@
               savedAt: Date.now()
             });
           }
-          st.medbioModules[index] = {
-            answers: {},
+          oldProgressByIndex[index] = {
             legacyProgress: progress.legacyProgress || (progress.answers ? null : { ...progress }),
-            previousAttempts,
+            previousAttempts
+          };
+        });
+        st.medbioModules = {};
+        getMedbioModules().forEach(module => {
+          const oldProgress = oldProgressByIndex[module.index] || {};
+          const answers = {};
+          module.questionIds.forEach(id => {
+            if (migratedAnswers[id]) answers[id] = migratedAnswers[id];
+          });
+          st.medbioModules[module.index] = {
+            answers,
+            legacyProgress: oldProgress.legacyProgress || null,
+            previousAttempts: oldProgress.previousAttempts || [],
             deadlineAt: null,
             timedOut: false,
-            completed: false
+            completed: module.questionIds.every(id => !!answers[id])
           };
         });
       }
@@ -214,15 +235,17 @@
   const isGeneratedMode = mode => mode === "medbio-general" || mode === "medbio-recommended" ||
     mode === "medbio-recommended-lecture" || mode === "medbio-module" ||
     mode === "medbio-lecture-drill" || mode === "medbio-module-drill" ||
-    mode === "medbio-doctor-examples" || mode === "medbio-past-papers";
+    mode === "medbio-doctor-examples" || mode === "medbio-past-papers" ||
+    mode === "medbio-slide-mcqs";
 
   function modeLabel() {
     if (session.mode === "bookmarks") return "Flagged Questions Mode";
     if (session.mode === "general-mixed") return "General Practice Mixed Quiz";
     if (session.mode === "medbio-module") return session.moduleReviewMode ? "Module Review" : session.moduleTimedOut ? "Overtime · Continue Answering" : "Timed Module";
-    if (session.mode === "medbio-recommended-lecture") return "Recommended Lecture Quiz";
+    if (session.mode === "medbio-recommended-lecture") return "Quiz by Lecture";
     if (session.mode === "medbio-doctor-examples") return session.medbioSourceFilter === "mistakes" ? "Doctor Examples · Retake Mistakes" : session.medbioSourceFilter === "flagged" ? "Doctor Examples · Flagged Questions" : "Important Doctor Examples";
     if (session.mode === "medbio-past-papers") return session.medbioSourceFilter === "mistakes" ? "Past Papers · Retake Mistakes" : session.medbioSourceFilter === "flagged" ? "Past Papers · Flagged Questions" : "Past Papers";
+    if (session.mode === "medbio-slide-mcqs") return session.medbioSourceFilter === "mistakes" ? "Slide MCQs · Retake Mistakes" : session.medbioSourceFilter === "flagged" ? "Slide MCQs · Flagged Questions" : "Slide MCQs";
     if (session.mode === "medbio-lecture-drill") return "Lecture Auto Drill";
     if (session.mode === "medbio-module-drill") return "Module Auto Drill";
     if (session.mode === "medbio-recommended") return "Recommended Exam Practice";
@@ -441,12 +464,14 @@
       el("backToDashBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
-          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers"
+          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers" ||
+          session.mode === "medbio-slide-mcqs"
           ? "← Practice Choices" : "← All Lectures";
       el("summaryBackBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
-          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers"
+          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers" ||
+          session.mode === "medbio-slide-mcqs"
           ? "← Practice Choices" : "← Back to All Lectures";
     }
   }
@@ -594,23 +619,23 @@
     const lectures = MEDBIO_GENERATED.lectures || [];
     const moduleSize = 60;
     const totalQuestions = lectures.reduce((count, lecture) => count + (lecture.questions || []).length, 0);
+    const fullModuleCount = Math.floor(totalQuestions / moduleSize);
     const moduleCount = Math.ceil(totalQuestions / moduleSize);
     const buckets = Array.from({ length: moduleCount }, () => ({ count: 0, byLecture: new Map() }));
 
     lectures.forEach((lecture, lectureIndex) => {
       const questions = lecture.questions || [];
-      const start = lectureIndex % Math.max(1, moduleCount);
-      questions.forEach((question, questionIndex) => {
-        let moduleIndex;
-        if (questionIndex < moduleCount) {
-          moduleIndex = (start + questionIndex) % moduleCount;
-        } else {
-          moduleIndex = start;
-          for (let offset = 1; offset < moduleCount; offset++) {
-            const candidate = (start + offset) % moduleCount;
-            if (buckets[candidate].count < buckets[moduleIndex].count) moduleIndex = candidate;
+      const start = lectureIndex % Math.max(1, fullModuleCount);
+      questions.forEach(question => {
+        let moduleIndex = null;
+        for (let offset = 0; offset < fullModuleCount; offset++) {
+          const candidate = (start + offset) % fullModuleCount;
+          if (buckets[candidate].count < moduleSize) {
+            moduleIndex = candidate;
+            break;
           }
         }
+        if (moduleIndex === null) moduleIndex = moduleCount - 1;
         const bucket = buckets[moduleIndex];
         const group = bucket.byLecture.get(lecture.id) || [];
         group.push(question);
@@ -659,6 +684,47 @@
     return progress.answers;
   }
 
+  function getRestorableModuleAnswers() {
+    const archivedAnswers = {};
+    const currentAnswers = {};
+    Object.values(state.medbioModules || {}).forEach(progress => {
+      Object.entries(progress.answers || {}).forEach(([id, answer]) => {
+        const existing = currentAnswers[id];
+        if (!existing || (Number(answer.timestamp) || 0) > (Number(existing.timestamp) || 0)) {
+          currentAnswers[id] = answer;
+        }
+      });
+      (progress.previousAttempts || []).forEach(attempt => {
+        Object.entries(attempt.answers || {}).forEach(([id, answer]) => {
+          const existing = archivedAnswers[id];
+          if (!existing || (Number(answer.timestamp) || 0) > (Number(existing.timestamp) || 0)) {
+            archivedAnswers[id] = answer;
+          }
+        });
+      });
+    });
+    return Object.fromEntries(Object.entries(archivedAnswers).filter(([id, answer]) =>
+      QUESTION_MAP[id] && (!currentAnswers[id] ||
+        (Number(answer.timestamp) || 0) > (Number(currentAnswers[id].timestamp) || 0))));
+  }
+
+  function restoreArchivedModuleProgress() {
+    const answersToRestore = getRestorableModuleAnswers();
+    const answerEntries = Object.entries(answersToRestore);
+    if (!answerEntries.length) return;
+    if (!confirm(`Restore ${answerEntries.length} saved module answers on this device? Nothing will be uploaded or shared.`)) return;
+    const moduleByQuestion = new Map(getMedbioModules().flatMap(module =>
+      module.questionIds.map(id => [id, module.index])));
+    answerEntries.forEach(([id, answer]) => {
+      const moduleIndex = moduleByQuestion.get(id);
+      if (!Number.isInteger(moduleIndex)) return;
+      const moduleAnswers = getModuleAnswers(moduleIndex);
+      moduleAnswers[id] = answer;
+    });
+    saveState();
+    renderMedbioModuleChooser();
+  }
+
   function isModuleComplete(module) {
     return module.questionIds.every(id => !!getModuleAnswers(module.index)[id]);
   }
@@ -672,9 +738,13 @@
   function renderMedbioModuleChooser() {
     stopModuleTimer();
     const modules = getMedbioModules();
+    const restorableCount = Object.keys(getRestorableModuleAnswers()).length;
     const totalQuestions = modules.reduce((count, module) => count + module.questions.length, 0);
     const answeredTotal = modules.reduce((count, module) =>
       count + module.questionIds.filter(id => getModuleAnswers(module.index)[id]).length, 0);
+    const restoreButton = el("restoreMedbioModuleProgressBtn");
+    restoreButton.classList.toggle("hidden", restorableCount === 0);
+    restoreButton.textContent = `Restore ${restorableCount} Saved Answers`;
     el("landingView").classList.add("hidden");
     el("medbioChoiceView").classList.add("hidden");
     el("medbioModulesView").classList.remove("hidden");
@@ -696,7 +766,7 @@
       const history = savedAttempts ? ` · ${savedAttempts} earlier attempt${savedAttempts === 1 ? "" : "s"} saved` : "";
       const action = complete ? "Review Module" : overtime ? "Continue Module" : active ? "Resume Module" : "Start Module";
       const pct = module.questions.length ? Math.round(answered / module.questions.length * 100) : 0;
-      return `<article class="medbio-module-card"><div class="medbio-module-card-top"><strong>Module ${module.number}</strong><span>${module.questions.length} questions</span></div><p>Questions ${module.index * 60 + 1}–${module.index * 60 + module.questions.length} · ${formatTime(module.durationMs)} allocated</p><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div><div class="medbio-module-progress">${answered}/${module.questions.length} answered · ${label}${history}</div><div class="medbio-drill-panel"><span>Saved practice · ${mistakeIds.length} mistakes · ${flaggedIds.length} flagged</span><div class="medbio-drill-actions"><button class="btn btn-danger-outline btn-sm" data-module-drill="${module.index}" data-drill-kind="mistakes" ${mistakeIds.length ? "" : "disabled"}>Auto Drill Mistakes</button><button class="btn btn-outline btn-sm" data-module-drill="${module.index}" data-drill-kind="flagged" ${flaggedIds.length ? "" : "disabled"}>Drill Flagged</button></div></div><button class="btn ${complete ? "btn-outline" : "btn-gold"} btn-sm" data-module="${module.index}">${action}</button></article>`;
+      return `<article class="medbio-module-card"><div class="medbio-module-card-top"><strong>Module ${module.number}</strong><span>${module.questions.length} questions</span></div><p>${module.questions.length} mixed questions · ${formatTime(module.durationMs)} allocated</p><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div><div class="medbio-module-progress">${answered}/${module.questions.length} answered · ${label}${history}</div><div class="medbio-drill-panel"><span>Saved practice · ${mistakeIds.length} mistakes · ${flaggedIds.length} flagged</span><div class="medbio-drill-actions"><button class="btn btn-danger-outline btn-sm" data-module-drill="${module.index}" data-drill-kind="mistakes" ${mistakeIds.length ? "" : "disabled"}>Auto Drill Mistakes</button><button class="btn btn-outline btn-sm" data-module-drill="${module.index}" data-drill-kind="flagged" ${flaggedIds.length ? "" : "disabled"}>Drill Flagged</button></div></div><button class="btn ${complete ? "btn-outline" : "btn-gold"} btn-sm" data-module="${module.index}">${action}</button></article>`;
     }).join("");
     el("medbioModulesGrid").querySelectorAll("[data-module]").forEach(button =>
       button.addEventListener("click", () => startMedbioModule(Number(button.getAttribute("data-module")))));
@@ -727,7 +797,7 @@
     el("medbioLectureChooserView").classList.remove("hidden");
     el("dashboardView").classList.add("hidden");
     el("quizView").classList.add("hidden");
-    el("medbioLectureBankStatus").textContent = `${groups.length} lectures`;
+    el("medbioLectureBankStatus").textContent = `${groups.length} lectures · all sources`;
     el("medbioLectureGrid").innerHTML = groups.map(({ lecture, questions }) => {
       const answered = questions.filter(question => state.answers[question.id]).length;
       const mistakeIds = questions.filter(question => state.answers[question.id] && !state.answers[question.id].correct).map(question => question.id);
@@ -852,12 +922,16 @@
     const questions = groups.flatMap(lecture => lecture.questions || []);
     const doctorQuestions = questions.filter(question => question.sourceType === "doctor");
     const pastQuestions = questions.filter(question => question.sourceType === "past");
+    const slideQuestions = questions.filter(question => question.sourceType === "slide");
     const countsFor = sourceQuestions => ({
       mistakes: sourceQuestions.filter(question => state.answers[question.id] && !state.answers[question.id].correct).length,
       flagged: sourceQuestions.filter(question => !!state.bookmarks[question.id]).length
     });
     const doctorCounts = countsFor(doctorQuestions);
     const pastCounts = countsFor(pastQuestions);
+    const slideCounts = countsFor(slideQuestions);
+    const fullModuleCount = Math.floor(recommendedCount / 60);
+    const partialModuleCount = recommendedCount % 60 ? 1 : 0;
     const status = el("medbioBankStatus");
     const ready = recommendedCount > 0;
     status.classList.toggle("is-error", !ready);
@@ -865,7 +939,15 @@
       ? `${groups.length} lectures · ${recommendedCount} new MCQs`
       : "New question bank is not available yet.";
     el("medbioRecommendedModulesBtn").disabled = recommendedCount === 0;
+    el("medbioRecommendedModulesBtn").textContent =
+      `Practice Mixed Modules (${fullModuleCount} full${partialModuleCount ? " + 1 partial" : ""})`;
     el("medbioRecommendedByLectureBtn").disabled = recommendedCount === 0;
+    el("medbioSlideMcqsBtn").disabled = slideQuestions.length === 0;
+    el("medbioSlideMcqsBtn").textContent = `Slide MCQs (${slideQuestions.length})`;
+    el("medbioSlideMistakesBtn").disabled = slideCounts.mistakes === 0;
+    el("medbioSlideMistakesBtn").textContent = `Retake Mistakes (${slideCounts.mistakes})`;
+    el("medbioSlideFlaggedBtn").disabled = slideCounts.flagged === 0;
+    el("medbioSlideFlaggedBtn").textContent = `Practice Flagged (${slideCounts.flagged})`;
     el("medbioDoctorExamplesBtn").disabled = doctorQuestions.length === 0;
     el("medbioDoctorExamplesBtn").textContent = `Doctor Examples (${doctorQuestions.length})`;
     el("medbioDoctorMistakesBtn").disabled = doctorCounts.mistakes === 0;
@@ -893,15 +975,19 @@
         : filter === "flagged" ? "There are no flagged questions in this question bank."
           : "This question bank is not available.");
     }
-    const isDoctor = source === "doctor";
-    const label = isDoctor ? "Doctor Examples" : "Past Papers";
+    const sourceInfo = {
+      doctor: { mode: "medbio-doctor-examples", label: "Doctor Examples", title: "Important Doctor Examples" },
+      past: { mode: "medbio-past-papers", label: "Past Papers", title: "Past Papers" },
+      slide: { mode: "medbio-slide-mcqs", label: "Slide MCQs", title: "Slide MCQs" }
+    }[source];
+    if (!sourceInfo) return;
     const filterLabel = filter === "mistakes" ? " — Retake Mistakes" : filter === "flagged" ? " — Flagged Questions" : "";
     const sessionAnswers = filter === "all"
       ? Object.fromEntries(questions.filter(question => state.answers[question.id])
         .map(question => [question.id, state.answers[question.id]]))
       : {};
     session = {
-      mode: isDoctor ? "medbio-doctor-examples" : "medbio-past-papers",
+      mode: sourceInfo.mode,
       lectureId: null,
       generatedLectureId: null,
       moduleIndex: null,
@@ -910,8 +996,8 @@
       timerDeadlineAt: null,
       moduleReviewMode: false,
       moduleTimedOut: false,
-      title: `${isDoctor ? "Important Doctor Examples" : "Past Papers"}${filterLabel}`,
-      kicker: `${questions.length} Questions · ${label}`,
+      title: `${sourceInfo.title}${filterLabel}`,
+      kicker: `${questions.length} Questions · ${sourceInfo.label}`,
       questionIds: questions.map(question => question.id),
       optionOrders: {},
       sessionAnswers,
@@ -956,7 +1042,7 @@
       timerDeadlineAt: reviewMode ? null : deadlineAt,
       moduleReviewMode: reviewMode,
       moduleTimedOut: timedOut,
-      title: `Recommended Exam Practice — Module ${module.number}`,
+      title: `Mixed Practice — Module ${module.number}`,
       kicker: `${module.questions.length} Questions · ${formatTime(module.durationMs)}${reviewMode ? " · Review Mode" : timedOut ? " · Overtime" : " · Timed"}`,
       questionIds: module.questionIds,
       optionOrders: {},
@@ -982,7 +1068,7 @@
       timerDeadlineAt: null,
       moduleReviewMode: false,
       moduleTimedOut: false,
-      title: `Recommended Exam Practice — ${lecture.title}`,
+      title: `Quiz by Lecture — ${lecture.title}`,
       kicker: `${lecture.code} · ${lecture.questions.length} Questions`,
       questionIds,
       optionOrders: {},
@@ -1274,12 +1360,14 @@
       el("backToDashBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
-          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers"
+          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers" ||
+          session.mode === "medbio-slide-mcqs"
           ? "← Practice Choices" : "← All Lectures";
       el("summaryBackBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
-          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers"
+          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers" ||
+          session.mode === "medbio-slide-mcqs"
           ? "← Practice Choices" : "← Back to All Lectures";
     }
     renderQ(); window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1293,7 +1381,7 @@
     if (!rec || rec.correct) return false;
     return session.mode === "lecture" || session.mode === "medbio-module" ||
       session.mode === "medbio-recommended-lecture" ||
-      (["medbio-doctor-examples", "medbio-past-papers"].includes(session.mode) &&
+      (["medbio-doctor-examples", "medbio-past-papers", "medbio-slide-mcqs"].includes(session.mode) &&
         session.medbioSourceFilter === "all");
   };
   function setRec(id, origIdx) {
@@ -1302,7 +1390,7 @@
       getModuleAnswers(session.moduleIndex)[id] = r;
       session.sessionAnswers[id] = r;
     } else if (session.mode === "medbio-lecture-drill" || session.mode === "medbio-module-drill" ||
-      (["medbio-doctor-examples", "medbio-past-papers"].includes(session.mode) &&
+      (["medbio-doctor-examples", "medbio-past-papers", "medbio-slide-mcqs"].includes(session.mode) &&
         session.medbioSourceFilter !== "all")) {
       session.sessionAnswers[id] = r;
     } else {
@@ -1626,7 +1714,8 @@
     else if (session.mode === "medbio-recommended-lecture") renderMedbioLectureChooser();
     else if (session.medbioDrillContext === "lecture") renderMedbioLectureChooser();
     else if (session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
-      session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers") renderMedbioChooser();
+      session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers" ||
+      session.mode === "medbio-slide-mcqs") renderMedbioChooser();
     else renderDashboard();
   };
   el("backToDashBtn").addEventListener("click", returnFromQuiz);
@@ -1732,6 +1821,10 @@
   el("medbioPastPapersBtn").addEventListener("click", () => startMedbioSourceQuiz("past"));
   el("medbioPastMistakesBtn").addEventListener("click", () => startMedbioSourceQuiz("past", "mistakes"));
   el("medbioPastFlaggedBtn").addEventListener("click", () => startMedbioSourceQuiz("past", "flagged"));
+  el("medbioSlideMcqsBtn").addEventListener("click", () => startMedbioSourceQuiz("slide"));
+  el("medbioSlideMistakesBtn").addEventListener("click", () => startMedbioSourceQuiz("slide", "mistakes"));
+  el("medbioSlideFlaggedBtn").addEventListener("click", () => startMedbioSourceQuiz("slide", "flagged"));
+  el("restoreMedbioModuleProgressBtn").addEventListener("click", restoreArchivedModuleProgress);
 
   updateMedbioBankStatus();
   restoreLastPlace();
