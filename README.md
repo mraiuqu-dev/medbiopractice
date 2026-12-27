@@ -11,10 +11,11 @@ A fast, zero-backend interactive quiz bank aligned to the **2026–2027 Medical 
 - **CPIT110 Self-Learn** — the supplied English study guides are available page by page, followed by general and exam-style chapter quizzes. The Arabic control translates navigation, not the guide pages; guide progress is saved separately from earlier slide-summary progress.
 
 ## Medical Biology Exam Practice
-- The Medical Biology chooser separates **Doctor Examples** (yellow), **Past Papers** (purple), **Slide MCQs** (blue), and **Mixed Practice**, while keeping **General Practice** available.
-- Mixed Practice contains 1,465 questions across 38 lectures: 24 full modules of 60 questions plus a 25-question final module, with an 80-minute limit for each full module. Quiz by Lecture offers the same mixed bank one lecture at a time.
-- Questions are labeled and color-coded as **Doctor Example**, **Past Paper**, or **Slide MCQ**. After answering, students can see an explanation for every choice, including what each option means or does. The readable source bank is `lecture_mcq_bank.txt`; the site loads `data/medbio-generated.js` and `data/medbio-user-doctor-examples.js`.
-- Module timers, practice position, and answers stay in browser storage on the student's device. Archived module answers can be restored locally; no progress is uploaded or shared.
+- The Medical Biology chooser separates **Doctor Examples** (yellow), **Past Papers** (purple), **Slide MCQs** (blue), and **Mixed Practice**; **General Practice** remains available in a collapsed card.
+- Mixed Practice contains 1,480 questions across 38 lectures: the 1,465-question base bank plus 15 nonduplicate imports. Existing base module assignments remain stable; the imported questions are kept in a supplemental module, and Quiz by Lecture offers the mixed bank one lecture at a time.
+- Questions are labeled and color-coded by source. Students see explanations for each answer choice. The readable source bank is `lecture_mcq_bank.txt`; the site loads `data/medbio-generated.js`, `data/medbio-user-doctor-examples.js`, and `data/medbio-doctor-imports.js`. The four practical past-paper figures are in `data/images/`.
+- The chooser can export doctor examples, a selected lecture quiz, modules, past papers, or all eligible questions to a print-ready document. Each page is laid out for about four questions, with answers and explanations after each question; choose **Save as PDF** in the browser print dialog. General Practice is excluded.
+- Module timers, practice position, and answers are saved locally. Archived module answers can be restored locally; no progress is uploaded or shared.
 
 ## Free Launch on GitHub Pages (2 Minutes)
 1. Create a new **public** GitHub repository (for example: `medbio-quizbank`).

@@ -665,6 +665,20 @@ body {
   gap: 8px;
 }
 
+.autodrill-block {
+  display: flex;
+  flex-basis: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.autodrill-block small {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
 .mode-badge {
   background: var(--danger-bg);
   color: var(--danger);
@@ -835,6 +849,22 @@ body {
   line-height: 1.5;
   color: var(--text);
   margin-bottom: 20px;
+}
+
+.q-image-wrap {
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+.q-image-wrap img {
+  display: block;
+  max-width: 100%;
+  max-height: min(58vh, 480px);
+  margin: 0 auto;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: #fff;
 }
 
 .options-list {
@@ -1544,9 +1574,62 @@ body {
   border-radius: 13px;
   background: var(--surface-2);
 }
+.medbio-general-card > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+}
+.medbio-general-card > summary::-webkit-details-marker { display: none; }
+.medbio-general-card[open] > summary span { transform: rotate(180deg); }
 .medbio-mode-label {
   font-size: 1.07rem;
   font-weight: 800;
+}
+.pdf-export-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 16px;
+  padding: 14px 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.pdf-export-entry > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.pdf-export-entry small {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+.pdf-export-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+.pdf-export-field select {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+}
+.pdf-export-modal { max-width: 560px; }
+.medbio-mode-card-recommended {
+  border: 2px solid #d6a415;
+  background: linear-gradient(145deg, rgba(234, 179, 8, 0.1), var(--surface-2) 68%);
+  box-shadow: 0 8px 25px rgba(202, 138, 4, 0.13);
 }
 .medbio-mode-card-doctor {
   border-color: #e4c468;
@@ -1757,6 +1840,7 @@ body {
   .medbio-mode-grid { grid-template-columns: 1fr; }
   .medbio-module-grid { grid-template-columns: 1fr; }
   .medbio-mode-actions > button { flex: 1 1 160px; }
+  .pdf-export-entry { align-items: stretch; flex-direction: column; }
 }
 .header-quick-links {
   position: relative;
