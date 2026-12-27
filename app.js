@@ -4021,15 +4021,8 @@
   const getRec = id => session.mode === "medbio-module"
     ? (getModuleAnswers(session.moduleIndex)[id] || null)
     : session.mode === "lecture" ? (state.answers[id] || null) : (session.sessionAnswers[id] || null);
-  const canRetrySavedMistake = id => {
-    const rec = getRec(id);
-    if (!rec || rec.correct) return false;
-    return session.mode === "lecture" || session.mode === "medbio-module" ||
-      session.mode === "medbio-recommended-lecture" ||
-      (["medbio-doctor-examples", "medbio-past-papers", "medbio-slide-mcqs"].includes(session.mode) &&
-        session.medbioSourceFilter === "all");
-  };
   function setRec(id, origIdx) {
+    if (getRec(id)) return;
     const q = QUESTION_MAP[id], r = { selected: origIdx, correct: origIdx === q.answer, timestamp: Date.now() };
     if (session.mode === "medbio-module") {
       getModuleAnswers(session.moduleIndex)[id] = r;
@@ -4146,18 +4139,17 @@
       qImage.alt = "";
     }
 
-    const retrySavedMistake = canRetrySavedMistake(qid);
     el("optionsList").innerHTML = order.map((origIdx, dispIdx) => {
       const c = ["option-btn"];
-      if (rec && !retrySavedMistake) {
+      if (rec) {
         if (origIdx === q.answer) c.push("opt-correct");
         else if (origIdx === rec.selected && !rec.correct) c.push("opt-wrong");
         else c.push("opt-dimmed");
       }
       const option = isArabicStudy() && q.options_ar ? q.options_ar[origIdx] : q.options[origIdx];
-      return `<button class="${c.join(" ")}" data-o="${origIdx}" ${rec && !retrySavedMistake ? "disabled" : ""}><span class="opt-letter">${ltr[dispIdx]}</span><span>${esc(option)}</span></button>`;
+      return `<button class="${c.join(" ")}" data-o="${origIdx}" ${rec ? "disabled" : ""}><span class="opt-letter">${ltr[dispIdx]}</span><span>${esc(option)}</span></button>`;
     }).join("");
-    if (!rec || retrySavedMistake) {
+    if (!rec) {
       el("optionsList").querySelectorAll(".option-btn").forEach(b => b.addEventListener("click", () => {
         setRec(qid, +b.getAttribute("data-o")); renderQ();
       }));
