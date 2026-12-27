@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="styles.css?v=15" />
 </head>
 <body>
   <header class="site-header">
@@ -56,7 +56,7 @@
           <span class="medbio-bank-status" id="medbioBankStatus" role="status">Loading question bank…</span>
         </div>
         <div class="medbio-mode-grid">
-          <article class="medbio-mode-card">
+          <article class="medbio-mode-card medbio-mode-card-doctor">
             <div class="medbio-mode-label">Doctor Examples (Important)</div>
             <p class="medbio-mode-description">Practice the questions marked as important doctor examples across the lecture bank.</p>
             <div class="medbio-mode-actions">
@@ -65,7 +65,7 @@
               <button class="btn btn-outline btn-sm" id="medbioDoctorFlaggedBtn" disabled>Practice Flagged</button>
             </div>
           </article>
-          <article class="medbio-mode-card">
+          <article class="medbio-mode-card medbio-mode-card-past">
             <div class="medbio-mode-label">Past Papers</div>
             <p class="medbio-mode-description">Practice past-paper questions from the generated lecture bank, including the popcorn questions.</p>
             <div class="medbio-mode-actions">
@@ -74,12 +74,20 @@
               <button class="btn btn-outline btn-sm" id="medbioPastFlaggedBtn" disabled>Practice Flagged</button>
             </div>
           </article>
-          <article class="medbio-mode-card medbio-mode-card-recommended">
-            <div class="medbio-recommended-ribbon">RECOMMENDED</div>
-            <div class="medbio-mode-label">Recommended Exam Practice</div>
-            <p class="medbio-mode-description" dir="auto">Choose full timed modules or quiz one lecture at a time. Both include the recommended exam question bank.</p>
+          <article class="medbio-mode-card medbio-mode-card-slide">
+            <div class="medbio-mode-label">Slide MCQs</div>
+            <p class="medbio-mode-description">Practice general questions based on the slides, written in the same style as the midterm.</p>
             <div class="medbio-mode-actions">
-              <button class="btn btn-gold btn-sm" id="medbioRecommendedModulesBtn" disabled>Practice All in Modules</button>
+              <button class="btn btn-outline btn-sm" id="medbioSlideMcqsBtn" disabled>Slide MCQs</button>
+              <button class="btn btn-danger-outline btn-sm" id="medbioSlideMistakesBtn" disabled>Retake Mistakes</button>
+              <button class="btn btn-outline btn-sm" id="medbioSlideFlaggedBtn" disabled>Practice Flagged</button>
+            </div>
+          </article>
+          <article class="medbio-mode-card medbio-mode-card-mixed">
+            <div class="medbio-mode-label">Mixed Practice · All Banks</div>
+            <p class="medbio-mode-description">Mix Doctor Examples, Past Papers, and Slide MCQs. Practice timed modules or choose a lecture.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-gold btn-sm" id="medbioRecommendedModulesBtn" disabled>Practice Mixed Modules</button>
               <button class="btn btn-gold-outline btn-sm" id="medbioRecommendedByLectureBtn" disabled>Quiz by Lecture</button>
             </div>
           </article>
@@ -94,9 +102,10 @@
         </div>
         <div class="medbio-source-legend" aria-label="Question source labels">
           <span class="medbio-source-legend-label">Question labels:</span>
-          <span class="medbio-source-chip source-slide">Slide MCQ</span>
           <span class="medbio-source-chip source-doctor">Doctor Example</span>
           <span class="medbio-source-chip source-past">Past Paper</span>
+          <span class="medbio-source-chip source-slide">Slide MCQ</span>
+          <span class="medbio-source-chip source-mixed">Mixed</span>
         </div>
       </div>
     </section>
@@ -108,11 +117,12 @@
       <div class="medbio-new-practice" aria-labelledby="medbioModulesTitle">
         <div class="medbio-new-heading">
           <div>
-            <span class="medbio-new-kicker">RECOMMENDED EXAM PRACTICE</span>
-            <h2 id="medbioModulesTitle">Practice All in Modules</h2>
-            <p>Questions are mixed across all lectures, and every question is included once. Each 60-question module has an 80-minute target; you can keep answering in overtime.</p>
+            <span class="medbio-new-kicker">MIXED PRACTICE · ALL BANKS</span>
+            <h2 id="medbioModulesTitle">Practice Mixed Modules</h2>
+            <p>Each full module has 60 questions and an 80-minute limit; the final module may be shorter. Every generated question appears once, mixed across Doctor Examples, Past Papers, and Slide MCQs.</p>
           </div>
           <span class="medbio-bank-status" id="medbioModulesStatus" role="status"></span>
+          <button class="btn btn-outline btn-sm hidden" id="restoreMedbioModuleProgressBtn">Restore Saved Progress</button>
         </div>
         <div class="medbio-module-grid" id="medbioModulesGrid"></div>
       </div>
@@ -125,9 +135,9 @@
       <div class="medbio-new-practice" aria-labelledby="medbioLectureChooserTitle">
         <div class="medbio-new-heading">
           <div>
-            <span class="medbio-new-kicker">RECOMMENDED EXAM PRACTICE</span>
-            <h2 id="medbioLectureChooserTitle">Choose a Lecture</h2>
-            <p>Each lecture quiz includes its slide MCQs, doctor questions, and past papers.</p>
+            <span class="medbio-new-kicker">MIXED PRACTICE · ALL BANKS</span>
+            <h2 id="medbioLectureChooserTitle">Quiz by Lecture</h2>
+            <p>Each lecture quiz includes its Slide MCQs, Doctor Examples, and Past Papers.</p>
           </div>
           <span class="medbio-bank-status" id="medbioLectureBankStatus" role="status"></span>
         </div>
@@ -226,7 +236,8 @@
     </div>
   </footer>
   <script src="data/drive-links.js?v=6"></script><script src="data/phy101.js?v=35"></script><script src="data/cpit110.js?v=16"></script><script src="data/cpit-selflearn.js?v=3"></script><script src="data/cpit-selflearn-chapters4-7.js?v=1"></script><script src="data/cpit-sample-questions.js?v=1"></script><script src="data/islamic101.js?v=12"></script>
-  <script src="data/medbio-generated.js?v=39"></script>
-  <script src="app.js?v=28"></script>
+  <script src="data/medbio-generated.js?v=40"></script>
+  <script src="data/medbio-endocrine-doctor.js?v=1"></script>
+  <script src="app.js?v=29"></script>
 </body>
 </html>

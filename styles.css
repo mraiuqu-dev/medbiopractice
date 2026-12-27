@@ -1544,20 +1544,21 @@ body {
   font-size: 1.07rem;
   font-weight: 800;
 }
-.medbio-mode-card-recommended {
-  border: 2px solid #d6a415;
-  background: linear-gradient(145deg, rgba(234, 179, 8, 0.1), var(--surface-2) 68%);
-  box-shadow: 0 8px 25px rgba(202, 138, 4, 0.13);
+.medbio-mode-card-doctor {
+  border-color: #e4c468;
+  background: linear-gradient(145deg, rgba(234, 179, 8, 0.12), var(--surface-2) 72%);
 }
-.medbio-recommended-ribbon {
-  align-self: flex-start;
-  padding: 4px 9px;
-  border-radius: 999px;
-  background: #eab308;
-  color: #281c00;
-  font-size: 0.67rem;
-  font-weight: 900;
-  letter-spacing: 0.1em;
+.medbio-mode-card-past {
+  border-color: #c5b6ed;
+  background: linear-gradient(145deg, rgba(167, 139, 250, 0.12), var(--surface-2) 72%);
+}
+.medbio-mode-card-slide {
+  border-color: #9ab8da;
+  background: linear-gradient(145deg, rgba(96, 165, 250, 0.12), var(--surface-2) 72%);
+}
+.medbio-mode-card-mixed {
+  border-color: #d6a415;
+  background: linear-gradient(145deg, rgba(234, 179, 8, 0.08), var(--surface-2) 72%);
 }
 .medbio-mode-actions {
   display: flex;
@@ -1664,6 +1665,11 @@ body {
   color: #573f91;
   border-color: #c5b6ed;
 }
+.medbio-source-chip.source-mixed {
+  background: #fff0c2;
+  color: #68490b;
+  border-color: #dfb743;
+}
 .q-source-badge.very-important {
   font-weight: 900;
   box-shadow: 0 0 0 2px rgba(228, 196, 104, 0.35);
@@ -1685,6 +1691,11 @@ body {
   background: rgba(167, 139, 250, 0.16);
   color: #d3c4ff;
   border-color: rgba(167, 139, 250, 0.55);
+}
+[data-theme="dark"] .medbio-source-chip.source-mixed {
+  background: rgba(234, 179, 8, 0.16);
+  color: #ffdf83;
+  border-color: rgba(234, 179, 8, 0.55);
 }
 [data-theme="dark"] .q-source-badge.very-important {
   box-shadow: 0 0 0 2px rgba(234, 179, 8, 0.35);

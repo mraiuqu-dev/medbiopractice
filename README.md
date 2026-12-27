@@ -11,10 +11,10 @@ A fast, zero-backend interactive quiz bank aligned to the **2026–2027 Medical 
 - **CPIT110 Self-Learn** — the supplied English study guides are available page by page, followed by general and exam-style chapter quizzes. The Arabic control translates navigation, not the guide pages; guide progress is saved separately from earlier slide-summary progress.
 
 ## Medical Biology Exam Practice
-- The Medical Biology chooser keeps the existing **General Practice** bank separate from the gold-highlighted **Recommended Exam Practice** bank.
-- Recommended practice contains 1,440 questions across 38 in-scope lectures, with two routes: 24 mixed modules covering every question once (60 questions per 80-minute module), or a lecture picker that quizzes one selected lecture.
-- Every recommended question is labeled and color-coded as **Slide MCQ**, **Doctor Example**, or **Past Paper**. Slide numbers appear in the quiz when mapped. The readable source bank is `lecture_mcq_bank.txt`; the site loads `data/medbio-generated.js`.
-- Module timers, practice position, and answers are saved locally in the browser, so a timed module can be resumed. The chooser also links to the Medical Biology slide-summary Drive folder.
+- The Medical Biology chooser separates **Doctor Examples** (yellow), **Past Papers** (purple), **Slide MCQs** (blue), and **Mixed Practice**, while keeping **General Practice** available.
+- Mixed Practice contains 1,451 questions across 38 lectures: 24 full modules of 60 questions plus a shorter 25th module, with an 80-minute limit for each full module. Quiz by Lecture offers the same mixed bank one lecture at a time.
+- Questions are labeled and color-coded as **Doctor Example**, **Past Paper**, or **Slide MCQ**. Each includes a correct-answer explanation and rationales for its incorrect options. The readable source bank is `lecture_mcq_bank.txt`; the site loads `data/medbio-generated.js` and `data/medbio-endocrine-doctor.js`.
+- Module timers, practice position, and answers stay in browser storage on the student's device. Archived module answers can be restored locally; no progress is uploaded or shared.
 
 ## Free Launch on GitHub Pages (2 Minutes)
 1. Create a new **public** GitHub repository (for example: `medbio-quizbank`).
