@@ -154,20 +154,6 @@ window.MEDBIO_DOCTOR_IMPORTS = [
     lectureId: "l38",
     questions: [
       {
-        id: "medbio_doctor_pathogenesis_l38_q1",
-        q: "What does the term “pathogenesis” literally translate to?",
-        options: [
-          "The cure of disease",
-          "The origin of disease",
-          "The spread of bacteria",
-          "The study of viruses"
-        ],
-        answer: 1,
-        explanation: "Pathogenesis means the origin or development of a disease.",
-        sourceType: "doctor",
-        sourceSlides: []
-      },
-      {
         id: "medbio_doctor_pathogenesis_l38_q7",
         q: "Diseases naturally maintained in animals that can be transmitted to humans are called:",
         options: [
@@ -178,20 +164,6 @@ window.MEDBIO_DOCTOR_IMPORTS = [
         ],
         answer: 1,
         explanation: "A zoonosis is an infection naturally maintained in animals that can be transmitted to humans.",
-        sourceType: "doctor",
-        sourceSlides: []
-      }
-    ]
-  },
-  {
-    lectureId: "l41",
-    questions: [
-      {
-        id: "medbio_doctor_immune_l41_q6",
-        q: "Where do all immune cells originate from hematopoietic stem cells?",
-        options: ["Thymus", "Spleen", "Bone marrow", "Lymph nodes"],
-        answer: 2,
-        explanation: "Hematopoietic stem cells in the bone marrow give rise to immune cells. B cells mature in bone marrow, while T-cell precursors mature in the thymus.",
         sourceType: "doctor",
         sourceSlides: []
       }

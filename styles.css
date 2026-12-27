@@ -1516,6 +1516,10 @@ body {
 .exp-distractors ul { margin: 8px 0 2px 18px; display: flex; flex-direction: column; gap: 6px; color: var(--text-muted); }
 [dir="rtl"] .exp-distractors ul { margin: 8px 18px 2px 0; }
 .exp-distractors li strong { color: var(--text); }
+.exp-distractors li.is-selected { color: var(--text); }
+.exp-option-label { display: inline-block; margin-left: 7px; color: var(--text-muted); font-size: 0.76rem; font-weight: 700; }
+.exp-distractors li p { margin: 3px 0 8px; line-height: 1.55; }
+[dir="rtl"] .exp-option-label { margin-left: 0; margin-right: 7px; }
 
 /* === NEW MEDICAL BIOLOGY PRACTICE === */
 .medbio-new-practice {
@@ -1627,15 +1631,21 @@ body {
   background: linear-gradient(145deg, rgba(234, 179, 8, 0.1), var(--surface-2) 68%);
   box-shadow: 0 8px 25px rgba(202, 138, 4, 0.13);
 }
-.medbio-recommended-ribbon {
-  align-self: flex-start;
-  padding: 4px 9px;
-  border-radius: 999px;
-  background: #eab308;
-  color: #281c00;
-  font-size: 0.67rem;
-  font-weight: 900;
-  letter-spacing: 0.1em;
+.medbio-mode-card-doctor {
+  border-color: #e4c468;
+  background: linear-gradient(145deg, rgba(234, 179, 8, 0.12), var(--surface-2) 72%);
+}
+.medbio-mode-card-past {
+  border-color: #c5b6ed;
+  background: linear-gradient(145deg, rgba(167, 139, 250, 0.12), var(--surface-2) 72%);
+}
+.medbio-mode-card-slide {
+  border-color: #9ab8da;
+  background: linear-gradient(145deg, rgba(96, 165, 250, 0.12), var(--surface-2) 72%);
+}
+.medbio-mode-card-mixed {
+  border-color: #d6a415;
+  background: linear-gradient(145deg, rgba(234, 179, 8, 0.08), var(--surface-2) 72%);
 }
 .medbio-mode-actions {
   display: flex;
@@ -1677,6 +1687,29 @@ body {
 .medbio-module-card .btn { align-self: flex-start; margin-top: 3px; }
 .medbio-lecture-card { cursor: pointer; }
 .medbio-lecture-card .lec-actions { margin-top: 10px; }
+.medbio-drill-panel {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.medbio-drill-panel > span {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.medbio-drill-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.medbio-drill-actions .btn { margin: 0; }
+.medbio-drill-actions .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
 .module-timer { color: var(--success); border-color: var(--success-border); }
 .module-timer.is-warning { color: var(--warn); border-color: var(--warn-border); background: var(--warn-bg); }
 .module-timer.is-expired { color: var(--danger); border-color: var(--danger-border); background: var(--danger-bg); }
@@ -1719,6 +1752,11 @@ body {
   color: #573f91;
   border-color: #c5b6ed;
 }
+.medbio-source-chip.source-mixed {
+  background: #fff0c2;
+  color: #68490b;
+  border-color: #dfb743;
+}
 .q-source-badge.very-important {
   font-weight: 900;
   box-shadow: 0 0 0 2px rgba(228, 196, 104, 0.35);
@@ -1740,6 +1778,11 @@ body {
   background: rgba(167, 139, 250, 0.16);
   color: #d3c4ff;
   border-color: rgba(167, 139, 250, 0.55);
+}
+[data-theme="dark"] .medbio-source-chip.source-mixed {
+  background: rgba(234, 179, 8, 0.16);
+  color: #ffdf83;
+  border-color: rgba(234, 179, 8, 0.55);
 }
 [data-theme="dark"] .q-source-badge.very-important {
   box-shadow: 0 0 0 2px rgba(234, 179, 8, 0.35);
@@ -1817,14 +1860,16 @@ body {
   text-underline-offset: 2px;
 }
 .header-quick-links a:hover { color: #ffffff; }
-.islamic-subject-collapse {
+.islamic-subject-collapse,
+.cpit-subject-collapse {
   grid-column: 1 / -1;
   padding: 11px 14px;
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--surface);
 }
-.islamic-subject-collapse > summary {
+.islamic-subject-collapse > summary,
+.cpit-subject-collapse > summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1835,10 +1880,14 @@ body {
   cursor: pointer;
   list-style: none;
 }
-.islamic-subject-collapse > summary::-webkit-details-marker { display: none; }
-.islamic-subject-collapse > summary::after { content: "＋"; color: var(--royal); }
-.islamic-subject-collapse[open] > summary::after { content: "−"; }
-.islamic-subject-collapse > .subject-wrap { margin-top: 12px; }
+.islamic-subject-collapse > summary::-webkit-details-marker,
+.cpit-subject-collapse > summary::-webkit-details-marker { display: none; }
+.islamic-subject-collapse > summary::after,
+.cpit-subject-collapse > summary::after { content: "＋"; color: var(--royal); }
+.islamic-subject-collapse[open] > summary::after,
+.cpit-subject-collapse[open] > summary::after { content: "−"; }
+.islamic-subject-collapse > .subject-wrap,
+.cpit-subject-collapse > .subject-wrap { margin-top: 12px; }
 @media (max-width: 700px) {
   .header-quick-links { align-items: flex-start; flex-direction: column; padding-bottom: 10px; }
 }
@@ -1863,8 +1912,6 @@ body {
 .self-learn-intro h2 { font-size: 1.55rem; font-weight: 800; margin: 3px 0 7px; }
 .self-learn-entry p,
 .self-learn-intro p,
-.self-learn-topic p,
-.self-learn-quiz-choices p,
 .self-learn-version p,
 .self-learn-chapter-card p { color: var(--text-muted); line-height: 1.7; }
 .self-learn-kicker {
@@ -1895,8 +1942,7 @@ body {
   gap: 14px;
 }
 .self-learn-chapter-card,
-.self-learn-version,
-.self-learn-topic {
+.self-learn-version {
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--surface);
@@ -1909,8 +1955,7 @@ body {
   gap: 10px;
 }
 .self-learn-chapter-card .btn { margin-top: auto; }
-.self-learn-card-top,
-.self-learn-topic-meta {
+.self-learn-card-top {
   width: 100%;
   display: flex;
   justify-content: space-between;
@@ -1928,19 +1973,6 @@ body {
   font-size: .72rem;
   font-weight: 800;
 }
-.self-learn-topic-list {
-  display: grid;
-  gap: 12px;
-  margin-bottom: 22px;
-}
-.self-learn-topic-meta { color: var(--royal); font-weight: 700; margin-bottom: 9px; }
-.self-learn-topic h3 { font-size: 1.02rem; margin-bottom: 7px; }
-.self-learn-quiz-choices {
-  border-top: 2px solid var(--border);
-  padding-top: 20px;
-}
-.self-learn-quiz-choices > div:first-child { margin-bottom: 14px; }
-.self-learn-quiz-choices h3 { font-size: 1.2rem; margin: 4px 0; }
 .self-learn-version {
   display: flex;
   flex-direction: column;
@@ -1958,64 +1990,8 @@ body {
   box-shadow: var(--shadow-sm);
 }
 .cpit-practice-entry h2 { font-size: 1.35rem; margin: 4px 0 7px; }
-.cpit-practice-entry p,
-.self-learn-card-progress { color: var(--text-muted); line-height: 1.65; }
+.cpit-practice-entry p { color: var(--text-muted); line-height: 1.65; }
 .cpit-practice-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
-.self-learn-card-progress { font-size: .82rem; font-weight: 700; }
-.self-learn-slide {
-  margin-bottom: 20px;
-  padding: 20px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: var(--surface);
-}
-.self-learn-slide-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-}
-.self-learn-slide-top h3 { margin: 5px 0 0; font-size: 1.15rem; }
-.self-learn-page-progress { margin: 16px 0 20px; }
-.self-learn-summary-block {
-  margin: 14px 0;
-  padding: 16px;
-  border: 1px solid var(--border);
-  border-radius: 11px;
-  background: var(--surface-2);
-}
-.self-learn-summary-meta {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 6px 12px;
-  margin-bottom: 10px;
-  color: var(--royal);
-  font-size: .76rem;
-  font-weight: 800;
-}
-.self-learn-summary-block h4 { margin: 0 0 10px; font-size: 1rem; }
-.self-learn-summary-copy { font-size: .98rem; line-height: 1.85; overflow-wrap: anywhere; }
-.self-learn-summary-copy p + p { margin-top: 12px; }
-.self-learn-summary-copy code { padding: 1px 5px; border-radius: 4px; background: var(--surface); }
-.self-learn-slide-controls {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-top: 18px;
-}
-.self-learn-slide-controls span { color: var(--text-muted); font-size: .86rem; font-weight: 700; }
-.self-learn-quiz-locked {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px 18px;
-  padding: 16px 18px;
-  border: 1px dashed var(--border);
-  border-radius: 11px;
-  color: var(--text-muted);
-}
 .self-learn-question-count { color: var(--royal); font-size: .83rem; font-weight: 800; }
 [dir="rtl"] .self-learn-entry { border-left: 1px solid var(--border); border-right: 4px solid var(--purple); }
 [dir="rtl"] .self-learn-entry,
@@ -2029,8 +2005,5 @@ body {
   .self-learn-intro { padding: 16px; }
   .self-learn-nav { align-items: flex-start; }
   .cpit-practice-entry { padding: 18px; }
-  .cpit-practice-actions,
-  .self-learn-slide-controls { align-items: stretch; flex-direction: column; }
-  .self-learn-slide { padding: 15px; }
-  .self-learn-slide-top { flex-direction: column; }
+  .cpit-practice-actions { align-items: stretch; flex-direction: column; }
 }

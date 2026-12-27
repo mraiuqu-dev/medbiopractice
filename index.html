@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=12" />
+  <link rel="stylesheet" href="styles.css?v=17" />
 </head>
 <body>
   <header class="site-header">
@@ -60,6 +60,41 @@
           <span class="medbio-bank-status" id="medbioBankStatus" role="status">Loading question bank…</span>
         </div>
         <div class="medbio-mode-grid">
+          <article class="medbio-mode-card medbio-mode-card-doctor">
+            <div class="medbio-mode-label">Doctor Examples (Important)</div>
+            <p class="medbio-mode-description">Practice the questions marked as important doctor examples across the lecture bank.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-outline btn-sm" id="medbioDoctorExamplesBtn" disabled>Doctor Examples</button>
+              <button class="btn btn-danger-outline btn-sm" id="medbioDoctorMistakesBtn" disabled>Retake Mistakes</button>
+              <button class="btn btn-outline btn-sm" id="medbioDoctorFlaggedBtn" disabled>Practice Flagged</button>
+            </div>
+          </article>
+          <article class="medbio-mode-card medbio-mode-card-past">
+            <div class="medbio-mode-label">Past Papers</div>
+            <p class="medbio-mode-description">Practice past-paper questions from the generated lecture bank, including the popcorn questions.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-outline btn-sm" id="medbioPastPapersBtn" disabled>Past Papers</button>
+              <button class="btn btn-danger-outline btn-sm" id="medbioPastMistakesBtn" disabled>Retake Mistakes</button>
+              <button class="btn btn-outline btn-sm" id="medbioPastFlaggedBtn" disabled>Practice Flagged</button>
+            </div>
+          </article>
+          <article class="medbio-mode-card medbio-mode-card-slide">
+            <div class="medbio-mode-label">Slide MCQs</div>
+            <p class="medbio-mode-description">Practice general questions based on the slides, written in the same style as the midterm.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-outline btn-sm" id="medbioSlideMcqsBtn" disabled>Slide MCQs</button>
+              <button class="btn btn-danger-outline btn-sm" id="medbioSlideMistakesBtn" disabled>Retake Mistakes</button>
+              <button class="btn btn-outline btn-sm" id="medbioSlideFlaggedBtn" disabled>Practice Flagged</button>
+            </div>
+          </article>
+          <article class="medbio-mode-card medbio-mode-card-mixed">
+            <div class="medbio-mode-label">Mixed Practice · All Banks</div>
+            <p class="medbio-mode-description">Mix Doctor Examples, Past Papers, and Slide MCQs. Practice timed modules or choose a lecture.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-gold btn-sm" id="medbioRecommendedModulesBtn" disabled>Practice Mixed Modules</button>
+              <button class="btn btn-gold-outline btn-sm" id="medbioRecommendedByLectureBtn" disabled>Quiz by Lecture</button>
+            </div>
+          </article>
           <details class="medbio-mode-card medbio-general-card">
             <summary class="medbio-mode-label">General Practice <span aria-hidden="true">▾</span></summary>
             <p class="medbio-mode-description" dir="auto">شامل كل شيء — all slide content, with nothing deleted. No doctors’ extra questions or instructions.</p>
@@ -68,21 +103,13 @@
               <button class="btn btn-outline btn-sm" id="medbioGeneralMixedBtn">Random Quiz · 2 per lecture</button>
             </div>
           </details>
-          <article class="medbio-mode-card medbio-mode-card-recommended">
-            <div class="medbio-recommended-ribbon">RECOMMENDED</div>
-            <div class="medbio-mode-label">Recommended Exam Practice</div>
-            <p class="medbio-mode-description" dir="auto">This follows the edited slides, with doctor questions and deduplicated past papers. Choose full timed modules or quiz one lecture at a time.</p>
-            <div class="medbio-mode-actions">
-              <button class="btn btn-gold btn-sm" id="medbioRecommendedModulesBtn" disabled>Practice All in Modules</button>
-              <button class="btn btn-gold-outline btn-sm" id="medbioRecommendedByLectureBtn" disabled>Quiz by Lecture</button>
-            </div>
-          </article>
         </div>
         <div class="medbio-source-legend" aria-label="Question source labels">
           <span class="medbio-source-legend-label">Question labels:</span>
-          <span class="medbio-source-chip source-slide">Slide MCQ</span>
           <span class="medbio-source-chip source-doctor">Doctor Example</span>
           <span class="medbio-source-chip source-past">Past Paper</span>
+          <span class="medbio-source-chip source-slide">Slide MCQ</span>
+          <span class="medbio-source-chip source-mixed">Mixed</span>
         </div>
       </div>
     </section>
@@ -94,11 +121,12 @@
       <div class="medbio-new-practice" aria-labelledby="medbioModulesTitle">
         <div class="medbio-new-heading">
           <div>
-            <span class="medbio-new-kicker">RECOMMENDED EXAM PRACTICE</span>
-            <h2 id="medbioModulesTitle">Practice All in Modules</h2>
-            <p>Questions are mixed across all lectures, and every question is included once. Modules contain up to 60 questions; the final module may be shorter, with time scaled to its question count.</p>
+            <span class="medbio-new-kicker">MIXED PRACTICE · ALL BANKS</span>
+            <h2 id="medbioModulesTitle">Practice Mixed Modules</h2>
+            <p>Each full module has 60 questions and an 80-minute limit; the final base-bank module may be shorter. Newly imported questions are kept in a separate supplemental module.</p>
           </div>
           <span class="medbio-bank-status" id="medbioModulesStatus" role="status"></span>
+          <button class="btn btn-outline btn-sm hidden" id="restoreMedbioModuleProgressBtn">Restore Saved Progress</button>
         </div>
         <div class="medbio-module-grid" id="medbioModulesGrid"></div>
       </div>
@@ -111,9 +139,9 @@
       <div class="medbio-new-practice" aria-labelledby="medbioLectureChooserTitle">
         <div class="medbio-new-heading">
           <div>
-            <span class="medbio-new-kicker">RECOMMENDED EXAM PRACTICE</span>
-            <h2 id="medbioLectureChooserTitle">Choose a Lecture</h2>
-            <p>Each lecture quiz includes its slide MCQs, doctor questions, and past papers.</p>
+            <span class="medbio-new-kicker">MIXED PRACTICE · ALL BANKS</span>
+            <h2 id="medbioLectureChooserTitle">Quiz by Lecture</h2>
+            <p>Each lecture quiz includes its Slide MCQs, Doctor Examples, and Past Papers.</p>
           </div>
           <span class="medbio-bank-status" id="medbioLectureBankStatus" role="status"></span>
         </div>
@@ -131,8 +159,8 @@
         <a id="bannerDriveLink" class="btn btn-cyan btn-lg hidden" href="#" target="_blank" rel="noopener noreferrer">Open Google Drive</a>
       </div>
       <section id="selfLearnEntry" class="self-learn-entry hidden" aria-labelledby="selfLearnEntryTitle">
-        <div><span class="self-learn-kicker">A second way to study CPIT110</span><h2 id="selfLearnEntryTitle">Self-Learn</h2><p>Study every slide page in order, then choose a general or recommended exam-style quiz.</p></div>
-        <button class="btn btn-primary btn-lg" id="openSelfLearnBtn">Open Self-Learn →</button>
+        <div><span class="self-learn-kicker">CPIT110 EXTRA PRACTICE</span><h2 id="selfLearnEntryTitle">Generated Chapter MCQs</h2><p>Choose a chapter and start its general or recommended exam-style questions directly.</p></div>
+        <button class="btn btn-primary btn-lg" id="openSelfLearnBtn">Browse Chapter MCQs →</button>
       </section>
       <section id="selfLearnPanel" class="self-learn-panel hidden" aria-live="polite"></section>
       <section id="cpitPracticeEntry" class="cpit-practice-entry hidden" aria-labelledby="cpitPracticeTitle">
@@ -141,6 +169,10 @@
           <button class="btn btn-outline btn-lg" id="openCpitSampleQuizBtn">Sample Questions MCQ · 39 questions</button>
           <button class="btn btn-primary btn-lg" id="openCpitExamPracticeBtn">Mixed Exam-Style MCQ · 210 questions</button>
         </div>
+      </section>
+      <section id="cpitStudyGuidesEntry" class="cpit-practice-entry hidden" aria-labelledby="cpitStudyGuidesTitle">
+        <div><span class="self-learn-kicker">CPIT110 RESOURCES</span><h2 id="cpitStudyGuidesTitle">Telegram Study Guides</h2><p>If the link doesn’t open, <a href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">contact support</a>.</p></div>
+        <a class="btn btn-outline btn-lg" href="https://t.me/c/3957144454/7/81" target="_blank" rel="noopener noreferrer">Open Telegram Study Guides ↗</a>
       </section>
       <div class="stats-grid" id="statsGrid">
         <div class="stat-card"><div class="stat-label">Overall Progress</div><div class="stat-value"><span id="statAnswered">0</span> <span class="stat-denom">/ <span id="statTotal">0</span></span></div><div class="progress-track sm"><div class="progress-fill" id="overallProgressBar" style="width:0%"></div></div><div class="stat-meta" id="statPercent">0% completed</div></div>
@@ -190,7 +222,7 @@
           <div class="s-metric"><span class="s-metric-num" id="sumUnanswered">0</span><span class="s-metric-label">Unanswered</span></div>
           <div class="s-metric"><span class="s-metric-num" id="sumTotal">0</span><span class="s-metric-label">Total</span></div>
         </div>
-        <div class="summary-actions"><button class="btn btn-danger btn-lg" id="retakeMistakesBtn">Retake Mistakes Only</button><button class="btn btn-primary btn-lg hidden" id="continueUnansweredBtn">Finish Unanswered</button><button class="btn btn-gold btn-lg hidden" id="nextMedbioModuleBtn"></button><button class="btn btn-outline" id="retakeFullBtn">Reset & Retake Full Lecture</button><button class="btn btn-ghost" id="summaryBackBtn">← Back to All Lectures</button><button class="btn btn-ghost" id="summaryHomeBtn">⌂ Home</button></div>
+        <div class="summary-actions"><button class="btn btn-danger btn-lg" id="retakeMistakesBtn">Retake Mistakes Only</button><button class="btn btn-primary btn-lg hidden" id="continueUnansweredBtn">Finish Unanswered</button><button class="btn btn-gold btn-lg hidden" id="nextMedbioModuleBtn"></button><button class="btn btn-outline hidden" id="restartMedbioModuleBtn">Restart Module</button><button class="btn btn-outline" id="retakeFullBtn">Reset & Retake Full Lecture</button><button class="btn btn-ghost" id="summaryBackBtn">← Back to All Lectures</button><button class="btn btn-ghost" id="summaryHomeBtn">⌂ Home</button></div>
         <div id="mistakesReviewWrap" class="mistakes-review-wrap hidden"><h3>Review Your Mistakes</h3><div id="mistakesReviewList" class="mistakes-review-list"></div></div>
       </section>
     </section>
@@ -202,6 +234,7 @@
       <div class="modal-actions"><button class="btn btn-primary" id="exportProgressBtn">Download Progress (.json)</button><label class="btn btn-outline">Restore Progress (.json)<input type="file" id="importProgressInput" accept=".json" hidden /></label><button class="btn btn-danger-outline" id="wipeAllProgressBtn">Clear All Device Progress</button></div>
       <div id="backupFeedback" class="backup-feedback hidden"></div>
     </div>
+  </div>
     <div class="modal-backdrop hidden" id="pdfExportModal" role="dialog" aria-modal="true" aria-labelledby="pdfExportTitle">
       <div class="modal-card pdf-export-modal">
         <div class="modal-header"><h3 id="pdfExportTitle">Download Questions as PDF</h3><button class="close-btn" id="pdfExportCloseBtn" type="button" aria-label="Close">✕</button></div>
@@ -227,8 +260,10 @@
       <p class="footer-meta">First Year Study Hub (PHY101 · CPIT110 · الثقافة الإسلامية) · Built on Official Slide Objectives · Saved on this device only (changing devices resets progress unless backed up)</p>
     </div>
   </footer>
-  <script src="data/drive-links.js?v=6"></script><script src="data/phy101.js?v=35"></script><script src="data/cpit110.js?v=16"></script><script src="data/cpit-selflearn.js?v=3"></script><script src="data/cpit-selflearn-chapters4-7.js?v=1"></script><script src="data/cpit-selflearn-slides.js?v=1"></script><script src="data/cpit-sample-questions.js?v=1"></script><script src="data/islamic101.js?v=12"></script>
-  <script src="data/medbio-generated.js?v=34"></script><script src="data/medbio-doctor-imports.js?v=2"></script>
-  <script src="app.js?v=22"></script>
+  <script src="data/drive-links.js?v=6"></script><script src="data/phy101.js?v=35"></script><script src="data/cpit110.js?v=16"></script><script src="data/cpit-selflearn.js?v=3"></script><script src="data/cpit-selflearn-chapters4-7.js?v=1"></script><script src="data/cpit-sample-questions.js?v=1"></script><script src="data/islamic101.js?v=12"></script>
+  <script src="data/medbio-generated.js?v=41"></script>
+  <script src="data/medbio-user-doctor-examples.js?v=1"></script>
+  <script src="data/medbio-doctor-imports.js?v=3"></script>
+  <script src="app.js?v=32"></script>
 </body>
 </html>
