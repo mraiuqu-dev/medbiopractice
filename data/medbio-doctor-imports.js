@@ -715,7 +715,9 @@ window.MEDBIO_DOCTOR_IMPORTS = [
           3: "The codons occur in the order AUG, GGA, UUU, so the amino acids are Met, Gly, Phe."
         },
         sourceType: "doctor",
-        sourceSlides: []
+        sourceSlides: [],
+        image: "data/images/medbio-mrna-codon-chart.svg",
+        imageAlt: "mRNA codon chart for looking up amino acids in codons read 5′ to 3′"
       }
     ]
   },
