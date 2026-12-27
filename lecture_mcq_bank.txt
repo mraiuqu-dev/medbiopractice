@@ -1501,7 +1501,7 @@ C. The haploid gamete nuclei fuse and restore the diploid number in the zygote
 D. It remains haploid in the zygote
 Answer: C
 Explanation: Fusion of haploid gametes restores the diploid chromosome number in the zygote.
-Incorrect option A (It is halved again): Vaccination can leave memory B and T cells that respond more rapidly and strongly when the antigen is encountered again
+Incorrect option A (It is halved again): Fertilization restores diploidy when two haploid gametes fuse; gametes themselves are haploid.
 Incorrect option B (It doubles in each gamete): Accurate replication produces two DNA double helices matching the original
 Incorrect option D (It remains haploid in the zygote): Fusion of haploid gametes restores the diploid chromosome number in the zygote
 36. What is independent assortment?
@@ -2049,7 +2049,7 @@ C. Prostate gland
 D. Seminal vesicles
 Answer: A
 Explanation: Spermatogenesis takes place in the seminiferous tubules of the testes.
-Incorrect option B (Epididymal ducts): The PCT, loop, DCT, and collecting duct form the tubular pathway
+Incorrect option B (Epididymal ducts): Spermatogenesis occurs in seminiferous tubules; sperm mature and are stored in the epididymis.
 Incorrect option C (Prostate gland): Stratified cuboidal epithelium lines ducts such as sweat gland ducts and provides protection
 Incorrect option D (Seminal vesicles): Seminal-vesicle secretions contain nutrients
 7. What is produced when a primary spermatocyte completes meiosis I?
@@ -2815,7 +2815,7 @@ Answer: B
 Explanation: Epithelia perform specialized roles such as protection, secretion, absorption, filtration, and sensation.
 Incorrect option A (Contraction, impulse conduction, and mineral storage only): Bone provides a framework, support, protection, muscle attachment, mineral storage, and a site for marrow
 Incorrect option C (Blood-cell production only): Epithelia can perform protection, absorption, secretion, filtration, and sensory functions.
-Incorrect option D (Support and connection only): One Health recognizes the close connections among human, animal, and environmental health
+Incorrect option D (Support and connection only): Support and connection are characteristic of connective tissue, not the primary functions of epithelium.
 8. What is a characteristic feature of epithelial tissue renewal?
 A. It has little or no capacity to regenerate
 B. It renews only during embryonic development
@@ -4009,9 +4009,9 @@ C. Osteomalacia in children and rickets in adults
 D. Rickets in children and osteomalacia in adults
 Answer: D
 Explanation: Vitamin D deficiency impairs mineralization, causing rickets in children and osteomalacia in adults.
-Incorrect option A (Osteoporosis in children and arthritis in adults): The lecture describes adult skin as a large organ, about 1.8 m² and close to 15% of body weight
+Incorrect option A (Osteoporosis in children and arthritis in adults): Vitamin D deficiency causes rickets in children and osteomalacia in adults, not this pairing.
 Incorrect option B (Marfan syndrome and rickets in adults): Marfan syndrome can result from FBN1 changes that impair fibrillin, a component of elastic-fiber microfibrils
-Incorrect option C (Osteomalacia in children and rickets in adults): The lecture describes adult skin as a large organ, about 1.8 m² and close to 15% of body weight
+Incorrect option C (Osteomalacia in children and rickets in adults): Vitamin D deficiency causes rickets in children and osteomalacia in adults, not the reverse pairing.
 13. What is the tissue change associated with arthritis in the lecture?
 A. Degeneration of joint cartilage, causing pain and stiffness
 B. Formation of extra elastic fibers in the aorta
@@ -6102,7 +6102,7 @@ Answer: A
 Explanation: AV valves close when ventricles contract, preventing blood from flowing backward into the atria.
 Incorrect option B (Semilunar valves): Semilunar valves close as the ventricles relax, preventing blood in the great arteries from returning to the ventricles
 Incorrect option C (Pulmonary veins): Veins are vessels that carry blood toward the heart.
-Incorrect option D (Coronary valves): The aortic valve lies between the left ventricle and aorta
+Incorrect option D (Coronary valves): Coronary valves are not a recognized heart-valve group; the tricuspid and mitral valves close during ventricular systole.
 4. When do the semilunar valves close?
 A. During ventricular diastole, preventing blood from flowing back into the ventricles
 B. During atrial systole, preventing blood from entering the atria
@@ -6170,7 +6170,7 @@ C. All four valves lie between the atria and ventricles
 D. Pulmonary and aortic valves lie between atria and ventricles
 Answer: B
 Explanation: The tricuspid and mitral valves separate atria from ventricles, while pulmonary and aortic valves guard the ventricular outflow tracts.
-Incorrect option A (Tricuspid: left atrium/ventricle; mitral: right atrium/ventricle; pulmonary: left ventricle/aorta; aortic: right ventricle/pulmonary artery): Arteries are vessels that carry blood away from the heart.
+Incorrect option A (Tricuspid: left atrium/ventricle; mitral: right atrium/ventricle; pulmonary: left ventricle/aorta; aortic: right ventricle/pulmonary artery): The tricuspid valve is on the right, the mitral on the left, the pulmonary valve guards right-ventricular outflow, and the aortic valve guards left-ventricular outflow.
 Incorrect option C (All four valves lie between the atria and ventricles): AV valves close when ventricles contract, preventing blood from flowing backward into the atria
 Incorrect option D (Pulmonary and aortic valves lie between atria and ventricles): The tricuspid and mitral valves separate atria from ventricles, while pulmonary and aortic valves guard the ventricular outflow tracts
 11. Which statement correctly describes the three major types of blood vessels?
@@ -6793,7 +6793,7 @@ D. Remains inactive while abdominal muscles contract
 Answer: A
 Explanation: Diaphragm contraction flattens and lowers it, increasing thoracic volume and helping draw air into the lungs.
 Incorrect option B (Relaxes and rises, decreasing thoracic volume): Diaphragm contraction flattens and lowers it, increasing thoracic volume and helping draw air into the lungs
-Incorrect option C (Contracts and rises, forcing air out): The thalamus relays sensory information, the cerebellum supports balance, the brain stem gives rise to cranial nerves, and the limbic system is involved in emotional behavior
+Incorrect option C (Contracts and rises, forcing air out): A contracting diaphragm descends; it does not rise to force air out. Relaxation and upward movement assist expiration.
 Incorrect option D (Remains inactive while abdominal muscles contract): Muscle tissue consists of contractile cells that generate force and movement.
 33. Which of the following is part of the upper respiratory tract?
 A. Nose
@@ -7134,7 +7134,7 @@ C. They move through lymph nodes only
 D. They circulate in the blood
 Answer: D
 Explanation: Gastrointestinal hormones generally enter the blood to reach target tissues.
-Incorrect option A (They travel only through the ureters): Urine drains from the renal papilla into a minor calyx, then a major calyx and renal pelvis before entering the ureter
+Incorrect option A (They travel only through the ureters): Gastrointestinal hormones enter the bloodstream to reach target tissues; ureters carry urine from the kidneys to the bladder.
 Incorrect option B (They are carried by red blood cells into the intestinal lumen): Red blood cells transport oxygen using hemoglobin
 Incorrect option C (They move through lymph nodes only): Lymph nodes filter lymph and provide sites where immune cells encounter antigens
 31. What does paracrine secretion mean in gastrointestinal regulation?
@@ -7336,9 +7336,9 @@ C. Blood cells and large plasma proteins
 D. Urea and other small wastes
 Answer: C
 Explanation: The filtration barrier normally retains blood cells and most large plasma proteins in the circulation.
-Incorrect option A (Water and salts): A facultative halophile can grow without high salt but tolerates elevated salt concentrations
+Incorrect option A (Water and salts): Water and small solutes such as salts normally pass through the glomerular filtration barrier.
 Incorrect option B (Glucose and amino acids): The proximal convoluted tubule normally reabsorbs all filtered glucose and amino acids
-Incorrect option D (Urea and other small wastes): Nutrient depletion and waste accumulation contribute to entry into stationary phase
+Incorrect option D (Urea and other small wastes): Urea and other small waste solutes can pass through the filtration barrier; blood cells and large proteins are normally retained.
 13. What is tubular secretion?
 A. Movement of useful substances from tubular fluid back into blood
 B. Movement of water from the bladder to the ureter
@@ -7366,9 +7366,9 @@ C. The glomerulus stops filtering all plasma
 D. The ureters stop peristalsis
 Answer: B
 Explanation: If filtered glucose exceeds the kidney’s reabsorptive capacity, glucose remains in tubular fluid and appears in urine.
-Incorrect option A (All glucose is secreted into the blood): The PCT selectively reabsorbs all filtered glucose and amino acids and most filtered sodium back into the blood
-Incorrect option C (The glomerulus stops filtering all plasma): P53 can stop cell-cycle progression in response to DNA damage
-Incorrect option D (The ureters stop peristalsis): Urine drains from the renal papilla into a minor calyx, then a major calyx and renal pelvis before entering the ureter
+Incorrect option A (All glucose is secreted into the blood): Below the transport maximum, filtered glucose is reabsorbed; above it, excess glucose remains in tubular fluid and appears in urine.
+Incorrect option C (The glomerulus stops filtering all plasma): The glomerulus continues filtering plasma; exceeding the glucose transport maximum causes glucosuria.
+Incorrect option D (The ureters stop peristalsis): The ureters propel urine toward the bladder by peristalsis; exceeding glucose reabsorption capacity causes glucosuria.
 16. Which kidney product-function pairing is correct?
 A. Erythropoietin lowers blood pressure by removing sodium
 B. Renin directly forms red blood cells
@@ -8754,7 +8754,7 @@ D. They always produce rapid and short-lived responses
 Answer: C
 Explanation: A hormone produces a response only by binding its matching receptor on or in a target cell.
 Incorrect option A (They act only on the cells that produce them): Microglia act as immune cells and clear debris in the CNS
-Incorrect option B (They are released exclusively into ducts): The PCT, loop, DCT, and collecting duct form the tubular pathway
+Incorrect option B (They are released exclusively into ducts): Endocrine hormones are released into interstitial fluid and then the bloodstream, not exclusively into ducts.
 Incorrect option D (They always produce rapid and short-lived responses): External signaling begins when a signal activates its receptor, then intracellular transduction changes gene activity and produces a cellular response
 35. Which of the following is a major endocrine gland?
 A. Salivary gland
@@ -9136,7 +9136,7 @@ D. It moves sperm from the testis into the ovary
 Answer: A
 Explanation: Closure of the bladder-neck sphincter during ejaculation helps keep urine out of the semen pathway.
 Incorrect option B (It opens to add urine to semen): Ducts handle sperm transport/storage, glands add seminal fluid, and the penis conveys semen
-Incorrect option C (It closes the urethral orifice permanently): The lecture describes adult skin as a large organ, about 1.8 m² and close to 15% of body weight
+Incorrect option C (It closes the urethral orifice permanently): The bladder-neck sphincter closes temporarily during ejaculation; it does not permanently close the urethral opening.
 Incorrect option D (It moves sperm from the testis into the ovary): Sperm move from the testis through the epididymis, vas deferens, ejaculatory duct, and urethra
 28. What is the dense covering of the testis called?
 A. Tunica albuginea
@@ -10426,7 +10426,7 @@ Answer: A
 Explanation: The products table groups engineered-bacterium applications into pharmaceutical and food-product categories.
 Incorrect option B (Improved crops and improved food quality): The table associates engineered plants with improved crops and improved food quality
 Incorrect option C (Improved animal food and gene pharming only): “Gene pharming” is the bolded category for using engineered animals to produce pharmaceuticals
-Incorrect option D (Vaccine schedules and diagnostic imaging): The highlighted early-infant schedule includes these vaccine types through six months
+Incorrect option D (Vaccine schedules and diagnostic imaging): Vaccine schedules and diagnostic imaging are not product categories in the engineered-bacteria table, which lists pharmaceutical and food products.
 7. Which set of product categories is associated with engineered plants?
 A. Improved crops and improved food quality
 B. Pharmaceuticals and animal disease treatment
@@ -11120,7 +11120,7 @@ Answer: A
 Explanation: Normal microbiota commonly occupy the skin and mucosal surfaces of the mouth, gut, respiratory tract, and genitourinary tract.
 Incorrect option B (Blood, cerebrospinal fluid, and internal organs only): The ovaries, uterine tubes, uterus, and vagina are internal organs
 Incorrect option C (Bone marrow and the brain only): Bone marrow occupies spaces in spongy bone and supports blood-cell formation
-Incorrect option D (The kidneys and heart only): Simple cuboidal epithelium commonly lines kidney tubules, where it supports absorption and secretion
+Incorrect option D (The kidneys and heart only): The kidneys and heart are normally sterile internal sites; normal microbiota primarily colonize skin and mucosal surfaces.
 8. How can normal microbiota contribute to immune-system health?
 A. By preventing all immune responses
 B. By helping train and regulate immune responses
@@ -11672,7 +11672,7 @@ Answer: D
 Explanation: Exotoxins are toxic proteins released by bacteria.
 Incorrect option A (A host antibody on a B cell): Antibodies are immunoglobulin proteins that bind specific antigens.
 Incorrect option B (A lipid in every human cell): An exotoxin is a protein toxin secreted by certain bacteria.
-Incorrect option C (A blood clotting factor): Bone healing depends on factors including blood supply and health
+Incorrect option C (A blood clotting factor): A blood-clotting factor is a host protein; an exotoxin is a toxic protein released by bacteria.
 29. How can host inflammation contribute to disease?
 A. It prevents all microbial entry permanently
 B. It eliminates the need for immunity
@@ -12388,7 +12388,7 @@ Answer: A
 Explanation: Broad-spectrum drugs act against a wider range of bacterial groups than narrow-spectrum drugs.
 Incorrect option B (Act only against one viral strain): Mutation can produce new microbial strains
 Incorrect option C (Work only on fungi): Fungi are eukaryotic organisms that include yeasts and molds.
-Incorrect option D (Always have fewer adverse effects): Transitional epithelium stretches as the bladder fills, making it appear thinner with fewer visible layers
+Incorrect option D (Always have fewer adverse effects): Antibiotic spectrum describes the range of bacteria targeted, not adverse-effect frequency; broad-spectrum drugs do not inherently cause fewer adverse effects.
 5. Which mechanism allows bacteria to resist antibiotics by reducing drug entry?
 A. Altered porin permeability
 B. Increased drug uptake
@@ -13334,7 +13334,7 @@ Answer: A
 Explanation: Immunological memory is a defining feature of adaptive immunity and supports improved responses on re-exposure.
 Incorrect option B (Immediate physical barriers): The immune system includes physical barriers, cells, molecules, organs, and lymphoid tissues that work together
 Incorrect option C (Broad recognition of shared microbial patterns): Innate immune receptors detect conserved molecular patterns shared by groups of microbes.
-Incorrect option D (Rapid response within minutes): Cardiac output is the volume of blood pumped by each ventricle per minute
+Incorrect option D (Rapid response within minutes): Rapid, immediate responses are characteristic of innate immunity; adaptive immunity is antigen-specific and develops immunological memory.
 2. What happens on a secondary exposure to the same antigen because of adaptive immune memory?
 A. The response is generally faster and stronger
 B. The response is always absent
@@ -14296,7 +14296,7 @@ C. Only people who have already been infected
 D. People exposed only to contaminated soil
 Answer: A
 Explanation: Reduced transmission can protect vulnerable people, including infants too young for certain vaccines.
-Incorrect option B (Only vaccinated adults): The lecture describes adult skin as a large organ, about 1.8 m² and close to 15% of body weight
+Incorrect option B (Only vaccinated adults): Community protection can also benefit people who cannot yet be vaccinated; it is not limited to vaccinated adults.
 Incorrect option C (Only people who have already been infected): Leukocytes defend the body through different mechanisms, including phagocytosis, antibody production, and killing infected cells
 Incorrect option D (People exposed only to contaminated soil): Environmental exposures, including soil and animals, can affect microbial diversity
 25. What does a live attenuated vaccine contain?

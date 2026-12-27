@@ -1239,8 +1239,9 @@
     const doctorCounts = countsFor(doctorQuestions);
     const pastCounts = countsFor(pastQuestions);
     const slideCounts = countsFor(slideQuestions);
-    const fullModuleCount = Math.floor(recommendedCount / 60);
-    const partialModuleCount = recommendedCount % 60 ? 1 : 0;
+    const modules = getMedbioModules();
+    const fullModuleCount = modules.filter(module => module.questions.length === 60).length;
+    const partialModuleCount = modules.filter(module => module.questions.length > 0 && module.questions.length < 60).length;
     const status = el("medbioBankStatus");
     const ready = recommendedCount > 0;
     status.classList.toggle("is-error", !ready);
@@ -1249,7 +1250,7 @@
       : "New question bank is not available yet.";
     el("medbioRecommendedModulesBtn").disabled = recommendedCount === 0;
     el("medbioRecommendedModulesBtn").textContent =
-      `Practice Mixed Modules (${fullModuleCount} full${partialModuleCount ? " + 1 partial" : ""})`;
+      `Practice Mixed Modules (${fullModuleCount} full${partialModuleCount ? ` + ${partialModuleCount} partial` : ""})`;
     el("medbioRecommendedByLectureBtn").disabled = recommendedCount === 0;
     el("medbioSlideMcqsBtn").disabled = slideQuestions.length === 0;
     el("medbioSlideMcqsBtn").textContent = `Slide MCQs (${slideQuestions.length})`;
