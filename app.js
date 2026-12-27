@@ -776,6 +776,7 @@
   function downloadMedbioQuestionsPdf() {
     const type = el("pdfExportType").value;
     const scope = el("pdfExportScope").value;
+    const theme = el("pdfExportTheme").value === "light" ? "light" : "dark";
     const groups = MEDBIO_GENERATED.lectures || [];
     const lectureById = new Map(groups.map(lecture => [lecture.id, lecture]));
     const questionDetails = new Map(groups.flatMap(lecture =>
@@ -788,6 +789,7 @@
     ));
     const allQuestions = [...questionDetails.values()];
     let questions = [];
+    let exportSections = [];
     let title = "Medical Biology Question Bank";
 
     if (type === "doctor" || type === "past") {
@@ -812,9 +814,13 @@
       const selectedModules = scope === "all"
         ? modules
         : modules.filter(module => module.index === Number(scope));
-      questions = selectedModules.flatMap(module =>
-        module.questionIds.map(id => questionDetails.get(id)).filter(Boolean)
-      );
+      exportSections = selectedModules.map(module => ({
+        title: module.questions.some(question => MEDBIO_IMPORTED_QUESTION_IDS.has(question.id))
+          ? `Supplemental Questions · Module ${module.number}`
+          : `Module ${module.number}`,
+        questions: module.questionIds.map(id => questionDetails.get(id)).filter(Boolean)
+      }));
+      questions = exportSections.flatMap(section => section.questions);
       title = scope === "all" ? "All Recommended Exam Modules" : `Module ${selectedModules[0]?.number || ""}`;
     } else {
       questions = allQuestions;
@@ -831,61 +837,128 @@
       return;
     }
 
-    const pages = [];
-    for (let offset = 0; offset < questions.length; offset += 4) {
-      pages.push(questions.slice(offset, offset + 4));
+    if (!exportSections.length) {
+      const sectionsByLecture = new Map();
+      questions.forEach(question => {
+        const key = question.lectureId || "other";
+        if (!sectionsByLecture.has(key)) {
+          sectionsByLecture.set(key, {
+            title: `${question.lectureCode || ""}${question.lectureTitle ? ` · ${question.lectureTitle}` : ""}`.trim() || "Questions",
+            questions: []
+          });
+        }
+        sectionsByLecture.get(key).questions.push(question);
+      });
+      exportSections = [...sectionsByLecture.values()];
     }
+
+    const pages = exportSections.flatMap(section => {
+      const sectionPages = [];
+      for (let offset = 0; offset < section.questions.length; offset += 4) {
+        sectionPages.push({
+          title: section.title,
+          start: offset,
+          questions: section.questions.slice(offset, offset + 4),
+          sectionCount: section.questions.length
+        });
+      }
+      return sectionPages;
+    });
+    const contentsClass = exportSections.length > 10 ? "pdf-contents pdf-contents-grid" : "pdf-contents";
+    const contentsHtml = exportSections.map(section => `
+      <li><span>${esc(section.title)}</span><strong>${section.questions.length} questions</strong></li>
+    `).join("");
+    const coverHtml = `
+      <section class="pdf-cover">
+        <p class="pdf-eyebrow">MEDICAL BIOLOGY · FINAL REVIEW</p>
+        <h1>${esc(title)}</h1>
+        <div class="pdf-cover-subtitle">Question Pack</div>
+        <p class="pdf-cover-count">${questions.length} questions · Answers and explanations below every question</p>
+        <ul class="${contentsClass}">${contentsHtml}</ul>
+        <p class="pdf-cover-note">How to use it: try each question first, then check the answer and explanation underneath.</p>
+      </section>
+    `;
     const pagesHtml = pages.map((page, pageIndex) => `
       <section class="pdf-page">
         <header class="pdf-header">
-          <h1>${esc(title)}</h1>
-          <p>${questions.length} questions · Page ${pageIndex + 1} of ${pages.length}</p>
+          <div class="pdf-running-head"><span>MEDICAL BIOLOGY · FINAL REVIEW</span><span>${pageIndex + 2} / ${pages.length + 1}</span></div>
+          <h1>${esc(page.title)}</h1>
+          <p>${page.sectionCount} questions · Answers and explanations below every question</p>
         </header>
-        ${page.map((question, questionIndex) => {
-          const number = pageIndex * 4 + questionIndex + 1;
+        ${page.questions.map((question, questionIndex) => {
+          const number = page.start + questionIndex + 1;
           const answerLetter = LETTERS[question.answer] || "?";
           const sourceLabel = question.sourceType === "doctor" ? "Doctor Example"
             : question.sourceType === "past" ? "Past Paper" : "Slide MCQ";
+          const slideLabel = question.sourceSlides?.length
+            ? ` · Slide${question.sourceSlides.length > 1 ? "s" : ""} ${question.sourceSlides.join(", ")}`
+            : "";
           return `
             <article class="pdf-question">
-              <div class="pdf-question-meta">${esc(question.lectureCode || "")} · ${esc(question.lectureTitle || "")} · ${sourceLabel}</div>
-              <h2>${number}. ${esc(question.q)}</h2>
+              <div class="pdf-question-meta">${esc(question.lectureCode || "")} · ${sourceLabel}${esc(slideLabel)}</div>
+              <h2><span class="pdf-q-number">Q${number}.</span> ${esc(question.q)}</h2>
               ${question.image ? `<img class="pdf-question-image" src="${esc(question.image)}" alt="${esc(question.imageAlt || "Question figure")}">` : ""}
-              <ul>${(question.options || []).map((option, index) =>
-                `<li><strong>${LETTERS[index] || ""}.</strong> ${esc(option)}</li>`
+              <ul class="pdf-options">${(question.options || []).map((option, index) =>
+                `<li><strong>${LETTERS[index] || ""}.</strong><span>${esc(option)}</span></li>`
               ).join("")}</ul>
-              <p class="pdf-answer"><strong>Answer: ${answerLetter}. ${esc(question.options?.[question.answer] || "")}</strong></p>
-              <p class="pdf-explanation"><strong>Explanation:</strong> ${esc(question.explanation || "No explanation is provided for this question in the source bank.")}</p>
+              <div class="pdf-answer-box">
+                <div class="pdf-answer-heading"><span>Answer</span><strong>${answerLetter}. ${esc(question.options?.[question.answer] || "")}</strong></div>
+                <p>${esc(question.explanation || "No explanation is provided for this question in the source bank.")}</p>
+              </div>
             </article>
           `;
         }).join("")}
+        <footer class="pdf-page-footer">Answer is directly below every question</footer>
       </section>
     `).join("");
     printWindow.document.open();
     printWindow.document.write(`<!doctype html>
-      <html lang="en"><head><base href="${esc(new URL(".", window.location.href).href)}"><meta charset="utf-8"><title>${esc(title)}</title>
+      <html lang="en" data-theme="${theme}"><head><base href="${esc(new URL(".", window.location.href).href)}"><meta charset="utf-8"><meta name="color-scheme" content="${theme}"><title>${esc(title)}</title>
       <style>
-        @page { size: A4; margin: 14mm; }
+        @page { size: A4; margin: 0; }
         * { box-sizing: border-box; }
-        body { margin: 0; color: #172033; font: 10pt/1.35 Arial, sans-serif; }
-        .pdf-page { break-after: page; page-break-after: always; }
+        html[data-theme="dark"] { color-scheme: dark; --page: #0e1117; --card: #171c25; --card-alt: #1d2430; --text: #e8edf5; --muted: #9aa8bb; --line: #303948; --accent: #77b7ff; --gold: #f0c75e; --answer: #102a20; --answer-line: #2b8055; --answer-text: #baf2cf; }
+        html[data-theme="light"] { color-scheme: light; --page: #ffffff; --card: #f4f7fb; --card-alt: #edf2f8; --text: #172033; --muted: #566579; --line: #d3dce8; --accent: #2367ad; --gold: #9a6b00; --answer: #eaf7ef; --answer-line: #64a77a; --answer-text: #174b2d; }
+        body { margin: 0; color: var(--text); background: var(--page); font: 10pt/1.42 Arial, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        .pdf-cover, .pdf-page { position: relative; width: 210mm; min-height: 297mm; margin: 0 auto; padding: 15mm; background: var(--page); break-after: page; page-break-after: always; }
+        .pdf-cover { display: flex; flex-direction: column; justify-content: center; }
         .pdf-page:last-child { break-after: auto; page-break-after: auto; }
-        .pdf-header { border-bottom: 2px solid #334155; margin-bottom: 10px; padding-bottom: 6px; }
-        .pdf-header h1 { font-size: 15pt; margin: 0 0 3px; }
-        .pdf-header p { color: #475569; font-size: 9pt; margin: 0; }
-        .pdf-question { border-bottom: 1px solid #cbd5e1; break-inside: avoid; page-break-inside: avoid; padding: 3px 0 9px; margin: 0 0 8px; }
-        .pdf-question-meta { color: #475569; font-size: 8pt; font-weight: 700; margin-bottom: 3px; }
-        .pdf-question h2 { font-size: 10.5pt; line-height: 1.3; margin: 0 0 5px; }
-        .pdf-question-image { display: block; max-width: 100%; max-height: 50mm; object-fit: contain; margin: 4px auto; }
-        .pdf-question ul { list-style: none; margin: 0; padding: 0; }
-        .pdf-question li { margin: 2px 0; }
-        .pdf-answer { margin: 6px 0 2px; }
-        .pdf-explanation { margin: 2px 0 0; }
+        .pdf-eyebrow { color: var(--gold); font-size: 12pt; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+        .pdf-cover h1 { max-width: 165mm; margin: 12mm 0 4mm; font-size: 35pt; line-height: 1.08; }
+        .pdf-cover-subtitle { color: var(--accent); font-size: 20pt; font-weight: 700; }
+        .pdf-cover-count { margin: 9mm 0 2mm; color: var(--muted); font-size: 14pt; }
+        .pdf-cover-note { color: var(--muted); font-size: 11pt; }
+        .pdf-contents { margin: 12mm 0; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 4mm; list-style: none; }
+        .pdf-contents li { display: flex; justify-content: space-between; gap: 8mm; padding: 4mm 5mm; border-bottom: 1px solid var(--line); background: var(--card); }
+        .pdf-contents li:last-child { border-bottom: 0; }
+        .pdf-contents-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 8mm 0; }
+        .pdf-contents-grid li { gap: 2mm; padding: 2.2mm 3mm; font-size: 8pt; }
+        .pdf-contents strong { color: var(--muted); white-space: nowrap; }
+        .pdf-cover-tip { margin-top: 9mm; color: var(--muted); text-align: center; }
+        .pdf-header { margin-bottom: 7mm; padding-bottom: 4mm; border-bottom: 2px solid var(--accent); }
+        .pdf-running-head { display: flex; justify-content: space-between; color: var(--gold); font-size: 8pt; font-weight: 800; letter-spacing: .08em; }
+        .pdf-header h1 { margin: 5mm 0 1.5mm; font-size: 20pt; line-height: 1.15; }
+        .pdf-header p { margin: 0; color: var(--muted); font-size: 9pt; }
+        .pdf-question { margin: 0 0 5mm; padding: 4mm; border: 1px solid var(--line); border-radius: 3mm; background: var(--card); break-inside: avoid; page-break-inside: avoid; }
+        .pdf-question-meta { margin-bottom: 2mm; color: var(--muted); font-size: 8pt; font-weight: 700; }
+        .pdf-question h2 { margin: 0 0 3mm; font-size: 10.5pt; line-height: 1.35; white-space: pre-wrap; overflow-wrap: anywhere; }
+        .pdf-q-number { color: var(--accent); }
+        .pdf-question-image { display: block; max-width: 100%; max-height: 48mm; margin: 3mm auto; border: 1px solid var(--line); border-radius: 2mm; object-fit: contain; }
+        .pdf-options { margin: 0; padding: 0; list-style: none; }
+        .pdf-options li { display: grid; grid-template-columns: 7mm 1fr; gap: 1mm; margin: 1.5mm 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+        .pdf-options li strong { color: var(--accent); }
+        .pdf-answer-box { margin-top: 3mm; padding: 3mm; border: 1px solid var(--answer-line); border-radius: 2mm; background: var(--answer); color: var(--answer-text); break-inside: avoid; page-break-inside: avoid; }
+        .pdf-answer-heading { display: flex; flex-direction: column; gap: 1mm; }
+        .pdf-answer-heading span { font-size: 8pt; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+        .pdf-answer-heading strong { font-size: 9.5pt; }
+        .pdf-answer-box p { margin: 2mm 0 0; font-size: 9pt; white-space: pre-wrap; overflow-wrap: anywhere; }
+        .pdf-page-footer { margin-top: 4mm; color: var(--muted); font-size: 8pt; text-align: center; }
+        @media print { .pdf-cover, .pdf-page { width: auto; min-height: 297mm; margin: 0; } }
         @media screen {
-          body { background: #e2e8f0; padding: 18px; }
-          .pdf-page { background: #fff; box-shadow: 0 2px 12px #64748b55; margin: 0 auto 18px; max-width: 210mm; min-height: 297mm; padding: 14mm; }
+          body { padding: 18px; background: #242a33; }
+          .pdf-cover, .pdf-page { box-shadow: 0 2px 18px #0006; margin-bottom: 18px; }
         }
-      </style></head><body>${pagesHtml}</body></html>`);
+      </style></head><body>${coverHtml}${pagesHtml}</body></html>`);
     printWindow.document.close();
     el("pdfExportModal").classList.add("hidden");
     const printImages = Array.from(printWindow.document.images);

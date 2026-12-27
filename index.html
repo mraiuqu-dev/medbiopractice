@@ -238,7 +238,7 @@
     <div class="modal-backdrop hidden" id="pdfExportModal" role="dialog" aria-modal="true" aria-labelledby="pdfExportTitle">
       <div class="modal-card pdf-export-modal">
         <div class="modal-header"><h3 id="pdfExportTitle">Download Questions as PDF</h3><button class="close-btn" id="pdfExportCloseBtn" type="button" aria-label="Close">✕</button></div>
-        <p class="modal-desc">Choose which eligible Medical Biology questions to print. Answers and explanations appear after each question, with about four questions per page. In the print dialog, choose “Save as PDF.” General Practice questions are not included.</p>
+        <p class="modal-desc">Choose which eligible Medical Biology questions to print and select a dark or light design. The pack includes lecture or module contents, images, and answers with explanations below each question. For dark backgrounds, enable Background graphics in the print dialog, then choose “Save as PDF.” General Practice questions are not included.</p>
         <label class="pdf-export-field" for="pdfExportType">Question set
           <select id="pdfExportType">
             <option value="all">All eligible exam questions</option>
@@ -250,6 +250,12 @@
         </label>
         <label class="pdf-export-field" id="pdfExportScopeWrap" for="pdfExportScope">Part to include
           <select id="pdfExportScope"></select>
+        </label>
+        <label class="pdf-export-field" for="pdfExportTheme">PDF appearance
+          <select id="pdfExportTheme">
+            <option value="dark" selected>Dark</option>
+            <option value="light">Light</option>
+          </select>
         </label>
         <div class="modal-actions"><button class="btn btn-primary" id="downloadMedbioPdfBtn" type="button">Prepare Printable PDF</button></div>
       </div>
@@ -264,6 +270,6 @@
   <script src="data/medbio-generated.js?v=41"></script>
   <script src="data/medbio-user-doctor-examples.js?v=1"></script>
   <script src="data/medbio-doctor-imports.js?v=3"></script>
-  <script src="app.js?v=32"></script>
+  <script src="app.js?v=33"></script>
 </body>
 </html>
