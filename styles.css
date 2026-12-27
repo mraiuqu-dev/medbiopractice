@@ -1761,14 +1761,16 @@ body {
   text-underline-offset: 2px;
 }
 .header-quick-links a:hover { color: #ffffff; }
-.islamic-subject-collapse {
+.islamic-subject-collapse,
+.cpit-subject-collapse {
   grid-column: 1 / -1;
   padding: 11px 14px;
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--surface);
 }
-.islamic-subject-collapse > summary {
+.islamic-subject-collapse > summary,
+.cpit-subject-collapse > summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1779,10 +1781,14 @@ body {
   cursor: pointer;
   list-style: none;
 }
-.islamic-subject-collapse > summary::-webkit-details-marker { display: none; }
-.islamic-subject-collapse > summary::after { content: "＋"; color: var(--royal); }
-.islamic-subject-collapse[open] > summary::after { content: "−"; }
-.islamic-subject-collapse > .subject-wrap { margin-top: 12px; }
+.islamic-subject-collapse > summary::-webkit-details-marker,
+.cpit-subject-collapse > summary::-webkit-details-marker { display: none; }
+.islamic-subject-collapse > summary::after,
+.cpit-subject-collapse > summary::after { content: "＋"; color: var(--royal); }
+.islamic-subject-collapse[open] > summary::after,
+.cpit-subject-collapse[open] > summary::after { content: "−"; }
+.islamic-subject-collapse > .subject-wrap,
+.cpit-subject-collapse > .subject-wrap { margin-top: 12px; }
 @media (max-width: 700px) {
   .header-quick-links { align-items: flex-start; flex-direction: column; padding-bottom: 10px; }
 }

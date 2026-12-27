@@ -5610,49 +5610,42 @@ C. Integration → sensory input → motor output
 D. Integration → motor output → sensory output
 Answer: A
 Explanation: A response pathway carries sensory input to the CNS for integration and then sends motor output to an effector.
-39. Which part of the brain is responsible for balance and motor coordination?
-A. Cerebrum
-B. Cerebellum
-C. Brain stem
-D. Hypothalamus
-Answer: B
-Explanation: The cerebellum helps coordinate movement and maintain balance.
-40. In the spinal cord, the gray matter forms a:
+39. In the spinal cord, the gray matter forms a:
 A. M-shape
 B. C-shape
 C. H-shape
 D. O-shape
 Answer: C
 Explanation: In cross-section, spinal-cord gray matter is commonly described as H-shaped.
-41. Which part of the brain acts as a relay station?
+40. Which part of the brain acts as a relay station?
 A. Hypothalamus
 B. Pons
 C. Medulla
 D. Thalamus
 Answer: D
 Explanation: The thalamus relays much sensory information to the cerebral cortex.
-42. Which structure reabsorbs cerebrospinal fluid into venous sinuses?
+41. Which structure reabsorbs cerebrospinal fluid into venous sinuses?
 A. Arachnoid villi
 B. Choroid plexus
 C. Pia mater
 D. Dural sinus
 Answer: A
 Explanation: Arachnoid villi return cerebrospinal fluid to the venous sinuses.
-43. Which meninges directly adhere to the inside surface of the skull and contain venous sinuses in their folds?
+42. Which meninges directly adhere to the inside surface of the skull and contain venous sinuses in their folds?
 A. Arachnoid mater
 B. Pia mater
 C. Dura mater
 D. Subdural membrane
 Answer: C
 Explanation: The dura mater is attached to the inner skull and forms folds that contain venous sinuses.
-44. Which option correctly matches each brain structure with its function?
+43. Which option correctly matches each brain structure with its function?
 A. Thalamus—balance; cerebellum—sensory relay; brain stem—emotional behavior; limbic system—cranial nerve origin
 B. Thalamus—sensory relay to cortex; cerebellum—balance; brain stem—origin of cranial nerves; limbic system—emotional behavior
 C. Thalamus—cranial nerve origin; cerebellum—emotional behavior; brain stem—balance; limbic system—sensory relay
 D. Thalamus—emotional behavior; cerebellum—cranial nerve origin; brain stem—sensory relay; limbic system—balance
 Answer: B
 Explanation: The thalamus relays sensory information, the cerebellum supports balance, the brain stem gives rise to cranial nerves, and the limbic system is involved in emotional behavior.
-45. Which statement about spinal nerves is correct?
+44. Which statement about spinal nerves is correct?
 A. They are purely sensory
 B. They are purely motor
 C. They only serve cranial structures
@@ -10072,45 +10065,101 @@ C. It contains an organism that cannot replicate
 D. It contains a fully virulent organism
 Answer: C
 Explanation: Inactivated vaccines contain killed organisms incapable of replication.
-27. What is delivered by a toxoid vaccine?
-A. A complete human antibody
-B. An inactivated bacterial toxin
-C. A live bacterial capsule
-D. An unmodified active toxin
-Answer: B
-Explanation: A toxoid is an inactivated toxin used to stimulate toxin-neutralizing immunity.
-28. What is a conjugate vaccine?
+27. What is a conjugate vaccine?
 A. A microbial polysaccharide linked to a carrier protein
 B. A mixture of two preformed antibodies
 C. A living virus mixed with red blood cells
 D. A vaccine with no antigen
 Answer: A
 Explanation: Conjugate vaccines chemically link a polysaccharide antigen to a carrier protein.
-29. What is characteristic of a virus-like particle vaccine?
+28. What is characteristic of a virus-like particle vaccine?
 A. It always contains a replicating virus
 B. It consists only of ready-made antibodies
 C. It cannot stimulate antibody responses
 D. Its particles resemble a virus but lack its genome
 Answer: D
 Explanation: Virus-like particles resemble viruses but do not contain the viral genome.
-30. Which reaction can commonly occur after vaccination?
+29. Which reaction can commonly occur after vaccination?
 A. Permanent loss of all immune memory
 B. Immediate bacterial infection in every recipient
 C. Mild injection-site pain or fever
 D. Anaphylaxis in most recipients
 Answer: C
 Explanation: Injection-site pain and mild fever are common expected reactions; serious reactions are rare.
-31. Does the absence of noticeable side effects prove that a vaccine failed?
+30. Does the absence of noticeable side effects prove that a vaccine failed?
 A. No, because vaccines never stimulate immunity
 B. No, an immune response can occur without noticeable side effects
 C. Yes, fever is essential for immunity
 D. Yes, every effective vaccine causes severe pain
 Answer: B
 Explanation: A person can develop an immune response without noticeable vaccine side effects.
-32. Which antibody is commonly transferred to an infant through breast milk?
+31. Which antibody is commonly transferred to an infant through breast milk?
 A. IgA
 B. IgE
 C. IgM
 D. IgD
 Answer: A
 Explanation: Breast milk provides secretory IgA, a form of passive natural immunity that helps protect infant mucosal surfaces.
+32. Which vaccine platform is represented by the first licensed example, MMR?
+A. Live attenuated whole-organism vaccine
+B. Killed whole-organism vaccine
+C. Selected-component vaccine
+D. Nucleic-acid vaccine
+Answer: A
+Explanation: MMR is a live attenuated whole-organism vaccine. Other examples in this row are BCG, oral polio (OPV), rotavirus, and varicella.
+33. Which set contains the listed examples of killed whole-organism vaccines?
+A. MMR, BCG, OPV, rotavirus, and varicella
+B. Inactivated polio (IPV), hepatitis A, rabies, and whole-cell pertussis
+C. Diphtheria, tetanus, and HPV
+D. Ebola and SARS-CoV-2
+Answer: B
+Explanation: The schedule lists IPV, hepatitis A, rabies, and whole-cell pertussis as killed whole-organism examples.
+34. Which licensed examples are paired with toxoid vaccines?
+A. Diphtheria and tetanus
+B. HPV and hepatitis B
+C. Hib and pneumococcal
+D. Ebola and SARS-CoV-2
+Answer: A
+Explanation: The toxoid row lists diphtheria and tetanus vaccines.
+35. Which examples are listed for subunit vaccines?
+A. Hepatitis B and acellular pertussis
+B. MMR and varicella
+C. Rabies and whole-cell pertussis
+D. HPV and meningococcal group B
+Answer: A
+Explanation: Subunit examples include hepatitis B and acellular pertussis.
+36. Which licensed examples are listed for virus-like particle vaccines?
+A. HPV and hepatitis B
+B. Diphtheria and tetanus
+C. IPV and hepatitis A
+D. Hib and pneumococcal
+Answer: A
+Explanation: The schedule lists HPV and hepatitis B as virus-like particle vaccine examples.
+37. Which vaccine example is listed for the outer membrane vesicle platform?
+A. Meningococcal group B
+B. Whole-cell pertussis
+C. Varicella
+D. SARS-CoV-2
+Answer: A
+Explanation: Meningococcal group B is the listed outer membrane vesicle example.
+38. Which set matches protein-polysaccharide conjugate vaccines on the schedule?
+A. Hib, pneumococcal, and meningococcal
+B. MMR, BCG, and varicella
+C. Hepatitis A, IPV, and rabies
+D. Diphtheria, tetanus, and Ebola
+Answer: A
+Explanation: The schedule lists Hib, pneumococcal, and meningococcal vaccines as protein-polysaccharide conjugates.
+39. Which licensed example uses a viral-vector vaccine platform?
+A. Ebola
+B. Hepatitis A
+C. MMR
+D. HPV
+Answer: A
+Explanation: Ebola is the listed viral-vector vaccine example.
+40. Which disease is listed as an example for nucleic-acid vaccines?
+A. SARS-CoV-2
+B. Rabies
+C. Hib
+D. Varicella
+Answer: A
+Explanation: The schedule lists SARS-CoV-2 vaccines as an example of the nucleic-acid platform.
