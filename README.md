@@ -12,8 +12,8 @@ A fast, zero-backend interactive quiz bank aligned to the **2026–2027 Medical 
 
 ## Medical Biology Exam Practice
 - The Medical Biology chooser separates **Doctor Examples** (yellow), **Past Papers** (purple), **Slide MCQs** (blue), and **Mixed Practice**, while keeping **General Practice** available.
-- Mixed Practice contains 1,451 questions across 38 lectures: 24 full modules of 60 questions plus a shorter 25th module, with an 80-minute limit for each full module. Quiz by Lecture offers the same mixed bank one lecture at a time.
-- Questions are labeled and color-coded as **Doctor Example**, **Past Paper**, or **Slide MCQ**. Each includes a correct-answer explanation and rationales for its incorrect options. The readable source bank is `lecture_mcq_bank.txt`; the site loads `data/medbio-generated.js` and `data/medbio-endocrine-doctor.js`.
+- Mixed Practice contains 1,465 questions across 38 lectures: 24 full modules of 60 questions plus a 25-question final module, with an 80-minute limit for each full module. Quiz by Lecture offers the same mixed bank one lecture at a time.
+- Questions are labeled and color-coded as **Doctor Example**, **Past Paper**, or **Slide MCQ**. After answering, students can see an explanation for every choice, including what each option means or does. The readable source bank is `lecture_mcq_bank.txt`; the site loads `data/medbio-generated.js` and `data/medbio-user-doctor-examples.js`.
 - Module timers, practice position, and answers stay in browser storage on the student's device. Archived module answers can be restored locally; no progress is uploaded or shared.
 
 ## Free Launch on GitHub Pages (2 Minutes)

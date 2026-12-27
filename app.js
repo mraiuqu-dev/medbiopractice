@@ -622,16 +622,17 @@
     const fullModuleCount = Math.floor(totalQuestions / moduleSize);
     const moduleCount = Math.ceil(totalQuestions / moduleSize);
     const buckets = Array.from({ length: moduleCount }, () => ({ count: 0, byLecture: new Map() }));
+    let nextFullModule = 0;
 
-    lectures.forEach((lecture, lectureIndex) => {
+    lectures.forEach(lecture => {
       const questions = lecture.questions || [];
-      const start = lectureIndex % Math.max(1, fullModuleCount);
       questions.forEach(question => {
         let moduleIndex = null;
         for (let offset = 0; offset < fullModuleCount; offset++) {
-          const candidate = (start + offset) % fullModuleCount;
+          const candidate = (nextFullModule + offset) % fullModuleCount;
           if (buckets[candidate].count < moduleSize) {
             moduleIndex = candidate;
+            nextFullModule = (candidate + 1) % fullModuleCount;
             break;
           }
         }
@@ -1408,38 +1409,34 @@
   function buildExplanationHtml(q, rec, order) {
     const ltr = getLetters();
     const rtl = isRtlSubj();
-    const corDisp = order.indexOf(q.answer);
-    const selDisp = order.indexOf(rec.selected);
-    const corLtr = ltr[corDisp >= 0 ? corDisp : q.answer];
-    const selLtr = ltr[selDisp >= 0 ? selDisp : rec.selected];
     const parts = [];
-
-    if (!rec.correct) {
-      const specificWrong = getWrongReason(q, rec.selected);
-      const wrongTitle = rtl ? `لماذا اختيارك (${selLtr}) غير صحيح:` : `Why your choice (${selLtr}) is incorrect:`;
-      const selectedOption = isArabicStudy() && q.options_ar ? q.options_ar[rec.selected] : q.options[rec.selected];
-      const wrongText = specificWrong
-        ? esc(specificWrong)
-        : (rtl
-            ? `اخترت «${esc(selectedOption)}»، وهو لا يطابق المطلوب في السؤال مقارنةً بالإجابة الصحيحة (${corLtr}) أدناه.`
-            : `You selected "${esc(selectedOption)}" — this does not match what the question asks. Compare it with (${corLtr}) below.`);
-      parts.push(`<div class="exp-block exp-block-wrong"><strong>${wrongTitle}</strong><span>${wrongText}</span></div>`);
+    if (!q.wrongReasons) {
+      if (!rec.correct) {
+        const selectedOption = isArabicStudy() && q.options_ar ? q.options_ar[rec.selected] : q.options[rec.selected];
+        const wrongTitle = rtl ? "شرح إجابتك:" : "About your choice:";
+        const wrongText = esc(selectedOption);
+        parts.push(`<div class="exp-block exp-block-wrong"><strong>${wrongTitle}</strong><span>${wrongText}</span></div>`);
+      }
+      const rightText = esc((isArabicStudy() ? q.explanation_ar : q.explanation) || q.options[q.answer]);
+      parts.push(`<div class="exp-block exp-block-right"><strong>${rtl ? "الإجابة الصحيحة:" : "Correct answer:"}</strong><span>${rightText}</span></div>`);
+      return parts.join("");
     }
 
-    const rightTitle = rtl ? `لماذا الإجابة (${corLtr}) هي الصحيحة:` : `Why (${corLtr}) is correct:`;
-    const rightText = esc((isArabicStudy() ? q.explanation_ar : q.explanation) || q.options[q.answer]);
-    parts.push(`<div class="exp-block exp-block-right"><strong>${rightTitle}</strong><span>${rightText}</span></div>`);
-
-    // If per-option wrongReasons exist, offer an expandable breakdown of every other distractor
-    if (q.wrongReasons) {
-      const others = order
-        .map((origIdx, dispIdx) => ({ origIdx, dispIdx, reason: getWrongReason(q, origIdx) }))
-        .filter(item => item.origIdx !== q.answer && (rec.correct || item.origIdx !== rec.selected) && item.reason);
-      if (others.length) {
-        const sumLabel = rtl ? "لماذا الخيارات الأخرى خاطئة؟" : "Why the other options are incorrect";
-        const rows = others.map(item => `<li><strong>${ltr[item.dispIdx]}.</strong> ${esc(item.reason)}</li>`).join("");
-        parts.push(`<details class="exp-distractors"><summary>${sumLabel}</summary><ul>${rows}</ul></details>`);
-      }
+    const optionRows = order.map((origIdx, dispIdx) => {
+      const option = isArabicStudy() && q.options_ar ? q.options_ar[origIdx] : q.options[origIdx];
+      const reason = origIdx === q.answer
+        ? (isArabicStudy() ? q.explanation_ar || q.explanation : q.explanation)
+        : getWrongReason(q, origIdx);
+      const label = origIdx === q.answer
+        ? (rtl ? "الإجابة الصحيحة" : "Correct answer")
+        : origIdx === rec.selected
+          ? (rtl ? "اختيارك" : "Your choice")
+          : (rtl ? "شرح الخيار" : "Option");
+      return `<li class="${origIdx === rec.selected ? "is-selected" : ""}"><strong>${ltr[dispIdx]}. ${esc(option)}</strong><span class="exp-option-label">${label}</span><p>${esc(reason || "")}</p></li>`;
+    }).join("");
+    if (optionRows) {
+      const sumLabel = rtl ? "شرح كل خيار" : "Explanation for each choice";
+      parts.push(`<details class="exp-distractors" open><summary>${sumLabel}</summary><ul>${optionRows}</ul></details>`);
     }
 
     return parts.join("");

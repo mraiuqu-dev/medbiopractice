@@ -1486,6 +1486,10 @@ body {
 .exp-distractors ul { margin: 8px 0 2px 18px; display: flex; flex-direction: column; gap: 6px; color: var(--text-muted); }
 [dir="rtl"] .exp-distractors ul { margin: 8px 18px 2px 0; }
 .exp-distractors li strong { color: var(--text); }
+.exp-distractors li.is-selected { color: var(--text); }
+.exp-option-label { display: inline-block; margin-left: 7px; color: var(--text-muted); font-size: 0.76rem; font-weight: 700; }
+.exp-distractors li p { margin: 3px 0 8px; line-height: 1.55; }
+[dir="rtl"] .exp-option-label { margin-left: 0; margin-right: 7px; }
 
 /* === NEW MEDICAL BIOLOGY PRACTICE === */
 .medbio-new-practice {
