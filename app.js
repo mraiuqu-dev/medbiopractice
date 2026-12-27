@@ -3376,6 +3376,9 @@
   function renderMedbioLectureChooser() {
     stopModuleTimer();
     const groups = getMedbioPracticeQuestions();
+    const allQuestions = groups.flatMap(group => group.questions);
+    const allMistakeIds = getMedbioLectureReviewQuestionIds(allQuestions, "mistakes");
+    const allFlaggedIds = getMedbioLectureReviewQuestionIds(allQuestions, "flagged");
     el("landingView").classList.add("hidden");
     el("medbioChoiceView").classList.add("hidden");
     el("medbioModulesView").classList.add("hidden");
@@ -3383,12 +3386,27 @@
     el("dashboardView").classList.add("hidden");
     el("quizView").classList.add("hidden");
     el("medbioLectureBankStatus").textContent = `${groups.length} lectures · all sources`;
+    el("medbioAllLectureDrillStatus").textContent =
+      `Across all lectures · ${allMistakeIds.length} mistakes · ${allFlaggedIds.length} flagged`;
+    const allMistakesButton = el("medbioAllLectureMistakesBtn");
+    allMistakesButton.disabled = allMistakeIds.length === 0;
+    allMistakesButton.textContent = `Big Drill · All Mistakes (${allMistakeIds.length})`;
+    allMistakesButton.onclick = () =>
+      startMedbioDrill(allMistakeIds, "lecture", "All Lectures", "mistakes");
+    const allFlaggedButton = el("medbioAllLectureFlaggedBtn");
+    allFlaggedButton.disabled = allFlaggedIds.length === 0;
+    allFlaggedButton.textContent = `Big Flagged · All Flagged (${allFlaggedIds.length})`;
+    allFlaggedButton.onclick = () =>
+      startMedbioDrill(allFlaggedIds, "lecture", "All Lectures", "flagged");
     el("medbioLectureGrid").innerHTML = groups.map(({ lecture, questions }) => {
       const answered = questions.filter(question => state.answers[question.id]).length;
-      const mistakeIds = questions.filter(question => state.answers[question.id] && !state.answers[question.id].correct).map(question => question.id);
-      const flaggedIds = questions.filter(question => state.bookmarks[question.id]).map(question => question.id);
+      const mistakeIds = getMedbioLectureReviewQuestionIds(questions, "mistakes");
+      const flaggedIds = getMedbioLectureReviewQuestionIds(questions, "flagged");
       const pct = questions.length ? Math.round(answered / questions.length * 100) : 0;
-      return `<article class="lecture-card medbio-lecture-card" data-generated-lecture="${esc(lecture.id)}"><div class="lec-card-top"><span class="lec-code">${esc(lecture.code)}</span><span class="lec-qcount">${questions.length} Qs</span></div><h3 class="lec-title">${esc(lecture.title)}</h3><div class="lec-progress-row"><div class="lec-progress-meta"><span>${answered}/${questions.length} answered</span><span>${pct}%</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div><div class="medbio-drill-panel"><span>Saved practice · ${mistakeIds.length} mistakes · ${flaggedIds.length} flagged</span><div class="medbio-drill-actions"><button class="btn btn-danger-outline btn-sm" data-generated-drill="${esc(lecture.id)}" data-drill-kind="mistakes" ${mistakeIds.length ? "" : "disabled"}>Auto Drill Mistakes</button><button class="btn btn-outline btn-sm" data-generated-drill="${esc(lecture.id)}" data-drill-kind="flagged" ${flaggedIds.length ? "" : "disabled"}>Drill Flagged</button></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-generated-lecture="${esc(lecture.id)}">${answered ? "Continue Lecture Quiz" : "Start Lecture Quiz"}</button>${answered ? `<button class="btn btn-outline btn-sm" data-reset-generated="${esc(lecture.id)}">Restart Lecture</button>` : ""}</div></article>`;
+      const progressClass = answered === questions.length
+        ? "is-complete"
+        : answered ? "is-in-progress" : "is-not-started";
+      return `<article class="lecture-card medbio-lecture-card ${progressClass}" data-generated-lecture="${esc(lecture.id)}"><div class="lec-card-top"><span class="lec-code">${esc(lecture.code)}</span><span class="lec-qcount">${questions.length} Qs</span></div><h3 class="lec-title">${esc(lecture.title)}</h3><div class="lec-progress-row"><div class="lec-progress-meta"><span>${answered}/${questions.length} answered</span><span>${pct}%</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div><div class="medbio-drill-panel"><span>Saved practice · ${mistakeIds.length} mistakes · ${flaggedIds.length} flagged</span><div class="medbio-drill-actions"><button class="btn btn-danger-outline btn-sm" data-generated-drill="${esc(lecture.id)}" data-drill-kind="mistakes" ${mistakeIds.length ? "" : "disabled"}>Auto Drill Mistakes</button><button class="btn btn-outline btn-sm" data-generated-drill="${esc(lecture.id)}" data-drill-kind="flagged" ${flaggedIds.length ? "" : "disabled"}>Drill Flagged</button></div></div><div class="lec-actions"><button class="btn btn-primary btn-sm" data-generated-lecture="${esc(lecture.id)}">${answered ? "Continue Lecture Quiz" : "Start Lecture Quiz"}</button>${answered ? `<button class="btn btn-outline btn-sm" data-reset-generated="${esc(lecture.id)}">Restart Lecture</button>` : ""}</div></article>`;
     }).join("");
     el("medbioLectureGrid").querySelectorAll(".medbio-lecture-card").forEach(card =>
       card.addEventListener("click", event => {
@@ -3398,11 +3416,7 @@
           const lecture = groups.find(group => group.lecture.id === drillButton.getAttribute("data-generated-drill"));
           if (!lecture) return;
           const kind = drillButton.getAttribute("data-drill-kind");
-          const questionIds = lecture.questions
-            .filter(question => kind === "mistakes"
-              ? state.answers[question.id] && !state.answers[question.id].correct
-              : !!state.bookmarks[question.id])
-            .map(question => question.id);
+          const questionIds = getMedbioLectureReviewQuestionIds(lecture.questions, kind);
           startMedbioDrill(questionIds, "lecture", lecture.lecture.title, kind);
           return;
         }
@@ -3499,6 +3513,17 @@
       lecture,
       questions: lecture.questions || []
     })).filter(group => group.questions.length);
+  }
+
+  function getMedbioLectureReviewQuestionIds(questions, kind) {
+    return [...new Set(questions
+      .filter(question => {
+        const answer = state.answers[question.id];
+        return kind === "mistakes"
+          ? answer && !answer.correct
+          : !!state.bookmarks[question.id];
+      })
+      .map(question => question.id))];
   }
 
   function updateMedbioBankStatus() {
