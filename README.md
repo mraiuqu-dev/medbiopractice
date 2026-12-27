@@ -11,8 +11,9 @@ A fast, zero-backend interactive quiz bank aligned to the **2026–2027 Medical 
 
 ## Medical Biology Exam Practice
 - The Medical Biology chooser keeps the existing **General Practice** bank separate from the gold-highlighted **Recommended Exam Practice** bank.
-- Recommended practice contains 1,440 questions across 38 in-scope lectures, with two routes: 24 mixed modules covering every question once (60 questions per 80-minute module), or a lecture picker that quizzes one selected lecture.
-- Every recommended question is labeled and color-coded as **Slide MCQ**, **Doctor Example**, or **Past Paper**. Slide numbers appear in the quiz when mapped. The readable source bank is `lecture_mcq_bank.txt`; the site loads `data/medbio-generated.js`.
+- Recommended practice contains 1,457 questions across 38 in-scope lectures, with two routes: 24 original 60-question modules plus a supplemental module for newly imported doctor and picture-based past-paper questions, or a lecture picker that quizzes one selected lecture. Existing module assignments and per-question progress remain stable when questions are added.
+- Every recommended question is labeled and color-coded as **Slide MCQ**, **Doctor Example**, or **Past Paper**. Slide numbers appear in the quiz when mapped. The original readable bank is `lecture_mcq_bank.txt`; imported handout and picture-based past-paper questions are in `data/medbio-doctor-imports.js`, with the latter's figures in `data/images/`.
+- The Medical Biology practice chooser can export doctor examples, a selected lecture quiz, modules, past papers, or the full eligible exam bank to a print-ready document. Each page is laid out for about four questions, with each answer and explanation immediately after its question; choose **Save as PDF** in the browser print dialog. General Practice questions are not included.
 - Module timers, practice position, and answers are saved locally in the browser, so a timed module can be resumed. The chooser also links to the Medical Biology slide-summary Drive folder.
 
 ## Free Launch on GitHub Pages (2 Minutes)

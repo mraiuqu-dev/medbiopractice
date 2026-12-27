@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
   <header class="site-header">
@@ -46,6 +46,10 @@
       <div class="dash-home-row">
         <button class="btn btn-ghost btn-sm" id="medbioChooseHomeBtn">← Home (All Subjects)</button>
       </div>
+      <div class="pdf-export-entry">
+        <div><strong>Printable question sets</strong><small>Choose doctor examples, lecture quizzes, modules, past papers, or all eligible exam questions.</small></div>
+        <button class="btn btn-outline" id="pdfExportOpenBtn" type="button">Download Questions as PDF</button>
+      </div>
       <div class="medbio-new-practice" aria-labelledby="medbioNewPracticeTitle">
         <div class="medbio-new-heading">
           <div>
@@ -56,14 +60,14 @@
           <span class="medbio-bank-status" id="medbioBankStatus" role="status">Loading question bank…</span>
         </div>
         <div class="medbio-mode-grid">
-          <article class="medbio-mode-card">
-            <div class="medbio-mode-label">General Practice</div>
+          <details class="medbio-mode-card medbio-general-card">
+            <summary class="medbio-mode-label">General Practice <span aria-hidden="true">▾</span></summary>
             <p class="medbio-mode-description" dir="auto">شامل كل شيء — all slide content, with nothing deleted. No doctors’ extra questions or instructions.</p>
             <div class="medbio-mode-actions">
               <button class="btn btn-primary btn-sm" id="medbioGeneralAllBtn">Open General Practice</button>
               <button class="btn btn-outline btn-sm" id="medbioGeneralMixedBtn">Random Quiz · 2 per lecture</button>
             </div>
-          </article>
+          </details>
           <article class="medbio-mode-card medbio-mode-card-recommended">
             <div class="medbio-recommended-ribbon">RECOMMENDED</div>
             <div class="medbio-mode-label">Recommended Exam Practice</div>
@@ -92,7 +96,7 @@
           <div>
             <span class="medbio-new-kicker">RECOMMENDED EXAM PRACTICE</span>
             <h2 id="medbioModulesTitle">Practice All in Modules</h2>
-            <p>Questions are mixed across all lectures, and every question is included once. Each 60-question module has an 80-minute target; you can keep answering in overtime.</p>
+            <p>Questions are mixed across all lectures, and every question is included once. Modules contain up to 60 questions; the final module may be shorter, with time scaled to its question count.</p>
           </div>
           <span class="medbio-bank-status" id="medbioModulesStatus" role="status"></span>
         </div>
@@ -165,7 +169,7 @@
       </div>
       <div class="quiz-subbar">
         <div class="subbar-left"><span id="modeBanner" class="mode-badge hidden"></span><label class="toggle-chip"><input type="checkbox" id="shuffleToggle" /><span>Shuffle Order</span></label><label class="toggle-chip hidden" id="hideOptionalWrap"><input type="checkbox" id="hideOptionalToggle" /><span>Skip Optional Qs</span></label></div>
-        <div class="subbar-right"><button class="btn btn-sm btn-outline hidden" id="studyArabicToggle">العربية</button><button class="btn btn-sm btn-outline" id="finishEarlyBtn">Summary & Mistakes</button><button class="btn btn-sm btn-danger-outline" id="resetLectureBtn">Reset Lecture</button></div>
+        <div class="subbar-right"><button class="btn btn-sm btn-outline hidden" id="studyArabicToggle">العربية</button><button class="btn btn-sm btn-outline" id="finishEarlyBtn">Summary & Mistakes</button><div class="autodrill-block hidden" id="autodrillBlock"><button class="btn btn-sm btn-primary" id="autodrillBtn" type="button">Auto-Drill Flagged Questions (0)</button><small>Practice all questions you flagged in this lecture. Your saved lecture progress stays unchanged.</small></div><button class="btn btn-sm btn-danger-outline" id="resetLectureBtn">Reset Lecture</button></div>
       </div>
       <div class="progress-track md quiz-progress-bar"><div class="progress-fill" id="quizProgressFill" style="width:0%"></div></div>
       <div class="q-nav-strip" id="qNavStrip"></div>
@@ -173,6 +177,7 @@
         <div class="q-card-header"><div class="q-meta-left"><span class="q-number-badge" id="qNumberBadge"></span><span class="q-source-badge hidden" id="qSourceBadge"></span><span class="q-optional-badge hidden" id="qOptionalBadge">Optional · PDF Note</span></div><button class="flag-btn" id="flagBtn"><span id="flagBtnText">Flag</span></button></div>
         <div class="study-note-banner hidden" id="studyNoteBanner"></div>
         <h3 class="q-stem" id="qStem"></h3>
+        <figure class="q-image-wrap hidden" id="qImageWrap"><img id="qImage" alt="" /></figure>
         <div class="options-list" id="optionsList"></div>
         <div class="explanation-box hidden" id="explanationBox"><div class="exp-header"><span class="exp-verdict" id="expVerdict"></span><span class="exp-key" id="expKey"></span></div><div class="exp-body" id="expBody"></div><div class="exp-report" id="expReport">If there are mistakes, please send it to me through <a href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot</a> ↗</div></div>
         <div class="q-footer"><button class="btn btn-outline" id="prevBtn">← Previous</button><div class="q-shortcuts-hint" id="qShortcutsHint">Keys: A–D · ←/→ · F flag</div><button class="btn btn-primary" id="nextBtn">Next Question →</button></div>
@@ -197,6 +202,25 @@
       <div class="modal-actions"><button class="btn btn-primary" id="exportProgressBtn">Download Progress (.json)</button><label class="btn btn-outline">Restore Progress (.json)<input type="file" id="importProgressInput" accept=".json" hidden /></label><button class="btn btn-danger-outline" id="wipeAllProgressBtn">Clear All Device Progress</button></div>
       <div id="backupFeedback" class="backup-feedback hidden"></div>
     </div>
+    <div class="modal-backdrop hidden" id="pdfExportModal" role="dialog" aria-modal="true" aria-labelledby="pdfExportTitle">
+      <div class="modal-card pdf-export-modal">
+        <div class="modal-header"><h3 id="pdfExportTitle">Download Questions as PDF</h3><button class="close-btn" id="pdfExportCloseBtn" type="button" aria-label="Close">✕</button></div>
+        <p class="modal-desc">Choose which eligible Medical Biology questions to print. Answers and explanations appear after each question, with about four questions per page. In the print dialog, choose “Save as PDF.” General Practice questions are not included.</p>
+        <label class="pdf-export-field" for="pdfExportType">Question set
+          <select id="pdfExportType">
+            <option value="all">All eligible exam questions</option>
+            <option value="doctor">Doctor examples</option>
+            <option value="lecture">Quiz by lecture</option>
+            <option value="module">Modules</option>
+            <option value="past">Past papers</option>
+          </select>
+        </label>
+        <label class="pdf-export-field" id="pdfExportScopeWrap" for="pdfExportScope">Part to include
+          <select id="pdfExportScope"></select>
+        </label>
+        <div class="modal-actions"><button class="btn btn-primary" id="downloadMedbioPdfBtn" type="button">Prepare Printable PDF</button></div>
+      </div>
+    </div>
   </div>
   <footer class="site-footer">
     <div class="container">
@@ -204,7 +228,7 @@
     </div>
   </footer>
   <script src="data/drive-links.js?v=6"></script><script src="data/phy101.js?v=35"></script><script src="data/cpit110.js?v=16"></script><script src="data/cpit-selflearn.js?v=3"></script><script src="data/cpit-selflearn-chapters4-7.js?v=1"></script><script src="data/cpit-selflearn-slides.js?v=1"></script><script src="data/cpit-sample-questions.js?v=1"></script><script src="data/islamic101.js?v=12"></script>
-  <script src="data/medbio-generated.js?v=34"></script>
-  <script src="app.js?v=20"></script>
+  <script src="data/medbio-generated.js?v=34"></script><script src="data/medbio-doctor-imports.js?v=2"></script>
+  <script src="app.js?v=22"></script>
 </body>
 </html>

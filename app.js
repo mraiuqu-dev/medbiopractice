@@ -12,10 +12,35 @@
   const CPIT_SAMPLE_QUESTIONS = window.CPIT_SAMPLE_QUESTIONS || null;
   const SUBJECTS = [window.SUBJECT_PHY101, window.SUBJECT_CPIT110, window.SUBJECT_ISLAMIC101].filter(Boolean);
   const SUBJECT_MAP = {}, LECTURE_MAP = {}, QUESTION_MAP = {};
-  const MEDBIO_GENERATED = window.MEDBIO_GENERATED || { lectures: [] };
+  const MEDBIO_BASE = window.MEDBIO_GENERATED || { lectures: [] };
+  const MEDBIO_BASE_LECTURES = MEDBIO_BASE.lectures || [];
+  const MEDBIO_BASE_QUESTION_IDS = new Set(
+    MEDBIO_BASE_LECTURES.flatMap(lecture => lecture.questions || []).map(question => question.id)
+  );
+  const MEDBIO_DOCTOR_IMPORTS = window.MEDBIO_DOCTOR_IMPORTS || [];
+  const MEDBIO_IMPORTED_QUESTION_IDS = new Set();
+  const MEDBIO_GENERATED = {
+    ...MEDBIO_BASE,
+    lectures: MEDBIO_BASE_LECTURES.map(lecture => {
+      const imported = MEDBIO_DOCTOR_IMPORTS.find(group => group.lectureId === lecture.id);
+      if (!imported) return lecture;
+      imported.questions.forEach(question => {
+        if (MEDBIO_BASE_QUESTION_IDS.has(question.id) || MEDBIO_IMPORTED_QUESTION_IDS.has(question.id)) {
+          throw new Error(`Duplicate Medical Biology question ID: ${question.id}`);
+        }
+        MEDBIO_IMPORTED_QUESTION_IDS.add(question.id);
+      });
+      return { ...lecture, questions: [...(lecture.questions || []), ...imported.questions] };
+    })
+  };
+  MEDBIO_DOCTOR_IMPORTS.forEach(group => {
+    if (!MEDBIO_BASE_LECTURES.some(lecture => lecture.id === group.lectureId)) {
+      throw new Error(`Unknown lecture for doctor questions: ${group.lectureId}`);
+    }
+  });
   const MEDBIO_MODULE_LAYOUT_VERSION = (() => {
     let hash = 2166136261;
-    const ids = (MEDBIO_GENERATED.lectures || []).flatMap(lecture => lecture.questions || []).map(question => question.id);
+    const ids = MEDBIO_BASE_LECTURES.flatMap(lecture => lecture.questions || []).map(question => question.id);
     for (const character of `all-lectures-v2:${ids.join("|")}`) {
       hash ^= character.charCodeAt(0);
       hash = Math.imul(hash, 16777619);
@@ -207,12 +232,24 @@
     mode === "medbio-recommended-lecture" || mode === "medbio-module";
 
   function modeLabel() {
+    if (session.mode === "lecture-autodrill") return "Flagged Questions Auto-Drill";
     if (session.mode === "bookmarks") return "Flagged Questions Mode";
     if (session.mode === "general-mixed") return "General Practice Mixed Quiz";
     if (session.mode === "medbio-module") return session.moduleReviewMode ? "Module Review" : session.moduleTimedOut ? "Overtime · Continue Answering" : "Timed Module";
     if (session.mode === "medbio-recommended-lecture") return "Recommended Lecture Quiz";
     if (session.mode === "medbio-recommended") return "Recommended Exam Practice";
     return "Mistakes Retry Mode — Answer correctly to clear!";
+  }
+
+  function updateAutodrillButton() {
+    const isLectureQuiz = ["lecture", "medbio-recommended-lecture"].includes(session.mode) &&
+      !!(session.lectureId || session.generatedLectureId);
+    const flaggedCount = isLectureQuiz
+      ? session.questionIds.filter(id => state.bookmarks[id]).length
+      : 0;
+    el("autodrillBlock").classList.toggle("hidden", !isLectureQuiz);
+    el("autodrillBtn").textContent = `Auto-Drill Flagged Questions (${flaggedCount})`;
+    el("autodrillBtn").disabled = flaggedCount === 0;
   }
 
   function setGlobalStudyLanguage(ar) {
@@ -354,6 +391,8 @@
           questionIds: session.questionIds,
           optionOrders: session.optionOrders,
           sessionAnswers: session.sessionAnswers,
+          autodrillReturnSession: session.autodrillReturnSession || null,
+          autodrillReturnView: session.autodrillReturnView || null,
           moduleIndex: session.moduleIndex,
           timerDeadlineAt: session.timerDeadlineAt,
           moduleReviewMode: session.moduleReviewMode,
@@ -411,11 +450,13 @@
     const hasOpt = session.mode === "lecture" && LECTURE_MAP[session.lectureId] && LECTURE_MAP[session.lectureId].questions.some(q => q.optional);
     el("hideOptionalWrap").classList.toggle("hidden", !hasOpt); el("hideOptionalToggle").checked = session.hideOptional;
     el("resetLectureBtn").classList.toggle("hidden", isR);
+    updateAutodrillButton();
     el("studyArabicToggle").classList.toggle("hidden", !isSelfLearnSession());
     el("studyArabicToggle").textContent = isArabicStudy() ? "English" : "العربية";
     applyStudyQuizLabels();
     if (!isSelfLearnSession()) {
-      el("backToDashBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
+      el("backToDashBtn").textContent = session.mode === "lecture-autodrill" ? "← Return to Lecture Quiz" :
+        session.mode === "medbio-module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ? "← Practice Choices" : "← All Lectures";
       el("summaryBackBtn").textContent = session.mode === "medbio-module" ? "← Module List" :
@@ -460,6 +501,8 @@
           questionIds: validIds,
           optionOrders: ss.optionOrders || {},
           sessionAnswers: ss.sessionAnswers || {},
+          autodrillReturnSession: ss.autodrillReturnSession || null,
+          autodrillReturnView: ss.autodrillReturnView || null,
           moduleIndex: Number.isInteger(ss.moduleIndex) ? ss.moduleIndex : null,
           timerDeadlineAt: Number.isFinite(ss.timerDeadlineAt) ? ss.timerDeadlineAt : null,
           moduleReviewMode: !!ss.moduleReviewMode,
@@ -556,7 +599,7 @@
   }
 
   function getMedbioModules() {
-    const lectures = MEDBIO_GENERATED.lectures || [];
+    const lectures = MEDBIO_BASE_LECTURES;
     const moduleSize = 60;
     const totalQuestions = lectures.reduce((count, lecture) => count + (lecture.questions || []).length, 0);
     const moduleCount = Math.ceil(totalQuestions / moduleSize);
@@ -584,7 +627,7 @@
       });
     });
 
-    return buckets.map((bucket, index) => {
+    const modules = buckets.map((bucket, index) => {
       const groups = lectures
         .map(lecture => bucket.byLecture.get(lecture.id) || [])
         .filter(group => group.length);
@@ -609,6 +652,199 @@
         questionIds: moduleQuestions.map(question => question.id),
         durationMs: moduleQuestions.length * 80 * 1000
       };
+    });
+    const importedQuestions = (MEDBIO_GENERATED.lectures || [])
+      .flatMap(lecture => lecture.questions || [])
+      .filter(question => MEDBIO_IMPORTED_QUESTION_IDS.has(question.id));
+    for (let offset = 0; offset < importedQuestions.length; offset += moduleSize) {
+      const questions = importedQuestions.slice(offset, offset + moduleSize);
+      const index = modules.length;
+      modules.push({
+        index,
+        number: index + 1,
+        questions,
+        questionIds: questions.map(question => question.id),
+        durationMs: questions.length * 80 * 1000
+      });
+    }
+    return modules;
+  }
+
+  function updatePdfExportScope() {
+    const type = el("pdfExportType").value;
+    const scope = el("pdfExportScope");
+    const scopeWrap = el("pdfExportScopeWrap");
+    if (type === "all") {
+      scopeWrap.classList.add("hidden");
+      scope.innerHTML = "";
+      return;
+    }
+
+    const groups = MEDBIO_GENERATED.lectures || [];
+    const lecturesWithSource = sourceType => groups.filter(lecture =>
+      (lecture.questions || []).some(question => question.sourceType === sourceType)
+    );
+    let options = [];
+    if (type === "doctor") {
+      options = [
+        ["all", "All doctor examples"],
+        ...lecturesWithSource("doctor").map(lecture => [lecture.id, `${lecture.code} · ${lecture.title}`])
+      ];
+    } else if (type === "past") {
+      options = [
+        ["all", "All past papers"],
+        ...lecturesWithSource("past").map(lecture => [lecture.id, `${lecture.code} · ${lecture.title}`])
+      ];
+    } else if (type === "lecture") {
+      options = [
+        ["all", "All lectures"],
+        ...groups.filter(lecture => (lecture.questions || []).length)
+          .map(lecture => [lecture.id, `${lecture.code} · ${lecture.title}`])
+      ];
+    } else if (type === "module") {
+      options = [
+        ["all", "All modules"],
+        ...getMedbioModules().map(module => [String(module.index), `Module ${module.number} · ${module.questions.length} questions`])
+      ];
+    }
+    scope.innerHTML = options.map(([value, label]) =>
+      `<option value="${esc(value)}">${esc(label)}</option>`
+    ).join("");
+    scopeWrap.classList.remove("hidden");
+  }
+
+  function downloadMedbioQuestionsPdf() {
+    const type = el("pdfExportType").value;
+    const scope = el("pdfExportScope").value;
+    const groups = MEDBIO_GENERATED.lectures || [];
+    const lectureById = new Map(groups.map(lecture => [lecture.id, lecture]));
+    const questionDetails = new Map(groups.flatMap(lecture =>
+      (lecture.questions || []).map(question => [question.id, {
+        ...question,
+        lectureId: lecture.id,
+        lectureCode: lecture.code,
+        lectureTitle: lecture.title
+      }])
+    ));
+    const allQuestions = [...questionDetails.values()];
+    let questions = [];
+    let title = "Medical Biology Question Bank";
+
+    if (type === "doctor" || type === "past") {
+      const sourceType = type === "doctor" ? "doctor" : "past";
+      questions = allQuestions.filter(question =>
+        question.sourceType === sourceType && (scope === "all" || question.lectureId === scope)
+      );
+      if (scope !== "all") {
+        const lecture = lectureById.get(scope);
+        title = `${lecture ? `${lecture.code} · ${lecture.title} — ` : ""}${type === "doctor" ? "Doctor Examples" : "Past Papers"}`;
+      } else {
+        title = type === "doctor" ? "All Doctor Examples" : "All Past Papers";
+      }
+    } else if (type === "lecture") {
+      const lecture = scope === "all" ? null : lectureById.get(scope);
+      questions = lecture
+        ? (lecture.questions || []).map(question => questionDetails.get(question.id))
+        : allQuestions;
+      title = lecture ? `${lecture.code} · ${lecture.title}` : "All Lecture Quizzes";
+    } else if (type === "module") {
+      const modules = getMedbioModules();
+      const selectedModules = scope === "all"
+        ? modules
+        : modules.filter(module => module.index === Number(scope));
+      questions = selectedModules.flatMap(module =>
+        module.questionIds.map(id => questionDetails.get(id)).filter(Boolean)
+      );
+      title = scope === "all" ? "All Recommended Exam Modules" : `Module ${selectedModules[0]?.number || ""}`;
+    } else {
+      questions = allQuestions;
+      title = "All Eligible Medical Biology Questions";
+    }
+
+    if (!questions.length) {
+      alert("There are no questions in the selected PDF export.");
+      return;
+    }
+    const printWindow = window.open("", "_blank");
+    if (!printWindow) {
+      alert("Allow pop-ups for this site to prepare the printable PDF.");
+      return;
+    }
+
+    const pages = [];
+    for (let offset = 0; offset < questions.length; offset += 4) {
+      pages.push(questions.slice(offset, offset + 4));
+    }
+    const pagesHtml = pages.map((page, pageIndex) => `
+      <section class="pdf-page">
+        <header class="pdf-header">
+          <h1>${esc(title)}</h1>
+          <p>${questions.length} questions · Page ${pageIndex + 1} of ${pages.length}</p>
+        </header>
+        ${page.map((question, questionIndex) => {
+          const number = pageIndex * 4 + questionIndex + 1;
+          const answerLetter = LETTERS[question.answer] || "?";
+          const sourceLabel = question.sourceType === "doctor" ? "Doctor Example"
+            : question.sourceType === "past" ? "Past Paper" : "Slide MCQ";
+          return `
+            <article class="pdf-question">
+              <div class="pdf-question-meta">${esc(question.lectureCode || "")} · ${esc(question.lectureTitle || "")} · ${sourceLabel}</div>
+              <h2>${number}. ${esc(question.q)}</h2>
+              ${question.image ? `<img class="pdf-question-image" src="${esc(question.image)}" alt="${esc(question.imageAlt || "Question figure")}">` : ""}
+              <ul>${(question.options || []).map((option, index) =>
+                `<li><strong>${LETTERS[index] || ""}.</strong> ${esc(option)}</li>`
+              ).join("")}</ul>
+              <p class="pdf-answer"><strong>Answer: ${answerLetter}. ${esc(question.options?.[question.answer] || "")}</strong></p>
+              <p class="pdf-explanation"><strong>Explanation:</strong> ${esc(question.explanation || "No explanation is provided for this question in the source bank.")}</p>
+            </article>
+          `;
+        }).join("")}
+      </section>
+    `).join("");
+    printWindow.document.open();
+    printWindow.document.write(`<!doctype html>
+      <html lang="en"><head><base href="${esc(new URL(".", window.location.href).href)}"><meta charset="utf-8"><title>${esc(title)}</title>
+      <style>
+        @page { size: A4; margin: 14mm; }
+        * { box-sizing: border-box; }
+        body { margin: 0; color: #172033; font: 10pt/1.35 Arial, sans-serif; }
+        .pdf-page { break-after: page; page-break-after: always; }
+        .pdf-page:last-child { break-after: auto; page-break-after: auto; }
+        .pdf-header { border-bottom: 2px solid #334155; margin-bottom: 10px; padding-bottom: 6px; }
+        .pdf-header h1 { font-size: 15pt; margin: 0 0 3px; }
+        .pdf-header p { color: #475569; font-size: 9pt; margin: 0; }
+        .pdf-question { border-bottom: 1px solid #cbd5e1; break-inside: avoid; page-break-inside: avoid; padding: 3px 0 9px; margin: 0 0 8px; }
+        .pdf-question-meta { color: #475569; font-size: 8pt; font-weight: 700; margin-bottom: 3px; }
+        .pdf-question h2 { font-size: 10.5pt; line-height: 1.3; margin: 0 0 5px; }
+        .pdf-question-image { display: block; max-width: 100%; max-height: 50mm; object-fit: contain; margin: 4px auto; }
+        .pdf-question ul { list-style: none; margin: 0; padding: 0; }
+        .pdf-question li { margin: 2px 0; }
+        .pdf-answer { margin: 6px 0 2px; }
+        .pdf-explanation { margin: 2px 0 0; }
+        @media screen {
+          body { background: #e2e8f0; padding: 18px; }
+          .pdf-page { background: #fff; box-shadow: 0 2px 12px #64748b55; margin: 0 auto 18px; max-width: 210mm; min-height: 297mm; padding: 14mm; }
+        }
+      </style></head><body>${pagesHtml}</body></html>`);
+    printWindow.document.close();
+    el("pdfExportModal").classList.add("hidden");
+    const printImages = Array.from(printWindow.document.images);
+    Promise.all(printImages.map(image => image.complete
+      ? Promise.resolve(image.naturalWidth > 0)
+      : new Promise(resolve => {
+          image.addEventListener("load", () => resolve(true), { once: true });
+          image.addEventListener("error", () => resolve(false), { once: true });
+        })
+    )).then(imagesLoaded => {
+      if (imagesLoaded.some(loaded => !loaded)) {
+        printWindow.close();
+        alert("A question image could not be loaded, so the PDF was not prepared.");
+        return;
+      }
+      setTimeout(() => {
+        printWindow.focus();
+        printWindow.print();
+      }, 100);
     });
   }
 
@@ -1129,10 +1365,58 @@
     openQuiz();
   }
 
-  function openQuiz() {
+  function startAutodrill(questionIds, returnSession = session) {
+    const lectureId = returnSession.lectureId || returnSession.generatedLectureId;
+    const lecture = LECTURE_MAP[lectureId] ||
+      (MEDBIO_GENERATED.lectures || []).find(item => item.id === lectureId);
+    if (!lecture || !questionIds.length) return;
+    const returnView = returnSession.autodrillReturnView ||
+      (el("summaryCard").classList.contains("hidden") ? "quiz" : "summary");
+    const parentSession = {
+      ...returnSession,
+      questionIds: returnSession.questionIds.slice(),
+      optionOrders: { ...returnSession.optionOrders },
+      sessionAnswers: { ...(returnSession.sessionAnswers || {}) },
+      autodrillReturnView: returnView
+    };
+    session = {
+      mode: "lecture-autodrill",
+      lectureId: returnSession.lectureId || null,
+      generatedLectureId: returnSession.generatedLectureId || null,
+      title: `${lecture.title} — Flagged Questions Auto-Drill`,
+      kicker: `${lecture.code} · ${questionIds.length} Flagged Questions`,
+      questionIds: questionIds.slice(),
+      optionOrders: {},
+      sessionAnswers: {},
+      index: 0,
+      shuffle: false,
+      hideOptional: false,
+      autodrillReturnSession: parentSession,
+      autodrillReturnView: returnView
+    };
+    openQuiz();
+  }
+
+  function resumeAutodrillReturn() {
+    if (!session.autodrillReturnSession) return renderDashboard();
+    const savedSession = session.autodrillReturnSession;
+    const returnToSummary = session.autodrillReturnView === "summary";
+    session = {
+      ...savedSession,
+      questionIds: savedSession.questionIds.slice(),
+      optionOrders: { ...savedSession.optionOrders },
+      sessionAnswers: { ...(savedSession.sessionAnswers || {}) }
+    };
+    openQuiz(true);
+    if (returnToSummary) showSummary();
+  }
+
+  function openQuiz(preserveOptionOrders = false) {
     stopModuleTimer();
-    session.optionOrders = {};
-    session.questionIds.forEach(qid => { session.optionOrders[qid] = buildOptionOrder(QUESTION_MAP[qid]); });
+    if (!preserveOptionOrders) {
+      session.optionOrders = {};
+      session.questionIds.forEach(qid => { session.optionOrders[qid] = buildOptionOrder(QUESTION_MAP[qid]); });
+    }
     el("landingView").classList.add("hidden"); el("medbioChoiceView").classList.add("hidden"); el("medbioModulesView").classList.add("hidden"); el("medbioLectureChooserView").classList.add("hidden"); el("dashboardView").classList.add("hidden"); el("quizView").classList.remove("hidden");
     if (el("switchSubjectBtn")) el("switchSubjectBtn").classList.remove("hidden");
     el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden");
@@ -1147,6 +1431,7 @@
     const hasOpt = session.mode === "lecture" && LECTURE_MAP[session.lectureId].questions.some(q => q.optional);
     el("hideOptionalWrap").classList.toggle("hidden", !hasOpt); el("hideOptionalToggle").checked = session.hideOptional;
     el("resetLectureBtn").classList.toggle("hidden", isR);
+    updateAutodrillButton();
     el("studyArabicToggle").classList.toggle("hidden", !isSelfLearnSession());
     el("studyArabicToggle").textContent = isArabicStudy() ? "English" : "العربية";
     applyStudyQuizLabels();
@@ -1163,8 +1448,12 @@
   const getRec = id => session.mode === "lecture" ? (state.answers[id] || null) : (session.sessionAnswers[id] || null);
   function setRec(id, origIdx) {
     const q = QUESTION_MAP[id], r = { selected: origIdx, correct: origIdx === q.answer, timestamp: Date.now() };
-    state.answers[id] = r; saveState();
-    if (session.mode !== "lecture") session.sessionAnswers[id] = r;
+    if (session.mode === "lecture") {
+      state.answers[id] = r;
+      saveState();
+    } else {
+      session.sessionAnswers[id] = r;
+    }
   }
 
   function getWrongReason(q, origIdx) {
@@ -1260,7 +1549,18 @@
     el("studyNoteBanner").classList.toggle("hidden", !studyNote); if (studyNote) el("studyNoteBanner").textContent = studyNote;
     el("flagBtn").classList.toggle("flagged", !!state.bookmarks[qid]);
     el("flagBtnText").textContent = isArabicStudy() ? (state.bookmarks[qid] ? "تم وضع علامة" : "ضع علامة") : (state.bookmarks[qid] ? "Flagged" : "Flag");
+    updateAutodrillButton();
     el("qStem").textContent = isArabicStudy() ? (q.q_ar || q.q) : q.q;
+    const qImageWrap = el("qImageWrap");
+    const qImage = el("qImage");
+    qImageWrap.classList.toggle("hidden", !q.image);
+    if (q.image) {
+      qImage.src = q.image;
+      qImage.alt = q.imageAlt || "Question figure";
+    } else {
+      qImage.removeAttribute("src");
+      qImage.alt = "";
+    }
 
     el("optionsList").innerHTML = order.map((origIdx, dispIdx) => {
       const c = ["option-btn"];
@@ -1285,8 +1585,8 @@
       eb.classList.remove("hidden", "is-correct", "is-wrong");
       eb.classList.add(rec.correct ? "is-correct" : "is-wrong");
       el("expVerdict").textContent = isRtlSubj()
-        ? (rec.correct ? "✓ إجابة صحيحة!" : "✕ إجابة خاطئة — أُضيفت لقائمة الأخطاء")
-        : (rec.correct ? "✓ Correct!" : "✕ Incorrect — Added to Mistakes");
+        ? (rec.correct ? "✓ إجابة صحيحة!" : `✕ ${session.mode === "lecture-autodrill" ? "إجابة خاطئة — حاول مرة أخرى" : "إجابة خاطئة — أُضيفت لقائمة الأخطاء"}`)
+        : (rec.correct ? "✓ Correct!" : session.mode === "lecture-autodrill" ? "✕ Incorrect — Try again" : "✕ Incorrect — Added to Mistakes");
       el("expKey").textContent = isRtlSubj() ? `الإجابة الصحيحة: ${corLtr}` : `Correct Answer: ${corLtr}`;
       el("expBody").innerHTML = buildExplanationHtml(q, rec, order);
     } else {
@@ -1348,6 +1648,10 @@
       ? `${un} unanswered question${un === 1 ? "" : "s"} remain. Review them without a timer before moving on.`
       : allModulesComplete ? `You answered all ${totalModuleQuestions} questions across every module.`
       : moduleComplete ? `You finished Module ${session.moduleIndex + 1}. Continue with the next unfinished module when ready.`
+      : session.mode === "lecture-autodrill"
+        ? wrg || un
+          ? `${wrg + un} flagged question${wrg + un === 1 ? "" : "s"} still need another try. Your original lecture answers and progress are unchanged.`
+          : "You answered every flagged question correctly. Your original lecture answers and progress are unchanged."
       : isArabicStudy()
         ? (wrg ? `أخطأت في ${wrg} سؤال. أعد الإجابة عن الأخطاء أدناه.` : "لا توجد أخطاء في هذا الاختبار.")
         : wrg ? `You missed ${wrg} question${wrg > 1 ? "s" : ""}. Retake just your mistakes below!` : "Zero mistakes in this session!";
@@ -1361,11 +1665,21 @@
       el("summaryHomeBtn").textContent = isArabicStudy() ? "⌂ الصفحة الرئيسية" : "⌂ Home";
       el("mistakesReviewWrap").querySelector("h3").textContent = isArabicStudy() ? "راجع أخطاءك" : "Review Your Mistakes";
     }
+    if (session.mode === "lecture-autodrill") {
+      el("summaryHeadline").textContent = wrg || un ? "Auto-Drill Review" : "All Flagged Questions Solved";
+      el("summaryBackBtn").textContent = "← Return to Lecture Quiz";
+    }
 
     const rm = el("retakeMistakesBtn"); rm.classList.toggle("hidden", !ms.length);
     if (ms.length) {
-      rm.textContent = isArabicStudy() ? `أعد الأخطاء فقط (${ms.length})` : `Retake Mistakes Only (${ms.length})`;
+      rm.textContent = session.mode === "lecture-autodrill"
+        ? `Retry Flagged Questions Missed (${ms.length})`
+        : isArabicStudy() ? `أعد الأخطاء فقط (${ms.length})` : `Retake Mistakes Only (${ms.length})`;
       rm.onclick = () => {
+        if (session.mode === "lecture-autodrill") {
+          startAutodrill(ms.map(item => item.q.id), session.autodrillReturnSession);
+          return;
+        }
         if (isSelfLearnSession()) {
           if (session.studySource) {
             startCpitPracticeQuiz(session.studySource, ms.map(x => x.q.id));
@@ -1394,7 +1708,9 @@
       cu.onclick = () => { session.index = unIdx[0]; el("questionCard").classList.remove("hidden"); el("summaryCard").classList.add("hidden"); renderQ(); };
     }
 
-    const rf = el("retakeFullBtn"); rf.classList.toggle("hidden", !session.lectureId); rf.onclick = () => resetLec(true);
+    const rf = el("retakeFullBtn");
+    rf.classList.toggle("hidden", !session.lectureId || session.mode === "lecture-autodrill");
+    rf.onclick = () => resetLec(true);
     const nextModuleBtn = el("nextMedbioModuleBtn");
     const nextModule = modules.find(module => !isModuleComplete(module));
     const canStartNextModule = moduleComplete && !allModulesComplete && !!nextModule;
@@ -1453,7 +1769,18 @@
   ["dashHomeBtn", "quizHomeBtn", "summaryHomeBtn"].forEach(id => { if (el(id)) el(id).addEventListener("click", renderLanding); });
   el("medbioChooseHomeBtn").addEventListener("click", renderLanding);
   el("medbioPracticeModesBtn").addEventListener("click", renderMedbioChooser);
+  el("pdfExportOpenBtn").addEventListener("click", () => {
+    updatePdfExportScope();
+    el("pdfExportModal").classList.remove("hidden");
+  });
+  el("pdfExportCloseBtn").addEventListener("click", () => el("pdfExportModal").classList.add("hidden"));
+  el("pdfExportModal").addEventListener("click", event => {
+    if (event.target === el("pdfExportModal")) el("pdfExportModal").classList.add("hidden");
+  });
+  el("pdfExportType").addEventListener("change", updatePdfExportScope);
+  el("downloadMedbioPdfBtn").addEventListener("click", downloadMedbioQuestionsPdf);
   const returnFromQuiz = () => {
+    if (session.mode === "lecture-autodrill") return resumeAutodrillReturn();
     if (isSelfLearnSession()) return returnToStudy();
     if (session.mode === "medbio-module") renderMedbioModuleChooser();
     else if (session.mode === "medbio-recommended-lecture") renderMedbioLectureChooser();
@@ -1499,6 +1826,12 @@
   el("prevBtn").addEventListener("click", () => { if (session.index > 0) { session.index--; renderQ(); } });
   el("nextBtn").addEventListener("click", () => { if (session.index < session.questionIds.length - 1) { session.index++; renderQ(); } else showSummary(); });
   el("finishEarlyBtn").addEventListener("click", showSummary);
+  el("autodrillBtn").addEventListener("click", () => {
+    const lectureId = session.lectureId || session.generatedLectureId;
+    if (!["lecture", "medbio-recommended-lecture"].includes(session.mode) || !lectureId) return;
+    const flaggedIds = session.questionIds.filter(id => state.bookmarks[id]);
+    if (flaggedIds.length) startAutodrill(flaggedIds);
+  });
   el("resetLectureBtn").addEventListener("click", () => resetLec(false));
   el("flagBtn").addEventListener("click", () => { const id = session.questionIds[session.index]; if (!id) return; state.bookmarks[id] ? delete state.bookmarks[id] : (state.bookmarks[id] = true); saveState(); renderQ(); });
   el("shuffleToggle").addEventListener("change", e => {
