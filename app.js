@@ -11,7 +11,2256 @@
   const SUBJECTS = [window.SUBJECT_PHY101, window.SUBJECT_CPIT110, window.SUBJECT_ISLAMIC101].filter(Boolean);
   const SUBJECT_MAP = {}, LECTURE_MAP = {}, QUESTION_MAP = {};
   const MEDBIO_BASE = window.MEDBIO_GENERATED || { lectures: [] };
-  const MEDBIO_BASE_LECTURES = MEDBIO_BASE.lectures || [];
+  const MEDBIO_REMOVED_QUESTION_IDS = new Set([
+    "medbio_new_l37_q16",
+    "medbio_expand_l38_past_02",
+    "medbio_popcorn_l25_2",
+    "medbio_expand_l38_past_04",
+    "medbio_popcorn_l25_3",
+    "medbio_popcorn_l15_3",
+    "medbio_popcorn_l21_3",
+    "medbio_new_l22_q12",
+    "medbio_popcorn_l25_4",
+    "medbio_expand_l38_past_05",
+    "medbio_expand_l38_past_01",
+    "medbio_popcorn_l21_2",
+    "medbio_expand_l38_past_08",
+    "medbio_new_l22_q13",
+    "medbio_popcorn_l25_6",
+    "medbio_popcorn_l25_5"
+  ]);
+  const MEDBIO_WRONG_REASON_OVERRIDES = {
+    medbio_new_l09_q8: {
+      0: "Growth factors are external signals that bind cell-surface receptors; they can influence progression but are not the cell's internal checkpoint machinery.",
+      1: "The extracellular matrix is outside cells and provides tissue support and signals; it does not monitor DNA or cell-cycle events from within the cell.",
+      2: "Hormones are external chemical signals delivered to target cells, unlike checkpoints, which internally monitor whether the cell can safely progress."
+    },
+    medbio_new_l09_q7: {
+      1: "p53 is a protein that can enforce a checkpoint response, but it is one control molecule rather than the set of cell-cycle control points asked for.",
+      2: "Growth factors are external signals that influence a cell through receptors; they are not the internal control points that halt cycle progression.",
+      3: "Hormones act as external signals on target cells, whereas checkpoints monitor the cell's own cycle events."
+    },
+    medbio_new_l09_q1: {
+      2: "Sister chromatids separate during anaphase; the G1 checkpoint instead evaluates conditions before DNA replication and division.",
+      3: "Cytokinesis divides the cytoplasm after nuclear division; the G1 checkpoint acts much earlier, before commitment to division."
+    },
+    medbio_new_l05_q9: {
+      0: "Exocytosis releases vesicle contents outside the cell; phagocytosis instead encloses a large particle for uptake.",
+      1: "Passive transport does not engulf large particles; phagocytosis uses the membrane to enclose a particle in a vesicle.",
+      2: "Facilitated diffusion moves small solutes across the membrane down a gradient; it does not engulf a large particle into a vesicle."
+    },
+    medbio_doctor_tutorial1_l07_q1: {
+      0: "This reverses the terms: chromatin is the less-condensed DNA–protein material, while chromosomes are the condensed form visible during division.",
+      2: "Chromatin contains DNA and proteins, not RNA alone; chromosomes also contain DNA packaged with proteins.",
+      3: "Both chromatin and chromosomes occur in eukaryotic cells; they describe different packaging states of DNA."
+    },
+    medbio_doctor_tutorial1_l07_q2: {
+      0: "DNA replication occurs at replication origins during S phase, not at the centromere, which joins sister chromatids and supports spindle attachment.",
+      2: "Ribosomal RNA is transcribed mainly in the nucleolus; the centromere organizes the kinetochore for chromosome movement.",
+      3: "Telomeres are chromosome-end repeats maintained in part by telomerase; they are distinct from the centromere."
+    },
+    medbio_doctor_tutorial1_l07_q3: {
+      1: "A normal somatic cell has 44 autosomes plus 2 sex chromosomes, not 46 autosomes in addition to sex chromosomes.",
+      2: "A human gamete has 22 autosomes and one sex chromosome; a somatic-cell karyotype has 44 autosomes and two sex chromosomes.",
+      3: "Humans have 23 chromosome pairs, not 23 autosomes plus 23 sex chromosomes."
+    },
+    medbio_doctor_tutorial1_l07_q4: {
+      0: "Human telomeres repeat TTAGGG; ATCGAT is not the canonical human telomere repeat.",
+      2: "Human telomeres repeat TTAGGG, not GCGCGA.",
+      3: "Human telomeres repeat TTAGGG, not AATTCC."
+    },
+    medbio_doctor_tutorial1_l07_q5: {
+      0: "Chromosomal analysis can help diagnose Down syndrome, unlike seasonal allergies, which are not caused by a chromosome abnormality.",
+      1: "Recurrent miscarriage can warrant evaluation for chromosomal abnormalities; seasonal allergies do not.",
+      2: "Fertility problems may be investigated with chromosome analysis, whereas seasonal allergies are not an indication."
+    },
+    medbio_doctor_tutorial1_l07_q17_diagram: {
+      1: "This reverses the definitions: homologs come from different parents, while sister chromatids are replicated copies of one chromosome.",
+      2: "Homologous chromosomes exist as a parental pair before crossing-over; sister chromatids are replicated copies, not unreplicated DNA.",
+      3: "Homologous chromosomes are a pair of maternal and paternal chromosomes; sister chromatids are copies of one replicated chromosome."
+    },
+    medbio_past_l07_q9_image: {
+      0: "A metacentric chromosome has a near-central centromere and similarly sized arms; the image's unequal arms indicate a submetacentric chromosome.",
+      2: "An acrocentric chromosome has a centromere close to one end and very short p arms; the shown centromere is less eccentric.",
+      3: "A telocentric chromosome has its centromere at the end; the image shows a centromere offset from, but not at, the end."
+    },
+    medbio_doctor_tutorial1_l08_q14: {
+      0: "Cytokinesis separates cell contents but is not the source of meiotic genetic variation; crossing-over and independent assortment reshuffle alleles.",
+      2: "Polar bodies are products of unequal oocyte divisions, not the variation-generating events of meiosis I.",
+      3: "Metaphase II arrest occurs after meiosis I; variation in meiosis I comes from crossing-over and independent assortment."
+    },
+    medbio_doctor_tutorial1_l08_q10_diagram: {
+      1: "The labels are reversed: the diagram marks blue as meiosis II and green as meiosis I.",
+      2: "The diagram shows two different divisions: blue indicates meiosis II and green indicates meiosis I.",
+      3: "The diagram distinguishes the divisions; it does not label both arrows as meiosis II."
+    },
+    medbio_doctor_tutorial1_l08_q17_recombinant: {
+      0: "Homologous chromatids belong to homologous chromosomes; chromatids altered by crossing-over are specifically recombinant.",
+      2: "Kinetochore fibers attach chromosomes to spindle poles; they are not the exchanged chromosome segments produced by crossing-over.",
+      3: "Polar bodies are small cells produced during oogenesis, not chromatids altered by crossing-over."
+    },
+    medbio_doctor_tutorial1_l10_q13: {
+      0: "The acrosome contains enzymes that help sperm penetrate the egg; mitochondria in the midpiece supply energy for motility.",
+      1: "The tail propels sperm, but the midpiece's mitochondria provide ATP that powers this movement.",
+      2: "The nucleus carries the sperm's genetic material; it does not provide the ATP for motility."
+    },
+    medbio_doctor_pathogenesis_l38_q7: {
+      0: "A fomite is a contaminated inanimate object; a zoonosis is an infection naturally maintained in animals and transmissible to humans.",
+      2: "A secondary infection follows another infection; zoonotic describes transmission from an animal reservoir to a human.",
+      3: "A subclinical infection lacks obvious symptoms; zoonotic describes an animal-to-human infection source."
+    },
+    medbio_past_l13_q8_image: {
+      1: "The marked fibers are thin and branching, not mineralized and rigid as bone matrix is.",
+      2: "A fluid matrix with abundant cells is characteristic of blood; the image indicates fine branching fibers.",
+      3: "Lacunae in an avascular matrix characterize cartilage, whereas the indicated fibers are thin and branching."
+    },
+    medbio_past_l16_q3_image: {
+      1: "Mature human red blood cells lose their nuclei; a nucleated cell would not be a mature human RBC.",
+      2: "Lymphocytes are nucleated immune cells, unlike the biconcave, enucleated cells shown.",
+      3: "Platelets are small cell fragments, not the large biconcave cells shown."
+    },
+    medbio_past_l17_q3_image: {
+      0: "Cardiac muscle branches and has intercalated discs; the image's long parallel fibers are characteristic of skeletal muscle.",
+      1: "Smooth muscle lacks striations and has spindle-shaped cells; the image shows striated skeletal fibers.",
+      2: "Dense regular connective tissue has parallel collagen bundles, not the striated muscle fibers shown."
+    },
+    "medbio_added_l25_somatic-reflex": {
+      3: "Somatic motor pathways target skeletal muscle; autonomic motor pathways, not somatic pathways, regulate glands."
+    },
+    "medbio_added_l25-hearing-application": {
+      3: "The inner ear detects sound and sends afferent signals to the brain; muscles receive outgoing motor commands rather than sending the sensory signal."
+    },
+    "medbio_added_l27-positive-feedback": {
+      3: "Positive feedback amplifies a stimulus toward an endpoint; it is not restricted to low hormone levels."
+    },
+    "medbio_added_l28-testis-androgens": {
+      3: "FSH and LH are pituitary gonadotropins; the testicular androgens named here are testosterone and dihydrotestosterone."
+    },
+    "medbio_added_l29-gene-chromosome-organization": {
+      3: "Chromosomes are DNA–protein structures that organize genes; they are not short RNA segments."
+    },
+    "medbio_added_l30-mrna-location": {
+      2: "Most mRNA is transcribed in the nucleus and then used at cytoplasmic ribosomes; it is not made in the cytoplasm for mitochondrial-only use."
+    },
+    "medbio_added_l30-rna-composition": {
+      1: "RNA generally has ribose and uracil and is usually single-stranded; it does not have DNA's deoxyribose and thymine combination.",
+      3: "RNA and DNA differ in sugar and bases as well as usual strand structure; they are not distinguished only by location."
+    },
+    "medbio_added_l30-small-rna-types": {
+      1: "DNA is not an RNA type, and mRNA, rRNA, and tRNA are not the four small-RNA classes asked for.",
+      2: "This set includes DNA, mRNA, and rRNA instead of the four small-RNA types: snRNA, snoRNA, miRNA, and siRNA.",
+      3: "This set includes DNA, tRNA, and rRNA; only miRNA belongs to the requested set of small RNAs."
+    },
+    "medbio_added_l31-alternative-splicing": {
+      1: "Alternative splicing changes which exons are joined in an RNA transcript; it does not copy DNA or replace DNA replication."
+    },
+    "medbio_added_l31-ribosome-sites": {
+      1: "The A site receives aminoacyl-tRNA, the P site holds the growing peptide, and the E site releases tRNA; DNA does not enter a ribosome site."
+    },
+    "medbio_added_l31-transcription-factors": {
+      2: "DNA ligase seals Okazaki-fragment nicks during replication; transcription factors bind regulatory DNA to control transcription."
+    },
+    "medbio_added_l32-crispr-repair-and-applications": {
+      3: "Cas9 cuts DNA and repair alters the target sequence; antibodies bind antigens and are not inserted in place of a gene."
+    },
+    "medbio_added_l32-gene-cloning-applications": {
+      3: "Gene cloning creates or studies DNA copies and products; antibody staining visualizes targets but does not replace those applications."
+    },
+    "medbio_added_l32-reproductive-therapeutic-cloning": {
+      2: "PCR amplifies DNA in a tube; reproductive and therapeutic cloning instead differ by whether an organism or cells/tissues are produced."
+    },
+    "medbio_added_l32-str-electrophoresis": {
+      3: "STR profiles compare DNA-fragment lengths across loci; antibody staining is not the method for sizing those fragments."
+    },
+    "medbio_added_l32-str-profiling": {
+      3: "DNA profiling analyzes STR length variation in DNA; mitochondrial enzymes measured in plasma are not the genetic markers used."
+    },
+    "medbio_added_l39-adverse-effects": {
+      1: "Antimicrobials can affect patients through allergy or toxicity; bacterial resistance is a microbial response, not the only possible adverse effect."
+    },
+    "medbio_added_l39-antibiotics-viral-infection": {
+      3: "A common cold is viral, not fungal; antibacterial drugs target bacterial structures or processes rather than viral replication."
+    },
+    "medbio_added_l39-antiviral-antifungal": {
+      1: "Antivirals act on viral replication, not bacterial peptidoglycan; antifungals target fungal structures or pathways, not human ribosomes.",
+      2: "Antivirals and antifungals are not interchangeable with antibiotics; each drug group targets different pathogens or life-cycle processes.",
+      3: "Antifungals act against fungi and antivirals against viruses; neither drug class is defined by treating the other pathogen type."
+    },
+    "medbio_added_l42-inflammation-tissue-damage": {
+      3: "Inflammation is a local defense response involving vessels and immune cells; it is not DNA replication and can both help and injure tissue."
+    },
+    "medbio_added_l42-microbiota-barrier": {
+      1: "Protective microbiota compete with pathogens and can reinforce barriers; they do not eliminate all immunity or destroy the epithelium."
+    },
+    "medbio_added_l42-neutrophil-macrophage-roles": {
+      3: "Neutrophils are recruited phagocytes and macrophages detect and engulf microbes; neither role is lymph filtration or DNA-primer synthesis."
+    },
+    "medbio_added_l42-phagocytosis-sequence": {
+      1: "Phagocytosis is a cellular process of engulfing and digesting particles; antibody secretion and antigen presentation are not its ordered steps.",
+      2: "Phagocytosis begins with chemotaxis and microbial recognition before engulfment; antibody production and phagocyte maturation are not steps in that sequence.",
+      3: "After recognition, the phagocyte engulfs and digests the microbe; bacterial replication and cytokine breakdown are not phagocytosis stages."
+    },
+    medbio_expand_l38_past_07: {
+      1: "Some RNA viruses have segmented genomes, so segmentation is possible; each virus nevertheless has either DNA or RNA as its genome.",
+      2: "RNA genomes may be linear or segmented; circular RNA is not a feature shared by all viruses."
+    },
+    medbio_expand_l38_slide_10: {
+      2: "A fomite is a contaminated nonliving object; an antibody is an immune protein, not a transmission surface."
+    },
+    medbio_expand_l38_slide_12: {
+      1: "An adhesin binds a host-cell receptor to promote attachment; destroying bacterial DNA is not its attachment function."
+    },
+    medbio_expand_l38_slide_13: {
+      1: "Peptidoglycan forms bacterial cell walls, not the capsule; capsules are usually polysaccharide.",
+      2: "Bacterial capsules are usually polysaccharide (sometimes polypeptide), not host DNA.",
+      3: "Phospholipids form membranes, whereas the bacterial capsule is usually polysaccharide."
+    },
+    medbio_expand2_l10_slide_02: {
+      0: "Primary oocytes form during fetal development and arrest before birth; menopause ends reproductive cycling, not their initial formation.",
+      2: "Primary oocytes are already present before birth; adulthood is when selected oocytes resume development, not when they first form."
+    },
+    medbio_expand2_l10_slide_04: {
+      3: "Haploid gametes still contain one chromosome set and DNA; halving the set prevents chromosome number from doubling at fertilization."
+    },
+    medbio_expand2_l11_slide_05: {
+      2: "Staining adds contrast to reveal tissue structures; removing wax is a separate preparation step and is not the purpose of the dye."
+    },
+    medbio_expand2_l11_slide_09: {
+      3: "Hematoxylin is a basic dye that colors acidic structures; it is not a fluorescent antibody reagent."
+    },
+    medbio_expand2_l13_slide_02: {
+      0: "Adipocytes store lipid rather than engulfing bacteria; macrophages are the connective-tissue phagocytes that remove bacteria and debris.",
+      1: "Fibroblasts make connective-tissue matrix rather than engulfing bacteria and debris; macrophages perform that phagocytic role.",
+      2: "Erythrocytes transport respiratory gases rather than engulfing bacteria and debris; macrophages are the tissue phagocytes."
+    },
+    medbio_expand2_l13_slide_03: {
+      1: "Microtubules are cytoskeletal polymers, not connective-tissue fibers; collagen fibers provide tensile strength in the matrix."
+    },
+    medbio_expand2_l23_slide_03: {
+      0: "IgE is associated with allergy and parasite defense; secretory IgA is the immunoglobulin commonly present in saliva.",
+      1: "IgM is prominent early in a primary blood response; mucosal secretions such as saliva contain secretory IgA.",
+      3: "IgD is mainly a B-cell surface receptor; secretory IgA protects mucosal surfaces including the mouth."
+    },
+    medbio_expand2_l23_slide_06: {
+      1: "Pepsin is a protease that begins protein digestion; emulsifying fat is a role of bile salts, not pepsin."
+    },
+    medbio_expand2_l24_slide_10: {
+      0: "Atrial natriuretic peptide promotes sodium and water excretion; ADH instead increases collecting-duct water reabsorption."
+    },
+    medbio_expand2_l24_slide_11: {
+      3: "Atrial natriuretic peptide favors sodium excretion; aldosterone promotes renal sodium reabsorption."
+    },
+    medbio_expand2_l32_slide_01: {
+      1: "Cas9 is a DNA-cutting nuclease; lipid-synthesizing enzymes make lipids rather than cleaving the targeted DNA.",
+      2: "Antibodies bind specific antigens in immune defense; Cas9 is a nuclease that cuts the selected DNA target.",
+      3: "Cas9 cuts DNA as a nuclease; ribosomes translate RNA into proteins and do not cut DNA."
+    },
+    medbio_expand2_l32_slide_02: {
+      0: "PCR primers bind the target boundaries to define the segment amplified; they do not digest the product."
+    },
+    medbio_expand2_l32_slide_03: {
+      1: "Denaturation separates DNA strands by heat; ribosomes translate mRNA and do not participate in this PCR step."
+    },
+    medbio_expand2_l32_slide_04: {
+      0: "Taq polymerase extends primers with DNA nucleotides; removing guide RNA is not its role in PCR.",
+      3: "Taq extends primers during PCR; heat separates DNA strands during denaturation, not polymerase."
+    },
+    medbio_expand2_l39_slide_02: {
+      2: "Broad versus narrow spectrum describes the range of bacteria affected; swallowing versus injection is the route of administration."
+    },
+    medbio_expand2_l39_slide_04: {
+      0: "A changed target can reduce drug binding and effectiveness; it does not make the drug act on a wider range of bacteria."
+    },
+    medbio_expand2_l39_slide_05: {
+      1: "Metabolic bypass uses an alternative route around the inhibited pathway; antibodies bind antigens and do not destroy antibiotics.",
+      3: "Metabolic bypass changes the pathway used to make a needed product; removing ribosomes is not an alternative metabolic route."
+    },
+    medbio_expand2_l44_slide_04: {
+      0: "IgD is mainly a B-cell surface receptor; maternal IgG is the class that crosses the placenta.",
+      2: "IgA protects mucosal surfaces and is transferred in secretions such as milk; placental transfer is chiefly IgG.",
+      3: "IgE is associated with allergy and parasite defense; maternal placental antibody transfer is chiefly IgG."
+    },
+    medbio_expand2_l44_slide_05: {
+      1: "IgD mainly serves as a B-cell surface receptor; secretory IgA in breast milk provides mucosal protection.",
+      2: "IgE is associated with allergic and parasite responses; breast-milk mucosal protection is provided mainly by IgA."
+    },
+    medbio_expand2_l44_slide_14: {
+      0: "Virus-like particles resemble viral structures but lack the genome needed to replicate; they are not replicating viruses.",
+      2: "Virus-like particles can present viral antigens and stimulate antibodies despite lacking a viral genome."
+    },
+    medbio_expand2_l44_slide_15: {
+      0: "Vaccination stimulates immune protection rather than permanently removing immune memory; mild pain or fever is a common reaction.",
+      1: "Vaccination can cause mild local pain or fever; it does not cause an immediate bacterial infection in every recipient.",
+      3: "Transplant rejection is a response to donor tissue; anaphylaxis is a rare severe vaccine reaction, not one expected in most recipients."
+    },
+    medbio_expand2_l6_slide_01: {
+      1: "Chromosomes store genetic information in the nucleus; glycogen is a carbohydrate that can be stored in cytoplasmic inclusions.",
+      2: "Ribosomal RNA is part of ribosomes, not a stored nutrient; glycogen is a nutrient reserve found in cytoplasmic inclusions."
+    },
+    medbio_expand2_l6_slide_03: {
+      1: "The trans face sorts and ships Golgi products; ribosomes synthesize proteins and are not a Golgi exit face."
+    },
+    medbio_expand2_l6_slide_04: {
+      0: "Lysosomal enzymes digest material in endocytic vesicles after fusion; the mitochondrial matrix is not their site of action."
+    },
+    medbio_expand2_l6_slide_05: {
+      1: "Lysosomes contain hydrolytic enzymes that digest macromolecules; DNA polymerases copy DNA and are not their main enzymes.",
+      2: "Hemoglobin transports oxygen in red cells; lysosomes instead use hydrolytic enzymes to digest cellular material."
+    },
+    medbio_expand2_l6_slide_06: {
+      0: "Ribosomes translate mRNA into proteins; peroxisomes oxidize fatty acids and amino acids and help detoxify substances."
+    },
+    medbio_expand2_l6_slide_07: {
+      3: "The mitochondrial intermembrane space lies between its two membranes; lysosomes are separate digestive organelles."
+    },
+    medbio_expand2_l6_slide_09: {
+      1: "Centrosomes organize microtubules; lysosomes digest material and do not organize the spindle.",
+      3: "Peroxisomes oxidize substrates and detoxify compounds; the centrosome, not a peroxisome, organizes microtubules."
+    },
+    medbio_expand2_l6_slide_11: {
+      0: "Microtubules form the structural core of cilia and flagella; DNA strands store information and do not drive their movement."
+    },
+    medbio_expand3_l15_slide_11: {
+      1: "An osteon's central canal is surrounded by concentric bone lamellae; epithelial cilia do not form the osteon."
+    },
+    medbio_expand3_l16_slide_03: {
+      0: "A thrombocyte is a platelet; a red blood cell is an erythrocyte.",
+      1: "A chondrocyte is a cartilage cell; a red blood cell is an erythrocyte."
+    },
+    medbio_expand3_l16_slide_04: {
+      0: "Osteocytes are mature bone cells, whereas leukocytes are white blood cells involved in immune defense.",
+      3: "A thrombocyte is a platelet fragment; a white blood cell is a leukocyte."
+    },
+    medbio_expand3_l16_slide_05: {
+      1: "An erythrocyte is a red blood cell; a platelet is a thrombocyte.",
+      2: "A chondrocyte maintains cartilage; a platelet is a thrombocyte.",
+      3: "Osteoblasts form bone matrix; platelets are thrombocytes that help stop bleeding."
+    },
+    medbio_expand3_l16_slide_06: {
+      2: "An osteon is a structural unit of compact bone, not a cell shape; a mature erythrocyte is a biconcave disc."
+    },
+    medbio_expand3_l17_slide_02: {
+      1: "Muscle contraction depends on actin and myosin filaments sliding; DNA and RNA carry genetic information and are not contractile filaments."
+    },
+    medbio_expand3_l17_slide_09: {
+      3: "Skeletal-muscle striations are alternating sarcomere bands; a bacterial capsule is unrelated to the muscle's banding."
+    },
+    medbio_expand3_l17_slide_11: {
+      0: "Cardiac muscle pumps blood involuntarily; voluntary movement of bones is the role of skeletal muscle."
+    },
+    medbio_expand3_l18_slide_02: {
+      0: "An osteon is a structural unit of compact bone; a neuron is the functional signaling cell of the nervous system."
+    },
+    medbio_expand3_l19_slide_04: {
+      2: "Antibodies are immune proteins that bind antigens; keratin is a structural, water-resistant protein made by epidermal keratinocytes.",
+      3: "Keratin is a structural protein produced by keratinocytes; thyroid hormones are signaling molecules, not keratin."
+    },
+    medbio_expand3_l19_slide_09: {
+      2: "Melanin is transferred from melanocytes to neighboring epidermal cells; it is not carried away only through the kidneys."
+    },
+    medbio_expand3_l20_slide_03: {
+      1: "Hypodermal fat insulates beneath the skin; it does not replace the epidermis, which remains the outer epithelial barrier."
+    },
+    medbio_expand3_l20_slide_05: {
+      2: "Excess energy is stored in adipose tissue as fat; an alveolus is a lung air sac and does not store energy."
+    },
+    medbio_expand3_l21_slide_04: {
+      0: "The heart has four chambers, not six.",
+      2: "The heart has four chambers, not two."
+    },
+    medbio_expand3_l21_slide_17: {
+      3: "Purkinje fibers conduct cardiac impulses rapidly; capillary endothelial cells form vessel walls and do not conduct the heartbeat."
+    },
+    medbio_expand3_l22_slide_07: {
+      0: "Alveoli are gas-exchange units; the diaphragm and other respiratory muscles generate the pressure changes that ventilate them."
+    },
+    medbio_expand3_l22_slide_13: {
+      1: "Quiet inspiration is active because the diaphragm and external intercostals contract; it is not passive with no muscle activity.",
+      2: "Abdominal muscles are mainly recruited in forced expiration; quiet inspiration is driven chiefly by the diaphragm and external intercostals."
+    },
+    medbio_expand3_l22_slide_18: {
+      1: "Gas exchange across the respiratory membrane occurs by diffusion down partial-pressure gradients; muscle contraction ventilates lungs but does not move gases across the barrier."
+    },
+    medbio_expand3_l26_slide_01: {
+      3: "Sensation begins when receptors detect a stimulus; hormone production is an endocrine function, not sensory detection."
+    },
+    medbio_expand3_l26_slide_15: {
+      0: "A receptive field is the area sensed by one sensory neuron; the distance between bones is not a sensory field."
+    },
+    medbio_expand3_l27_slide_06: {
+      2: "The testes produce sperm and androgens; the thyroid regulates metabolism and contributes to heat production."
+    },
+    medbio_expand3_l27_slide_18: {
+      0: "Negative feedback reduces the initiating stimulus and limits further secretion; indefinite amplification describes positive feedback."
+    },
+    "medbio_added_l27-hormone-potency": {
+      1: "Hormones can act at pico- to nanomolar concentrations; a full molar concentration is vastly higher than the effective range described."
+    },
+    medbio_expand3_l27_slide_02: {
+      0: "Cell size alone does not determine hormone responsiveness; the cell must express a receptor that recognizes the hormone.",
+      1: "A cell's distance from the lungs does not determine whether it responds; response depends on expression of the specific hormone receptor."
+    },
+    medbio_expand3_l27_slide_08: {
+      0: "Autocrine signaling acts on the cell that released the messenger; hormones are not restricted to bone targets."
+    },
+    medbio_expand3_l27_slide_10: {
+      0: "A signal acting only on its secreting cell describes autocrine signaling; endocrine hormones travel in blood to distant targets.",
+      2: "Cell membranes do not block all substances; endocrine signaling carries hormones through blood to distant target cells."
+    },
+    medbio_expand3_l27_slide_13: {
+      3: "Peptide hormones and catecholamines are generally water-soluble; phospholipids are membrane lipids, not hormones."
+    },
+    medbio_new_l27_q4: {
+      0: "Hormones can act on distant target cells with the matching receptor; they are not restricted to the cells that produce them.",
+      3: "Hormone responses vary in onset and duration; they are not always rapid and short-lived."
+    },
+    medbio_new_l27_q11: {
+      0: "As blood glucose returns toward normal, the stimulus for insulin secretion falls; it does not keep increasing independently of glucose."
+    },
+    medbio_new_l27_q13: {
+      0: "Peptides are a hormone class, but adrenal cortex hormones are primarily steroids derived from cholesterol.",
+      3: "Glycoproteins are a different hormone class; the adrenal cortex primarily secretes steroid hormones."
+    },
+    medbio_expand3_l29_slide_01: {
+      1: "A gene is a segment of DNA carrying hereditary information; a ribosome is a protein-synthesizing complex.",
+      2: "A gene is a DNA segment with information for a trait; a protein that seals DNA is a molecule encoded or produced by genes, not a gene itself.",
+      3: "A phospholipid is a membrane lipid, not a hereditary DNA segment containing information for a trait."
+    },
+    medbio_expand3_l29_slide_02: {
+      2: "A chromosome packages DNA and genes; an enzyme is a catalyst, not a chromosome."
+    },
+    medbio_expand3_l29_slide_06: {
+      0: "A DNA nucleotide contains deoxyribose, phosphate, and a base; ribose belongs to RNA, while amino acids and fatty acids are not nucleotide components.",
+      1: "Proteins, cholesterol, and water are not the three parts of a DNA nucleotide; its parts are deoxyribose, phosphate, and a nitrogenous base.",
+      2: "A DNA nucleotide contains deoxyribose, phosphate, and a base; glucose, triglyceride, and calcium are not its components."
+    },
+    medbio_expand3_l29_slide_09: {
+      1: "Antiparallel describes opposite strand directions; DNA strands contain complementary bases rather than only unrelated bases.",
+      2: "DNA strands are made of nucleotides, not protein; antiparallel means the two nucleotide chains run in opposite directions."
+    },
+    medbio_expand3_l29_slide_13: {
+      1: "A finished protein is a product of gene expression; during replication, each original DNA strand templates a complementary DNA strand.",
+      2: "A cell membrane surrounds the cell but cannot copy DNA; each original DNA strand serves as the template for a new complementary strand.",
+      3: "Each parental DNA strand templates a complementary DNA strand; a ribosomal subunit does not serve as the replication template."
+    },
+    medbio_expand3_l29_slide_15: {
+      1: "Ribosomal RNA is part of ribosomes; DNA ligase seals breaks in the DNA backbone."
+    },
+    medbio_expand3_l29_slide_16: {
+      2: "Ligase seals DNA breaks; primase synthesizes the RNA primer that starts DNA synthesis."
+    },
+    medbio_expand3_l29_slide_19: {
+      0: "Accurate replication produces two DNA double helices with the original sequence, not four unrelated DNA molecules.",
+      3: "DNA replication copies DNA to produce two matching double helices; making one protein and one RNA molecule describes neither the replication product nor its purpose."
+    },
+    medbio_expand3_l30_slide_05: {
+      3: "rRNA forms the ribosome's structural and catalytic core; DNA stores genetic information rather than forming that core."
+    },
+    medbio_expand3_l30_slide_06: {
+      1: "tRNA delivers amino acids to the ribosome; DNA stores hereditary information and is not the amino-acid carrier."
+    },
+    medbio_expand3_l30_slide_11: {
+      1: "A functional ribosome assembles from large and small ribosomal subunits; lysosomes and peroxisomes are separate membrane-bound organelles."
+    },
+    medbio_expand3_l30_slide_13: {
+      2: "tRNA delivers a specific amino acid to the ribosome; it participates in translation but does not replace the ribosome."
+    },
+    medbio_expand3_l30_slide_15: {
+      0: "tRNA is transcribed from DNA in the nucleus; lysosomes digest material and are not sites of tRNA synthesis."
+    },
+    medbio_expand3_l30_slide_16: {
+      0: "DNA and mRNA are not both noncoding; rRNA, tRNA, and small RNAs are the noncoding RNA classes listed."
+    },
+    medbio_expand3_l30_slide_18: {
+      3: "tRNAs are not translated into enzymes; each type carries its corresponding amino acid to the growing polypeptide."
+    },
+    medbio_expand3_l30_slide_19: {
+      0: "RNA can fold into complementary regions; being usually single-stranded does not mean it cannot base-pair.",
+      1: "RNA is made of nucleotides; it is usually single-stranded but can form paired regions.",
+      3: "RNA is generally a single RNA strand that can fold; it is not made of two DNA strands."
+    },
+    medbio_expand3_l30_slide_20: {
+      0: "Peroxisomes oxidize substrates and detoxify compounds; ribosomes provide the site where proteins are assembled.",
+      2: "Lysosomes digest cellular material; ribosomes translate mRNA into proteins.",
+      3: "Centrioles organize microtubules; ribosomes translate mRNA and assemble proteins."
+    },
+    medbio_expand3_l31_slide_01: {
+      1: "Nucleotides are the building blocks of nucleic acids; proteins are polymers of amino acids."
+    },
+    medbio_expand3_l31_slide_03: {
+      1: "DNA repair fixes DNA damage; translation reads mRNA to build a polypeptide.",
+      3: "DNA replication copies DNA; translation uses an mRNA message to synthesize protein."
+    },
+    medbio_expand3_l31_slide_05: {
+      2: "A stop codon terminates translation; initiating DNA replication is a different process."
+    },
+    medbio_expand3_l31_slide_07: {
+      0: "Pre-transcriptional control depends on accessible DNA; introns are removed from RNA during processing, not translated to open a chromosome.",
+      1: "Ribosomes translate mRNA, not DNA; transcription requires accessible DNA rather than ribosomal digestion."
+    },
+    medbio_expand3_l31_slide_08: {
+      0: "DNA replication copies the genome; post-transcriptional control regulates RNA processing and export."
+    },
+    medbio_expand3_l31_slide_09: {
+      2: "Post-translational control acts on a synthesized polypeptide; it does not occur before DNA replication.",
+      3: "Transcription produces RNA; post-translational regulation occurs after the polypeptide is made."
+    },
+    medbio_expand3_l31_slide_10: {
+      0: "A spliceosome is an RNA–protein complex; DNA and lipid alone cannot carry out RNA splicing."
+    },
+    medbio_expand3_l31_slide_11: {
+      0: "Splicing removes introns and joins exons in mature mRNA; DNA chromosomes are not the sequences left joined in the transcript."
+    },
+    medbio_expand3_l31_slide_12: {
+      2: "Transcription elongation adds complementary RNA nucleotides; ribosomes release proteins during translation, not transcription."
+    },
+    medbio_expand3_l36_slide_05: {
+      1: "Gut microbes can supplement digestion by processing some fibers; they do not replace the stomach and its digestive functions."
+    },
+    medbio_expand3_l36_slide_06: {
+      2: "Microbiota can strengthen mucosal barrier function; epithelium itself is the cell sheet, not the protective microbial action."
+    },
+    medbio_expand3_l36_slide_12: {
+      3: "Hormonal changes can shift microbial community composition; they do not permanently stop all bacterial reproduction."
+    },
+    medbio_expand3_l37_slide_01: {
+      1: "A host is the organism providing a habitat for a microbe; an antibody is an immune protein, not a host."
+    },
+    medbio_expand3_l37_slide_02: {
+      1: "A pathogen is a disease-causing microorganism; an antibody is a host immune molecule."
+    },
+    medbio_expand3_l37_slide_12: {
+      3: "Entry occurs when a microbe crosses into the host; antibody production is an immune response, not the pathogen's entry step."
+    },
+    medbio_expand3_l37_slide_14: {
+      0: "Invasion and spread involve microbial multiplication and movement into tissues or blood; DNA removal does not define spread."
+    },
+    medbio_expand3_l37_slide_19: {
+      1: "Inflammation can contribute to disease through excessive tissue injury; kidney functions are unrelated to that host-damage mechanism."
+    },
+    medbio_expand3_l40_slide_01: {
+      3: "A reservoir is the place or population where a pathogen normally persists; an antibody is a host defense molecule."
+    },
+    medbio_expand3_l40_slide_02: {
+      0: "A drug tablet is non-living and cannot carry a pathogen between hosts; a vector is a living carrier.",
+      1: "A vector is a living carrier that transmits a pathogen; a human antibody is an immune molecule, not a carrier.",
+      2: "A tissue biopsy is a diagnostic sample, not a living carrier that transfers a pathogen between hosts."
+    },
+    medbio_expand3_l40_slide_04: {
+      0: "Vaccines can reduce risk but do not prevent every infection; re-emergence means cases rise again after control.",
+      2: "A newly identified disease is emerging, whereas re-emergence is a disease returning or increasing after it had been controlled.",
+      3: "Re-emergence means cases return or rise after control; lysosome formation is unrelated to infectious-disease patterns."
+    },
+    medbio_expand3_l40_slide_10: {
+      0: "An animal reservoir is a host population where a pathogen persists; a hospital room is an environment for care or isolation, not an animal host.",
+      1: "A medicine treats infection; an animal reservoir is the population in which the pathogen normally persists.",
+      2: "An antibody is a host defense protein; an animal reservoir is a population that maintains the pathogen."
+    },
+    medbio_expand3_l40_slide_14: {
+      0: "Animal-health work includes testing and vaccination; human antibody production is not an animal-health intervention.",
+      1: "Treating drinking water is an environmental-health action; animal-health work includes testing and vaccinating animals.",
+      2: "Animal-health diagnosis requires assessing animals; genetic profiles do not replace observation and testing in animals."
+    },
+    medbio_expand3_l40_slide_15: {
+      1: "Environmental infection control includes clean water, sanitation, and vector control; sequencing human genes is not an environmental measure."
+    },
+    medbio_expand3_l40_slide_16: {
+      2: "Sharing surveillance data can reveal unusual cases early; kidney physiology does not explain the value of cross-sector outbreak reporting."
+    },
+    medbio_expand3_l41_slide_01: {
+      2: "DNA, triglycerides, and urea are not the protective immune-molecule group; antibodies, cytokines, and complement participate in defense."
+    },
+    medbio_expand3_l41_slide_03: {
+      1: "Autoimmunity is an immune attack on self tissues; bacterial capsule formation is a microbial trait, not an autoimmune outcome."
+    },
+    medbio_expand3_l41_slide_05: {
+      3: "Innate immunity rapidly recognizes shared microbial patterns; antibody memory belongs to adaptive immunity."
+    },
+    medbio_expand3_l41_slide_09: {
+      3: "Adaptive immunity retains antigen-specific memory, so repeat exposure is usually faster and stronger rather than nonspecific."
+    },
+    medbio_expand3_l42_slide_01: {
+      3: "Innate defenses respond within minutes to hours; they do not wait for antibody production, which is an adaptive response."
+    },
+    medbio_expand3_l42_slide_04: {
+      3: "Intact skin blocks entry as a physical barrier; phagolysosomes digest microbes only after a phagocyte has engulfed them."
+    },
+    medbio_expand3_l42_slide_05: {
+      2: "Airway mucus traps particles and microbes; carrying DNA to ribosomes is not a mucosal barrier function."
+    },
+    medbio_expand3_l42_slide_06: {
+      2: "Cilia move mucus toward the throat for clearance; bacterial capsules protect bacteria and are not part of airway clearance."
+    },
+    medbio_expand3_l42_slide_10: {
+      0: "A phagosome encloses an engulfed microbe; ribosomes make proteins and are not vesicles formed during phagocytosis.",
+      1: "An antibody binds an antigen; the membrane vesicle enclosing an engulfed microbe is a phagosome."
+    },
+    medbio_expand3_l42_slide_11: {
+      1: "Phagosome–lysosome fusion creates a phagolysosome; the pathogen is digested rather than converted into an antibody."
+    },
+    medbio_expand3_l42_slide_16: {
+      2: "Residual debris can be released after digestion; phagocytes do not turn that waste into an antibody."
+    },
+    medbio_expand3_l43_slide_01: {
+      1: "An epitope is the antigenic determinant recognized by an antibody; an isotype describes the antibody class."
+    },
+    medbio_expand3_l43_slide_02: {
+      0: "The paratope is part of an antibody's antigen-binding site, not inside the antigen's nucleic acid.",
+      1: "Platelets form hemostatic plugs; the paratope is a binding site on an antibody, not on a platelet membrane.",
+      2: "The paratope is on the antibody's antigen-binding site; a bacterial capsule is not an antibody structure."
+    },
+    medbio_expand3_l43_slide_05: {
+      2: "MHC genes and other genetic factors can shape antigen responses; bone number is not an immune-response determinant."
+    },
+    medbio_expand3_l43_slide_06: {
+      0: "The antibody hinge provides flexibility between its arms; it does not encode viral DNA.",
+      2: "The hinge gives the antibody arms flexibility; removing heavy chains is not its function."
+    },
+    medbio_expand3_l43_slide_08: {
+      2: "A basic Y-shaped antibody has two Fab antigen-binding arms, not one."
+    },
+    medbio_expand3_l43_slide_10: {
+      1: "IgD is mainly a B-cell surface receptor; IgM is the isotype typically secreted as a pentamer.",
+      2: "IgE is involved in allergy and parasite defense; IgM is the antibody commonly found as a pentamer."
+    },
+    medbio_expand3_l43_slide_11: {
+      0: "IgD functions mainly as a B-cell receptor; secreted IgA commonly forms dimers.",
+      3: "IgE mediates allergic responses and parasite defense; secretory IgA is commonly dimeric."
+    },
+    medbio_expand3_l43_slide_12: {
+      0: "IgA protects mucosal surfaces; IgM is usually the first antibody produced in a primary response.",
+      2: "IgE is associated with allergy and parasites; IgM typically appears first in an initial response.",
+      3: "IgD acts mainly as a B-cell receptor; IgM is the first major antibody class released in a primary response."
+    },
+    medbio_expand3_l43_slide_13: {
+      2: "Secretory IgA blocks microbial attachment at mucosal surfaces; forming bacterial spores is not an antibody function."
+    },
+    medbio_expand3_l7_slide_01: {
+      2: "Chromatin is DNA associated with histone and non-histone proteins; ribosomal RNA is only one component of ribosomes."
+    },
+    medbio_expand3_l7_slide_04: {
+      2: "The kinetochore assembles at the centromere for spindle attachment; a lysosome digests material and does not attach chromosomes."
+    },
+    medbio_expand3_l7_slide_10: {
+      0: "Human sex determination involves the X and Y chromosomes; chromosomes 1 and 2 are autosomes."
+    },
+    medbio_expand3_l9_slide_03: {
+      1: "A, P, and E label ribosome sites; the cell-cycle checkpoints emphasized here are G1, G2, and mitotic."
+    },
+    medbio_gap_l25_slide_q7: {
+      0: "Astrocytes support the CNS environment; Schwann cells, not astrocytes, form myelin around peripheral axons."
+    },
+    medbio_gap_l30_slide_q4: {
+      0: "tRNA delivers an amino acid to the ribosome; rRNA, not tRNA, forms the ribosome's core."
+    },
+    medbio_gap_l34_slide_q5: {
+      3: "Heterotrophs obtain carbon from organic compounds; nitrogen gas is a nitrogen source, not their main carbon source."
+    },
+    medbio_gap_l36_slide_q3: {
+      3: "Lactobacillus limits pathogen growth by acidifying the local environment; antibody production is an immune function, not its microbial mechanism."
+    },
+    medbio_gap_l36_slide_q4: {
+      3: "Dysbiosis is a community imbalance associated with some disorders; it does not mean every bacterial species disappears."
+    },
+    medbio_gap_l39_slide_q3: {
+      2: "Beta-lactamase acts on beta-lactam antibiotics; antifungal drugs target fungi, not the bacterial resistance mechanism.",
+      3: "Beta-lactamase hydrolyzes beta-lactam drugs; it does not convert an antibiotic into an antibody."
+    },
+    medbio_gap_l39_slide_q4: {
+      3: "Resistance genes can move between bacteria on plasmids; antibody production is not a bacterial gene-transfer mechanism."
+    },
+    medbio_gap_l39_slide_q7: {
+      2: "An inhibition zone measures bacterial growth around an antibiotic disk; serum antibody concentration is a different test."
+    },
+    medbio_gap_l40_slide_q1: {
+      1: "Emergence and re-emergence describe disease patterns over time, not whether the pathogen is bacterial or viral."
+    },
+    medbio_gap_l43_slide_q1: {
+      1: "Red-cell blood-group antigens can trigger mismatched transfusion reactions; ribosomal RNA is not a red-cell surface antigen.",
+      2: "Mucus proteins are not red-cell blood-group markers; mismatched blood-group antigens on red cells can trigger transfusion reactions.",
+      3: "Bacterial pili are microbial attachment structures, not red-cell antigens; blood-group antigens can trigger reactions when mismatched."
+    },
+    medbio_new_l05_q1: {
+      3: "DNA stores hereditary information inside cells; surface glycoproteins, not DNA, commonly mediate cell recognition."
+    },
+    medbio_new_l05_q8: {
+      3: "DNA is a nucleic acid, not a membrane lipid; phospholipids form the bilayer."
+    },
+    medbio_new_l06_q1: {
+      3: "Lysosomes digest macromolecules; glycolysis and many metabolic reactions occur in the cytoplasm."
+    },
+    medbio_new_l06_q11: {
+      1: "The mitochondrial matrix hosts parts of aerobic metabolism; gluconeogenesis occurs mainly in the cytosol."
+    },
+    medbio_new_l06_q13: {
+      0: "Lysosomes hydrolyze cellular material; peroxisomes oxidize toxins and break down hydrogen peroxide."
+    },
+    medbio_new_l06_q2: {
+      0: "Mitochondria make ATP and peroxisomes oxidize substrates; the Golgi cis face receives ER cargo.",
+      2: "Peroxisomes perform oxidation and detoxification; the Golgi apparatus receives and modifies ER cargo."
+    },
+    medbio_new_l06_q23: {
+      3: "The endomembrane system makes, modifies, and transports products; cellular DNA synthesis is not its role."
+    },
+    medbio_new_l06_q27: {
+      1: "Ribosomes and nucleoli are not both membrane-bound organelles; mitochondria and peroxisomes each have a membrane.",
+      3: "Proteasomes and ribosomes are not membrane-bound; mitochondria and peroxisomes are membrane-bound organelles."
+    },
+    medbio_new_l06_q29: {
+      1: "Tubulin forms microtubules; microfilaments are mainly actin-based and do not form the mitochondrial matrix."
+    },
+    medbio_new_l06_q5: {
+      2: "Lysosomes digest cellular material; mitochondria generate most ATP through oxidative phosphorylation."
+    },
+    medbio_new_l06_q9: {
+      2: "Ribosomes are non-membranous; the nucleus has a double membrane.",
+      3: "Lysosomes have a single limiting membrane; the nucleus is enclosed by a double membrane."
+    },
+    medbio_new_l07_q1: {
+      0: "XX cells can recombine between homologous X chromosomes, but “pseudoautosomal region” refers to the shared region specifically on X and Y chromosomes; the question asks about that region.",
+      2: "Two Y chromosomes are not a normal homologous sex-chromosome pair; X and Y share pseudoautosomal regions.",
+      3: "Chromosomes 21 and 22 are autosomes; the shared pseudoautosomal regions enabling pairing are on X and Y."
+    },
+    medbio_new_l07_q19: {
+      1: "Chromosome analysis needs nucleated cells, not cells exclusively from skin; many tissue sources can provide suitable cells.",
+      3: "The collection age is not the requirement; cells need nuclei containing chromosomes to be analyzed."
+    },
+    medbio_new_l07_q22: {
+      0: "G-banding uses trypsin followed by Giemsa stain; DNA replication is not part of the staining sequence."
+    },
+    medbio_new_l07_q3: {
+      2: "Chromosome analysis can reveal abnormalities relevant to recurrent miscarriage or infertility; bacterial identification requires microbiologic testing.",
+      3: "Chromosome analysis evaluates chromosome number or structure; serum electrolytes are measured by blood chemistry tests."
+    },
+    medbio_new_l07_q7: {
+      0: "p and q denote chromosome arms; telomeres are the protective structures at the ends of those arms.",
+      1: "The q arm is the long arm, not an end-protecting structure; telomeres protect chromosome ends."
+    },
+    medbio_new_l07_q8: {
+      2: "The p and q arms are chromosome segments; spindle microtubules attach through the kinetochore assembled at the centromere.",
+      3: "Neither chromosome arm is the spindle attachment site; the kinetochore at the centromere connects to spindle fibers."
+    },
+    medbio_new_l08_q16: {
+      1: "DNA replication occurs in S phase; G2 follows replication and includes synthesis of proteins needed for division."
+    },
+    medbio_new_l08_q17: {
+      1: "G0 is outside the active cycle; DNA replication occurs during S phase, not during this non-cycling state."
+    },
+    medbio_new_l08_q18: {
+      0: "Cell division consists of mitosis and cytokinesis; DNA replication and transcription occur during interphase."
+    },
+    medbio_new_l08_q19: {
+      0: "The centrosome organizes spindle microtubules and poles; DNA replication takes place earlier in S phase."
+    },
+    medbio_new_l08_q25: {
+      2: "Polar and kinetochore fibers act on the spindle during anaphase; they do not replicate DNA or form the nuclear envelope."
+    },
+    medbio_new_l08_q26: {
+      2: "Spindle microtubules grow or shrink by tubulin subunit dynamics; they do not replicate DNA."
+    },
+    medbio_new_l08_q27: {
+      0: "DNA replicates once before meiosis I; meiosis II separates sister chromatids without a second replication.",
+      2: "Meiosis has one premeiotic DNA replication followed by two divisions, not a separate replication before each division."
+    },
+    medbio_new_l08_q35: {
+      3: "Prophase II occurs before gametes fuse; fertilization restores diploidy after meiosis is complete."
+    },
+    medbio_new_l08_q37: {
+      2: "DNA replication precedes meiosis I; anaphase II separates sister chromatids."
+    },
+    medbio_new_l08_q39: {
+      1: "Fertilization restores diploidy by fusing haploid gametes; an individual gamete is not diploid and does not double its own chromosome set."
+    },
+    medbio_new_l08_q6: {
+      0: "S-phase replication copies DNA; cytokinesis divides the cytoplasm after nuclear division."
+    },
+    medbio_new_l08_q41: {
+      1: "Random fertilization increases variation by combining different gametes; it does not cause a second round of DNA replication."
+    },
+    medbio_new_l08_q44: {
+      3: "Apoptosis removes cells to balance tissue cell numbers; gametes are produced by meiosis, not programmed cell death."
+    },
+    medbio_new_l09_q3: {
+      3: "Growth signals can regulate checkpoints through receptors and signaling pathways; they do not replace the internal checkpoints that monitor the cycle."
+    },
+    medbio_new_l09_q4: {
+      3: "Checkpoints regulate progression through the cycle; DNA replication is an S-phase event, not the primary purpose of checkpoints."
+    },
+    medbio_new_l09_slide_q1: {
+      3: "Kinetochores and centromeres are chromosome structures involved in mitosis; growth factors and hormones are the external cycle regulators."
+    },
+    medbio_new_l09_slide_q2: {
+      1: "p53 can halt progression and support repair; repeated DNA replication would propagate damage rather than protect the cell."
+    },
+    medbio_new_l09_slide_q7: {
+      2: "External signaling proceeds from receptor activation to intracellular transduction and gene regulation; DNA replication and receptor destruction are not that pathway."
+    },
+    medbio_new_l10_slide_q3: {
+      3: "Oogenesis yields one functional ovum; the other meiotic products are polar bodies, not four ova."
+    },
+    medbio_new_l11_q2: {
+      2: "Hematoxylin colors acidic structures blue-purple; it is not the reagent used to remove water from tissue."
+    },
+    medbio_new_l11_slide_q3: {
+      1: "Normal histology provides a reference for recognizing abnormalities; microscopy is still needed to examine tissue structure."
+    },
+    medbio_new_l12_q10: {
+      0: "Intestinal epithelium is not the typical location of stratified cuboidal tissue; sweat-gland ducts are a common site."
+    },
+    medbio_new_l13_q1: {
+      3: "Connective-tissue extracellular matrix consists of fibers and ground substance; DNA and histones make chromatin."
+    },
+    medbio_new_l13_slide_q17: {
+      3: "Red blood cells transport oxygen and are not antibody-secreting cells; they are biconcave and lack a nucleus when mature."
+    },
+    medbio_new_l14_slide_q4: {
+      1: "Intervertebral discs, pubic symphysis, and menisci contain fibrocartilage; hyaline cartilage is found at articular surfaces and in the nose and airways."
+    },
+    medbio_new_l14_slide_q6: {
+      0: "Fibrocartilage is found in discs, symphysis, and menisci; nose and tracheal rings are classic hyaline-cartilage sites."
+    },
+    medbio_new_l15_slide_q2: {
+      2: "Bone provides support, protection, attachment, mineral storage, and marrow; fat storage and insulation alone do not describe its major roles."
+    },
+    medbio_new_l15_slide_q6: {
+      2: "Osteoporosis weakens bone through loss of bone mass/mineralization; epithelial-junction inflammation is not its cause."
+    },
+    medbio_new_l16_slide_q7: {
+      2: "Platelets are cell fragments derived from marrow megakaryocytes; antibody-secreting cells are plasma cells."
+    },
+    medbio_new_l17_q6: {
+      3: "A sarcomere is the repeating contractile unit of a muscle fiber; an osteon is a structural unit of compact bone."
+    },
+    medbio_new_l18_slide_q10: {
+      0: "Conscious sensation is processed in the brain and motor output can activate muscle or glands; spinal nerves do not produce antibodies."
+    },
+    medbio_new_l19_q2: {
+      2: "Adipocytes store lipids; melanocytes synthesize melanin that contributes to pigmentation and UV protection.",
+      3: "Osteocytes maintain bone matrix; melanocytes produce melanin in the epidermis for pigmentation and UV protection."
+    },
+    medbio_new_l20_slide_q3: {
+      1: "Acne involves inflammation around sebaceous glands, often influenced by hormones; a nail-bed infection is a different condition."
+    },
+    medbio_new_l21_q6: {
+      2: "Calcium binding to troponin exposes actin sites for myosin and enables contraction; it does not dissolve the sarcomere."
+    },
+    medbio_new_l21_q9: {
+      1: "Calcium binds troponin to permit actin–myosin interaction; sodium mainly supports membrane depolarization.",
+      2: "Calcium triggers the contractile interaction with troponin; potassium mainly helps establish resting membrane potential.",
+      3: "Calcium initiates the contractile response; chloride contributes to electrical and osmotic balance rather than triggering sarcomere contraction."
+    },
+    medbio_new_l22_q11: {
+      2: "The respiratory system exchanges oxygen and carbon dioxide; hormone production is primarily an endocrine-system function."
+    },
+    medbio_new_l22_q5: {
+      1: "Quiet inspiration is driven chiefly by the diaphragm and external intercostals; internal intercostals and abdominal muscles are recruited mainly for forced expiration."
+    },
+    medbio_new_l22_slide_q4: {
+      2: "Respiratory functions include airway defense, smell, speech, and acid–base support; blood clotting and antibody secretion are not its listed secondary roles."
+    },
+    medbio_new_l23_q20: {
+      0: "Lipase digests triglycerides; pepsin is the stomach protease that begins protein digestion."
+    },
+    medbio_new_l23_q21: {
+      1: "Lipase digests fats; amylase begins starch digestion."
+    },
+    medbio_new_l23_slide_q1: {
+      0: "Alveoli exchange gases and villi increase intestinal absorptive area; salivary glands are made of secretory acini and ducts.",
+      2: "Nephrons and glomeruli are kidney structures for urine formation, not salivary-gland components; salivary glands contain acini and ducts.",
+      3: "Intestinal crypts and bone osteons are not salivary-gland units; salivary glands are organized into acini and ducts."
+    },
+    medbio_new_l25_q2: {
+      2: "Afferent pathways carry sensory information toward the CNS; muscle-to-bone attachment describes a tendon."
+    },
+    medbio_new_l26_q6: {
+      1: "Stereognosis is recognizing an object by touch; sensory adaptation is reduced sensitivity during a sustained stimulus."
+    },
+    medbio_new_l26_q7: {
+      3: "Perception interprets and gives meaning to sensory input; adaptation is the reduced response to an unchanged stimulus."
+    },
+    medbio_new_l27_q10: {
+      0: "Negative feedback reduces the initiating stimulus; continuous amplification is positive feedback.",
+      1: "Negative feedback limits secretion to maintain homeostasis; it does not hold a hormone at maximum output."
+    },
+    medbio_new_l27_q14: {
+      0: "PTH raises blood calcium and promotes bone resorption; stimulating osteoblasts to lower calcium would have the opposite effect."
+    },
+    medbio_new_l27_q6: {
+      1: "Growth hormone is a peptide, whereas cortisol is a steroid derived from cholesterol."
+    },
+    medbio_new_l28_q8: {
+      3: "Leydig cells produce testosterone in the testes; chondrocytes maintain cartilage."
+    },
+    medbio_new_l28_slide_q9: {
+      1: "Seminal-vesicle fluid supplies nutrients to sperm; meiosis produces haploid cells and does not describe that glandular secretion."
+    },
+    medbio_new_l29_q3: {
+      1: "Semiconservative replication leaves one parental strand in each new DNA molecule; both strands are not newly synthesized."
+    },
+    medbio_new_l29_q7: {
+      1: "DNA has two antiparallel strands; it is not single-stranded."
+    },
+    medbio_new_l29_q8: {
+      1: "Topoisomerase relieves DNA twisting and supercoiling; ligase seals backbone breaks."
+    },
+    medbio_new_l29_slide_q1: {
+      0: "G1 is growth before DNA synthesis; replication occurs in S phase.",
+      2: "G2 follows DNA synthesis and prepares for mitosis; the replication phase is S."
+    },
+    medbio_new_l29_slide_q2: {
+      0: "Helicase unwinds DNA; primase makes short RNA primers to initiate new-strand synthesis.",
+      3: "Primase makes RNA primers; it does not remove parental DNA strands."
+    },
+    medbio_new_l30_q7: {
+      1: "mRNA carries the coding message to a ribosome; rRNA forms ribosomal structure rather than serving as the message."
+    },
+    medbio_new_l32_q11: {
+      3: "Improved food quality is the category for changes to food properties; disease-combat applications are a separate heading."
+    },
+    medbio_new_l32_q12: {
+      3: "Food is the second listed category for engineered bacteria; disease-combat applications are a separate category."
+    },
+    medbio_new_l32_q13: {
+      1: "Gene pharming uses transgenic animals to produce pharmaceutical products; disease control is a different application category."
+    },
+    medbio_new_l32_q14: {
+      3: "DNA polymerase extends primers to copy DNA in PCR; ligase joins DNA fragments rather than synthesizing the new strand."
+    },
+    medbio_new_l32_q15: {
+      3: "Cas9 is a nuclease that cuts target DNA; ligase joins DNA ends instead of cutting them."
+    },
+    medbio_new_l32_q16: {
+      2: "PCR amplifies viral nucleic acid directly; culture requires viable virus to replicate in cells and is less sensitive for tiny amounts."
+    },
+    medbio_new_l32_q5: {
+      1: "Guide RNA base-pairs with the selected DNA target to direct Cas9; ligase seals DNA breaks and does not choose the target.",
+      2: "Antibodies recognize antigens in immune responses; guide RNA base-pairs with a chosen DNA sequence to direct Cas9.",
+      3: "A ribosome synthesizes protein during translation; guide RNA directs Cas9 to DNA rather than making the target protein."
+    },
+    medbio_new_l32_q8: {
+      2: "Engineered animals can be used for food, disease-related applications, gene pharming, and research; bacterial antibiotics are not the listed animal-product set.",
+      3: "PCR and sequencing are methods, not the four application categories for engineered animals listed in the product table."
+    },
+    medbio_new_l32_slide_q1: {
+      2: "Restriction enzymes cut DNA at specific recognition sites; guide RNA directs Cas9 to a target without performing the restriction-enzyme cut.",
+      3: "DNA ligase seals compatible DNA ends after cutting; restriction enzymes create the ends and do not seal them."
+    },
+    medbio_new_l34_q11: {
+      1: "Acidophiles prefer low pH, so 8–10.5 is too alkaline; neutrophiles grow near neutral pH.",
+      2: "Alkaliphiles prefer high pH, so 0–5.5 is too acidic; the stated neutrophile range is near neutral.",
+      3: "Neutrophiles prefer near-neutral pH; 0–2 is extremely acidic."
+    },
+    medbio_new_l34_q12: {
+      2: "Psychrophiles grow best in cold conditions; 20–40°C is in the mesophile range rather than the stated cold-adapted range.",
+      3: "Hyperthermophiles prefer extreme heat; organisms growing at or below 15°C are psychrophiles."
+    },
+    medbio_new_l34_q19: {
+      3: "Autotrophs use carbon dioxide as their major carbon source; an alveolus is a lung air sac and supplies no microbial carbon classification."
+    },
+    medbio_new_l36_q4: {
+      2: "Dysbiosis describes an altered microbial community; antibodies are immune proteins and do not define microbiota imbalance."
+    },
+    medbio_new_l37_q3: {
+      1: "E. coli remains a bacterium when it reaches the urinary tract; it can cause an opportunistic infection at a new body site."
+    },
+    medbio_new_l37_q8: {
+      1: "Ribosomes synthesize proteins; a bacterial capsule can reduce phagocytosis and is the virulence factor asked for."
+    },
+    medbio_new_l39_q3: {
+      2: "Penicillins and cephalosporins inhibit bacterial peptidoglycan synthesis; fungal ergosterol is targeted by antifungals.",
+      3: "Beta-lactams target bacterial cell-wall synthesis, not human DNA replication."
+    },
+    medbio_new_l39_q7: {
+      2: "Kirby–Bauer measures bacterial inhibition around antibiotic disks; serum antibody concentration is unrelated to susceptibility.",
+      3: "The inhibition-zone diameter reflects susceptibility; generation time is not what the disk-diffusion test measures."
+    },
+    medbio_new_l39_q8: {
+      1: "Unnecessary broad-spectrum use can select resistance and disrupt normal microbiota; it does not improve diagnostic accuracy.",
+      2: "Antibiotics do not prevent all future infections; unnecessary broad-spectrum use can select resistance and disrupt normal microbiota.",
+      3: "Broad-spectrum exposure can select resistant bacteria and disrupt normal microbiota; it does not make bacterial targets more specific."
+    },
+    medbio_new_l42_q6: {
+      1: "B cells belong to adaptive immunity and can make antibodies; complement is part of the innate defense system."
+    },
+    medbio_new_l43_q13: {
+      0: "IgA protects mucosal surfaces; IgG is the isotype abundant in blood and able to cross the placenta.",
+      1: "IgD mainly serves as a B-cell receptor; circulating maternal IgG crosses the placenta.",
+      2: "IgE is associated with allergy and parasite defense; IgG is abundant in blood and crosses the placenta."
+    },
+    medbio_new_l43_q14: {
+      1: "IgD is mainly a B-cell receptor; secretions such as tears, saliva, and milk contain prominent IgA.",
+      2: "IgE mediates allergy and parasite responses; IgA is the isotype prominent in mucosal secretions."
+    },
+    medbio_new_l43_q15: {
+      0: "IgA protects mucosal surfaces; pentameric IgM is especially effective at agglutination and complement activation.",
+      1: "IgD is mainly a B-cell receptor; IgM is the pentamer that strongly agglutinates and activates complement.",
+      3: "IgE mediates allergy and parasite defense; IgM is the pentamer associated with strong agglutination and complement activation."
+    },
+    medbio_new_l43_q16: {
+      2: "IgE is associated with allergy and parasites; IgD is an immunoglobulin receptor on B cells.",
+      3: "IgA is secreted at mucosal surfaces; IgD serves as a B-cell surface receptor."
+    },
+    medbio_new_l43_q17: {
+      3: "IgD is mainly a B-cell receptor; IgE mediates allergic responses and defense against parasites."
+    },
+    medbio_new_l43_q20: {
+      0: "IgA is prominent at mucosal surfaces; IgM is usually the first antibody produced in an acute primary response.",
+      1: "IgE is associated with allergy and parasites; IgM generally appears first in an acute primary response."
+    },
+    medbio_new_l43_q23: {
+      0: "IgA is mainly a mucosal antibody; IgG is associated with long-term immunity and past exposure.",
+      3: "IgE is involved in allergy and parasite defense; IgG commonly persists after infection and supports long-term immunity."
+    },
+    medbio_new_l44_q2: {
+      3: "An immunogen is a substance that elicits an adaptive response; transferred placental antibody is a passive immune product, not an immunogen."
+    },
+    medbio_new_l44_q4: {
+      1: "Vaccination induces the recipient's own antibody response (active immunity); natural passive immunity transfers maternal antibodies.",
+      3: "Injected antibody is artificial passive immunity; the question asks natural passive transfer from mother to infant."
+    },
+    medbio_new_l44_q6: {
+      3: "Memory lymphocytes persist after vaccination and respond on re-exposure; kidney functions do not explain the faster secondary immune response."
+    },
+    medbio_new_l44_q7: {
+      2: "Whole-organism vaccines use live-attenuated or inactivated pathogens; antibody products provide antibodies rather than whole organisms."
+    },
+    medbio_pad_l06_1: {
+      1: "Ribosomes synthesize proteins; intermediate filaments resist mechanical stress and help stabilize cell structure."
+    },
+    medbio_pad_l08_1: {
+      2: "Anaphase I separates homologous chromosomes; replicated DNA strands within a chromatid are not the units moving apart at that stage."
+    },
+    medbio_pad_l11_1: {
+      3: "Eosin stains cytoplasm and many extracellular proteins pink; DNA is not the eosin-stained component asked for."
+    },
+    medbio_pad_l22_1: {
+      3: "The diaphragm contracts and descends during quiet inspiration; it is not inactive while abdominal muscles drive the breath."
+    },
+    medbio_pad_l26_1: {
+      2: "Fingertip precision comes from dense receptors and small receptive fields; sensory adaptation is not the reason for better two-point discrimination."
+    },
+    medbio_pad_l39_1: {
+      1: "Beta-lactams inhibit bacterial peptidoglycan synthesis, not human ribosomes; they act on the bacterial cell wall.",
+      2: "Beta-lactams block bacterial peptidoglycan synthesis; fungal ergosterol is a target of antifungal drugs.",
+      3: "Beta-lactams inhibit bacterial cell-wall synthesis; preventing viral attachment is an antiviral mechanism, not their action."
+    },
+    medbio_pad_l44_1: {
+      1: "IgE is associated with allergy and parasite defense; IgA in breast milk helps protect the infant's mucosal surfaces.",
+      3: "IgD mainly serves as a B-cell receptor; breast milk transfers secretory IgA for mucosal protection."
+    },
+    medbio_popcorn_l26_3: {
+      0: "The autonomic system controls involuntary smooth muscle and glands; voluntary skeletal-muscle control is somatic."
+    },
+    medbio_tutorial2_l30_q7: {
+      3: "Eukaryotic mRNA is transcribed in the nucleus; lysosomes digest cellular material rather than make transcripts."
+    },
+    medbio_tutorial2_l31_q8: {
+      0: "Translation begins at AUG, so the upstream CCA is not part of the translated reading frame.",
+      2: "The codon UUU specifies phenylalanine; leucine is encoded by different codons."
+    },
+    medbio_user_doctor_l39_q3: {
+      2: "The 30S subunit is targeted by tetracyclines and aminoglycosides; macrolides and clindamycin bind the 50S subunit."
+    },
+    medbio_user_doctor_l39_q6: {
+      1: "Polymyxins disrupt bacterial membranes; 30S inhibition is the mechanism of tetracyclines and aminoglycosides."
+    },
+    medbio_user_doctor_l41_q6: {
+      0: "Macrophages are important phagocytes, especially in tissues; neutrophils are the most common circulating white cell and rapid first responders."
+    },
+    medbio_pad_l05_2: {
+      0: "Simple diffusion moves particles down their concentration gradient without energy; moving against a gradient requires active transport.",
+      1: "Osmosis is water movement across a selectively permeable membrane; it does not move a solute against its concentration gradient.",
+      3: "Facilitated diffusion uses channels or carriers but still moves down a gradient without energy; active transport moves against a gradient."
+    },
+    medbio_new_l07_q12: {
+      1: "This reverses the definitions: sperm and eggs are gametes, while somatic cells are the other body cells.",
+      2: "Reproductive cells are gametes; somatic cells make up the non-reproductive tissues of the body.",
+      3: "Gametes and somatic cells are different: gametes are reproductive cells, while somatic cells are the rest of the body's cells."
+    },
+    medbio_new_l07_q13: {
+      0: "This reverses the chromosome and pair counts: a typical human cell has 46 chromosomes arranged in 23 pairs.",
+      1: "Chromosome number and morphology vary among species; the human count is 46 chromosomes in 23 pairs.",
+      3: "Forty-six pairs would mean 92 chromosomes; human somatic cells normally contain 46 chromosomes total."
+    },
+    medbio_new_l07_q14: {
+      0: "The counts are reversed and inflated: humans have 44 autosomes (22 pairs) and two sex chromosomes, not 22 autosomes plus 44 sex-chromosome pairs.",
+      2: "Two of the 46 chromosomes are sex chromosomes, so not all 46 are autosomes.",
+      3: "Humans have 22 autosome pairs, not 44 pairs; the other pair is the sex chromosomes."
+    },
+    medbio_new_l07_q15: {
+      0: "SRY is on the Y chromosome and is not the X-linked pseudoautosomal gene described here.",
+      1: "A telomere repeat protects a chromosome end; it is not the Y-linked gene that initiates testes development.",
+      3: "The centromere is a chromosome region involved in kinetochore formation and segregation, not the testes-determining gene."
+    },
+    medbio_new_l07_q16: {
+      1: "This swaps the arm names: p is the short arm and q is the long arm.",
+      2: "A chromosome has two named arms: p is the short arm, while q is the long arm.",
+      3: "Chromosomes have p and q arms; the p arm is short and the q arm is long."
+    },
+    medbio_new_l07_q21: {
+      0: "Banding patterns reveal chromosome identity and structure; they are not a measurement of cell volume.",
+      1: "ATP production is assessed by metabolic measurements, while chromosome banding identifies chromosomes and helps match homologues.",
+      2: "Protein synthesis is not measured by chromosome banding; the band pattern is used to identify chromosomes and pair homologues."
+    },
+    medbio_expand3_l7_slide_09: {
+      1: "Twenty-three pairs includes the one sex-chromosome pair; humans have 22 autosome pairs.",
+      2: "One pair refers to the sex chromosomes, not all autosomes; there are 22 autosome pairs.",
+      3: "Forty-six is the number of chromosomes, not chromosome pairs; 44 autosomes make 22 pairs."
+    },
+    medbio_new_l08_q20: {
+      0: "This starts at metaphase and places prometaphase after telophase; the order is prophase, prometaphase, metaphase, anaphase, then telophase.",
+      1: "Anaphase cannot precede prometaphase, and telophase is not followed by metaphase; the stages progress in the stated correct order.",
+      3: "This puts telophase before the earlier mitotic stages; mitosis proceeds from prophase through prometaphase, metaphase, anaphase, and telophase."
+    },
+    medbio_new_l08_q42: {
+      1: "Nondisjunction is failed chromosome separation, the opposite of normal separation into gametes.",
+      2: "Meiosis normally produces haploid gametes; nondisjunction can leave them with an extra or missing chromosome rather than a normal complement.",
+      3: "A change in cell size does not describe nondisjunction; nondisjunction is an error in chromosome separation that changes chromosome number."
+    },
+    medbio_new_l11_slide_q7: {
+      1: "Fixation preserves and supports tissue; it does not increase the tissue's water content.",
+      2: "Routine fixed tissue can be examined by light microscopy; stabilization is needed because soft tissue deforms during sectioning.",
+      3: "Fixation preserves tissue structure but kills the cells; it does not create a living culture."
+    },
+    medbio_new_l11_slide_q13: {
+      1: "Removing paraffin from a cut section is deparaffinization; clearing occurs earlier, replacing alcohol with a paraffin-compatible solvent.",
+      2: "A microtome cuts thin sections from the embedded block; clearing is the earlier solvent-exchange step.",
+      3: "Hematoxylin is applied during staining after sections are cut; clearing replaces alcohol before paraffin embedding."
+    },
+    medbio_new_l11_slide_q14: {
+      0: "Dehydration removes water before clearing and embedding; it is not the step in which molten wax fills the tissue.",
+      1: "A microtome cuts the hardened block; it does not stain tissue, and staining follows sectioning.",
+      2: "During clearing, xylene replaces alcohol; during embedding, paraffin replaces the clearing agent and supports the tissue."
+    },
+    medbio_expand2_l11_slide_08: {
+      0: "Staining and microtomy happen after embedding; preparation starts with fixation, then dehydration, clearing, and embedding.",
+      2: "Clearing cannot precede fixation, and staining is a later step after sectioning; the early sequence is fixation, dehydration, clearing, embedding.",
+      3: "Embedding is not first: tissue must be fixed, dehydrated, and cleared before paraffin can infiltrate it."
+    },
+    medbio_new_l11_q5: {
+      1: "Transmission electron microscopy shows internal ultrastructure in thin sections; scanning electron microscopy images the specimen's surface in 3D.",
+      2: "Atomic force microscopy maps surface topography with a probe, not the electron-beam surface imaging meant by scanning electron microscopy.",
+      3: "Confocal microscopy builds optical sections and can reconstruct depth; scanning electron microscopy is the technique specifically used for a 3D surface view."
+    },
+    medbio_new_l11_q6: {
+      0: "Clearing must follow dehydration, not precede it; the correct order is fixation, dehydration, clearing, embedding, microtomy, staining, mounting.",
+      1: "Fixation comes before dehydration so tissue structure is preserved before water is removed; this sequence fixes tissue too late.",
+      3: "Embedding follows fixation, dehydration, and clearing; mounting is the final step after sectioning and staining."
+    },
+    medbio_pad_l12_1: {
+      1: "Epithelium is avascular; vessels in the underlying connective tissue supply it by diffusion across the basement membrane.",
+      2: "The basement membrane supports the basal side of epithelium; the apical surface is the free surface facing a lumen or exterior.",
+      3: "Epithelial cells produce their own nuclei; the basement membrane is extracellular support and does not make cell structures."
+    },
+    medbio_new_l12_q7: {
+      0: "Epithelia are closely packed but avascular; underlying connective tissue, not the epithelium, contains blood vessels.",
+      2: "This option is wrong on both features: epithelial cells are tightly packed and the tissue lacks blood vessels.",
+      3: "Epithelial cells are tightly packed, not loose; their close arrangement forms continuous coverings and linings."
+    },
+    medbio_new_l12_q9: {
+      0: "Destruction of the basement membrane disrupts epithelial support and polarity; connective-tissue atrophy is not the defining direct effect.",
+      1: "Basement-membrane loss does not mean connective tissue rapidly proliferates; it removes support and polarity cues for the epithelium.",
+      2: "Epithelium remains avascular even when the basement membrane is damaged; the direct consequence asked here is loss of epithelial polarity."
+    },
+    medbio_new_l12_q11: {
+      0: "Barrett's esophagus replaces normal squamous epithelium with columnar epithelium; this option reverses that direction.",
+      1: "Barrett's change is from squamous to columnar epithelium, not from cuboidal to columnar.",
+      2: "The metaplasia in Barrett's esophagus is squamous-to-columnar, not squamous-to-cuboidal."
+    },
+    medbio_expand2_l8_slide_01: {
+      1: "Mitosis normally gives both daughter nuclei the same genetic material, not unrelated chromosome sets.",
+      2: "Mitosis preserves the mother cell's chromosome number; halving it occurs in meiosis to form gametes.",
+      3: "Mitosis copies chromosomes from both parental homologues; daughter nuclei do not contain only paternal chromosomes."
+    },
+    medbio_expand3_l9_slide_12: {
+      0: "The G2 checkpoint verifies completed, intact DNA before mitosis; it does not require chromosomes to be absent.",
+      2: "Saliva production is unrelated to the G2 checkpoint, which checks DNA replication and damage before mitosis.",
+      3: "Entry into the bloodstream is not assessed by the G2 checkpoint; it verifies DNA before the cell enters mitosis."
+    },
+    medbio_pad_l09_1: {
+      0: "G1 occurs before DNA synthesis and checks growth conditions and DNA integrity; G2 checks completed replication before mitosis.",
+      2: "Cytokinesis divides the cytoplasm after nuclear division; the G2 checkpoint acts before mitosis to assess replicated DNA.",
+      3: "G0 is a non-dividing state, not the pre-mitotic checkpoint that checks DNA replication and damage."
+    },
+    medbio_new_l09_q6: {
+      0: "G2 checks DNA replication before mitosis; spindle attachment and chromosome alignment are checked later by the M checkpoint.",
+      1: "G1 checks readiness before DNA replication; the M checkpoint verifies chromosome attachment and alignment before anaphase.",
+      2: "G0 is a non-dividing state rather than a spindle checkpoint; the M checkpoint checks alignment before anaphase."
+    },
+    medbio_new_l10_q8: {
+      0: "Primary spermatocytes enter meiosis I; meiosis II later produces spermatids from secondary spermatocytes.",
+      2: "Spermatogonia are the germ-cell precursors before meiosis, not the direct products of meiosis II.",
+      3: "A zygote forms when gametes fuse at fertilization; meiosis II in spermatogenesis produces spermatids."
+    },
+    medbio_new_l10_slide_q5: {
+      0: "This reverses the order: spermatogonia precede primary spermatocytes, and spermatids mature into spermatozoa.",
+      2: "This places the later spermatid before the primary spermatocyte and spermatogonium; spermatogenesis proceeds from spermatogonia toward spermatozoa.",
+      3: "Secondary spermatocytes arise after primary spermatocytes, not before them; spermatogonia are the earliest listed stage."
+    },
+    medbio_new_l10_slide_q9: {
+      0: "Ovarian reserve declines with age rather than increasing.",
+      2: "The primary-oocyte supply is established before birth and decreases over time; puberty does not add new primary oocytes.",
+      3: "Meiosis II is completed by an oocyte only after fertilization, not in every oocyte at puberty."
+    },
+    medbio_new_l10_q14: {
+      0: "Gametogenesis reduces the chromosome complement to haploid; fertilization later restores diploidy.",
+      1: "Somatic-cell division produces body cells; gametogenesis instead forms haploid reproductive cells.",
+      3: "Diploidy is restored when gametes fuse at fertilization; gametogenesis produces the haploid gametes first."
+    },
+    medbio_new_l10_q17: {
+      0: "Oogenesis yields one functional ovum plus polar bodies, not four functional gametes; spermatogenesis yields four sperm.",
+      1: "This reverses the outcomes: oogenesis produces one functional ovum, while spermatogenesis produces four functional sperm.",
+      3: "Oogenesis does not produce two functional ova, and spermatogenesis does not yield only two functional sperm."
+    },
+    medbio_new_l11_q3: {
+      1: "Scanning electron microscopy images specimen surfaces in 3D; routine teaching slides are commonly viewed with a light compound microscope.",
+      2: "Transmission electron microscopy resolves internal ultrastructure in thin sections, not ordinary teaching slides.",
+      3: "X-ray microscopy is not the routine method for teaching histology slides; a light compound microscope is commonly used."
+    },
+    medbio_new_l13_q4: {
+      0: "Areolar tissue is loose connective tissue that supports and binds; adipose tissue specializes in fat storage, cushioning, and insulation.",
+      2: "Dense regular tissue has aligned collagen for tensile strength, as in tendons; adipose tissue stores fat and cushions organs.",
+      3: "Reticular cartilage is not a cartilage type; cartilage supports tissue, while adipose tissue stores fat and insulates."
+    },
+    medbio_new_l13_slide_q8: {
+      0: "Blood and lymph are fluid connective tissues; fibrous connective tissue is classified as loose or dense.",
+      1: "Bone and cartilage are supportive connective tissues, not fibrous tissue; tendons are dense fibrous tissue, not fluid tissue.",
+      2: "Connective tissue also includes fibrous and fluid forms; bone and cartilage are only the supportive category."
+    },
+    medbio_new_l13_q9: {
+      0: "Muscle attaches to bone through a tendon; a ligament connects bone to bone.",
+      1: "Muscles generate force and may attach through tendons; ligaments stabilize joints by joining bones.",
+      2: "A tendon connects muscle to bone; a ligament connects bone to bone."
+    },
+    medbio_new_l14_q5: {
+      1: "Hyaline cartilage supports joint surfaces and other structures; the flexible cartilage of the external ear and epiglottis is elastic.",
+      2: "Fibrocartilage resists compression and tensile stress, as in discs; elastic cartilage bends and recoils in the ear and epiglottis.",
+      3: "Articular cartilage is hyaline cartilage covering joint surfaces; it is not the elastic cartilage of the ear and epiglottis."
+    },
+    medbio_new_l15_q2: {
+      1: "A chondrocyte is a mature cartilage cell in a lacuna; an osteon is the organized structural unit of compact bone.",
+      2: "A trabecula is a strut or plate of spongy bone; an osteon is the concentric unit of compact bone.",
+      3: "An osteoclast resorbs bone; an osteon is a structural arrangement of bone matrix around a central canal."
+    },
+    medbio_new_l15_slide_q1: {
+      1: "Elastin provides stretch and recoil, while mineral salts—not elastin—give bone hardness and rigidity.",
+      2: "Ground substance is part of the matrix but does not provide all bone strength; collagen resists tension and mineral salts add hardness.",
+      3: "Keratin is a structural protein of epidermal derivatives; bone rigidity comes mainly from mineral salts, while collagen provides tensile strength."
+    },
+    medbio_new_l15_slide_q10: {
+      0: "Sodium and chloride are major fluid electrolytes, not the principal minerals stored in bone; bone stores calcium and phosphorus.",
+      2: "Iron is used in heme and iodine in thyroid hormones; the mineral pair stored in bone is calcium and phosphorus.",
+      3: "Potassium and magnesium have other physiological roles; the lecture's principal bone mineral reserve is calcium and phosphorus."
+    },
+    medbio_expand3_l15_slide_01: {
+      1: "Blood is fluid connective tissue with a liquid matrix; bone is a calcified, rigid supportive connective tissue.",
+      2: "Epithelium covers and lines surfaces; bone is connective tissue with a mineralized extracellular matrix.",
+      3: "Nervous tissue conducts signals; bone is rigid, calcified connective tissue that supports and protects."
+    },
+    medbio_expand3_l15_slide_14: {
+      0: "The shaft is the diaphysis; the epiphysis is an end of a long bone.",
+      1: "The vessel-containing channel is the central canal of an osteon; an epiphysis is a long-bone end.",
+      2: "A cartilage cell is a chondrocyte; an epiphysis is the end region of a long bone."
+    },
+    medbio_new_l15_q5: {
+      0: "Osteoblasts form new bone matrix; osteoclasts resorb bone, while osteocytes maintain it.",
+      1: "Osteoclasts resorb bone; osteoblasts synthesize the organic matrix.",
+      2: "Chondrocytes maintain cartilage, not bone; osteocytes maintain existing bone matrix."
+    },
+    medbio_new_l15_q6: {
+      1: "Cancellous bone is trabecular and is common within bone ends; the long-bone diaphysis is primarily compact bone.",
+      2: "Spongy bone is another name for cancellous bone, not the compact cortex that forms most of the diaphysis.",
+      3: "Flat describes a bone shape, not the tissue type in the shaft; the diaphysis is primarily compact bone."
+    },
+    medbio_new_l15_q8: {
+      0: "Osteoblasts deposit matrix and incorporate calcium into bone; osteoclast resorption releases stored calcium into blood.",
+      2: "Collagen synthesis supports matrix formation but does not directly release stored calcium; osteoclasts raise blood calcium by resorbing bone.",
+      3: "Mineralization deposits calcium into osteoid and bone; resorption by osteoclasts releases calcium into the blood."
+    },
+    medbio_new_l16_slide_q4: {
+      0: "This reverses the terms: anemia is reduced red cells or hemoglobin, while pallor is visible paleness.",
+      1: "Anemia is a blood condition and pallor is a visible sign; they are related but not identical terms.",
+      2: "Pallor can accompany anemia but is not proof of it; other causes can also make skin appear pale."
+    },
+    medbio_new_l19_slide_q1: {
+      1: "The area and body-weight fraction are both too low; the lecture gives about 1.8 m² and nearly 15%.",
+      2: "Both figures greatly overstate skin size and mass; the lecture gives about 1.8 m² and nearly 15% of body weight.",
+      3: "The area is close to the stated value, but 1.5% is too low; the lecture says skin is nearly 15% of body weight."
+    },
+    medbio_new_l19_slide_q8: {
+      0: "This swaps the colors: carotene contributes yellow-orange tones, while dermal hemoglobin contributes pink or red.",
+      1: "Melanin is important but not the only pigment affecting appearance; carotene and dermal blood also contribute color.",
+      2: "Keratin is a structural protein, not the yellow pigment; carotene contributes yellow-orange tones and hemoglobin pink or red."
+    },
+    medbio_expand3_l19_slide_08: {
+      0: "Sunlight stimulates melanin production; it does not stop melanocytes from functioning in everyone.",
+      2: "UV exposure does not permanently destroy all melanin; it stimulates additional melanin production.",
+      3: "Melanin remains a pigment made by melanocytes; it does not convert into hemoglobin after sun exposure."
+    },
+    medbio_pad_l20_1: {
+      1: "Eccrine glands secrete watery sweat for thermoregulation; sebaceous glands produce oily sebum.",
+      2: "Lacrimal glands make tears for the eye; sebaceous glands release sebum into hair follicles.",
+      3: "Mammary glands produce milk; sebaceous glands secrete oily sebum that lubricates skin and hair."
+    },
+    medbio_new_l20_q4: {
+      0: "Loose connective tissue is common in the papillary dermis, but the dermis is chiefly dense connective tissue that provides tensile strength.",
+      1: "Specialized connective tissues include bone, cartilage, and blood; the dermis is proper connective tissue, mainly dense.",
+      2: "Adipose tissue may occur beneath the dermis, but the dermis itself is chiefly dense proper connective tissue."
+    },
+    medbio_new_l21_slide_q3: {
+      0: "Arteries carry blood away from the heart, capillaries exchange materials, and veins return blood; this option swaps all three roles.",
+      1: "Veins return blood toward the heart and capillaries exchange materials; they do not both carry blood away or store it.",
+      3: "Arteries carry blood away and veins return it; capillaries are exchange vessels, not the route carrying blood from heart to body."
+    },
+    medbio_expand3_l21_slide_07: {
+      0: "The pulmonary valve guards the right-ventricular outflow to the pulmonary trunk; the mitral valve is the left atrioventricular valve.",
+      1: "The aortic valve is between the left ventricle and aorta; the mitral valve is between the left atrium and ventricle.",
+      3: "The tricuspid valve is the right atrioventricular valve; the mitral valve separates the left atrium and ventricle."
+    },
+    medbio_expand3_l21_slide_19: {
+      0: "Sodium binding to collagen is not the trigger for cardiac sarcomere contraction; calcium binds troponin to permit actin–myosin interaction.",
+      1: "Potassium entering an alveolus is unrelated to cardiac muscle; calcium binding troponin initiates contraction at the sarcomere.",
+      3: "Hemoglobin binds oxygen for transport; cardiac contraction is initiated when calcium binds troponin."
+    },
+    medbio_new_l21_q13: {
+      0: "The aorta carries blood away from the heart to the systemic circulation; the vena cava returns blood toward the heart.",
+      1: "The pulmonary artery carries blood away from the right ventricle to the lungs; the vena cava returns systemic blood to the heart.",
+      3: "Coronary arteries supply the heart muscle; the vena cava returns blood from the body to the right atrium."
+    },
+    medbio_popcorn_l21_1: {
+      0: "The parasympathetic system is not the main driver of systemic vasoconstriction; sympathetic activity constricts many vessels.",
+      1: "The central nervous system includes control centers, but the autonomic division that commonly causes vasoconstriction is sympathetic.",
+      3: "The enteric system regulates gastrointestinal activity; sympathetic output causes vasoconstriction in many systemic vessels."
+    },
+    medbio_new_l22_q1: {
+      1: "This reverses airflow: air moves from the trachea through bronchi and bronchioles to alveoli, not from alveoli back toward the trachea.",
+      2: "Bronchioles branch from bronchi after the trachea; they do not precede the trachea or place alveoli before bronchi.",
+      3: "Alveoli are the gas-exchange endpoint, reached after bronchi and bronchioles; they do not come directly after the trachea."
+    },
+    medbio_new_l22_q6: {
+      1: "Positive alveolar pressure drives air out; during inspiration it falls slightly below atmospheric pressure so air enters.",
+      2: "Alveolar pressure is not positive throughout inspiration; it becomes slightly negative relative to atmosphere to draw air in.",
+      3: "Intrapleural pressure is normally more negative than alveolar pressure; the two pressures are not equal during inspiration."
+    },
+    medbio_new_l22_q8: {
+      1: "Intrapleural pressure is normally negative, not positive, during quiet breathing.",
+      2: "Alveolar pressure changes around atmospheric pressure to move air; intrapleural pressure remains more negative and is not equal to it.",
+      3: "Intrapleural pressure remains negative during normal inspiration and expiration; it does not become positive only during inspiration."
+    },
+    medbio_new_l22_q9: {
+      1: "The trachea, bronchi, and alveoli are lower-tract structures; the upper tract includes the nose, nasopharynx, and larynx.",
+      2: "Bronchioles and alveoli are lower respiratory structures, not the upper-tract group identified in the lecture.",
+      3: "Lungs and pulmonary capillaries are in the lower tract and gas-exchange region, not the upper tract."
+    },
+    medbio_new_l22_slide_q2: {
+      1: "This skips bronchi and bronchioles and places alveolar sacs too early; airflow progresses through branching airways to the gas-exchange region.",
+      2: "The esophagus carries food, not air, and the sequence omits the successive bronchial branches leading to alveoli.",
+      3: "The larynx and nose are upstream of the trachea; the lower-tract sequence proceeds from trachea through bronchi and bronchioles."
+    },
+    medbio_expand3_l22_slide_06: {
+      0: "The trachea is upstream of the terminal bronchioles; airflow proceeds from terminal to respiratory bronchioles.",
+      1: "The larynx is an upper-airway structure before the trachea; a terminal bronchiole leads into a respiratory bronchiole.",
+      2: "The nose conditions incoming air before it reaches the trachea; it is not downstream of a terminal bronchiole."
+    },
+    medbio_new_l23_q2: {
+      1: "That volume and strongly acidic pH describe gastric secretion, not saliva, which is about 1–1.5 L daily at pH 6–7.",
+      2: "A pH of 8 is more alkaline than the lecture's saliva range of 6–7; the daily volume is about 1–1.5 L.",
+      3: "Both the volume and pH are too low for the lecture's saliva values; it gives about 1–1.5 L daily at pH 6–7."
+    },
+    medbio_new_l23_q6: {
+      1: "A daily volume of 1–1.5 L at pH 6–7 describes saliva, not the stomach's roughly 3 L of strongly acidic secretion.",
+      2: "A pH of 8 is alkaline and does not match gastric juice, which is highly acidic at about pH 1–2.",
+      3: "This volume is far below the lecture's approximate 3 L daily gastric secretion, and pH 4–5 is not its highly acidic range."
+    },
+    medbio_new_l23_q13: {
+      1: "This reverses the usual effects: sympathetic input generally suppresses gut activity, while parasympathetic input generally stimulates it.",
+      2: "The enteric plexuses provide local control, but extrinsic regulation comes from autonomic input outside the gut wall.",
+      3: "Both autonomic divisions influence the gut: parasympathetic input generally stimulates and sympathetic input generally suppresses activity."
+    },
+    medbio_new_l23_q16: {
+      1: "The sigmoid colon cannot precede the cecum and ascending colon; the sequence begins at the cecum and ends at the rectum.",
+      2: "The rectum is the endpoint, not the starting segment; the order begins at the cecum and proceeds through the colon.",
+      3: "The transverse colon follows the ascending colon, not the cecum directly; the rectum comes after the sigmoid colon."
+    },
+    medbio_new_l23_q18: {
+      1: "The jejunum comes before the ileum; the correct order is duodenum, jejunum, then ileum.",
+      2: "The duodenum is the first small-intestinal segment after the stomach, not after the ileum.",
+      3: "The duodenum precedes the jejunum and ileum; it is not the final segment."
+    },
+    medbio_new_l24_q1: {
+      1: "Urine flows from papilla to minor calyx, major calyx, then renal pelvis; the pelvis is downstream, not upstream.",
+      2: "The glomerulus filters blood at the start of the nephron; urine drains later from the papilla through the calyces.",
+      3: "Urine enters the minor calyx from a renal papilla, then moves to major calyx and pelvis; the urethra is not in this intrarenal path."
+    },
+    medbio_new_l24_q6: {
+      1: "This reverses the hormone actions: ADH conserves water, aldosterone conserves sodium, and ANH promotes sodium and water excretion.",
+      2: "ADH does not stop water reabsorption, and aldosterone does not promote glucose uptake; their listed roles differ from ANH's excretory effect.",
+      3: "The hormones have distinct effects: ADH increases water reabsorption, aldosterone sodium reabsorption, and ANH sodium and water excretion."
+    },
+    medbio_new_l24_q9: {
+      1: "Urine leaves the kidney through a ureter before reaching the bladder; the bladder does not send urine back to the kidney.",
+      2: "The ureters carry urine from kidneys to bladder; the urethra is the final passage out of the body.",
+      3: "Urine goes from kidney into ureter, not from ureter back into kidney; it then reaches bladder and exits via urethra."
+    },
+    medbio_new_l24_slide_q1: {
+      1: "The liver and gallbladder are digestive organs; the urinary system consists of kidneys, ureters, bladder, and urethra.",
+      2: "The colon and rectum are parts of the digestive tract, not components of the urinary system.",
+      3: "Nephrons are kidney units, but pancreas and spleen are not urinary organs; the system includes kidneys, ureters, bladder, and urethra."
+    },
+    medbio_expand2_l24_slide_02: {
+      0: "The ureter transports urine after filtration; filtration begins in glomerular capillaries into Bowman's space.",
+      1: "The collecting duct carries and concentrates filtrate later; blood filtration starts at the glomerulus.",
+      2: "The renal pelvis collects urine after it leaves the nephron; filtration begins in glomerular capillaries."
+    },
+    medbio_expand2_l24_slide_03: {
+      0: "Pulmonary veins return blood from the lungs to the heart; peritubular capillaries surround nephron tubules.",
+      1: "Portal veins carry blood between capillary beds in the portal system; peritubular capillaries surround nephron tubules.",
+      3: "Coronary arteries supply heart muscle; peritubular capillaries surround nephron tubules and receive reabsorbed substances."
+    },
+    medbio_expand2_l24_slide_04: {
+      0: "The collecting duct is downstream of the PCT, loop, and DCT; it cannot be the first segment in filtrate flow.",
+      2: "Filtrate reaches the DCT after the PCT and loop of Henle; the ureter and glomerulus are not in this tubular sequence.",
+      3: "Filtrate begins at the glomerulus and later reaches the bladder after leaving the kidney; the loop follows the PCT."
+    },
+    medbio_gap_l25_slide_q2: {
+      1: "This reverses the roles: the brain interprets and coordinates, while the spinal cord carries signals and coordinates reflexes.",
+      2: "The brain and spinal cord process information and support movement and reflexes; their roles are not limited to gland control.",
+      3: "The brain also interprets sensory information and coordinates responses; it does more than relay signals to the spinal cord."
+    },
+    medbio_gap_l25_slide_q3: {
+      1: "This swaps the definitions: a neuron is one cell, a nerve bundles PNS axons, and a ganglion is a PNS cluster of cell bodies.",
+      2: "A nerve is a bundle of axons and a ganglion is a cluster of cell bodies; neither is a single neuron.",
+      3: "A ganglion is a cluster of neuronal cell bodies in the PNS, not a collection of contractile muscle cells."
+    },
+    medbio_gap_l25_slide_q10: {
+      1: "A neuron can receive subthreshold signals without firing; a local depolarization must reach threshold to initiate an action potential.",
+      2: "The resting state alone does not initiate a spike; a local signal must depolarize the membrane to threshold.",
+      3: "Neurotransmitter clearance follows synaptic signaling; an action potential starts when local depolarization reaches threshold."
+    },
+    medbio_gap_l25_slide_q11: {
+      0: "Action-potential amplitude is all-or-none rather than larger with stronger input; strength is generally encoded by firing frequency.",
+      2: "A stronger input generally raises firing frequency, not by making each action potential smaller.",
+      3: "Graded potentials vary with input strength; action potentials remain all-or-none and encode stronger input by higher frequency."
+    },
+    "medbio_added_l25-sodium-potassium-pump": {
+      1: "Neurotransmitter release occurs at a synapse after an action potential; the Na+/K+ pump maintains ion gradients across the membrane.",
+      2: "Ligand-gated channels respond to transmitter binding; the Na+/K+ pump uses ATP to maintain ion gradients rather than initiate each spike.",
+      3: "Schwann cells make PNS myelin; the Na+/K+ pump maintains the neuronal sodium and potassium gradients."
+    },
+    medbio_new_l25_q11: {
+      1: "Motor output follows sensory input and CNS integration; this option puts the response pathway in reverse order.",
+      2: "Integration follows sensory input in the CNS; it does not precede the information that must be integrated.",
+      3: "The pathway ends with motor output to an effector, not a second sensory output."
+    },
+    medbio_new_l26_slide_q1: {
+      0: "Vision, hearing, and smell are special senses; somatic sensation includes touch, pressure, vibration, temperature, pain, and proprioception.",
+      2: "Taste and smell are special senses, not the broad somatic modalities listed in the correct choice.",
+      3: "Pain and temperature are somatic sensations, but the option omits touch, pressure, vibration, and proprioception."
+    },
+    "medbio_added_l26-sensation-perception": {
+      1: "This reverses the terms: receptors detect stimuli (sensation), while the brain interprets them (perception).",
+      2: "Sensation and perception are related but distinct steps: receptor detection precedes the brain's interpretation.",
+      3: "Perception is the brain's interpretation; sensation begins with receptors and is not confined to the spinal cord."
+    },
+    medbio_expand3_l26_slide_14: {
+      0: "Hearing detects sound; tactile discrimination is the ability to distinguish nearby points of touch.",
+      1: "Color vision is a visual function, not tactile discrimination between two nearby touch points.",
+      2: "Digestion processes food; tactile discrimination is a sensory ability to distinguish nearby touches."
+    },
+    medbio_expand3_l26_slide_18: {
+      0: "More receptor density improves spatial discrimination rather than abolishing sensation.",
+      1: "Receptor density affects how finely touch can be localized; it is not unrelated to tactile precision.",
+      2: "Fewer receptors usually provide less spatial detail; higher density generally improves discrimination."
+    },
+    "medbio_added_l27-solubility-receptors": {
+      1: "This reverses the usual pattern: water-soluble hormones commonly use surface receptors, while lipid-soluble hormones can bind intracellular receptors.",
+      2: "Hormones circulate in blood but bind receptors on or in target cells; the bloodstream itself is not a receptor location.",
+      3: "Hormones require specific receptors to affect target cells; they do not all enter cells and act without binding."
+    },
+    "medbio_added_l27-hormone-transport": {
+      1: "This reverses the usual transport pattern: water-soluble hormones often travel freely, while lipid-soluble hormones commonly bind carrier proteins.",
+      2: "Hormones are carried in plasma, either free or protein-bound; they do not circulate only inside blood cells.",
+      3: "Hormones circulate through blood to reach targets; lipid-soluble hormones often need carriers rather than being unable to circulate."
+    },
+    "medbio_added_l27-hormone-response-sequence": {
+      1: "Receptor binding follows hormone secretion and transport, and feedback regulates further secretion; this option reverses the sequence and omits feedback.",
+      2: "DNA replication, cell division, and antibody production are not the usual steps in endocrine signaling from secretion to target response.",
+      3: "A transported hormone binds a target-cell receptor to trigger signaling and a response; breakdown before receptor formation would prevent that sequence."
+    },
+    medbio_expand3_l27_slide_19: {
+      0: "Carrier binding does not turn every hormone into a water-soluble protein; it reversibly transports lipid-soluble hormones and buffers their availability.",
+      1: "Protein binding is reversible and can prolong a hormone's circulation; it does not immediately eliminate the hormone.",
+      3: "Carrier proteins help lipid-soluble hormones travel in blood; binding enables rather than prevents transport."
+    },
+    medbio_new_l27_q12: {
+      0: "Hormones affect only cells with the matching receptor; circulating hormones do not act on every cell they contact.",
+      2: "Receptor location depends on hormone solubility; hormones need not enter the nucleus before binding any receptor.",
+      3: "A missing receptor prevents that cell's response but does not stop the hormone from circulating to other target cells."
+    },
+    medbio_new_l28_slide_q3: {
+      0: "The uterine tube begins near the ovary at the infundibulum, then ampulla, then isthmus; this option reverses that order.",
+      1: "The fundus and cervix are regions of the uterus, not segments of the fallopian tube.",
+      3: "Fimbriae surround the infundibulum near the ovary; cervix is part of the uterus, not the tube's route."
+    },
+    medbio_new_l28_slide_q7: {
+      0: "Milk flows from tubules to ducts, then ampulla and lactiferous duct; this option reverses that direction.",
+      2: "The ovary, uterus, and vagina are reproductive-tract organs, not the duct pathway that carries milk out of the breast.",
+      3: "The fallopian tube carries an oocyte, not milk; milk travels through mammary ducts to the lactiferous duct."
+    },
+    medbio_new_l28_slide_q8: {
+      0: "Ureter and bladder carry urine; sperm travel from testis through epididymis and vas deferens to the urethra.",
+      1: "The seminal vesicle adds fluid but is not in the sperm-transport sequence, and the kidney is a urinary organ.",
+      3: "The prostate is an accessory gland, not an upstream duct; sperm pass through epididymis, vas deferens, ejaculatory duct, and urethra."
+    },
+    medbio_new_l28_slide_q10: {
+      0: "The testes are kept slightly cooler than core body temperature; a higher temperature does not support spermatogenesis.",
+      2: "The testes lie in the scrotum, not inside the urinary bladder, so they can be maintained cooler than core temperature.",
+      3: "The epididymis stores and matures sperm; seminal vesicles add nutrient-rich fluid rather than store mature sperm."
+    },
+    "medbio_added_l28-cycle-control": {
+      1: "Ovarian activity is regulated by hypothalamic signals to the anterior pituitary, not by an ovary-to-posterior-pituitary sequence.",
+      2: "The hypothalamus signals the anterior pituitary, which regulates the ovary; the uterus and adrenal gland are not the control sequence.",
+      3: "The uterus is a target organ, not the upstream controller; the hypothalamus signals the anterior pituitary to regulate ovarian activity."
+    },
+    "medbio_added_l28-seminal-vesicle-volume": {
+      1: "About 5% is far below the lecture's more-than-60% contribution from seminal-vesicle fluid.",
+      2: "About 15% is below the majority contribution described; seminal-vesicle fluid makes more than 60% of semen volume.",
+      3: "Seminal vesicles contribute most, but not all, semen; other reproductive glands also add fluid."
+    },
+    medbio_new_l28_q6: {
+      1: "This assigns urinary storage to the testes and swaps the other roles; testes make sperm and testosterone, while ducts transport sperm and glands add fluid.",
+      2: "The testes produce sperm and testosterone, not most semen fluid; accessory glands add fluid, and the penis does not filter blood.",
+      3: "Human male reproductive organs produce sperm, not ova; ducts transport sperm and do not store urine."
+    },
+    medbio_new_l29_q2: {
+      1: "A–G and T–C are not complementary DNA pairs; adenine pairs with thymine and guanine pairs with cytosine.",
+      2: "A–C and G–T are not the DNA complementary pairs; the correct pairs are A–T and G–C.",
+      3: "This reverses the bond counts: A–T has two hydrogen bonds and G–C has three."
+    },
+    medbio_new_l29_slide_q5: {
+      0: "Helicase unwinds DNA, primase lays primers, polymerase extends strands, and ligase seals breaks; this option assigns those jobs in the wrong order.",
+      2: "Primase makes primers, helicase unwinds, and ligase seals; none performs the reversed actions listed here.",
+      3: "Helicase unwinds the helix and primase lays primers; polymerase extends DNA, while ligase seals remaining breaks."
+    },
+    medbio_new_l29_q5: {
+      1: "A DNA nucleotide contains deoxyribose and a base, not ribose and an amino acid.",
+      2: "Amino acids are protein building blocks, not nucleotide components; a DNA nucleotide includes deoxyribose, phosphate, and a base.",
+      3: "Fatty acids are lipid components, not nucleotide bases; DNA nucleotides contain a nitrogenous base."
+    },
+    medbio_gap_l30_slide_q1: {
+      1: "RNA uses uracil instead of thymine, so adenine pairs with uracil rather than thymine in RNA.",
+      2: "Uracil pairs with adenine; cytosine pairs with guanine, not uracil.",
+      3: "Guanine pairs with cytosine; it does not pair only with uracil."
+    },
+    medbio_expand3_l30_slide_10: {
+      0: "Phospholipids are membrane lipids; ribosomal subunits form when rRNA associates with specific proteins.",
+      1: "Glycogen stores glucose and is not a ribosomal structural partner; rRNA combines with proteins to form subunits.",
+      2: "Cholesterol is a membrane sterol, not a ribosome component; ribosomal subunits contain rRNA and proteins."
+    },
+    medbio_new_l30_q4: {
+      0: "RNA has ribose, but it uses uracil rather than thymine.",
+      1: "Deoxyribose is the DNA sugar; RNA contains ribose and uracil.",
+      2: "Deoxyribose and thymine are DNA features; RNA instead has ribose and uracil."
+    },
+    medbio_new_l31_q1: {
+      1: "This reverses information flow; the central dogma proceeds from DNA to RNA to protein.",
+      2: "RNA is translated into protein, but information does not ordinarily flow from protein back to DNA; the sequence is DNA → RNA → protein.",
+      3: "The central dogma proceeds through RNA to protein; lipid is not the final product in this information-flow pathway."
+    },
+    medbio_new_l31_q2: {
+      1: "Translation reads mRNA 5′→3′ from the first AUG; it does not read backward or translate upstream bases.",
+      2: "UAA is a stop codon, not the start; translation begins at AUG and proceeds toward the 3′ end.",
+      3: "AUG establishes the reading frame; ignoring it and starting at a stop codon would not translate the coding sequence."
+    },
+    medbio_new_l31_slide_q3: {
+      0: "AUG is the usual start codon; the full stop-codon set is UAA, UAG, and UGA.",
+      2: "AUG is a start codon and UGG encodes tryptophan; neither is a stop codon, which is why this set is wrong.",
+      3: "UAC encodes tyrosine and is not a stop; the three termination codons are UAA, UAG, and UGA."
+    },
+    "medbio_added_l31-codon-reading-rule": {
+      1: "The upstream CCC is ignored, but UAA follows GCU as the stop codon; the translated sequence starts at AUG.",
+      2: "UAA is a termination codon and the sequence is not read backward; begin at the first AUG and proceed 5′→3′.",
+      3: "Translation proceeds 5′→3′ from AUG; reversing the sequence changes the codons and reading frame."
+    },
+    medbio_pad_l31_1: {
+      1: "UAA is a stop codon, not the usual start; AUG begins the coding sequence.",
+      2: "UAG is a stop codon that terminates translation; AUG is the usual start codon.",
+      3: "UGA is a stop codon, not the start; translation generally begins at AUG."
+    },
+    medbio_new_l31_q8: {
+      1: "UAA terminates translation; AUG is the usual start codon that establishes the reading frame.",
+      2: "UAG is a termination codon, not the start; translation usually begins at AUG.",
+      3: "UGA is a stop codon; AUG is the usual start codon."
+    },
+    medbio_new_l32_q7: {
+      1: "Pharmaceuticals and animal-disease treatments are associated with engineered animals, while this table lists improved crops and food quality for plants.",
+      2: "Gene pharming is an engineered-animal application; the plant categories in the table are crop improvement and food quality.",
+      3: "Cell-wall synthesis is a bacterial antibiotic target, not an engineered-plant product category in the table."
+    },
+    "medbio_added_l32-gene-cloning-definition": {
+      1: "Gene cloning copies a selected gene rather than changing every cell's chromosome number; recombinant DNA is DNA, not RNA alone.",
+      2: "Gene cloning amplifies a gene rather than destroying it, and recombinant DNA contains joined DNA sequences rather than protein alone.",
+      3: "Translation makes protein from RNA; gene cloning copies DNA, and recombinant DNA is a DNA molecule, not a ribosome."
+    },
+    "medbio_added_l32-reverse-transcriptase-cdna": {
+      1: "Reverse transcriptase copies processed mRNA into cDNA; it does not convert protein to DNA or remove exons.",
+      2: "Reverse transcriptase makes cDNA from RNA; DNA ligase joins DNA fragments, not plasmid DNA to a protein.",
+      3: "Reverse transcriptase copies RNA into cDNA; it does not cut DNA based on the presence of thymine."
+    },
+    medbio_new_l34_q8: {
+      1: "Organisms that require atmospheric oxygen are obligate aerobes; aerotolerant anaerobes survive oxygen but do not use it.",
+      2: "Obligate anaerobes are harmed by oxygen; aerotolerant anaerobes tolerate oxygen without using it for metabolism.",
+      3: "Microaerophiles require low oxygen, commonly 2–10%; aerotolerant anaerobes tolerate oxygen but do not use it."
+    },
+    medbio_new_l34_q9: {
+      1: "Microaerophiles need less oxygen than atmospheric air, not 100% oxygen.",
+      2: "Organisms that require no oxygen are anaerobes; microaerophiles require a small amount, commonly 2–10%.",
+      3: "Microaerophiles require reduced oxygen, not an oxygen-free carbon-dioxide atmosphere."
+    },
+    medbio_new_l34_q10: {
+      1: "pH 0–2 is extremely acidic and pH 9–12 is alkaline; most bacteria prefer near-neutral pH and many molds/yeasts prefer more acidic conditions.",
+      2: "This reverses the preferred ranges: most bacteria favor near-neutral pH, while many molds and yeasts favor pH 5–6.",
+      3: "The ranges are reversed: pH 5–6 is more typical for many molds and yeasts, while most bacteria favor near-neutral pH."
+    },
+    medbio_new_l34_q13: {
+      1: "These ranges are shifted too low: mesophiles prefer moderate temperatures, thermophiles higher temperatures, and hyperthermophiles the highest.",
+      2: "This assigns hot conditions to mesophiles and moderate conditions to hyperthermophiles; the listed ranges belong to the opposite groups.",
+      3: "The ranges are reversed: hyperthermophiles grow at the highest temperatures, not the mesophiles."
+    },
+    medbio_new_l34_q16: {
+      1: "Cell counts estimate numbers, cell mass estimates biomass, and activity assays measure biochemical function—not toxins, DNA sequence, or color alone.",
+      2: "Only direct cell-count methods count cells; biomass and biochemical activity are indirect measures of growth.",
+      3: "Turbidity estimates total suspended biomass by light scattering; a viable count measures culturable colonies."
+    },
+    medbio_new_l34_q20: {
+      1: "Many microbes grow without high salt; halophiles are the group that require or tolerate elevated salinity.",
+      2: "Halophiles tolerate high salt, and some require it; they are not defined by inability to tolerate salt.",
+      3: "Osmotic pressure affects water availability and microbial growth; it is not irrelevant."
+    },
+    medbio_gap_l34_slide_q4: {
+      0: "An obligate halophile requires high salt; a facultative halophile can grow without it but tolerates elevated salt.",
+      1: "A facultative halophile tolerates salt; inability to tolerate salt describes a salt-sensitive organism.",
+      3: "Microorganisms need water for growth; facultative halophiles are defined by salt tolerance, not growth without water."
+    },
+    medbio_expand2_l34_slide_01: {
+      1: "The death phase follows population decline after growth; the lag phase is the adaptation period before exponential division.",
+      2: "Stationary phase follows exponential growth when division balances cell loss; lag phase comes before exponential growth.",
+      3: "The decline/death phase occurs later, after growth; cells first adapt during lag phase."
+    },
+    medbio_gap_l36_slide_q6: {
+      1: "An antibiotic can kill or inhibit microbes; a probiotic is a live microorganism administered in adequate amounts for a health benefit.",
+      2: "A bacterial toxin can cause harm; a probiotic is a living microorganism that benefits the host when used appropriately.",
+      3: "Removing all intestinal microbes is not probiotic use; probiotics add beneficial live microorganisms."
+    },
+    medbio_expand3_l36_slide_04: {
+      0: "Vitamin A is not the vitamin identified here; some gut microorganisms synthesize vitamin K.",
+      2: "Vitamin D can be produced in skin after sunlight exposure; the gut-microbe example in this lecture is vitamin K.",
+      3: "Vitamin C is not the vitamin identified in the lecture; some gut microorganisms produce vitamin K."
+    },
+    medbio_new_l37_q2: {
+      1: "This swaps the relationships: mutualism benefits both, commensalism benefits one without significant harm, and parasitism harms the host.",
+      2: "Commensalism benefits one partner without significant harm to the other; it does not mean both are harmed.",
+      3: "In parasitism the parasite benefits and the host is harmed, so the parasite does benefit."
+    },
+    medbio_new_l37_q4: {
+      1: "Damage and exit occur after entry and attachment; the sequence starts with entry and ends with exit/transmission.",
+      2: "Exit cannot precede entry; infection begins with entry and attachment, then invasion/spread and later damage.",
+      3: "Attachment follows entry and exit is late; invasion/spread and damage occur before exit/transmission."
+    },
+    medbio_gap_l37_slide_q2: {
+      1: "Pathogens do not always cause severe disease; opportunistic microbes take advantage of favorable conditions, while non-pathogens rarely cause disease.",
+      2: "Opportunists usually cause disease when defenses are weakened or access is unusual, not only in healthy hosts.",
+      3: "Non-pathogens rarely cause disease; causing disease in every host describes neither that category nor host-dependent pathogenicity."
+    },
+    medbio_new_l38_q9: {
+      0: "Y has the higher ID50, so it takes more organisms to infect half of hosts; X, with ID50 10, is more infectious.",
+      2: "X needs fewer organisms, not a higher dose, to infect half of hosts; its lower ID50 indicates greater infectivity.",
+      3: "ID50 compares infectivity, not lethality; the lower ID50 shows X is more infectious, while lethality would require LD50 data."
+    },
+    medbio_new_l38_q13: {
+      1: "Endotoxin is a structural component of Gram-negative bacteria; Gram-positive bacteria do not have this outer-membrane LPS.",
+      2: "Although endotoxin is associated with Gram-negative bacteria, it is a structural component released mainly when cells disrupt, not an actively secreted protein.",
+      3: "Endotoxin is not actively secreted by either group; it is the Gram-negative outer-membrane LPS released during cell-envelope disruption."
+    },
+    medbio_gap_l39_slide_q6: {
+      1: "Mycoplasma lacks a peptidoglycan wall rather than having a thick one, so beta-lactams have no wall target.",
+      2: "Beta-lactams inhibit bacterial cell-wall synthesis; they do not act only on viruses.",
+      3: "Mycoplasma can replicate; its lack of a peptidoglycan wall is why beta-lactams are ineffective."
+    },
+    medbio_expand3_l40_slide_12: {
+      0: "Laboratory technicians contribute, but One Health requires collaboration across human, veterinary, and environmental sectors.",
+      2: "One Health is broader than human clinical care alone; veterinary and environmental expertise is also needed.",
+      3: "Veterinarians are important partners, but One Health also includes human-health and environmental experts."
+    },
+    medbio_pad_l40_1: {
+      1: "One Health links these domains; studying human health without animals or the environment misses those connections.",
+      2: "One Health surveillance includes risks across human, animal, and environmental health, not only hospital-based disease.",
+      3: "Animal health is connected to infectious-disease emergence and transmission, which is why One Health includes it."
+    },
+    medbio_new_l43_q1: {
+      1: "That describes an antibody region or its interaction with immune cells; an antigen is the substance recognized by immune receptors.",
+      2: "A B cell or plasma cell produces antibodies; an antigen is the molecule those antibodies or receptors recognize.",
+      3: "Some antigens stimulate specific immune responses rather than always suppressing them."
+    },
+    medbio_new_l43_q2: {
+      0: "Complement binds antibody Fc regions; an epitope is the specific region on an antigen that an antibody recognizes.",
+      2: "An epitope is a small recognized region on an antigen, not the complete antibody molecule.",
+      3: "An antibody-producing cell is a B cell or plasma cell; an epitope is the antigen region it can recognize."
+    },
+    medbio_new_l43_q6: {
+      0: "The combined strength of multiple binding interactions is avidity; affinity describes one paratope–epitope interaction.",
+      2: "The number of antibody isotypes is unrelated to affinity, which measures the strength of one binding site's interaction with one epitope.",
+      3: "Antigen stimulation of T cells concerns immune activation; affinity is the strength of a single antibody binding interaction."
+    },
+    medbio_new_l43_q7: {
+      1: "A single paratope–epitope interaction is affinity; avidity is the combined strength of multiple interactions.",
+      2: "Heavy-chain number is a structural feature; avidity measures the combined strength of antigen-binding interactions.",
+      3: "Antibody production rate is not binding strength; avidity is the combined strength of multiple binding interactions."
+    },
+    medbio_new_l43_q10: {
+      1: "This reverses the roles: Fab binds antigen, while Fc mediates effector interactions and helps determine class.",
+      2: "Fab contains the antigen-binding sites; Fc is the constant region involved in effector functions, not another antigen-binding site.",
+      3: "Fab contains parts of both heavy and light chains; Fc is made from heavy-chain constant regions, not light chains."
+    },
+    medbio_new_l44_q1: {
+      1: "Preformed antibody transfer is passive immunization; vaccination administers antigen to stimulate the recipient's own protective response.",
+      2: "Natural passive antibody acquisition is not vaccination; vaccination introduces a vaccine to stimulate active immunity.",
+      3: "Vaccination trains a protective immune response; it does not immediately destroy every pathogen in the host."
+    },
+    "medbio_added_l44-vaccine-safety": {
+      1: "Mild injection-site soreness is common and usually self-limited; anaphylaxis is the rare emergency requiring immediate treatment.",
+      2: "A brief low-grade fever is a common mild reaction, unlike anaphylaxis, which requires urgent medical care.",
+      3: "Temporary fatigue can occur as a mild reaction; it is not the severe allergic emergency described by anaphylaxis."
+    },
+    "medbio_added_l44-live-vaccine-precautions": {
+      1: "A mild runny nose alone is not severe immunodeficiency; live vaccines are generally avoided when immune defenses are severely impaired.",
+      2: "A routine booster is not itself a contraindication; severe immunodeficiency is a major precaution for live vaccines.",
+      3: "A previous mild local reaction is not severe immunodeficiency; the major concern is inability to control a live vaccine strain."
+    },
+    medbio_expand2_l44_slide_02: {
+      0: "Placental antibody transfer is natural passive immunity; natural active immunity requires the recipient to mount a response after infection.",
+      1: "Administered immunoglobulin supplies preformed antibodies and is artificial passive immunity, not natural active immunity.",
+      2: "Breast-milk antibodies provide natural passive protection; natural active immunity develops from the recipient's own response to infection."
+    },
+    medbio_new_l05_q13: {
+      0: "Cell walls, chloroplasts, and large vacuoles are plant-cell structures; a typical human cell instead has a plasma membrane, cytoplasm, and nucleus."
+    },
+    medbio_expand3_l5_slide_01: {
+      3: "A water molecule is a chemical component, not a living unit; the cell is the smallest unit capable of life."
+    },
+    medbio_expand3_l5_slide_02: {
+      1: "The mitochondrial matrix is fluid inside a mitochondrion; the plasma membrane forms the outer boundary of the whole human cell."
+    },
+    medbio_expand3_l5_slide_04: {
+      0: "A protein receptor is not a phospholipid part; the polar phosphate-containing head is hydrophilic and faces water."
+    },
+    medbio_expand3_l5_slide_07: {
+      0: "Neurotransmitter release uses exocytosis; pinocytosis does the opposite, bringing extracellular fluid and dissolved material into the cell."
+    },
+    medbio_expand3_l5_slide_09: {
+      2: "Platelets form hemostatic plugs; neutrophils are phagocytes that engulf bacteria."
+    },
+    medbio_expand3_l5_slide_13: {
+      1: "Protein translation is a cellular process; tonicity describes how a solution's effective solute concentration changes cell volume."
+    },
+    medbio_new_l05_q10: {
+      0: "Ribosomes synthesize proteins; the plasma membrane's primary role is selective control of what enters and leaves the cell."
+    },
+    medbio_new_l05_q11: {
+      0: "Phospholipids form the bilayer, while cholesterol fits between them to help regulate fluidity and stabilize packing."
+    },
+    medbio_new_l06_q16: {
+      0: "The cytoplasm is the intracellular fluid where glycolysis occurs; the nucleus contains most DNA and helps regulate cellular activity."
+    },
+    medbio_new_l06_q17: {
+      3: "The cytoplasm includes cytosol, organelles, inclusions, and cytoskeleton; it is not limited to membrane-bound vesicles."
+    },
+    medbio_new_l06_q19: {
+      2: "Rough ER bears ribosomes and supports protein synthesis; smooth ER lacks attached ribosomes and forms interconnected tubules."
+    },
+    medbio_expand3_l5_slide_11: {
+      1: "DNA is a macromolecule, not the solvent; osmosis specifically describes water moving across a selectively permeable membrane.",
+      3: "Proteins are solutes, not the solvent; osmosis is the movement of water across a selectively permeable membrane."
+    },
+    medbio_expand3_l5_slide_12: {
+      0: "Free-water concentration falls as solute concentration rises; it is not defined by the protein concentration.",
+      3: "Free-water concentration decreases as solute concentration rises; it is not unaffected by added solute."
+    },
+    medbio_expand2_l6_slide_02: {
+      0: "The sarcoplasmic reticulum is smooth ER that stores calcium, not a ribosome-covered membrane that packages DNA.",
+      1: "The mitochondrial outer membrane encloses an ATP-producing organelle; the sarcoplasmic reticulum is specialized smooth ER that stores calcium.",
+      2: "Lysosomes digest cellular material; the sarcoplasmic reticulum stores calcium for skeletal-muscle contraction."
+    },
+    medbio_expand2_l6_slide_08: {
+      2: "Rough ER supports protein synthesis; the citric acid cycle is a mitochondrial pathway."
+    },
+    medbio_new_l07_q4: {
+      1: "A karyogram is an arranged image of chromosomes; a protein connecting actin and myosin is unrelated to chromosome analysis.",
+      2: "A karyogram arranges chromosomes by size and morphology; mitochondrial enzymes are not displayed in it."
+    },
+    medbio_new_l07_q11: {
+      2: "Cell-adhesion proteins connect neighboring cells; a chromosome is a DNA-containing structure that carries genes."
+    },
+    medbio_new_l07_q23: {
+      0: "Chromosome analysis examines chromosome number and structure, not the rate of protein synthesis.",
+      2: "Chromosome analysis investigates possible chromosomal causes of multiple abnormalities; it does not diagnose bacterial infection."
+    },
+    medbio_expand3_l7_slide_02: {
+      0: "Homologous chromosomes are a maternal–paternal pair with the same gene loci; unrelated RNA molecules are not chromosomes.",
+      2: "A membrane receptor is a protein, not a chromosome; homologous chromosomes are similar parental chromosomes carrying the same gene types."
+    },
+    medbio_expand3_l7_slide_05: {
+      1: "An osteon's central canal is in compact bone; a telomere is the protective region at a chromosome end.",
+      2: "Hemoglobin carries oxygen; a telomere is the protective repetitive DNA region at a chromosome end.",
+      3: "An RNA primer starts DNA synthesis; a telomere is a repeated DNA–protein region at a chromosome end."
+    },
+    medbio_expand3_l7_slide_11: {
+      0: "A and B are not the standard chromosome-arm labels; the short arm is p and the long arm is q.",
+      1: "The p and q labels name the short and long arms of a chromosome; X and Y name sex chromosomes."
+    },
+    medbio_expand3_l7_slide_12: {
+      0: "A plasma protein is not a cell; conventional chromosome studies require nucleated cells containing chromosomes."
+    },
+    medbio_expand3_l7_slide_13: {
+      3: "Chromosome banding reveals patterns used to identify chromosomes and match homologues; it does not measure temperature."
+    },
+    medbio_pad_l07_1: {
+      0: "A karyotype shows chromosome number and large-scale structure; it does not determine every protein's amino-acid sequence.",
+      3: "A karyotype shows chromosome number and large-scale structure; RNA abundance in organelles is not assessed by a karyotype."
+    },
+    medbio_new_l07_q6: {
+      1: "Autosomes are the non-sex chromosomes; chromosomes of similar size carrying the same gene types are called homologues."
+    },
+    medbio_new_l08_q30: {
+      0: "X and Y chromosomes share a limited pseudoautosomal region, not their entire lengths; crossing-over occurs in that shared region."
+    },
+    medbio_new_l08_q34: {
+      1: "Pairing of homologues is synapsis in prophase I; interkinesis is the interval separating meiosis I and meiosis II."
+    },
+    medbio_new_l09_q2: {
+      2: "Repeated chromosome duplication is not the G0 pause; G0 is a non-dividing state in which a cell may continue normal functions.",
+      3: "A cell entering G0 does not become a gamete; gametes form through meiosis and later maturation in reproductive organs."
+    },
+    medbio_new_l09_slide_q3: {
+      2: "A cell must complete DNA replication before mitosis; immediate mitosis without replication would not follow repair or checkpoint control.",
+      3: "A cell in G0 may re-enter the cycle or undergo apoptosis; becoming a gamete is not the checkpoint response described."
+    },
+    medbio_expand3_l9_slide_04: {
+      0: "Passing G1 commits the cell to proceed toward division; it does not permanently stop metabolism.",
+      2: "Passing G1 allows the cell to continue toward division; it does not mean the cell loses its DNA.",
+      3: "Passing G1 commits a cell toward division but does not make it become a neuron; neuronal differentiation is a separate fate decision."
+    },
+    medbio_expand3_l9_slide_07: {
+      0: "A cell needs adequate nutrients and growth signals to pass G1; losing all nutrients would prevent progression.",
+      3: "A cell needs intact DNA as well as suitable growth signals to pass G1; absence of DNA precludes normal cycle progression."
+    },
+    medbio_expand3_l9_slide_11: {
+      1: "Unrepairable DNA damage can trigger apoptosis; checkpoints do not simply stop inspecting DNA and let damage pass.",
+      0: "A hormone is a signaling molecule, not a cell fate; unrepaired DNA damage may instead trigger apoptosis."
+    },
+    medbio_expand3_l9_slide_17: {
+      3: "The mitochondrial matrix is inside an organelle, not the cell-surface receptor site for an external signal; the signal binds the receiving cell's plasma membrane."
+    },
+    medbio_new_l09_q5: {
+      0: "G1 precedes DNA synthesis; after S phase, the G2 checkpoint checks whether replication is complete before mitosis."
+    },
+    medbio_new_l10_q6: {
+      3: "Seminal vesicles add fluid to semen; sperm are produced in seminiferous tubules."
+    },
+    medbio_new_l10_q9: {
+      2: "A spermatid is an immature haploid cell that differentiates into the mature, motile spermatozoon."
+    },
+    medbio_new_l10_q15: {
+      2: "Spermatogenesis begins at puberty, not before fertilization; fertilization occurs much later when mature gametes fuse."
+    },
+    medbio_new_l11_slide_q1: {
+      3: "Gross anatomy studies body structures visible without microscopy; histology examines tissue structure, commonly at the microscopic level."
+    },
+    medbio_new_l13_q2: {
+      0: "Fibroblasts make connective-tissue fibers and ground substance; mast cells release histamine in allergy and inflammation.",
+      2: "Adipocytes store fat; mast cells release histamine during allergic and inflammatory responses.",
+      3: "Erythrocytes transport respiratory gases; mast cells, not red blood cells, release histamine in allergy and inflammation."
+    },
+    medbio_expand2_l10_slide_08: {
+      0: "Primary-oocyte arrest is a pause in meiosis, not restoration of diploidy; the zygote regains the diploid number when the sperm and egg nuclei fuse.",
+      3: "Sperm-tail maturation helps the sperm move; it does not restore the chromosome number, which occurs when the sperm and egg nuclei fuse."
+    },
+    medbio_expand2_l13_slide_01: {
+      1: "Platelets form clotting plugs; unlike fibroblasts, they do not produce connective-tissue fibers and ground substance.",
+      2: "Erythrocytes carry respiratory gases; fibroblasts, not red blood cells, synthesize connective-tissue matrix.",
+      3: "Plasma cells secrete antibodies; fibroblasts instead synthesize the fibers and ground substance of connective tissue."
+    },
+    medbio_expand2_l13_slide_04: {
+      0: "Dense irregular connective tissue does contain fibers; they run in multiple directions rather than being absent. A nerve fiber is an axon, a different structure."
+    },
+    medbio_new_l14_q1: {
+      3: "Osteoclasts resorb bone during bone remodeling; chondrocytes maintain cartilage matrix within lacunae."
+    },
+    medbio_expand3_l14_slide_03: {
+      0: "A nephron is a kidney's urine-forming unit, not a space containing cartilage cells; chondrocytes sit in lacunae."
+    },
+    medbio_expand3_l14_slide_11: {
+      0: "Hyaline cartilage contains fine collagen fibers, and collagen is a protein; it is not devoid of protein fibers.",
+      1: "Microtubules are intracellular cytoskeletal structures; hyaline cartilage matrix is characterized by fine collagen fibers, not microtubules alone."
+    },
+    medbio_expand3_l15_slide_03: {
+      1: "Fibroblasts make connective-tissue matrix, whereas osteoclasts resorb bone during remodeling."
+    },
+    medbio_expand3_l15_slide_08: {
+      0: "Villi and microvilli increase intestinal absorptive surface; they do not attach muscles to bones or produce movement.",
+      2: "Alveoli and bronchioles conduct air and support gas exchange; they are not structures that attach to bones for movement.",
+      3: "Nephrons and ureters filter and transport urine; muscles, tendons, and ligaments attach to bones and support movement."
+    },
+    medbio_expand3_l15_slide_12: {
+      3: "Tendons attach muscle to bone; they are not a location within a long bone. Spongy bone is found at the epiphyses."
+    },
+    medbio_expand3_l15_slide_13: {
+      1: "Spongy bone is solid mineralized tissue organized as trabeculae, not fluid; unlike compact bone, it has marrow spaces between trabeculae."
+    },
+    medbio_new_l16_q1: {
+      1: "Platelets help blood clot and neutrophils fight infection; red blood cells transport oxygen and carbon dioxide.",
+      2: "Neutrophils are immune cells that engulf pathogens; red blood cells carry oxygen and carbon dioxide.",
+      3: "Plasma cells produce antibodies; red blood cells transport respiratory gases."
+    },
+    medbio_new_l16_slide_q6: {
+      0: "Leukocytes fight infection; carrying oxygen is the role of red blood cells, not the only way white blood cells protect the body.",
+      1: "Platelets form plugs to limit bleeding; leukocytes protect against infection by immune actions such as phagocytosis and antibody production.",
+      3: "Bone stores mineral, including calcium; leukocytes are immune cells that defend against pathogens."
+    },
+    medbio_new_l16_slide_q8: {
+      0: "Hemoglobin is an oxygen-carrying protein inside red blood cells, not a dietary substance absorbed by intestinal lymphatics.",
+      1: "Calcium salts are mineral nutrients absorbed mainly into blood; intestinal lymphatics are notable for taking up dietary fats.",
+      2: "Bile pigments are waste products carried in bile, not dietary fat; intestinal lymphatic vessels absorb fat packaged into chylomicrons."
+    },
+    medbio_new_l16_slide_q12: {
+      0: "Epithelial barriers and mucus movement are epithelial functions; blood instead distributes heat and helps regulate fluid, ions, and pH.",
+      1: "Antibody production is performed by plasma cells, and fat is stored by adipocytes; those are not blood's homeostatic roles.",
+      2: "Cartilage and bone provide structural support; blood helps homeostasis by distributing heat and regulating fluid, ion, and pH balance."
+    },
+    medbio_expand3_l16_slide_09: {
+      1: "Carbon dioxide is carried from tissues toward the lungs for exhalation; transport only from lungs to tissues reverses that direction.",
+      2: "Red blood cells carry carbon dioxide in blood from tissues toward the lungs; the stomach-to-bladder route describes neither gas transport nor blood flow.",
+      3: "Bone marrow makes blood cells, but red blood cells carry carbon dioxide through circulation from tissues back toward the lungs."
+    },
+    medbio_expand3_l16_slide_14: {
+      0: "Lymph nodes do not normally disappear during infection; immune activity can make them enlarge as lymphocytes respond to pathogens.",
+      1: "Lymph nodes are lymphatic immune organs, not cartilage; infection can cause them to enlarge.",
+      2: "Lymph nodes contain immune cells, including lymphocytes; infection does not make them stop containing white blood cells."
+    },
+    medbio_new_l17_q1: {
+      1: "Kidneys filter blood and the bladder stores urine; muscular tissue produces movement, posture, and vital contractions.",
+      2: "Antibody production and antigen recognition are immune functions; muscular tissue contracts to support movement, posture, and vital body functions.",
+      3: "Vitamin synthesis and nutrient absorption are not broad muscle roles; muscular contractions support movement, posture, and vital functions."
+    },
+    medbio_new_l17_q2: {
+      3: "A tendon is connective tissue that attaches muscle to bone, not a muscle type; smooth muscle is involuntary, non-striated, and found in hollow-organ walls."
+    },
+    medbio_new_l18_slide_q8: {
+      0: "Motor neurons carry commands from the CNS to muscles and glands; sensory neurons carry information in the opposite direction, toward the CNS.",
+      1: "Sensory neurons carry signals from receptors toward the CNS; muscle-to-muscle movement is not the direction that defines a sensory neuron.",
+      2: "Heart-to-lung transport is blood flow, not a sensory nerve impulse; sensory neurons carry information from sensory organs toward the CNS."
+    },
+    medbio_expand3_l18_slide_12: {
+      2: "Neuron cell bodies are not a peripheral nerve by themselves; peripheral nerves are bundles of axons with connective-tissue sheaths."
+    },
+    medbio_expand3_l18_slide_16: {
+      0: "Red blood cells transport gases; sensory information is integrated in the brain and spinal cord, the CNS.",
+      2: "The skin detects many stimuli, but central integration occurs in the brain and spinal cord rather than only at the surface.",
+      3: "A tendon transmits force between muscle and bone; sensory information is integrated in the brain and spinal cord."
+    },
+    medbio_new_l18_q3: {
+      0: "Myelin insulates axons and increases impulse-conduction speed; it does not decrease conductivity.",
+      2: "Action potentials are regenerated at nodes along the axon; myelin insulates the axon to speed conduction rather than generating them.",
+      3: "Neurotransmitters are released at synapses; myelin is an insulating sheath around axons that increases conduction speed."
+    },
+    medbio_new_l18_q7: {
+      0: "Nodes of Ranvier are gaps between myelin segments on an axon, not connections between adjacent neurons; they enable saltatory conduction.",
+      2: "Axon terminals release neurotransmitters at synapses; nodes of Ranvier let impulses jump between myelinated segments.",
+      3: "Oligodendrocytes make CNS myelin; nodes are gaps in that myelin where the impulse is regenerated."
+    },
+    medbio_new_l19_q1: {
+      3: "Fibroblasts make connective-tissue matrix, usually in the dermis; keratinocytes produce keratin in the epidermis."
+    },
+    medbio_new_l19_slide_q7: {
+      1: "Barrett's esophagus is a change in the esophageal lining, not a change in skin pigment; sunlight stimulates increased melanin production.",
+      3: "Melanin does not convert into keratin; melanocytes produce pigment that is transferred to epidermal cells, while keratin is a separate protein."
+    },
+    medbio_expand3_l30_slide_07: {
+      0: "mRNA carries genetic instructions from DNA for translation; a phospholipid is a membrane component, not a nucleic-acid message."
+    },
+    medbio_expand3_l20_slide_17: {
+      1: "Nail cells do not become muscle cells; as they grow outward, they accumulate keratin and become keratinized.",
+      2: "Nail cells retain and accumulate keratin as they grow outward; they do not immediately lose all protein.",
+      3: "Blood plasma is the liquid portion of blood, not a fate for nail cells; nail cells keratinize as they grow outward."
+    },
+    medbio_expand3_l21_slide_02: {
+      0: "Digestive enzymes catalyze digestion in the digestive tract; circulation transports oxygen and nutrients to tissues.",
+      1: "The respiratory system removes carbon dioxide, but neither it nor circulation converts carbon dioxide into oxygen; blood carries respiratory gases and delivers oxygen to tissues.",
+      2: "Circulation carries metabolic wastes to the kidneys for removal; it does not prevent wastes from reaching them."
+    },
+    medbio_expand3_l22_slide_01: {
+      1: "Alveoli exchange gases; antibodies are produced by immune cells, not in the alveoli, while respiratory oxygen uptake supplies tissue metabolism.",
+      2: "Protein digestion occurs in the gastrointestinal tract, not the lungs; oxygen uptake supports tissue metabolism.",
+      3: "Red blood cells are produced mainly in bone marrow; the lungs oxygenate blood so it can supply tissue metabolism."
+    },
+    medbio_new_l23_q11: {
+      1: "Most protein digestion occurs in the stomach and small intestine, not the large intestine, whose key roles include water and electrolyte absorption and feces storage.",
+      2: "Pepsin and hydrochloric acid are secreted in the stomach; the large intestine mainly absorbs water and electrolytes and stores feces.",
+      3: "Most amino-acid absorption occurs in the small intestine; the large intestine mainly absorbs water and electrolytes and supports bacterial vitamin K synthesis."
+    },
+    medbio_new_l23_slide_q3: {
+      1: "Deglutition means swallowing and moving food through the esophagus; most digestion and nutrient absorption occur farther along the digestive tract.",
+      2: "Bile is made by the liver to help digest fats; deglutition is the movement of swallowed food through the esophagus.",
+      3: "Kidneys filter blood to form urine; deglutition moves swallowed food from the mouth through the esophagus to the stomach."
+    },
+    medbio_expand2_l24_slide_12: {
+      0: "Atrial natriuretic hormone promotes sodium and water excretion; it does not convert them into glucose.",
+      2: "ANP does not stop all glomerular filtration; it promotes sodium and water excretion by the kidneys.",
+      3: "ANP promotes sodium and water excretion rather than complete reabsorption."
+    },
+    medbio_new_l25_q5: {
+      2: "Neutrophils are immune cells that fight infection, not glial cells; oligodendrocytes form myelin around axons in the CNS.",
+      3: "Erythrocytes carry respiratory gases and are not glial cells; CNS myelin is formed by oligodendrocytes."
+    },
+    medbio_expand3_l26_slide_07: {
+      0: "Taste receptors detect chemicals in food; proprioceptors detect body position and muscle stretch.",
+      1: "Olfactory receptors detect odor molecules; proprioceptors signal body position and muscle stretch, not smell.",
+      3: "Thermoreceptors detect temperature changes; proprioceptors detect body position and muscle stretch."
+    },
+    medbio_expand3_l26_slide_10: {
+      0: "Bone is structural connective tissue, not the result of sensory transduction; a sensory receptor converts a stimulus into an electrical signal.",
+      1: "Hormones are chemical messengers, not the electrical signal produced by sensory transduction.",
+      2: "Red blood cells transport respiratory gases; sensory transduction converts a stimulus into an electrical signal."
+    },
+    medbio_new_l34_q15: {
+      1: "Dense cultures scatter and absorb more light, so less passes through; thin tissue sections do not explain culture turbidity.",
+      2: "Turbidity reflects suspended cells scattering light; it does not make every cell viable.",
+      3: "A denser culture generally transmits less light because cells scatter it; transmission is not independent of culture density."
+    },
+    medbio_new_l34_q22: {
+      1: "Microbes need a carbon source and other nutrients for biosynthesis; oxygen alone cannot supply all cellular building material.",
+      2: "Antibodies and hormones can signal or defend but are not the only nutrients needed to build cellular material and support metabolism.",
+      3: "Water is necessary, but cells also require elements and compounds as energy sources and building blocks."
+    },
+    medbio_new_l36_q6: {
+      1: "tRNA carries amino acids during translation; blood type alone does not determine microbiota composition.",
+      2: "Height alone is not a determinant of microbiota composition; age, diet, environment, antibiotics, genetics, and immunity can influence it."
+    },
+    medbio_expand3_l36_slide_13: {
+      1: "Reduced immune function weakens host control and can permit microbial overgrowth; it does not make the kidneys eliminate all microbes."
+    },
+    medbio_new_l36_q8: {
+      0: "Astrocytes support the nervous system; newborns acquire early microbes through exposures such as passage during delivery.",
+      1: "Solid foods are introduced later; a newborn's first microbial exposure is most directly associated with mode of delivery.",
+      3: "Vaccination stimulates an immune response but does not provide the first microbial community; initial acquisition is linked to delivery."
+    },
+    medbio_gap_l37_slide_q4: {
+      2: "Host height alone does not determine clearance or disease; outcome depends on microbial dose and virulence, entry route, and host defenses.",
+      3: "The number of organs is not the determining factor; infection outcome depends on the microbe, route of entry, and host defenses."
+    },
+    medbio_gap_l37_slide_q5: {
+      3: "Neutralism means neither organism is affected; parasitism specifically benefits the parasite while harming its host."
+    },
+    medbio_expand3_l37_slide_11: {
+      0: "Normal flora can produce some vitamins, including vitamin K and B vitamins; they do not convert water into protein.",
+      1: "Normal flora can supplement nutrition but cannot replace all dietary nutrients; they may contribute vitamins such as K and B.",
+      3: "Red blood cells are produced in bone marrow; some normal flora instead contribute to nutrition by producing vitamins."
+    },
+    medbio_expand3_l37_slide_18: {
+      0: "An antibody is a host immune protein that binds antigens; an exotoxin is a toxic protein released by bacteria."
+    },
+    medbio_new_l37_q17: {
+      0: "A pathogen is any disease-causing agent, while a parasite specifically lives on or in a host and harms it; the terms can overlap but are not identical.",
+      3: "Commensals generally live with the host without causing harm; parasites live on or in the host and cause harm."
+    },
+    medbio_new_l37_q18: {
+      0: "Adult cestodes are typically hermaphroditic rather than having separate sexes; they live as parasites in the host's small intestine.",
+      1: "Cestodes lack a complete digestive tract and absorb nutrients through their body surface; adults live in the host's small intestine.",
+      2: "Adult cestodes are parasitic tapeworms in the host's small intestine, not free-living aquatic organisms."
+    },
+    medbio_gap_l38_slide_q7: {
+      1: "A toxoid is made by detoxifying an exotoxin while retaining its antigenic properties; adding endotoxin would not perform that conversion.",
+      2: "A toxoid retains recognizable antigenic structure while losing toxicity; removing all protein structure would prevent recognition.",
+      3: "LPS is associated with Gram-negative bacterial outer membranes and endotoxin; a toxoid is a detoxified exotoxin protein."
+    },
+    medbio_expand_l38_slide_07: {
+      2: "ID50 is a dose measured by the proportion infected, not a recovery time; it infects half of the exposed population.",
+      3: "Antibody concentration is an immune measurement, not an infectious dose; ID50 is the dose that infects half the exposed population."
+    },
+    medbio_expand3_l30_slide_08: {
+      0: "Glycogen stores glucose as an energy reserve; transcription instead uses DNA as the template for making mRNA.",
+      2: "A protein is not the template for mRNA; RNA polymerase reads DNA during transcription.",
+      3: "A lipid bilayer forms cell membranes; DNA, not the membrane, provides the sequence template for mRNA."
+    },
+    medbio_new_l31_slide_q5: {
+      1: "Regulation prevents every gene from being active in every cell; it helps each cell express only the genes needed in its context.",
+      2: "Gene-expression regulation does not prevent all RNA processing; it controls expression at multiple stages to tune which products are made.",
+      3: "Regulation controls when and where genes are expressed; increasing mutation frequency would damage genetic information rather than serve this purpose."
+    },
+    medbio_expand3_l31_slide_02: {
+      0: "Translation reads mRNA to build a polypeptide; transcription copies information from DNA into RNA.",
+      1: "Protein folding shapes a polypeptide after translation; transcription is the step that copies DNA information into RNA.",
+      2: "Cytokinesis separates daughter-cell cytoplasm; transcription makes RNA from a DNA template."
+    },
+    medbio_expand3_l31_slide_13: {
+      1: "DNA polymerase copies DNA during replication; tRNA carries an anticodon that pairs with an mRNA codon during translation.",
+      2: "A phospholipid is a membrane lipid, not an adaptor between codons and amino acids; tRNA carries the complementary anticodon.",
+      3: "Golgi vesicles package and transport cell products; tRNA pairs its anticodon with an mRNA codon at the ribosome."
+    },
+    medbio_new_l32_q1: {
+      1: "DNA sequencing reads nucleotide order; it does not measure how quickly a protein folds.",
+      2: "A cell membrane is made from lipids and proteins; sequencing determines the order of nucleotides in DNA.",
+      3: "A karyotype examines chromosome number and large-scale structure; DNA sequencing determines nucleotide order."
+    },
+    medbio_new_l32_q2: {
+      1: "Translation uses mRNA to build a protein; PCR amplifies a selected DNA sequence into many copies.",
+      2: "PCR amplifies DNA rather than digesting lipids; lipid digestion is a biochemical process, not nucleic-acid amplification.",
+      3: "Density separation sorts particles or cells by density; PCR makes many copies of a specific DNA sequence."
+    },
+    "medbio_added_l32-sequencing-applications": {
+      1: "Blood-pressure measurement and red-cell counting are clinical measurements, not DNA-sequencing applications; sequencing reads nucleotide variants and can support disease or forensic analysis.",
+      2: "Sequencing reads DNA; replacing every gene with an identical copy would be genome manipulation, not sequence analysis.",
+      3: "Protein concentration can be measured with protein assays; DNA sequencing reads genetic material to identify variants and support forensic or evolutionary analysis."
+    },
+    "medbio_added_l32-cloning-host-expression": {
+      1: "A plasmid carrying a gene is copied as DNA and may direct protein production; it is not immediately converted into an antibody.",
+      2: "A host bacterium can retain and replicate an inserted gene on the plasmid; removal before division is not an automatic consequence of transformation.",
+      3: "A bacterial host can express an inserted gene when it has suitable regulatory elements; DNA replication alone does not prevent transcription and translation."
+    },
+    "medbio_added_l32-gmo-transgenic": {
+      1: "Either animals or bacteria can be genetically modified or transgenic; the distinction is genome modification versus insertion of a foreign gene.",
+      2: "Both terms involve genetic change; a GMO has a modified genome, while a transgenic organism carries an inserted foreign gene.",
+      3: "A transgenic organism contains an inserted foreign gene in its genome, which is inherited as DNA; it is not an RNA-only organism."
+    },
+    medbio_expand_l38_slide_15: {
+      1: "Capsular polysaccharide forms a protective outer layer; lipid A within LPS, not the capsule, is responsible for endotoxin toxicity.",
+      2: "The bacterial chromosome carries genetic information; lipid A is the toxic portion of lipopolysaccharide.",
+      3: "The flagellar filament enables motility; lipid A in LPS is the part responsible for endotoxin toxicity."
+    },
+    medbio_expand_l38_slide_16: {
+      1: "In an A-B toxin, the A subunit performs the toxic action while the B subunit binds the host cell.",
+      2: "The bacterial capsule is a surface structure; the B subunit binds host cells so the A subunit can act.",
+      3: "Host antibodies are immune proteins; the toxin's B subunit binds the host cell and is not an antibody."
+    },
+    medbio_new_l39_q1: {
+      2: "A vaccine stimulates immune protection and does not prevent every infection; an antimicrobial directly kills microbes or inhibits their growth.",
+      3: "A bacterial nutrient supports growth rather than inhibiting it; an antimicrobial agent kills microorganisms or prevents their growth."
+    },
+    medbio_new_l39_q4: {
+      1: "Broad-spectrum antibiotics target a wider range of bacteria, not one viral strain; antibiotics do not act against viruses.",
+      2: "Broad-spectrum antibiotics act against a wider range of bacteria; drugs that work only on fungi are antifungals."
+    },
+    medbio_expand2_l39_slide_07: {
+      0: "An inhibition zone measures bacterial growth around an antibiotic disk, not a patient's immune memory.",
+      1: "Standardized breakpoints interpret the measured inhibition zone; they do not replace the laboratory test that produces it.",
+      3: "A visible zone alone does not establish clinical suitability; standardized breakpoints are needed to interpret susceptibility."
+    },
+    medbio_expand2_l39_slide_08: {
+      0: "A toxoid is an inactivated toxin used to stimulate immunity; antifungals are drugs that target fungal infections.",
+      2: "Antivirals target viruses, not fungi; antifungal drugs are used to treat fungal infections.",
+      3: "Antibacterial antibiotics target bacteria; antifungals target fungal infections."
+    },
+    medbio_new_l40_q8: {
+      1: "One Health surveillance depends on communication among human, animal, and environmental sectors so they can detect and respond to outbreaks together.",
+      2: "Shared surveillance supports early coordinated detection; it does not replace clinical diagnosis with animal testing.",
+      3: "Surveillance cannot prevent microbial evolution; coordinated information-sharing helps detect and limit outbreaks."
+    },
+    medbio_new_l40_q9: {
+      1: "Houseflies can mechanically spread microbes, but the lecture identifies Aedes mosquitoes as the vector for dengue.",
+      2: "Ticks transmit other pathogens, but the dengue vector identified in the lecture is the Aedes mosquito.",
+      3: "Fleas can vector some pathogens, but dengue transmission in the lecture is associated with Aedes mosquitoes."
+    },
+    medbio_gap_l40_slide_q2: {
+      1: "A single infection in one person is not a pandemic; a pandemic is an epidemic spreading across countries or continents.",
+      2: "A disease restricted to animals is not a pandemic in humans; pandemic describes widespread epidemic spread across countries or continents.",
+      3: "Treatment availability does not define a pandemic; the term describes an epidemic's broad geographic spread."
+    },
+    medbio_gap_l40_slide_q3: {
+      1: "Clean water alone is not the listed animal-to-human spillover route; examples include animal contact, raw products, animal waste, or vector bites.",
+      2: "Human-only contact is not the animal or environmental exposure before spillover; the listed routes include animals, raw milk or meat, waste, and vectors.",
+      3: "A surface that has never carried a pathogen cannot transmit it; the listed spillover exposures involve infected animals, animal products or waste, or vectors."
+    },
+    medbio_expand3_l40_slide_05: {
+      1: "Emerging infections can be difficult to control when pathogens have not been eliminated and vaccines, drugs, or tests are not yet available.",
+    },
+    medbio_expand3_l40_slide_07: {
+      0: "Travel can carry infected people and pathogens to new locations; it does not block routes of transmission.",
+      1: "International travel can move infections beyond their original locations, so it does not ensure they remain local.",
+      3: "Travel changes where infected people and pathogens can spread; it does not make microbes noninfectious."
+    },
+    medbio_expand3_l40_slide_17: {
+      1: "Animal contact and travel help assess infectious exposures; they do not determine a patient's blood group.",
+      2: "Exposure history guides which infections to consider but does not replace diagnostic testing.",
+      3: "Animal contact or travel can narrow possibilities but cannot by itself identify the exact pathogen."
+    },
+    medbio_new_l41_q3: {
+      2: "Neutrophils are innate phagocytes, not lymphocytes that mature in bone marrow and differentiate into antibody-secreting plasma cells."
+    },
+    medbio_expand3_l41_slide_02: {
+      1: "Self-tolerance preserves immune cells while preventing attacks on healthy self tissues; it does not destroy all immune cells.",
+      2: "Self-tolerance limits responses to self, not all responses to pathogens; immune defenses must still recognize and fight infections."
+    },
+    medbio_expand3_l41_slide_12: {
+      0: "Fibroblasts make connective-tissue matrix; neutrophils are rapid phagocytes recruited early in acute inflammation.",
+      2: "Plasma cells secrete antibodies; neutrophils are the rapid phagocytes characteristic of acute inflammation.",
+      3: "Red blood cells carry respiratory gases; neutrophils engulf microbes during acute inflammation."
+    },
+    medbio_expand3_l41_slide_13: {
+      1: "Platelets form hemostatic plugs; plasma cells, not platelets, secrete antibodies.",
+      2: "Neutrophils are innate phagocytes that attack microbes; plasma cells secrete antibodies.",
+      3: "Epithelial cells form barriers and glands; plasma cells are differentiated B cells that secrete antibodies."
+    },
+    medbio_pad_l41_1: {
+      1: "Erythrocytes transport gases; neutrophils are the rapid phagocytes recruited early during acute inflammation.",
+      2: "Plasma cells secrete antibodies; neutrophils are innate phagocytes that respond rapidly to infection.",
+      3: "Mature red blood cells carry respiratory gases and lack nuclei; neutrophils are nucleated immune cells that phagocytose microbes."
+    },
+    medbio_expand3_l42_slide_08: {
+      0: "Antibiotics do not turn bacteria into viruses; broad-spectrum drugs can remove protective bacteria and allow opportunists to overgrow.",
+      2: "Broad-spectrum antibiotics do not reliably increase immune memory; they can disrupt normal microbiota that restrain opportunistic microbes.",
+      3: "Antibiotics do not strengthen mucosal barriers; they may disrupt protective microbiota and permit opportunistic overgrowth."
+    },
+    medbio_expand3_l42_slide_12: {
+      0: "Opsonization coats a microbe to help phagocytes recognize and engulf it; it does not synthesize a viral genome.",
+      2: "Opsonization promotes immune-cell binding to a microbe, not prevents it; coating marks the microbe for recognition and engulfment.",
+      3: "Opsonization coats microbes for immune recognition and engulfment; it cannot transform a microbe into a red blood cell."
+    },
+    medbio_expand3_l42_slide_13: {
+      1: "A viral envelope protein is part of a virus, not an innate-cell receptor; pattern-recognition receptors detect shared microbial patterns.",
+      2: "Antibodies are made by plasma cells, not red blood cells; a pattern-recognition receptor is an innate receptor for common microbial features.",
+      3: "Taste receptors detect food chemicals; pattern-recognition receptors on innate cells recognize shared microbial patterns."
+    },
+    medbio_new_l42_q4: {
+      0: "Endotoxins are microbial toxins, not host defenses; the skin barrier protects the host by limiting microbial entry.",
+      2: "Microbial capsules can help pathogens evade phagocytosis; they are not host defenses like the skin barrier.",
+      3: "Biofilms are microbial communities that can protect microbes; the skin barrier is a host defense."
+    },
+    medbio_new_l43_q3: {
+      1: "Heavy chains are parts of immunoglobulins, not haptens; a hapten is usually too small to trigger immunity without a carrier protein.",
+      2: "A hapten is not defined by binding only the Fc region; it is a small molecule that usually needs a carrier protein to elicit a response.",
+      3: "Haptens are small molecules and are not made only by B cells; they generally need to bind a carrier protein to become immunogenic."
+    },
+    medbio_new_l43_q5: {
+      0: "The antigen's antibody-binding site is an epitope; the paratope is the complementary binding site on the antibody.",
+      2: "An antigen does not have an antibody constant region; the paratope is on the antibody and binds an antigen epitope.",
+      3: "A hapten is a small antigen that may need a carrier; the paratope is the antigen-binding site on an antibody."
+    },
+    medbio_expand3_l43_slide_09: {
+      2: "A bacterial capsule is not an antibody region; the Fc region of an antibody can bind immune-cell receptors or complement.",
+      3: "The nucleolus assembles ribosomal subunits; the antibody Fc region interacts with immune cells or complement."
+    },
+    medbio_expand2_l44_slide_10: {
+      1: "Preformed antibodies provide passive immunity; a live attenuated vaccine instead contains a weakened organism that can replicate to a limited extent.",
+      2: "An unmodified bacterial toxin is not a live attenuated organism; a weakened pathogen with limited replication is the live attenuated vaccine type."
+    },
+    medbio_user_doctor_l44_q1: {
+      0: "Endotoxin is LPS, not the protein toxin chemically detoxified to make classic toxoid vaccines; toxoids are derived from exotoxins."
+    },
+  };
+  const MEDBIO_BASE_LECTURES = (MEDBIO_BASE.lectures || []).map(lecture => ({
+    ...lecture,
+    questions: (lecture.questions || []).filter(question => !MEDBIO_REMOVED_QUESTION_IDS.has(question.id))
+  }));
   const MEDBIO_BASE_QUESTION_IDS = new Set(
     MEDBIO_BASE_LECTURES.flatMap(lecture => lecture.questions || []).map(question => question.id)
   );
@@ -36,14 +2285,41 @@
       throw new Error(`Unknown lecture for doctor questions: ${group.lectureId}`);
     }
   });
+  MEDBIO_GENERATED.lectures = MEDBIO_GENERATED.lectures.map(lecture => ({
+    ...lecture,
+    questions: (lecture.questions || []).map(question => {
+      const overrides = MEDBIO_WRONG_REASON_OVERRIDES[question.id];
+      if (!overrides) return question;
+      Object.keys(overrides).forEach(index => {
+        if (Number(index) === Number(question.answer) || Number(index) < 0 || Number(index) >= question.options.length) {
+          throw new Error(`Invalid wrong-reason override for Medical Biology question ${question.id}.`);
+        }
+      });
+      return { ...question, wrongReasons: { ...(question.wrongReasons || {}), ...overrides } };
+    })
+  }));
+  Object.keys(MEDBIO_WRONG_REASON_OVERRIDES).forEach(questionId => {
+    if (!MEDBIO_GENERATED.lectures.some(lecture => lecture.questions.some(question => question.id === questionId))) {
+      throw new Error(`Unknown question for wrong-reason override: ${questionId}`);
+    }
+  });
+  MEDBIO_GENERATED.lectures.forEach(lecture => {
+    lecture.questions.forEach(question => {
+      question.options.forEach((_, index) => {
+        if (index !== question.answer && !question.wrongReasons?.[index]?.trim()) {
+          throw new Error(`Missing wrong-choice explanation for Medical Biology question ${question.id}, option ${index}.`);
+        }
+      });
+    });
+  });
   const MEDBIO_MODULE_LAYOUT_VERSION = (() => {
     let hash = 2166136261;
-    const ids = MEDBIO_BASE_LECTURES.flatMap(lecture => lecture.questions || []).map(question => question.id);
-    for (const character of `all-lectures-v4:${ids.join("|")}`) {
+    const ids = MEDBIO_GENERATED.lectures.flatMap(lecture => lecture.questions || []).map(question => question.id);
+    for (const character of `all-lectures-v5:${ids.join("|")}`) {
       hash ^= character.charCodeAt(0);
       hash = Math.imul(hash, 16777619);
     }
-    return `all-lectures-v4-${(hash >>> 0).toString(36)}`;
+    return `all-lectures-v5-${(hash >>> 0).toString(36)}`;
   })();
 
   SUBJECTS.forEach(s => {
@@ -658,27 +2934,29 @@
   }
 
   function getMedbioModules() {
-    const lectures = MEDBIO_BASE_LECTURES;
+    const lectures = MEDBIO_GENERATED.lectures;
     const moduleSize = 60;
     const totalQuestions = lectures.reduce((count, lecture) => count + (lecture.questions || []).length, 0);
     const fullModuleCount = Math.floor(totalQuestions / moduleSize);
     const moduleCount = Math.ceil(totalQuestions / moduleSize);
     const buckets = Array.from({ length: moduleCount }, () => ({ count: 0, byLecture: new Map() }));
-    let nextFullModule = 0;
+    const partialModuleSize = totalQuestions % moduleSize;
+    let nextModule = 0;
 
     lectures.forEach(lecture => {
       const questions = lecture.questions || [];
       questions.forEach(question => {
         let moduleIndex = null;
-        for (let offset = 0; offset < fullModuleCount; offset++) {
-          const candidate = (nextFullModule + offset) % fullModuleCount;
-          if (buckets[candidate].count < moduleSize) {
+        for (let offset = 0; offset < moduleCount; offset++) {
+          const candidate = (nextModule + offset) % moduleCount;
+          const capacity = candidate < fullModuleCount ? moduleSize : partialModuleSize;
+          if (buckets[candidate].count < capacity) {
             moduleIndex = candidate;
-            nextFullModule = (candidate + 1) % fullModuleCount;
+            nextModule = (candidate + 1) % moduleCount;
             break;
           }
         }
-        if (moduleIndex === null) moduleIndex = moduleCount - 1;
+        if (moduleIndex === null) throw new Error(`Unable to assign Medical Biology question ${question.id} to a module.`);
         const bucket = buckets[moduleIndex];
         const group = bucket.byLecture.get(lecture.id) || [];
         group.push(question);
@@ -713,20 +2991,6 @@
         durationMs: moduleQuestions.length * 80 * 1000
       };
     });
-    const importedQuestions = (MEDBIO_GENERATED.lectures || [])
-      .flatMap(lecture => lecture.questions || [])
-      .filter(question => MEDBIO_IMPORTED_QUESTION_IDS.has(question.id));
-    for (let offset = 0; offset < importedQuestions.length; offset += moduleSize) {
-      const questions = importedQuestions.slice(offset, offset + moduleSize);
-      const index = modules.length;
-      modules.push({
-        index,
-        number: index + 1,
-        questions,
-        questionIds: questions.map(question => question.id),
-        durationMs: questions.length * 80 * 1000
-      });
-    }
     return modules;
   }
 
@@ -993,6 +3257,18 @@
     return progress.answers;
   }
 
+  function getSavedMedbioAnswer(questionId) {
+    let answer = state.answers[questionId] || null;
+    Object.values(state.medbioModules || {}).forEach(progress => {
+      const moduleAnswer = progress?.answers?.[questionId];
+      if (moduleAnswer && (!answer ||
+          (Number(moduleAnswer.timestamp) || 0) > (Number(answer.timestamp) || 0))) {
+        answer = moduleAnswer;
+      }
+    });
+    return answer;
+  }
+
   function getRestorableModuleAnswers() {
     const archivedAnswers = {};
     const currentAnswers = {};
@@ -1233,7 +3509,10 @@
     const pastQuestions = questions.filter(question => question.sourceType === "past");
     const slideQuestions = questions.filter(question => question.sourceType === "slide");
     const countsFor = sourceQuestions => ({
-      mistakes: sourceQuestions.filter(question => state.answers[question.id] && !state.answers[question.id].correct).length,
+      mistakes: sourceQuestions.filter(question => {
+        const answer = getSavedMedbioAnswer(question.id);
+        return answer && !answer.correct;
+      }).length,
       flagged: sourceQuestions.filter(question => !!state.bookmarks[question.id]).length
     });
     const doctorCounts = countsFor(doctorQuestions);
@@ -1276,9 +3555,12 @@
     const questions = (MEDBIO_GENERATED.lectures || [])
       .flatMap(lecture => lecture.questions || [])
       .filter(question => question.sourceType === source)
-      .filter(question => filter === "mistakes"
-        ? state.answers[question.id] && !state.answers[question.id].correct
-        : filter === "flagged" ? !!state.bookmarks[question.id] : true);
+      .filter(question => {
+        const answer = getSavedMedbioAnswer(question.id);
+        return filter === "mistakes"
+          ? answer && !answer.correct
+          : filter === "flagged" ? !!state.bookmarks[question.id] : true;
+      });
     if (!questions.length) {
       return alert(filter === "mistakes"
         ? "There are no saved mistakes in this question bank."
@@ -1293,8 +3575,10 @@
     if (!sourceInfo) return;
     const filterLabel = filter === "mistakes" ? " — Retake Mistakes" : filter === "flagged" ? " — Flagged Questions" : "";
     const sessionAnswers = filter === "all"
-      ? Object.fromEntries(questions.filter(question => state.answers[question.id])
-        .map(question => [question.id, state.answers[question.id]]))
+      ? Object.fromEntries(questions.flatMap(question => {
+        const answer = getSavedMedbioAnswer(question.id);
+        return answer ? [[question.id, answer]] : [];
+      }))
       : {};
     session = {
       mode: sourceInfo.mode,
@@ -1312,8 +3596,10 @@
       optionOrders: {},
       sessionAnswers,
       index: filter === "all"
-        ? Math.max(0, questions.findIndex(question =>
-          !state.answers[question.id] || !state.answers[question.id].correct))
+        ? Math.max(0, questions.findIndex(question => {
+          const answer = getSavedMedbioAnswer(question.id);
+          return !answer || !answer.correct;
+        }))
         : 0,
       shuffle: false,
       hideOptional: false
@@ -1749,9 +4035,7 @@
       getModuleAnswers(session.moduleIndex)[id] = r;
       session.sessionAnswers[id] = r;
     } else if (session.mode === "medbio-lecture-drill" || session.mode === "medbio-module-drill" ||
-      session.mode === "lecture-autodrill" ||
-      (["medbio-doctor-examples", "medbio-past-papers", "medbio-slide-mcqs"].includes(session.mode) &&
-        session.medbioSourceFilter !== "all")) {
+      session.mode === "lecture-autodrill") {
       session.sessionAnswers[id] = r;
     } else {
       state.answers[id] = r;
