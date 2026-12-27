@@ -213,13 +213,16 @@
   const getLetters = () => isRtlSubj() ? AR_LETTERS : LETTERS;
   const isGeneratedMode = mode => mode === "medbio-general" || mode === "medbio-recommended" ||
     mode === "medbio-recommended-lecture" || mode === "medbio-module" ||
-    mode === "medbio-lecture-drill" || mode === "medbio-module-drill";
+    mode === "medbio-lecture-drill" || mode === "medbio-module-drill" ||
+    mode === "medbio-doctor-examples" || mode === "medbio-past-papers";
 
   function modeLabel() {
     if (session.mode === "bookmarks") return "Flagged Questions Mode";
     if (session.mode === "general-mixed") return "General Practice Mixed Quiz";
     if (session.mode === "medbio-module") return session.moduleReviewMode ? "Module Review" : session.moduleTimedOut ? "Overtime · Continue Answering" : "Timed Module";
     if (session.mode === "medbio-recommended-lecture") return "Recommended Lecture Quiz";
+    if (session.mode === "medbio-doctor-examples") return session.medbioSourceFilter === "mistakes" ? "Doctor Examples · Retake Mistakes" : session.medbioSourceFilter === "flagged" ? "Doctor Examples · Flagged Questions" : "Important Doctor Examples";
+    if (session.mode === "medbio-past-papers") return session.medbioSourceFilter === "mistakes" ? "Past Papers · Retake Mistakes" : session.medbioSourceFilter === "flagged" ? "Past Papers · Flagged Questions" : "Past Papers";
     if (session.mode === "medbio-lecture-drill") return "Lecture Auto Drill";
     if (session.mode === "medbio-module-drill") return "Module Auto Drill";
     if (session.mode === "medbio-recommended") return "Recommended Exam Practice";
@@ -381,6 +384,8 @@
           studySource: session.studySource || null,
           medbioDrillContext: session.medbioDrillContext || null,
           medbioDrillTarget: session.medbioDrillTarget || null,
+          medbioSourceType: session.medbioSourceType || null,
+          medbioSourceFilter: session.medbioSourceFilter || null,
           studyLang: session.studyLang,
           titleAr: session.titleAr,
           kickerAr: session.kickerAr
@@ -435,9 +440,14 @@
     if (!isSelfLearnSession()) {
       el("backToDashBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
-        session.mode === "medbio-recommended" || session.mode === "general-mixed" ? "← Practice Choices" : "← All Lectures";
+        session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
+          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers"
+          ? "← Practice Choices" : "← All Lectures";
       el("summaryBackBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
-        session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" : "← Back to All Lectures";
+        session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
+        session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
+          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers"
+          ? "← Practice Choices" : "← Back to All Lectures";
     }
   }
 
@@ -489,6 +499,8 @@
           studySource: ss.studySource || null,
           medbioDrillContext: ss.medbioDrillContext || null,
           medbioDrillTarget: ss.medbioDrillTarget || null,
+          medbioSourceType: ss.medbioSourceType || null,
+          medbioSourceFilter: ss.medbioSourceFilter || null,
           studyLang: ss.studyLang === "ar" ? "ar" : "en",
           titleAr: ss.titleAr || "",
           kickerAr: ss.kickerAr || ""
@@ -533,7 +545,11 @@
       return `<div class="subject-wrap">${drvBar}<article class="subject-card accent-${esc(s.accent)}" data-subj="${s.id}" role="button" tabindex="0"><div class="subject-card-head"><span class="subject-code-pill">${esc(s.code)}</span><span class="subject-status ${n ? "status-live" : "status-soon"}">${n ? `${n} Lectures · ${st.total} Qs` : "Quizzes Coming Soon"}</span></div><h3>${esc(s.name)} (${esc(s.code)})</h3><p>${esc(s.tagline)}</p>${n ? `<div class="lec-progress-row"><div class="lec-progress-meta"><span>${st.answered}/${st.total} (${pct}%)</span><span>${st.answered ? Math.round(st.correct / st.answered * 100) + "% acc" : "Ready"}</span></div><div class="progress-track sm"><div class="progress-fill" style="width:${pct}%"></div></div></div>` : ""}<div class="subject-card-footer"><span>${n ? "Enter Interactive Quizzes →" : "Open Interactive Quizzes →"}</span></div></article></div>`;
     };
     const islamicSubject = SUBJECTS.find(s => s.id === "islamic101");
-    grid.innerHTML = SUBJECTS.filter(s => s.id !== "islamic101").map(renderSubjectCard).join("") +
+    const cpitSubject = SUBJECTS.find(s => s.id === "cpit110");
+    grid.innerHTML = SUBJECTS.filter(s => s.id !== "islamic101" && s.id !== "cpit110").map(renderSubjectCard).join("") +
+      (cpitSubject
+        ? `<details class="cpit-subject-collapse"><summary><span>CPIT110 · Programming</span><span>Open subject ▾</span></summary>${renderSubjectCard(cpitSubject)}</details>`
+        : "") +
       (islamicSubject
         ? `<details class="islamic-subject-collapse"><summary><span>الثقافة الإسلامية · Islamic Studies</span><span>Open subject ▾</span></summary>${renderSubjectCard(islamicSubject)}</details>`
         : "");
@@ -833,6 +849,15 @@
   function updateMedbioBankStatus() {
     const groups = MEDBIO_GENERATED.lectures || [];
     const recommendedCount = groups.reduce((n, lecture) => n + (lecture.questions || []).length, 0);
+    const questions = groups.flatMap(lecture => lecture.questions || []);
+    const doctorQuestions = questions.filter(question => question.sourceType === "doctor");
+    const pastQuestions = questions.filter(question => question.sourceType === "past");
+    const countsFor = sourceQuestions => ({
+      mistakes: sourceQuestions.filter(question => state.answers[question.id] && !state.answers[question.id].correct).length,
+      flagged: sourceQuestions.filter(question => !!state.bookmarks[question.id]).length
+    });
+    const doctorCounts = countsFor(doctorQuestions);
+    const pastCounts = countsFor(pastQuestions);
     const status = el("medbioBankStatus");
     const ready = recommendedCount > 0;
     status.classList.toggle("is-error", !ready);
@@ -841,6 +866,63 @@
       : "New question bank is not available yet.";
     el("medbioRecommendedModulesBtn").disabled = recommendedCount === 0;
     el("medbioRecommendedByLectureBtn").disabled = recommendedCount === 0;
+    el("medbioDoctorExamplesBtn").disabled = doctorQuestions.length === 0;
+    el("medbioDoctorExamplesBtn").textContent = `Doctor Examples (${doctorQuestions.length})`;
+    el("medbioDoctorMistakesBtn").disabled = doctorCounts.mistakes === 0;
+    el("medbioDoctorMistakesBtn").textContent = `Retake Mistakes (${doctorCounts.mistakes})`;
+    el("medbioDoctorFlaggedBtn").disabled = doctorCounts.flagged === 0;
+    el("medbioDoctorFlaggedBtn").textContent = `Practice Flagged (${doctorCounts.flagged})`;
+    el("medbioPastPapersBtn").disabled = pastQuestions.length === 0;
+    el("medbioPastPapersBtn").textContent = `Past Papers (${pastQuestions.length})`;
+    el("medbioPastMistakesBtn").disabled = pastCounts.mistakes === 0;
+    el("medbioPastMistakesBtn").textContent = `Retake Mistakes (${pastCounts.mistakes})`;
+    el("medbioPastFlaggedBtn").disabled = pastCounts.flagged === 0;
+    el("medbioPastFlaggedBtn").textContent = `Practice Flagged (${pastCounts.flagged})`;
+  }
+
+  function startMedbioSourceQuiz(source, filter = "all") {
+    const questions = (MEDBIO_GENERATED.lectures || [])
+      .flatMap(lecture => lecture.questions || [])
+      .filter(question => question.sourceType === source)
+      .filter(question => filter === "mistakes"
+        ? state.answers[question.id] && !state.answers[question.id].correct
+        : filter === "flagged" ? !!state.bookmarks[question.id] : true);
+    if (!questions.length) {
+      return alert(filter === "mistakes"
+        ? "There are no saved mistakes in this question bank."
+        : filter === "flagged" ? "There are no flagged questions in this question bank."
+          : "This question bank is not available.");
+    }
+    const isDoctor = source === "doctor";
+    const label = isDoctor ? "Doctor Examples" : "Past Papers";
+    const filterLabel = filter === "mistakes" ? " — Retake Mistakes" : filter === "flagged" ? " — Flagged Questions" : "";
+    const sessionAnswers = filter === "all"
+      ? Object.fromEntries(questions.filter(question => state.answers[question.id])
+        .map(question => [question.id, state.answers[question.id]]))
+      : {};
+    session = {
+      mode: isDoctor ? "medbio-doctor-examples" : "medbio-past-papers",
+      lectureId: null,
+      generatedLectureId: null,
+      moduleIndex: null,
+      medbioSourceType: source,
+      medbioSourceFilter: filter,
+      timerDeadlineAt: null,
+      moduleReviewMode: false,
+      moduleTimedOut: false,
+      title: `${isDoctor ? "Important Doctor Examples" : "Past Papers"}${filterLabel}`,
+      kicker: `${questions.length} Questions · ${label}`,
+      questionIds: questions.map(question => question.id),
+      optionOrders: {},
+      sessionAnswers,
+      index: filter === "all"
+        ? Math.max(0, questions.findIndex(question =>
+          !state.answers[question.id] || !state.answers[question.id].correct))
+        : 0,
+      shuffle: false,
+      hideOptional: false
+    };
+    openQuiz();
   }
 
   function startMedbioModule(index) {
@@ -1191,9 +1273,14 @@
     if (!isSelfLearnSession()) {
       el("backToDashBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
-        session.mode === "medbio-recommended" || session.mode === "general-mixed" ? "← Practice Choices" : "← All Lectures";
+        session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
+          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers"
+          ? "← Practice Choices" : "← All Lectures";
       el("summaryBackBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
-        session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" : "← Back to All Lectures";
+        session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
+        session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
+          session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers"
+          ? "← Practice Choices" : "← Back to All Lectures";
     }
     renderQ(); window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -1201,12 +1288,22 @@
   const getRec = id => session.mode === "medbio-module"
     ? (getModuleAnswers(session.moduleIndex)[id] || null)
     : session.mode === "lecture" ? (state.answers[id] || null) : (session.sessionAnswers[id] || null);
+  const canRetrySavedMistake = id => {
+    const rec = getRec(id);
+    if (!rec || rec.correct) return false;
+    return session.mode === "lecture" || session.mode === "medbio-module" ||
+      session.mode === "medbio-recommended-lecture" ||
+      (["medbio-doctor-examples", "medbio-past-papers"].includes(session.mode) &&
+        session.medbioSourceFilter === "all");
+  };
   function setRec(id, origIdx) {
     const q = QUESTION_MAP[id], r = { selected: origIdx, correct: origIdx === q.answer, timestamp: Date.now() };
     if (session.mode === "medbio-module") {
       getModuleAnswers(session.moduleIndex)[id] = r;
       session.sessionAnswers[id] = r;
-    } else if (session.mode === "medbio-lecture-drill" || session.mode === "medbio-module-drill") {
+    } else if (session.mode === "medbio-lecture-drill" || session.mode === "medbio-module-drill" ||
+      (["medbio-doctor-examples", "medbio-past-papers"].includes(session.mode) &&
+        session.medbioSourceFilter !== "all")) {
       session.sessionAnswers[id] = r;
     } else {
       state.answers[id] = r;
@@ -1310,17 +1407,18 @@
     el("flagBtnText").textContent = isArabicStudy() ? (state.bookmarks[qid] ? "تم وضع علامة" : "ضع علامة") : (state.bookmarks[qid] ? "Flagged" : "Flag");
     el("qStem").textContent = isArabicStudy() ? (q.q_ar || q.q) : q.q;
 
+    const retrySavedMistake = canRetrySavedMistake(qid);
     el("optionsList").innerHTML = order.map((origIdx, dispIdx) => {
       const c = ["option-btn"];
-      if (rec) {
+      if (rec && !retrySavedMistake) {
         if (origIdx === q.answer) c.push("opt-correct");
         else if (origIdx === rec.selected && !rec.correct) c.push("opt-wrong");
         else c.push("opt-dimmed");
       }
       const option = isArabicStudy() && q.options_ar ? q.options_ar[origIdx] : q.options[origIdx];
-      return `<button class="${c.join(" ")}" data-o="${origIdx}" ${rec ? "disabled" : ""}><span class="opt-letter">${ltr[dispIdx]}</span><span>${esc(option)}</span></button>`;
+      return `<button class="${c.join(" ")}" data-o="${origIdx}" ${rec && !retrySavedMistake ? "disabled" : ""}><span class="opt-letter">${ltr[dispIdx]}</span><span>${esc(option)}</span></button>`;
     }).join("");
-    if (!rec) {
+    if (!rec || retrySavedMistake) {
       el("optionsList").querySelectorAll(".option-btn").forEach(b => b.addEventListener("click", () => {
         setRec(qid, +b.getAttribute("data-o")); renderQ();
       }));
@@ -1426,6 +1524,10 @@
           startMedbioDrill(ms.map(item => item.q.id), session.medbioDrillContext, session.medbioDrillTarget, "mistakes");
           return;
         }
+        if (session.medbioSourceType) {
+          startMedbioSourceQuiz(session.medbioSourceType, "mistakes");
+          return;
+        }
         session = {
           mode: session.lectureId ? "lecture-mistakes" : "all-mistakes", lectureId: session.lectureId,
           title: session.lectureId ? `${LECTURE_MAP[session.lectureId].title} — Mistakes Retry` : "Mistakes Retry",
@@ -1523,7 +1625,8 @@
     if (session.mode === "medbio-module" || session.medbioDrillContext === "module") renderMedbioModuleChooser();
     else if (session.mode === "medbio-recommended-lecture") renderMedbioLectureChooser();
     else if (session.medbioDrillContext === "lecture") renderMedbioLectureChooser();
-    else if (session.mode === "medbio-recommended" || session.mode === "general-mixed") renderMedbioChooser();
+    else if (session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
+      session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers") renderMedbioChooser();
     else renderDashboard();
   };
   el("backToDashBtn").addEventListener("click", returnFromQuiz);
@@ -1623,6 +1726,12 @@
   el("medbioGeneralMixedBtn").addEventListener("click", startGeneralMixedQuiz);
   el("medbioRecommendedModulesBtn").addEventListener("click", renderMedbioModuleChooser);
   el("medbioRecommendedByLectureBtn").addEventListener("click", renderMedbioLectureChooser);
+  el("medbioDoctorExamplesBtn").addEventListener("click", () => startMedbioSourceQuiz("doctor"));
+  el("medbioDoctorMistakesBtn").addEventListener("click", () => startMedbioSourceQuiz("doctor", "mistakes"));
+  el("medbioDoctorFlaggedBtn").addEventListener("click", () => startMedbioSourceQuiz("doctor", "flagged"));
+  el("medbioPastPapersBtn").addEventListener("click", () => startMedbioSourceQuiz("past"));
+  el("medbioPastMistakesBtn").addEventListener("click", () => startMedbioSourceQuiz("past", "mistakes"));
+  el("medbioPastFlaggedBtn").addEventListener("click", () => startMedbioSourceQuiz("past", "flagged"));
 
   updateMedbioBankStatus();
   restoreLastPlace();

@@ -57,20 +57,38 @@
         </div>
         <div class="medbio-mode-grid">
           <article class="medbio-mode-card">
-            <div class="medbio-mode-label">General Practice</div>
-            <p class="medbio-mode-description" dir="auto">شامل كل شيء — all slide content, with nothing deleted. No doctors’ extra questions or instructions.</p>
+            <div class="medbio-mode-label">Doctor Examples (Important)</div>
+            <p class="medbio-mode-description">Practice the questions marked as important doctor examples across the lecture bank.</p>
             <div class="medbio-mode-actions">
-              <button class="btn btn-primary btn-sm" id="medbioGeneralAllBtn">Open General Practice</button>
-              <button class="btn btn-outline btn-sm" id="medbioGeneralMixedBtn">Random Quiz · 2 per lecture</button>
+              <button class="btn btn-outline btn-sm" id="medbioDoctorExamplesBtn" disabled>Doctor Examples</button>
+              <button class="btn btn-danger-outline btn-sm" id="medbioDoctorMistakesBtn" disabled>Retake Mistakes</button>
+              <button class="btn btn-outline btn-sm" id="medbioDoctorFlaggedBtn" disabled>Practice Flagged</button>
+            </div>
+          </article>
+          <article class="medbio-mode-card">
+            <div class="medbio-mode-label">Past Papers</div>
+            <p class="medbio-mode-description">Practice past-paper questions from the generated lecture bank, including the popcorn questions.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-outline btn-sm" id="medbioPastPapersBtn" disabled>Past Papers</button>
+              <button class="btn btn-danger-outline btn-sm" id="medbioPastMistakesBtn" disabled>Retake Mistakes</button>
+              <button class="btn btn-outline btn-sm" id="medbioPastFlaggedBtn" disabled>Practice Flagged</button>
             </div>
           </article>
           <article class="medbio-mode-card medbio-mode-card-recommended">
             <div class="medbio-recommended-ribbon">RECOMMENDED</div>
             <div class="medbio-mode-label">Recommended Exam Practice</div>
-            <p class="medbio-mode-description" dir="auto">This follows the edited slides, with doctor questions and deduplicated past papers. Choose full timed modules or quiz one lecture at a time.</p>
+            <p class="medbio-mode-description" dir="auto">Choose full timed modules or quiz one lecture at a time. Both include the recommended exam question bank.</p>
             <div class="medbio-mode-actions">
               <button class="btn btn-gold btn-sm" id="medbioRecommendedModulesBtn" disabled>Practice All in Modules</button>
               <button class="btn btn-gold-outline btn-sm" id="medbioRecommendedByLectureBtn" disabled>Quiz by Lecture</button>
+            </div>
+          </article>
+          <article class="medbio-mode-card">
+            <div class="medbio-mode-label">General Practice</div>
+            <p class="medbio-mode-description" dir="auto">شامل كل شيء — all slide content, with nothing deleted.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-primary btn-sm" id="medbioGeneralAllBtn">Open General Practice</button>
+              <button class="btn btn-outline btn-sm" id="medbioGeneralMixedBtn">Random Quiz · 2 per lecture</button>
             </div>
           </article>
         </div>
@@ -208,7 +226,7 @@
     </div>
   </footer>
   <script src="data/drive-links.js?v=6"></script><script src="data/phy101.js?v=35"></script><script src="data/cpit110.js?v=16"></script><script src="data/cpit-selflearn.js?v=3"></script><script src="data/cpit-selflearn-chapters4-7.js?v=1"></script><script src="data/cpit-sample-questions.js?v=1"></script><script src="data/islamic101.js?v=12"></script>
-  <script src="data/medbio-generated.js?v=38"></script>
-  <script src="app.js?v=26"></script>
+  <script src="data/medbio-generated.js?v=39"></script>
+  <script src="app.js?v=28"></script>
 </body>
 </html>
