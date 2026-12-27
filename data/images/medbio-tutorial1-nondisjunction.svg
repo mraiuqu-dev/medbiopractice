@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" role="img" aria-labelledby="title desc">
+  <title id="title">Chromosome separation errors in meiosis</title>
+  <desc id="desc">A green arrow marks homologous chromosomes traveling together at the first split; a blue arrow marks sister chromatids traveling together at a later split.</desc>
+  <defs>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#16834a"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#286dc0"/>
+    </marker>
+    <marker id="arrow-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#718096"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="440" fill="#fff"/>
+  <text x="520" y="42" text-anchor="middle" fill="#24324a" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Chromosome separation errors</text>
+  <rect x="22" y="65" width="486" height="340" rx="18" fill="#f7f9fc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="532" y="65" width="486" height="340" rx="18" fill="#f7f9fc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="265" y="100" text-anchor="middle" fill="#34445a" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">Both homologues in the parent cell</text>
+  <text x="775" y="100" text-anchor="middle" fill="#34445a" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">One duplicated chromosome in a daughter cell</text>
+
+  <circle cx="105" cy="230" r="58" fill="#fff" stroke="#8291a5" stroke-width="3"/>
+  <path d="M78 202 L104 230 L78 258 M104 202 L78 230 L104 258" fill="none" stroke="#d65a52" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M119 202 L145 230 L119 258 M145 202 L119 230 L145 258" fill="none" stroke="#377bb5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="168" y1="230" x2="257" y2="230" stroke="#718096" stroke-width="4" marker-end="url(#arrow-gray)"/>
+  <line x1="220" y1="140" x2="250" y2="198" stroke="#16834a" stroke-width="6" marker-end="url(#arrow-green)"/>
+  <circle cx="335" cy="173" r="47" fill="#fff" stroke="#8291a5" stroke-width="3"/>
+  <circle cx="335" cy="286" r="47" fill="#fff" stroke="#8291a5" stroke-width="3"/>
+  <path d="M313 151 L335 173 L313 195 M335 151 L313 173 L335 195" fill="none" stroke="#d65a52" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M347 151 L369 173 L347 195 M369 151 L347 173 L369 195" fill="none" stroke="#377bb5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="335" y="354" text-anchor="middle" fill="#4a596d" font-family="Arial, Helvetica, sans-serif" font-size="16">Homologues move together</text>
+
+  <circle cx="615" cy="230" r="58" fill="#fff" stroke="#8291a5" stroke-width="3"/>
+  <path d="M590 203 L615 230 L590 257 M615 203 L590 230 L615 257" fill="none" stroke="#d65a52" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="678" y1="230" x2="770" y2="230" stroke="#718096" stroke-width="4" marker-end="url(#arrow-gray)"/>
+  <line x1="730" y1="140" x2="760" y2="198" stroke="#286dc0" stroke-width="6" marker-end="url(#arrow-blue)"/>
+  <circle cx="848" cy="173" r="47" fill="#fff" stroke="#8291a5" stroke-width="3"/>
+  <circle cx="848" cy="286" r="47" fill="#fff" stroke="#8291a5" stroke-width="3"/>
+  <path d="M824 151 L848 173 L824 195 M848 151 L824 173 L848 195" fill="none" stroke="#d65a52" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="848" y="354" text-anchor="middle" fill="#4a596d" font-family="Arial, Helvetica, sans-serif" font-size="16">Sister chromatids move together</text>
+</svg>
