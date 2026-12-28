@@ -74,18 +74,251 @@ const tissueFamilies = {
   skin: ["skin", "melanocyte", "langerhans"],
   neural: ["neuron", "skeletalMuscle", "cardiacMuscle", "smoothMuscle"]
 };
+const tissueNames = Object.fromEntries(
+  Object.entries(tissueLabels).map(([key, label]) => [key, label.split(" — ")[0]])
+);
+const histologyQuestionTemplates = {
+  squamousLocation: {
+    q: "The labeled layer consists of very thin, flattened cells with centrally located nuclei. What is the most likely location of such a lining?",
+    options: ["Kidney tubules", "Skin surface", "Alveolar walls or endothelium", "Intestinal lining"],
+    answer: 2,
+    explanation: "The source identifies alveolar walls or endothelium."
+  },
+  squamousType: {
+    q: "The cells labeled in the slide form a single thin layer of flat cells. What type of epithelium is shown?",
+    options: ["Simple cuboidal epithelium", "Simple squamous epithelium", "Stratified squamous epithelium", "Simple columnar epithelium"],
+    answer: 1,
+    explanation: "The source identifies simple squamous epithelium."
+  },
+  cuboidalDescription: {
+    q: "The labeled area represents which type of epithelium?",
+    options: [
+      "Single layer of flat cells allowing diffusion",
+      "Single layer of cube-shaped cells with central nuclei",
+      "Single layer of tall, column-shaped cells with basal nuclei",
+      "Several layers of flattened cells forming a protective surface"
+    ],
+    answer: 1,
+    explanation: "Simple cuboidal epithelium consists of a single layer of cube-shaped cells."
+  },
+  cuboidalType: {
+    q: "The labeled cells form a single layer of cube-shaped cells with centrally placed nuclei. What type of epithelium is shown?",
+    options: ["Simple columnar epithelium", "Stratified squamous epithelium", "Simple cuboidal epithelium", "Transitional epithelium"],
+    answer: 2,
+    explanation: "The source identifies simple cuboidal epithelium."
+  },
+  columnarSmallIntestine: {
+    q: "The labeled cells line the inner surface of the small intestine. What type of epithelium is shown?",
+    options: ["Stratified squamous epithelium", "Simple cuboidal epithelium", "Simple columnar epithelium", "Pseudostratified columnar epithelium"],
+    answer: 2,
+    explanation: "The source identifies simple columnar epithelium lining the small intestine."
+  },
+  columnarDescription: {
+    q: "The labeled tissue consists of tall cells arranged in a single layer along the basement membrane. Which of the following best identifies this epithelium?",
+    options: [
+      "Cells are flat and thin, allowing diffusion",
+      "Cells are cube-shaped with central nuclei",
+      "Cells are tall and column-shaped with basal nuclei",
+      "Several layers of flattened cells are present"
+    ],
+    answer: 2,
+    explanation: "Simple columnar cells are tall and column-shaped, with basal nuclei."
+  },
+  pseudostratifiedDescription: {
+    q: "The labeled epithelium can be identified as:",
+    options: [
+      "Single layer of keratinized cells",
+      "Single layer of columnar cells with nuclei at varying heights and often cilia on the surface",
+      "Single layer of squamous cells lining the alveoli",
+      "Multiple layers of cuboidal cells forming ducts"
+    ],
+    answer: 1,
+    explanation: "The source identifies pseudostratified columnar ciliated epithelium."
+  },
+  transitionalDescription: {
+    q: "The labeled area represents which type of epithelium?",
+    options: [
+      "Several layers of flat cells allowing diffusion",
+      "Multiple layers of cells that change shape depending on organ distension",
+      "Single layer of cube-shaped cells with central nuclei",
+      "Single layer of tall cells with nuclei near the base"
+    ],
+    answer: 1,
+    explanation: "Transitional epithelial cells change shape as the organ distends."
+  },
+  adiposeDescription: {
+    q: "The labeled tissue is most likely:",
+    options: [
+      "Large cells with a single lipid droplet, pushing the nucleus to the periphery",
+      "Thin, branching fibers forming a supportive mesh",
+      "Multi-layered cells lining ducts",
+      "Flat cells forming a diffusion surface"
+    ],
+    answer: 0,
+    explanation: "The source identifies adipose tissue."
+  },
+  fiberFunction: {
+    q: "The main function of the labeled fibers is:",
+    options: [
+      "Providing strength and resistance to stretching",
+      "Forming a supportive mesh for cells in soft tissues",
+      "Allowing elasticity and recoil in tissues",
+      "Transporting nutrients"
+    ],
+    answerForKey: { collagen: 0, reticular: 1, elasticFibers: 2 },
+    explanationForKey: {
+      collagen: "Collagen fibers provide strength and resistance to stretching.",
+      reticular: "Reticular fibers form a supportive mesh for cells in soft tissues.",
+      elasticFibers: "Elastic fibers allow elasticity and recoil in tissues."
+    }
+  },
+  hyalineLocation: {
+    q: "The tissue is commonly found in which location?",
+    options: ["Tracheal rings, articular surfaces, and nose", "Intervertebral discs", "External ear and epiglottis", "Diaphysis of long bones"],
+    answer: 0,
+    explanation: "The source identifies hyaline cartilage at tracheal rings, articular surfaces, and the nose."
+  },
+  hyalineChondrocyte: {
+    q: "Identify the marked cell.",
+    options: ["Chondrocyte in hyaline cartilage", "Chondrocyte in elastic cartilage", "Chondrocyte in fibrocartilage", "Osteocyte in bone"],
+    answer: 0,
+    explanation: "The source identifies a chondrocyte in hyaline cartilage."
+  },
+  elasticPerichondrium: {
+    q: "Identify the labeled structure.",
+    options: ["Perichondrium of elastic cartilage", "Chondrocyte in elastic cartilage", "Perichondrium of hyaline cartilage", "Periosteum of bone"],
+    answer: 0,
+    explanation: "The source identifies the perichondrium of elastic cartilage."
+  },
+  elasticChondrocyte: {
+    q: "Identify the marked cell.",
+    options: ["Chondrocyte in hyaline cartilage", "Chondrocyte in elastic cartilage", "Chondrocyte in fibrocartilage", "Osteocyte in bone"],
+    answer: 1,
+    explanation: "The source identifies a chondrocyte in elastic cartilage."
+  },
+  leukocyte: {
+    q: "Identify the marked cells.",
+    options: ["White blood cells", "Red blood cells", "Platelets", "Epithelial cells"],
+    answer: 0,
+    explanation: "The source identifies the marked cells as white blood cells."
+  },
+  erythrocyte: {
+    q: "Identify the marked cells.",
+    options: ["White blood cells", "Red blood cells", "Platelets", "Epithelial cells"],
+    answer: 1,
+    explanation: "The source identifies the marked cells as RBCs."
+  },
+  muscleFeatures: {
+    q: "Identify the tissue. Which description matches its site, nuclei, and special features?",
+    options: [
+      "Skeletal muscle: attached to bones by tendons; multiple peripheral nuclei; long, cylindrical, unbranched, striated fibers",
+      "Cardiac muscle: found only in the heart; single central nuclei; branched, striated fibers with intercalated discs",
+      "Smooth muscle: walls of the GIT and blood vessels; central nuclei; spindle-shaped, non-striated fibers",
+      "Connective tissue: attached to bones by tendons; multiple peripheral nuclei; striated fibers"
+    ],
+    answerForKey: { skeletalMuscle: 0, cardiacMuscle: 1, smoothMuscle: 2 },
+    explanationForKey: {
+      skeletalMuscle: "The source describes skeletal muscle as attached to bones by tendons, with multiple peripheral nuclei and long, cylindrical, unbranched, striated fibers.",
+      cardiacMuscle: "The source describes cardiac muscle as found only in the heart, with single central nuclei, branching, striations, and intercalated discs.",
+      smoothMuscle: "The source describes smooth muscle in organ walls, with central nuclei and spindle-shaped, non-striated fibers."
+    }
+  },
+  neuron: {
+    q: "Cell? Types? Histological features?",
+    options: [
+      "Neuron; motor and sensory types; dendrites, a cell body, and an axon",
+      "Chondrocyte; hyaline, elastic, and fibrocartilage types; located in lacunae",
+      "Erythrocyte; mature and immature types; biconcave and anucleate",
+      "Epithelial cell; simple and stratified types; arranged in sheets"
+    ],
+    answer: 0,
+    explanation: "The source identifies a neuron and describes dendrites, a cell body, and an axon."
+  },
+  skin: {
+    q: "Identify this organ. What are its different layers and the tissue type in each layer?",
+    options: [
+      "Skin: epidermis is keratinized stratified squamous epithelium; dermis is dense irregular connective tissue; hypodermis is loose connective tissue",
+      "Skin: epidermis is simple cuboidal epithelium; dermis is dense regular connective tissue; hypodermis is cartilage",
+      "Trachea: epithelium is simple squamous; middle layer is dense regular connective tissue; outer layer is bone",
+      "Urinary bladder: epidermis is transitional epithelium; dermis is smooth muscle; hypodermis is cartilage"
+    ],
+    answer: 0,
+    explanation: "The source identifies the epidermis and dermis; the hypodermis lies beneath the skin and is technically not part of it."
+  },
+  melanocyte: {
+    q: "Identify this tissue. It contains cells that produce the main pigment responsible for skin color. These cells are called:",
+    options: ["Keratinocytes", "Melanocytes", "Macrophages", "Dendritic cells"],
+    answer: 1,
+    explanation: "The source identifies melanocytes as the pigment-producing cells."
+  },
+  langerhans: {
+    q: "Identify this tissue. It has antigen-presenting immune cells. These cells are called:",
+    options: ["Keratinocytes", "Melanocytes", "Macrophages", "Dendritic cells"],
+    answer: 3,
+    explanation: "The source identifies epidermal dendritic cells (Langerhans cells)."
+  }
+};
+const histologyQuestionTemplateById = {
+  "histo-simple-squamous-1": "squamousLocation",
+  "histo-simple-squamous-2": "squamousType",
+  "histo-simple-squamous-3": "squamousType",
+  "histo-simple-cuboidal-1": "cuboidalDescription",
+  "histo-simple-cuboidal-2": "cuboidalType",
+  "histo-simple-cuboidal-3": "cuboidalType",
+  "histo-simple-columnar-1": "columnarSmallIntestine",
+  "histo-simple-columnar-2": "columnarDescription",
+  "histo-simple-columnar-3": "columnarSmallIntestine",
+  "histo-pseudostratified-3": "pseudostratifiedDescription",
+  "histo-pseudostratified-1": "pseudostratifiedDescription",
+  "histo-pseudostratified-2": "pseudostratifiedDescription",
+  "histo-transitional-1": "transitionalDescription",
+  "histo-adipose-1": "adiposeDescription",
+  "histo-adipose-2": "adiposeDescription",
+  "histo-adipose-3": "adiposeDescription",
+  "histo-collagen-function": "fiberFunction",
+  "histo-hyaline-cartilage": "hyalineLocation",
+  "histo-chondrocyte-hyaline": "hyalineChondrocyte",
+  "histo-perichondrium-elastic": "elasticPerichondrium",
+  "histo-chondrocyte-elastic": "elasticChondrocyte",
+  "histo-blood-leukocyte": "leukocyte",
+  "histo-blood-erythrocyte": "erythrocyte",
+  "histo-skeletal-muscle": "muscleFeatures",
+  "histo-cardiac-muscle": "muscleFeatures",
+  "histo-smooth-muscle": "muscleFeatures",
+  "histo-neuron": "neuron",
+  "histo-skin": "skin",
+  "histo-melanocyte": "melanocyte",
+  "histo-langerhans": "langerhans"
+};
 let histologyIndex = 0;
-function addHistology(id, page, family, answerKey, stem = "Identify the tissue or cell shown and its typical location.") {
+function addHistology(id, page, family, answerKey, crop = [0.58, 0.28, 0.39, 0.45]) {
+  const template = histologyQuestionTemplates[histologyQuestionTemplateById[id]];
+  if (template) {
+    const answer = template.answerForKey?.[answerKey] ?? template.answer;
+    const explanation = template.explanationForKey?.[answerKey] ?? template.explanation;
+    addLabPictureQuestion(id, "histology", page, crop, template.q, template.options, answer, explanation);
+    histologyIndex++;
+    return;
+  }
   const familyKeys = tissueFamilies[family];
   const distractorKeys = familyKeys.filter(key => key !== answerKey);
   while (distractorKeys.length < 3) distractorKeys.push(...Object.keys(tissueLabels).filter(key => key !== answerKey && !distractorKeys.includes(key)));
-  const distractors = [0, 1, 2].map(offset => tissueLabels[distractorKeys[(histologyIndex + offset) % distractorKeys.length]]);
+  const distractors = [0, 1, 2].map(offset => tissueNames[distractorKeys[(histologyIndex + offset) % distractorKeys.length]]);
   const answer = histologyIndex % 4;
   const options = distractors.slice();
-  options.splice(answer, 0, tissueLabels[answerKey]);
+  options.splice(answer, 0, tissueNames[answerKey]);
+  const stems = {
+    epithelium: "Which type of epithelium is shown?",
+    connective: "Which connective tissue or fibers are shown?",
+    cartilageBone: "Which cartilage or bone tissue is shown?",
+    blood: "Identify the marked blood cell.",
+    muscle: "Identify the muscle tissue shown.",
+    neural: "Which cell is shown?",
+    skin: "Which skin tissue or cell is shown?"
+  };
   addLabPictureQuestion(
-    id, "histology", page, [0.58, 0.28, 0.39, 0.45],
-    stem, options, answer, tissueLabels[answerKey].split(" — ")[1]
+    id, "histology", page, crop,
+    stems[family], options, answer, tissueNames[answerKey]
   );
   histologyIndex++;
 }
@@ -205,7 +438,7 @@ const histologyItems = [
   ["histo-simple-columnar-1", 14, "epithelium", "simpleColumnar"],
   ["histo-simple-columnar-2", 16, "epithelium", "simpleColumnar"],
   ["histo-simple-columnar-3", 18, "epithelium", "simpleColumnar"],
-  ["histo-simple-columnar-4", 20, "epithelium", "simpleColumnar"],
+  ["histo-pseudostratified-3", 20, "epithelium", "pseudostratified"],
   ["histo-pseudostratified-1", 22, "epithelium", "pseudostratified"],
   ["histo-pseudostratified-2", 24, "epithelium", "pseudostratified"],
   ["histo-stratified-keratinized-1", 26, "epithelium", "stratifiedKeratinized"],
@@ -216,13 +449,14 @@ const histologyItems = [
   ["histo-stratified-nonkeratinized-3", 36, "epithelium", "stratifiedNonkeratinized"],
   ["histo-stratified-cuboidal-1", 38, "epithelium", "stratifiedCuboidal"],
   ["histo-stratified-cuboidal-2", 40, "epithelium", "stratifiedCuboidal"],
-  ["histo-stratified-cuboidal-3", 42, "epithelium", "stratifiedCuboidal"],
-  ["histo-stratified-columnar-1", 44, "epithelium", "stratifiedColumnar"],
-  ["histo-stratified-columnar-2", 46, "epithelium", "stratifiedColumnar"],
+  ["histo-stratified-cuboidal-3", 41, "epithelium", "stratifiedCuboidal"],
+  ["histo-stratified-columnar-1", 42, "epithelium", "stratifiedColumnar"],
+  ["histo-stratified-columnar-2", 43, "epithelium", "stratifiedColumnar", [0.59, 0.585, 0.28, 0.38]],
   ["histo-transitional-1", 48, "epithelium", "transitional"],
   ["histo-adipose-1", 50, "connective", "adipose"],
   ["histo-adipose-2", 52, "connective", "adipose"],
   ["histo-adipose-3", 53, "connective", "adipose"],
+  ["histo-collagen-function", 54, "connective", "collagen"],
   ["histo-collagen-fibers-1", 56, "connective", "collagen"],
   ["histo-collagen-fibers-2", 57, "connective", "collagen"],
   ["histo-elastic-fibers-1", 58, "connective", "elasticFibers"],
@@ -233,23 +467,23 @@ const histologyItems = [
   ["histo-dense-regular", 64, "connective", "denseRegular"],
   ["histo-dense-irregular", 65, "connective", "denseIrregular"],
   ["histo-hyaline-cartilage", 67, "cartilageBone", "hyaline"],
-  ["histo-chondrocyte-hyaline", 70, "cartilageBone", "hyaline", "Identify the cartilage cell shown and its tissue location."],
-  ["histo-perichondrium-elastic", 71, "cartilageBone", "elasticCartilage", "Identify the cartilage covering shown and its tissue location."],
-  ["histo-chondrocyte-elastic", 72, "cartilageBone", "elasticCartilage", "Identify the cartilage cell shown and its tissue location."],
+  ["histo-chondrocyte-hyaline", 70, "cartilageBone", "hyaline"],
+  ["histo-perichondrium-elastic", 71, "cartilageBone", "elasticCartilage"],
+  ["histo-chondrocyte-elastic", 72, "cartilageBone", "elasticCartilage"],
   ["histo-fibrocartilage", 73, "cartilageBone", "fibrocartilage"],
   ["histo-compact-bone", 74, "cartilageBone", "compactBone"],
   ["histo-spongy-bone", 75, "cartilageBone", "spongyBone"],
-  ["histo-blood-leukocyte", 77, "blood", "leukocyte", "Identify the marked blood cell."],
-  ["histo-blood-erythrocyte", 79, "blood", "erythrocyte", "Identify the marked blood cell."],
+  ["histo-blood-leukocyte", 77, "blood", "leukocyte"],
+  ["histo-blood-erythrocyte", 79, "blood", "erythrocyte"],
   ["histo-skeletal-muscle", 82, "muscle", "skeletalMuscle"],
   ["histo-cardiac-muscle", 84, "muscle", "cardiacMuscle"],
   ["histo-smooth-muscle", 86, "muscle", "smoothMuscle"],
-  ["histo-neuron", 89, "neural", "neuron", "Identify the cell shown and its tissue location."],
+  ["histo-neuron", 89, "neural", "neuron"],
   ["histo-skin", 92, "skin", "skin"],
-  ["histo-melanocyte", 94, "skin", "melanocyte", "Identify the marked cell and its location in the skin."],
-  ["histo-langerhans", 96, "skin", "langerhans", "Identify the marked cell and its location in the skin."]
+  ["histo-melanocyte", 94, "skin", "melanocyte"],
+  ["histo-langerhans", 96, "skin", "langerhans"]
 ];
-histologyItems.forEach(([id, page, family, key, stem]) => addHistology(id, page, family, key, stem));
+histologyItems.forEach(([id, page, family, key, crop]) => addHistology(id, page, family, key, crop));
 
 addLabPictureQuestion("cardio-stethoscope", "lab6-cardiopulmonary", 2, [0.18, 0.2, 0.48, 0.6],
   "Identify the instrument shown.",

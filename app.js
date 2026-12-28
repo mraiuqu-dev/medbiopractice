@@ -3395,6 +3395,9 @@
     const allQuestions = groups.flatMap(group => group.questions);
     const allMistakeIds = getMedbioLectureReviewQuestionIds(allQuestions, "mistakes");
     const allFlaggedIds = getMedbioLectureReviewQuestionIds(allQuestions, "flagged");
+    const unansweredIds = [...new Set(allQuestions
+      .filter(question => !state.answers[question.id])
+      .map(question => question.id))];
     el("landingView").classList.add("hidden");
     el("medbioChoiceView").classList.add("hidden");
     el("medbioModulesView").classList.add("hidden");
@@ -3414,6 +3417,10 @@
     allFlaggedButton.textContent = `Big Flagged · All Flagged (${allFlaggedIds.length})`;
     allFlaggedButton.onclick = () =>
       startMedbioDrill(allFlaggedIds, "lecture", "All Lectures", "flagged");
+    const unansweredButton = el("medbioAllLectureRemainingBtn");
+    unansweredButton.disabled = unansweredIds.length === 0;
+    unansweredButton.textContent = `Solve All Remaining Questions (${unansweredIds.length})`;
+    unansweredButton.onclick = () => startMedbioRemainingQuestions(unansweredIds);
     el("medbioLectureGrid").innerHTML = groups.map(({ lecture, questions }) => {
       const answered = questions.filter(question => state.answers[question.id]).length;
       const mistakeIds = getMedbioLectureReviewQuestionIds(questions, "mistakes");
@@ -3826,6 +3833,28 @@
       optionOrders: {},
       sessionAnswers: Object.fromEntries(questionIds.filter(id => state.answers[id]).map(id => [id, state.answers[id]])),
       index: firstUnanswered < 0 ? 0 : firstUnanswered,
+      shuffle: false,
+      hideOptional: false
+    };
+    openQuiz();
+  }
+
+  function startMedbioRemainingQuestions(questionIds) {
+    if (!questionIds.length) return;
+    session = {
+      mode: "medbio-recommended-lecture",
+      lectureId: null,
+      generatedLectureId: null,
+      moduleIndex: null,
+      timerDeadlineAt: null,
+      moduleReviewMode: false,
+      moduleTimedOut: false,
+      title: "Quiz by Lecture — Remaining Questions",
+      kicker: `${questionIds.length} Unanswered Questions · All Lectures`,
+      questionIds: questionIds.slice(),
+      optionOrders: {},
+      sessionAnswers: {},
+      index: 0,
       shuffle: false,
       hideOptional: false
     };

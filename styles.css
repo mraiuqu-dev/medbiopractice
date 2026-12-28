@@ -1823,6 +1823,8 @@ body {
 }
 .medbio-global-drill-panel { margin-bottom: 16px; }
 .medbio-global-drill-panel .medbio-drill-actions .btn { flex: 1 1 220px; }
+.medbio-remaining-panel { margin-bottom: 16px; }
+.medbio-remaining-panel .btn { width: 100%; }
 .medbio-drill-actions .btn { margin: 0; }
 .medbio-drill-actions .btn:disabled {
   opacity: 0.5;
