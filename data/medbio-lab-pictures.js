@@ -12,7 +12,8 @@ const labPictureDocuments = [
   { id: "lab10-culture", title: "Lab 10 _ Culture Media and Aseptic Techniques.pdf", displayName: "Lab 10 — Culture Media" },
   { id: "lab10-images", title: "Lab 10 _ Images.pdf", displayName: "Lab 10 — Images" },
   { id: "lab11-immunology", title: "Lab 11 _ immunological practical.pdf", displayName: "Lab 11 — Immunology" },
-  { id: "latest-pp-practical", title: "Latest pp.pdf", displayName: "Latest pp — Practical Pictures" }
+  { id: "latest-pp-practical", title: "Latest pp.pdf", displayName: "Latest pp — Practical Pictures" },
+  { id: "lab-final-pictures", title: "صور اللابات للفاينل.pdf", displayName: "Final Lab Pictures — Supplemental" }
 ];
 
 const labPictureQuestions = [];
@@ -26,7 +27,7 @@ function addLabPictureQuestion(id, document, page, crop, q, options, answer, exp
     answer,
     explanation,
     image,
-    imageAlt: "Cropped lab-practical image with identifying names and labels removed.",
+    imageAlt: "Lab-practical image for identification or interpretation.",
     source: { document, page, crop, ...extraSource }
   });
 }
@@ -448,6 +449,34 @@ addLabPictureQuestion("latestpp-skeletal-muscle", "latest-pp-practical", 71, [0.
   "What type of tissue is shown in this histological image?",
   ["Cardiac muscle", "Smooth muscle", "Dense regular connective tissue", "Skeletal muscle"], 3,
   "Skeletal muscle tissue.", { documents: ["histology"] });
+
+addLabPictureQuestion("labfinal-chromosome-heterochromatin", "lab-final-pictures", 27, [0.15, 0.07, 0.39, 0.27],
+  "Which chromosome structure is indicated by the arrow?",
+  ["Heterochromatin", "Euchromatin", "Centromere", "Telomere"], 0, "The arrow indicates a dark-staining heterochromatin band.");
+addLabPictureQuestion("labfinal-dna-amount", "lab-final-pictures", 51, [0.08, 0.08, 0.44, 0.30],
+  "Which DNA sample contains the greatest amount, as shown by its band intensity?",
+  ["λ-DNA, 30 ng", "λ-DNA, 100 ng", "λ-DNA, 300 ng", "The marker lane"], 2,
+  "A greater amount of DNA produces a brighter band.");
+addLabPictureQuestion("labfinal-blood-agar-hemolysis", "lab-final-pictures", 53, [0.06, 0.07, 0.88, 0.148],
+  "Which plate shows complete (beta) hemolysis?",
+  ["The left plate", "The center plate", "The right plate", "None of the plates"], 0,
+  "The left plate shows beta hemolysis, with a clear zone around growth.");
+addLabPictureQuestion("labfinal-blood-grouping", "lab-final-pictures", 66, [0.07, 0.10, 0.31, 0.29],
+  "Which blood type is demonstrated by the first row of agglutination results?",
+  ["A positive", "B positive", "O positive", "AB positive"], 0,
+  "Agglutination with anti-A and anti-D, but not anti-B, indicates A-positive blood.");
+addLabPictureQuestion("labfinal-rapid-test", "lab-final-pictures", 68, [0.20, 0.07, 0.63, 0.25],
+  "Which sample shows both a control line and a test line?",
+  ["Sample 53", "Sample 54", "Sample 55", "None of the samples"], 0,
+  "Sample 53 shows both the control and test lines.");
+addLabPictureQuestion("labfinal-immunofluorescence", "lab-final-pictures", 68, [0.07, 0.47, 0.46, 0.25],
+  "Which technique is represented by the fluorescently labeled image?",
+  ["Immunofluorescence", "ELISA", "Agglutination", "Nephelometry"], 0,
+  "Immunofluorescence detects binding using fluorescent labels.");
+addLabPictureQuestion("labfinal-complement-fixation", "lab-final-pictures", 69, [0.13, 0.07, 0.83, 0.265],
+  "What result indicates a positive complement fixation test?",
+  ["No hemolysis", "Hemolysis", "A visible precipitin ring", "Agglutination"], 0,
+  "A positive complement fixation test has no hemolysis because complement was fixed.");
 
 const microscopeParts = [
   ["microscope-part-ocular-lenses", ["Ocular lenses", "Objective lenses", "Body tube", "Stage"], 0, [0.0592, 0.1949, 0.0947, 0.0865]],
