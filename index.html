@@ -60,8 +60,15 @@
           <span class="medbio-bank-status" id="medbioBankStatus" role="status">Loading question bank…</span>
         </div>
         <div class="medbio-mode-grid">
+          <article class="medbio-mode-card medbio-mode-card-lab">
+            <div class="medbio-mode-label">★ Lab Picture Identification</div>
+            <p class="medbio-mode-description">Choose one lab or all labs mixed, then select Flashcards or MCQ before starting. Image-only identification practice.</p>
+            <div class="medbio-mode-actions">
+              <button class="btn btn-lab-picture btn-sm" id="medbioLabPictureOpenBtn" type="button">Choose Labs & Format</button>
+            </div>
+          </article>
           <article class="medbio-mode-card medbio-mode-card-doctor">
-            <div class="medbio-mode-label">Doctor Examples (Important)</div>
+            <div class="medbio-mode-label">★ Doctor Examples (Important)</div>
             <p class="medbio-mode-description">Practice the questions marked as important doctor examples across the lecture bank.</p>
             <div class="medbio-mode-actions">
               <button class="btn btn-outline btn-sm" id="medbioDoctorExamplesBtn" disabled>Doctor Examples</button>
@@ -70,7 +77,7 @@
             </div>
           </article>
           <article class="medbio-mode-card medbio-mode-card-past">
-            <div class="medbio-mode-label">Past Papers</div>
+            <div class="medbio-mode-label">★ Past Papers</div>
             <p class="medbio-mode-description">Practice past-paper questions from the generated lecture bank, including the popcorn questions.</p>
             <div class="medbio-mode-actions">
               <button class="btn btn-outline btn-sm" id="medbioPastPapersBtn" disabled>Past Papers</button>
@@ -242,6 +249,58 @@
       <div id="backupFeedback" class="backup-feedback hidden"></div>
     </div>
   </div>
+    <div class="modal-backdrop hidden" id="labPictureSetupModal" role="dialog" aria-modal="true" aria-labelledby="labPictureSetupTitle">
+      <div class="modal-card lab-picture-setup-modal">
+        <div class="modal-header"><h3 id="labPictureSetupTitle">Set Up Lab Picture Practice</h3><button class="close-btn" id="labPictureSetupCloseBtn" type="button" aria-label="Close">✕</button></div>
+        <fieldset class="lab-picture-choice-group">
+          <legend>Choose the lab set</legend>
+          <label><input type="radio" name="labPictureScope" value="per-lab" /> One lab</label>
+          <label><input type="radio" name="labPictureScope" value="all" /> All labs mixed</label>
+        </fieldset>
+        <label class="pdf-export-field" for="labPictureLabSelect">Lab
+          <select id="labPictureLabSelect" disabled>
+            <option value="">Select a lab</option>
+            <option value="lab1-images">Lab 1 — Images</option>
+            <option value="lab1-microscopy">Lab 1 — Microscopy &amp; Staining</option>
+            <option value="lab2-images">Lab 2 — Images</option>
+            <option value="lab2-sterilization">Lab 2 — Sterilization</option>
+            <option value="lab3-chromosome">Lab 3 — Chromosomes &amp; Karyotyping</option>
+            <option value="histology">Labs 4/5/9 — Histology</option>
+            <option value="lab6-cardiopulmonary">Lab 6 — Cardiopulmonary</option>
+            <option value="lab7-sensation">Lab 7 — Sensation</option>
+            <option value="lab8-dna">Lab 8 — DNA &amp; Gel Electrophoresis</option>
+            <option value="lab9-retal">Lab 9 — Culture Media &amp; Tools</option>
+            <option value="lab10-culture">Lab 10 — Culture Media</option>
+            <option value="lab10-images">Lab 10 — Images</option>
+            <option value="lab11-immunology">Lab 11 — Immunology</option>
+            <option value="latest-pp-practical">Latest pp — Practical Pictures</option>
+          </select>
+        </label>
+        <fieldset class="lab-picture-choice-group">
+          <legend>Choose the study format</legend>
+          <label><input type="radio" name="labPictureFormat" value="flashcards" /> Flashcards</label>
+          <label><input type="radio" name="labPictureFormat" value="mcq" /> MCQ</label>
+        </fieldset>
+        <div class="lab-picture-setup-actions">
+          <button class="btn btn-outline" id="labPicturePrintBtn" type="button" disabled>Print selected set</button>
+          <button class="btn btn-primary" id="labPictureStartBtn" type="button" disabled>Start practice</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-backdrop hidden" id="labPictureFlashcardsModal" role="dialog" aria-modal="true" aria-labelledby="labFlashcardsTitle">
+      <div class="modal-card lab-flashcards-modal">
+        <div class="modal-header"><h3 id="labFlashcardsTitle">Lab Picture Flashcards</h3><button class="close-btn" id="labFlashcardsCloseBtn" type="button" aria-label="Close">✕</button></div>
+        <div class="lab-flashcard-toolbar"><span id="labFlashcardProgress"></span><button class="btn btn-outline btn-sm" id="labFlashcardShuffleBtn" type="button">Shuffle cards</button></div>
+        <figure class="lab-flashcard-image-wrap"><img id="labFlashcardImage" alt="" /></figure>
+        <h4 id="labFlashcardPrompt"></h4>
+        <div class="lab-flashcard-answer hidden" id="labFlashcardAnswer" aria-live="polite"></div>
+        <div class="lab-flashcard-actions">
+          <button class="btn btn-outline" id="labFlashcardPrevBtn" type="button">← Previous</button>
+          <button class="btn btn-primary" id="labFlashcardRevealBtn" type="button">Show answer</button>
+          <button class="btn btn-primary" id="labFlashcardNextBtn" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
     <div class="modal-backdrop hidden" id="pdfExportModal" role="dialog" aria-modal="true" aria-labelledby="pdfExportTitle">
       <div class="modal-card pdf-export-modal">
         <div class="modal-header"><h3 id="pdfExportTitle">Download Questions as PDF</h3><button class="close-btn" id="pdfExportCloseBtn" type="button" aria-label="Close">✕</button></div>
@@ -268,6 +327,7 @@
       </div>
     </div>
   </div>
+  <section id="labPicturesPrintSheet" class="hidden" aria-label="Printable lab picture questions"></section>
   <footer class="site-footer">
     <div class="container">
       <p class="footer-meta">First Year Study Hub (PHY101 · CPIT110 · الثقافة الإسلامية) · Built on Official Slide Objectives · Saved on this device only (changing devices resets progress unless backed up)</p>
@@ -277,6 +337,7 @@
   <script src="data/medbio-generated.js?v=42"></script>
   <script src="data/medbio-user-doctor-examples.js?v=1"></script>
   <script src="data/medbio-doctor-imports.js?v=6"></script>
-  <script src="app.js?v=43"></script>
+  <script src="data/medbio-lab-pictures.js?v=1"></script>
+  <script src="app.js?v=44"></script>
 </body>
 </html>

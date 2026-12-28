@@ -2338,6 +2338,22 @@
     });
   });
 
+  const MEDBIO_LAB_PICTURE_LECTURE_ID = "medbio_lab_pictures";
+  if (!MEDBIO_LAB_PICTURES || MEDBIO_LAB_PICTURES.id !== MEDBIO_LAB_PICTURE_LECTURE_ID ||
+      !Array.isArray(MEDBIO_LAB_PICTURES.questions) || !MEDBIO_LAB_PICTURES.questions.length) {
+    throw new Error("The lab picture question bank is missing or invalid.");
+  }
+  LECTURE_MAP[MEDBIO_LAB_PICTURE_LECTURE_ID] = { ...MEDBIO_LAB_PICTURES, subjectId: "phy101" };
+  MEDBIO_LAB_PICTURES.questions.forEach(question => {
+    QUESTION_MAP[question.id] = {
+      ...question,
+      subjectId: "phy101",
+      lectureId: MEDBIO_LAB_PICTURE_LECTURE_ID,
+      lectureCode: MEDBIO_LAB_PICTURES.code,
+      lectureTitle: MEDBIO_LAB_PICTURES.title
+    };
+  });
+
   if (SELF_LEARN) {
     SELF_LEARN.chapters.forEach(chapter => {
       chapter.versions.forEach(version => {
@@ -3574,6 +3590,121 @@
     el("medbioPastMistakesBtn").textContent = `Retake Mistakes (${pastCounts.mistakes})`;
     el("medbioPastFlaggedBtn").disabled = pastCounts.flagged === 0;
     el("medbioPastFlaggedBtn").textContent = `Practice Flagged (${pastCounts.flagged})`;
+    const labPictureCount = LECTURE_MAP[MEDBIO_LAB_PICTURE_LECTURE_ID].questions.length;
+    el("medbioLabPictureOpenBtn").textContent = `Choose Labs & Format (${labPictureCount} images)`;
+  }
+
+  let labFlashcardSession = null;
+  function renderMedbioLabFlashcard() {
+    if (!labFlashcardSession || !labFlashcardSession.questionIds.length) return;
+    const { questionIds, index, revealed } = labFlashcardSession;
+    const question = QUESTION_MAP[questionIds[index]];
+    if (!question) throw new Error(`Unknown lab picture flashcard: ${questionIds[index]}`);
+    el("labFlashcardsTitle").textContent = labFlashcardSession.title;
+    el("labFlashcardProgress").textContent = `${index + 1} / ${questionIds.length}`;
+    el("labFlashcardImage").src = question.image;
+    el("labFlashcardImage").alt = question.imageAlt || "Unlabeled lab practical image";
+    el("labFlashcardPrompt").textContent = question.q;
+    el("labFlashcardAnswer").innerHTML = revealed
+      ? `<strong>${esc(question.options[question.answer])}</strong><p>${esc(question.explanation || "")}</p>`
+      : "";
+    el("labFlashcardAnswer").classList.toggle("hidden", !revealed);
+    el("labFlashcardRevealBtn").classList.toggle("hidden", revealed);
+    el("labFlashcardPrevBtn").disabled = index === 0;
+    el("labFlashcardNextBtn").disabled = index === questionIds.length - 1;
+  }
+
+  function startMedbioLabFlashcards(questions, title, shuffle = false) {
+    const questionIds = questions.map(question => question.id);
+    labFlashcardSession = {
+      questionIds: shuffle ? shuffleArr(questionIds) : questionIds,
+      index: 0,
+      revealed: false,
+      title
+    };
+    el("labPictureFlashcardsModal").classList.remove("hidden");
+    renderMedbioLabFlashcard();
+  }
+
+  function getLabPictureSelection() {
+    const scope = document.querySelector('input[name="labPictureScope"]:checked')?.value;
+    if (scope === "all") {
+      return {
+        key: "all",
+        title: "All Labs — Mixed",
+        code: "All Labs · Mixed",
+        questions: MEDBIO_LAB_PICTURES.questions
+      };
+    }
+    if (scope !== "per-lab") return null;
+    const documentId = el("labPictureLabSelect").value;
+    if (!documentId) return null;
+    const labDocument = MEDBIO_LAB_PICTURES.documents.find(item => item.id === documentId);
+    if (!labDocument) return null;
+    const questions = MEDBIO_LAB_PICTURES.questions.filter(question =>
+      question.source.document === documentId || question.source.documents?.includes(documentId)
+    );
+    if (!questions.length) return null;
+    return {
+      key: documentId,
+      title: labDocument.displayName,
+      code: labDocument.displayName,
+      questions
+    };
+  }
+
+  function updateLabPictureSetup() {
+    const scope = document.querySelector('input[name="labPictureScope"]:checked')?.value;
+    const perLab = scope === "per-lab";
+    el("labPictureLabSelect").disabled = !perLab;
+    const selection = getLabPictureSelection();
+    const format = document.querySelector('input[name="labPictureFormat"]:checked')?.value;
+    el("labPicturePrintBtn").disabled = !selection;
+    el("labPictureStartBtn").disabled = !selection || !["flashcards", "mcq"].includes(format);
+  }
+
+  function openLabPictureSetup() {
+    const select = el("labPictureLabSelect");
+    document.querySelectorAll('input[name="labPictureScope"], input[name="labPictureFormat"]').forEach(input => { input.checked = false; });
+    select.value = "";
+    updateLabPictureSetup();
+    el("labPictureSetupModal").classList.remove("hidden");
+  }
+
+  function startLabPictureMCQ(selection) {
+    const lectureId = `${MEDBIO_LAB_PICTURE_LECTURE_ID}_${selection.key}`;
+    const lecture = {
+      ...MEDBIO_LAB_PICTURES,
+      id: lectureId,
+      code: `LAB PICTURES · ${selection.code}`,
+      title: selection.title,
+      questions: selection.questions.map((question, index) => ({ ...question, num: index + 1 }))
+    };
+    LECTURE_MAP[lectureId] = lecture;
+    startLecture(lectureId);
+  }
+
+  function startSelectedLabPicturePractice() {
+    const selection = getLabPictureSelection();
+    const format = document.querySelector('input[name="labPictureFormat"]:checked')?.value;
+    if (!selection || !["flashcards", "mcq"].includes(format)) return;
+    el("labPictureSetupModal").classList.add("hidden");
+    if (format === "flashcards") startMedbioLabFlashcards(selection.questions, `Lab Picture Flashcards · ${selection.title}`);
+    else startLabPictureMCQ(selection);
+  }
+
+  function printLabPictureSelection(selection) {
+    if (!selection) return;
+    const letters = ["A", "B", "C", "D"];
+    const questions = selection.questions.map((question, index) =>
+      `<article class="lab-print-question"><h2>${index + 1}. ${esc(question.q)}</h2><img src="${esc(question.image)}" alt="Unlabeled lab practical image" /><ol type="A">${question.options.map(option => `<li>${esc(option)}</li>`).join("")}</ol></article>`
+    ).join("");
+    const answers = selection.questions.map((question, index) =>
+      `<li>${index + 1}. ${letters[question.answer]} — ${esc(question.options[question.answer])}</li>`
+    ).join("");
+    el("labPicturesPrintSheet").innerHTML =
+      `<header><h1>Lab Picture Practice</h1><p>${esc(selection.title)} · ${selection.questions.length} questions</p></header><main>${questions}</main><section class="lab-print-answer-key"><h2>Answer Key</h2><ol>${answers}</ol></section>`;
+    window.print();
   }
 
   function startMedbioSourceQuiz(source, filter = "all") {
@@ -4027,17 +4158,18 @@
     el("studyArabicToggle").textContent = isArabicStudy() ? "English" : "العربية";
     applyStudyQuizLabels();
     if (!isSelfLearnSession()) {
+      const isLabPictureQuiz = session.lectureId?.startsWith(MEDBIO_LAB_PICTURE_LECTURE_ID);
       el("backToDashBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
           session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers" ||
-          session.mode === "medbio-slide-mcqs"
+          session.mode === "medbio-slide-mcqs" || isLabPictureQuiz
           ? "← Practice Choices" : "← All Lectures";
       el("summaryBackBtn").textContent = session.mode === "medbio-module" || session.medbioDrillContext === "module" ? "← Module List" :
         session.mode === "medbio-recommended-lecture" || session.medbioDrillContext === "lecture" ? "← Choose Lecture" :
         session.mode === "medbio-recommended" || session.mode === "general-mixed" ||
           session.mode === "medbio-doctor-examples" || session.mode === "medbio-past-papers" ||
-          session.mode === "medbio-slide-mcqs"
+          session.mode === "medbio-slide-mcqs" || isLabPictureQuiz
           ? "← Practice Choices" : "← Back to All Lectures";
     }
     renderQ(); window.scrollTo({ top: 0, behavior: "smooth" });
@@ -4390,6 +4522,47 @@
   ["dashHomeBtn", "quizHomeBtn", "summaryHomeBtn"].forEach(id => { if (el(id)) el(id).addEventListener("click", renderLanding); });
   el("medbioChooseHomeBtn").addEventListener("click", renderLanding);
   el("medbioPracticeModesBtn").addEventListener("click", renderMedbioChooser);
+  el("medbioLabPictureOpenBtn").addEventListener("click", openLabPictureSetup);
+  el("labPictureSetupCloseBtn").addEventListener("click", () => el("labPictureSetupModal").classList.add("hidden"));
+  el("labPictureSetupModal").addEventListener("click", event => {
+    if (event.target === el("labPictureSetupModal")) el("labPictureSetupModal").classList.add("hidden");
+  });
+  document.querySelectorAll('input[name="labPictureScope"], input[name="labPictureFormat"]').forEach(input => input.addEventListener("change", updateLabPictureSetup));
+  el("labPictureLabSelect").addEventListener("change", updateLabPictureSetup);
+  el("labPictureStartBtn").addEventListener("click", startSelectedLabPicturePractice);
+  el("labPicturePrintBtn").addEventListener("click", () => {
+    const selection = getLabPictureSelection();
+    el("labPictureSetupModal").classList.add("hidden");
+    printLabPictureSelection(selection);
+  });
+  el("labFlashcardsCloseBtn").addEventListener("click", () => el("labPictureFlashcardsModal").classList.add("hidden"));
+  el("labPictureFlashcardsModal").addEventListener("click", event => {
+    if (event.target === el("labPictureFlashcardsModal")) el("labPictureFlashcardsModal").classList.add("hidden");
+  });
+  el("labFlashcardShuffleBtn").addEventListener("click", () => {
+    if (!labFlashcardSession) return;
+    labFlashcardSession.questionIds = shuffleArr(labFlashcardSession.questionIds);
+    labFlashcardSession.index = 0;
+    labFlashcardSession.revealed = false;
+    renderMedbioLabFlashcard();
+  });
+  el("labFlashcardRevealBtn").addEventListener("click", () => {
+    if (!labFlashcardSession) return;
+    labFlashcardSession.revealed = true;
+    renderMedbioLabFlashcard();
+  });
+  el("labFlashcardPrevBtn").addEventListener("click", () => {
+    if (!labFlashcardSession || labFlashcardSession.index === 0) return;
+    labFlashcardSession.index--;
+    labFlashcardSession.revealed = false;
+    renderMedbioLabFlashcard();
+  });
+  el("labFlashcardNextBtn").addEventListener("click", () => {
+    if (!labFlashcardSession || labFlashcardSession.index >= labFlashcardSession.questionIds.length - 1) return;
+    labFlashcardSession.index++;
+    labFlashcardSession.revealed = false;
+    renderMedbioLabFlashcard();
+  });
   el("pdfExportOpenBtn").addEventListener("click", () => {
     updatePdfExportScope();
     el("pdfExportModal").classList.remove("hidden");
@@ -4403,6 +4576,7 @@
   const returnFromQuiz = () => {
     if (session.mode === "lecture-autodrill") return resumeAutodrillReturn();
     if (isSelfLearnSession()) return returnToStudy();
+    if (session.lectureId?.startsWith(MEDBIO_LAB_PICTURE_LECTURE_ID)) return renderMedbioChooser();
     if (session.mode === "medbio-module" || session.medbioDrillContext === "module") renderMedbioModuleChooser();
     else if (session.mode === "medbio-recommended-lecture") renderMedbioLectureChooser();
     else if (session.medbioDrillContext === "lecture") renderMedbioLectureChooser();
