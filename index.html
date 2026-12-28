@@ -228,7 +228,15 @@
         <h3 class="q-stem" id="qStem"></h3>
         <figure class="q-image-wrap hidden" id="qImageWrap"><img id="qImage" alt="" /></figure>
         <div class="options-list" id="optionsList"></div>
-        <div class="explanation-box hidden" id="explanationBox"><div class="exp-header"><span class="exp-verdict" id="expVerdict"></span><span class="exp-key" id="expKey"></span></div><div class="exp-body" id="expBody"></div><div class="exp-report" id="expReport">If there are mistakes, please send it to me through <a href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot</a> ↗</div></div>
+        <details class="explanation-box hidden" id="explanationBox">
+          <summary class="exp-header">
+            <span class="exp-verdict" id="expVerdict"></span>
+            <span class="exp-key" id="expKey"></span>
+            <span class="exp-toggle-label"><span id="expToggleText">Explanation</span><span class="exp-toggle-icon" aria-hidden="true">▾</span></span>
+          </summary>
+          <div class="exp-body" id="expBody"></div>
+          <div class="exp-report" id="expReport">If there are mistakes, please send it to me through <a href="https://t.me/WebsiteTestBankBot" target="_blank" rel="noopener noreferrer">t.me/WebsiteTestBankBot</a> ↗</div>
+        </details>
         <div class="q-footer"><button class="btn btn-outline" id="prevBtn">← Previous</button><div class="q-shortcuts-hint" id="qShortcutsHint">Keys: A–D · ←/→ · F flag</div><button class="btn btn-primary" id="nextBtn">Next Question →</button></div>
       </article>
       <section class="summary-card hidden" id="summaryCard">
