@@ -4342,6 +4342,11 @@
     }
 
     const eb = el("explanationBox");
+    if (eb.dataset.questionId !== qid) {
+      eb.open = false;
+      eb.dataset.questionId = qid;
+    }
+    el("expToggleText").textContent = isArabicStudy() ? "الشرح" : "Explanation";
     if (rec) {
       const corDisp = order.indexOf(q.answer);
       const corLtr = ltr[corDisp >= 0 ? corDisp : q.answer];
